@@ -1,0 +1,97 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making equal groups to show the same amount\",\n  \"scenes\": [\n    {\n      \"visual\": \"One plate with 3 bananas, one empty plate\",\n      \"narration\": \"Look! This plate has 3 bananas. The other plate is empty.\"\n    },\n    {\n      \"visual\": \"Animator draws 3 bananas on the empty plate\",\n      \"narration\": \"Now let's draw 3 bananas on this plate too.\"\n    },\n    {\n      \"visual\": \"Both plates now show 3 bananas each, side by side\",\n      \"narration\": \"Both plates have the same amount. They are equal!\"\n    },\n    {\n      \"visual\": \"Two dominoes: left shows 4 and 5 dots (9 total), right shows 4 and 4 dots (8 total)\",\n      \"narration\": \"Look at these dominoes. Count the dots on the left. 4 plus 5 equals 9.\"\n    },\n    {\n      \"visual\": \"The dominoes with number sentences: 4 plus 5 equals 9, and 4 plus 4 equals 8\",\n      \"narration\": \"And the right one: 4 plus 4 equals 8. They are not equal.\"\n    },\n    {\n      \"visual\": \"Three dominoes: 4+6, 4+4, 2+5. Child highlights matching pair\",\n      \"narration\": \"Your turn! Which dominoes show equal amounts? Pick two that match!\"\n    }\n  ],\n  \"check_question\": \"Which number sentence equals 8?\",\n  \"answer\": \"4 plus 4 equals 8\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 4.81,
+      "spache": 1.73,
+      "pct_unfamiliar": 5.9,
+      "words": 68,
+      "sentences": 14,
+      "avg_sentence_len": 4.86,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Calls the containers plates, but the page shows baskets.",
+        "Says the basket has 3 bananas, but it has 3 oranges and 2 bananas, 5 fruits in all.",
+        "Should draw 5 fruits in the empty basket, not 3 bananas.",
+        "Domino 1 is 4 + 6 = 10, not 4 + 5 = 9.",
+        "Says the dominoes are not equal and does not name the equal pair: 4 + 4 = 8 and 2 + 6 = 8, so 4 + 4 = 2 + 6.",
+        "Domino 3 (2 + 6) is not mentioned.",
+        "Does not mention writing a number sentence with the = sign."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making equal amounts with pictures and number sentences\",\n  \"scenes\": [\n    {\n      \"visual\": \"First basket with 3 oranges and 2 bananas (5 fruits total), second empty basket\",\n      \"narration\": \"Look! This basket has 3 oranges and 2 bananas. That is 5 fruits.\"\n    },\n    {\n      \"visual\": \"Animator draws 5 fruits in the empty basket\",\n      \"narration\": \"Now let's draw 5 fruits in this basket too.\"\n    },\n    {\n      \"visual\": \"Both baskets now show 5 fruits each, side by side\",\n      \"narration\": \"Both baskets have 5 fruits. They are equal!\"\n    },\n    {\n      \"visual\": \"Three dominoes shown: 4+6, 4+4, and 2+6 with dots\",\n      \"narration\": \"Look at these dominoes. The first one: 4 plus 6 equals 10.\"\n    },\n    {\n      \"visual\": \"The middle and right dominoes highlighted: 4+4=8 and 2+6=8\",\n      \"narration\": \"The middle: 4 plus 4 equals 8. The last: 2 plus 6 equals 8. These are equal!\"\n    },\n    {\n      \"visual\": \"Number sentence written: 4 plus 4 equals 2 plus 6\",\n      \"narration\": \"We can write: 4 plus 4 equals 2 plus 6. Both equal 8!\"\n    }\n  ],\n  \"check_question\": \"Which two dominoes show equal amounts?\",\n  \"answer\": \"4 plus 4 and 2 plus 6 both equal 8\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.69,
+      "gunning_fog": 2.4,
+      "dale_chall": 5.23,
+      "spache": 2.01,
+      "pct_unfamiliar": 8.3,
+      "words": 72,
+      "sentences": 13,
+      "avg_sentence_len": 5.54,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'These are equal!' right after listing all three dominoes, which could suggest 10 and 8 are equal too. Only the middle (4+4) and last (2+6) dominoes are equal.",
+        "Does not say that the 5 fruits drawn in the second basket can be any mix, such as 3 oranges and 2 bananas, or any 5 fruits. It is fine, but vague about the math drawing."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Making equal amounts with pictures and number sentences\",\n  \"scenes\": [\n    {\n      \"visual\": \"First basket with 3 oranges and 2 bananas (5 fruits total), second empty basket\",\n      \"narration\": \"Look! This basket has 3 oranges and 2 bananas. That is 5 fruits.\"\n    },\n    {\n      \"visual\": \"Animator draws 5 fruits in the empty basket (any mix of fruits)\",\n      \"narration\": \"Now let's draw 5 fruits in this basket. You can draw any 5 fruits you want!\"\n    },\n    {\n      \"visual\": \"Both baskets now show 5 fruits each, side by side\",\n      \"narration\": \"Both baskets have 5 fruits. They are equal!\"\n    },\n    {\n      \"visual\": \"Three dominoes shown: 4+6, 4+4, and 2+6 with dots\",\n      \"narration\": \"Look at these dominoes. The first one: 4 plus 6 equals 10.\"\n    },\n    {\n      \"visual\": \"The middle domino highlighted: 4+4=8\",\n      \"narration\": \"The middle domino: 4 plus 4 equals 8.\"\n    },\n    {\n      \"visual\": \"The right domino highlighted: 2+6=8, then number sentence 4+4 = 2+6 appears\",\n      \"narration\": \"The last domino: 2 plus 6 equals 8. We can write: 4 plus 4 equals 2 plus 6.\"\n    }\n  ],\n  \"check_question\": \"Do 4 plus 4 and 2 plus 6 make equal amounts?\",\n  \"answer\": \"Yes, they both equal 8\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.0,
+      "reading_ease": 106.87,
+      "gunning_fog": 2.72,
+      "dale_chall": 5.63,
+      "spache": 2.29,
+      "pct_unfamiliar": 10.7,
+      "words": 75,
+      "sentences": 12,
+      "avg_sentence_len": 6.25,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "The narration never states the number sentence for the baskets (5 = 5), though the page asks children to connect them with =.",
+        "The first domino is described as 4 plus 6 equals 10, but the page shows 4 on the left half and 6 on the right. This matches the key facts, but the narration never tells the child which two dominoes are equal to shade."
+      ]
+    },
+    "kept": false
+  }
+]

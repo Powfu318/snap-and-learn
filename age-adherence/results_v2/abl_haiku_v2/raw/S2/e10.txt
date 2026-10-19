@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Break apart numbers using 5-groups and number bonds",
+  "strategy": "Use a number bond to show a whole number broken into a 5-group and another part",
+  "problem_taught": "Example (top)",
+  "your_turn_problem": "8",
+  "scenes": [
+    {
+      "visual": "5 black circles in a row, 1 black circle below, with a number bond diagram showing: top box labeled 6, two boxes below labeled 5 and 1, connected by lines",
+      "on_screen_text": "5 + 1 = 6",
+      "narration": "We have 6 circles. Let's make a number bond."
+    },
+    {
+      "visual": "5 black circles glow in a row at the top",
+      "on_screen_text": "5",
+      "narration": "Count the top group. We have 5 circles."
+    },
+    {
+      "visual": "1 black circle glows below, and the number bond now shows 5 in bottom-left box and 1 in bottom-right box",
+      "on_screen_text": "1",
+      "narration": "Count the bottom. We have 1 circle."
+    },
+    {
+      "visual": "All 6 circles glow, and the number bond shows 6 at the top, with 5 and 1 below",
+      "on_screen_text": "6",
+      "narration": "5 and 1 make 6. The whole is 6."
+    },
+    {
+      "visual": "5 black circles in a row on top, 2 black circles below, with empty number bond diagram boxes ready to fill",
+      "on_screen_text": "? + ? = ?",
+      "narration": "Your turn! Count these circles. Fill in the number bond."
+    }
+  ],
+  "check_question": "How many circles? What are the two parts?",
+  "answer": "7 circles. The parts are 5 and 2.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 8,
+    "notes": "Taught the example problem (5 + 1 = 6) with full number bond strategy. Your turn is problem 8 (5 + 2 = 7). All counts verified against page reading. Used only kid words: 'break apart' replaced 'decompose', 'whole' and 'part' are math words but explained through visuals."
+  }
+}
+```

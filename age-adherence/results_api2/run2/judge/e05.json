@@ -1,0 +1,206 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the fishbowl has 1 blue fish and 2 orange fish inside; they are in two different bowls (1 black/blue fish in the top bowl, 2 orange fish in the second bowl).",
+          "Says \"Draw the goldfish and spiny fish\" but does not give the counts 3 and 2 or the total of 5, so the ending is incomplete.",
+          "Says \"We drew the blue fish here\" although the child has not drawn anything yet."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says to draw a square for each blue fish in the second activity, but the page says to draw a square for each fish in the top circle.",
+          "Describes the bottom circle in the second activity as only goldfish and spiny fish squares without the counts (3, 2, 5).",
+          "Addressed to parents (\"Your child is learning\"), not to the child, and uses formatting markers like \"---\".",
+          "Says the second bowl has \"real fish\" and omits the 3 and 2 make 5 facts."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says \"We drew\" the fish although the child is the one who draws; minor.",
+          "Does not state the answer 5 for the second bowl, though it does ask the child to find it."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Written for teachers with terms like \"composition and decomposition\", \"manipulatives\" and \"pre-addition skills\".",
+          "Says to draw a square for each goldfish in the bottom-left circle and each spiny fish in the bottom-right circle; on the page, the goldfish and spiny fish are the two top circles and the bottom circle is the total.",
+          "Never states the second bowl facts (3 goldfish, 2 spiny fish, 5 total).",
+          "Calls it \"Fish Sorting\" and says \"orange fish\" instead of 2 orange fish, with no counts."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Activity 2 says to draw a square for each blue fish. The page says to draw a square for each fish in the top circle, each goldfish in the bottom-left circle, and each spiny fish in the bottom-right circle.",
+          "The blank sentence 'fish and fish make fish' is described as being about fish, but the page uses boxes for numbers.",
+          "It talks to the parent ('Your child is learning...') instead of to the child."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "It never states the second bowl's counts: 3 goldfish and 2 spiny fish make 5.",
+          "It uses adult terms such as 'manipulatives', 'decomposing' and 'composition' without explaining them."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "It tells the child to 'draw the goldfish and spiny fish' in the second activity. The page asks for a square for each fish, not drawings of the fish."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says to draw a square for each fish in the top circle and goldfish in the bottom-left circle and spiny fish in the bottom-right; the page has the top circle as the whole, with goldfish and spiny fish in the bottom circles, so the layout is reversed.",
+          "Describes the first activity's circles as top-left and top-right with all fish in the bottom, which is fine, but it never gives the second activity's numbers (3 and 2 make 5).",
+          "Uses adult/teacher language (composition, decomposition, manipulatives), not narration for a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says the 'bowl has 1 blue fish' and 'other bowl has 2 orange fish', which is consistent with the page, but the phrase 'We drew' implies the work is already done.",
+          "Does not state that 3 and 2 make 5; leaves the second question unanswered."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says to draw a square for each blue fish in activity 2; the second bowl has goldfish and spiny fish, not blue fish.",
+          "Instruction says 'the top circle' is for each fish, but the narration lists blue fish, goldfish, spiky fish as three separate groups.",
+          "Never states the second bowl's facts: 5 fish, 3 goldfish and 2 spiny fish, 3 and 2 make 5.",
+          "Uses adult language ('Your child is learning', 'Why This Matters') aimed at parents."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'This fishbowl has 2 orange fish' and 'There is 1 blue fish' as if in the same bowl; they are in different bowls, which is a small ambiguity.",
+          "Does not give the answer that 3 and 2 make 5 for the second bowl."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 3,
+      "focus": 3.67,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the fishbowl has 1 blue fish and 2 orange fish inside; they are in two different bowls (1 black/blue fish in the top bowl, 2 orange fish in the second bowl).",
+        "Says \"Draw the goldfish and spiny fish\" but does not give the counts 3 and 2 or the total of 5, so the ending is incomplete.",
+        "Says \"We drew the blue fish here\" although the child has not drawn anything yet."
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says to draw a square for each blue fish in the second activity, but the page says to draw a square for each fish in the top circle.",
+        "Describes the bottom circle in the second activity as only goldfish and spiny fish squares without the counts (3, 2, 5).",
+        "Addressed to parents (\"Your child is learning\"), not to the child, and uses formatting markers like \"---\".",
+        "Says the second bowl has \"real fish\" and omits the 3 and 2 make 5 facts."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 4,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Says \"We drew\" the fish although the child is the one who draws; minor.",
+        "Does not state the answer 5 for the second bowl, though it does ask the child to find it."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Written for teachers with terms like \"composition and decomposition\", \"manipulatives\" and \"pre-addition skills\".",
+        "Says to draw a square for each goldfish in the bottom-left circle and each spiny fish in the bottom-right circle; on the page, the goldfish and spiny fish are the two top circles and the bottom circle is the total.",
+        "Never states the second bowl facts (3 goldfish, 2 spiny fish, 5 total).",
+        "Calls it \"Fish Sorting\" and says \"orange fish\" instead of 2 orange fish, with no counts."
+      ]
+    }
+  }
+}

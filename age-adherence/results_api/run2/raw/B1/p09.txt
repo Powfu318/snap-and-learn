@@ -1,0 +1,26 @@
+# Let's Learn About Adding Tens and Ones! 🎉
+
+## What We're Doing
+We're learning how to add bigger numbers by breaking them into **tens** (groups of 10) and **ones** (single items).
+
+## The Example: 46 + 27
+
+**Step 1: Separate the numbers**
+- **46** = 4 tens + 6 ones
+- **27** = 2 tens + 7 ones
+
+**Step 2: Add the ones (the single items)**
+- 6 ones + 7 ones = 13
+- 13 is the same as **1 ten + 3 ones** ✨
+  (We made a whole new group of 10!)
+
+**Step 3: Add all the tens together**
+- 4 tens + 2 tens + 1 new ten = **7 tens**
+
+**Step 4: Put it together**
+- 7 tens + 3 ones = **73**
+
+So **46 + 27 = 73** ✓
+
+## Why This Matters
+Instead of counting on your fingers one by one, we group things by tens. It's faster and helps us understand how numbers work! 🧮

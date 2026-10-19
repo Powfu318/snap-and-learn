@@ -1,0 +1,226 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals kittens, but the page shows dogs (or squirrel-like animals).",
+          "Does not say that the 5 dots and 2 dots make 7, so the 'your turn' is left incomplete."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls the animals cats, but the page shows dogs.",
+          "Calls the bowls drums.",
+          "Problem 7 is given as 6 plus 2 equals 8; it should be 5 plus 2 equals 7.",
+          "Problem 4 is left as unanswered question marks; it should be 5 and 0 make 5.",
+          "Reads 'Problems 1 minus 4' as a minus sign.",
+          "Uses the 'number family' analogy, which is wrong, saying the big number is the whole family."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals kittens, but the page shows dogs (or squirrel-like animals).",
+          "Does not say that the 5 dots and 2 dots make 7, so the 'your turn' is left incomplete."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the animals cats, but the page shows dogs.",
+          "Calls the bowls drums.",
+          "Problem 4 is left unfinished; it should be 5 and 0 make 5.",
+          "Reads 'Problems 1 minus 4' as a minus sign.",
+          "Written in teacher and adult language and not meant for a child to hear."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Calls the dogs \"cats\"",
+          "Calls the bowls \"drums\"",
+          "Leaves problem 4 unfinished instead of saying 5 and 0 make 5",
+          "Says \"minus\" for the problem ranges (1 minus 4)",
+          "Uses teacher/adult language such as \"decompose\", \"part-whole relationships\" and \"fact families\"",
+          "Is not narration a child could follow aloud"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Problem 7 says 6 plus 2 equals 8; the page shows 5 plus 2 equals 7",
+          "Calls the dogs \"cats\"",
+          "Calls the bowls \"drums\"",
+          "Leaves problem 4 unfinished instead of saying 5 and 0 make 5",
+          "Says \"minus\" for the problem ranges",
+          "Says the big number 5 is the whole family and the smaller numbers add up to make 5, which does not match the page's bonds"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the dogs \"kittens\"; the page shows dogs",
+          "The final example, 5 dots and 2 dots, is correct (5 and 2 make 7), but the narration never states the total"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the dogs \"kittens\"; the page shows dogs",
+          "The final example, 5 dots and 2 dots, is correct (5 and 2 make 7), but the narration never states the total"
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals 'kittens' but the page shows dogs (or squirrel-like animals); the key facts say 9 dogs",
+          "The 5 dots and 2 dots example is correct but is not worked out (no total of 7 given)"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Problem 3 says drums but the page shows bowls",
+          "Problem 1 says cats but the page shows dogs",
+          "Problem 7 says 6 plus 2 equals 8, but it should be 5 plus 2 equals 7",
+          "Problem 4 is left unanswered; it should be 5 and 0 make 5",
+          "Describes a number bond as a 'number family' and says the big number is the 'whole family', which is confusing",
+          "Uses adult words like 'minus' for dashes, which reads as '1 minus 4'"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals 'kittens' but the page shows dogs (or squirrel-like animals); the key facts say 9 dogs",
+          "The 5 dots and 2 dots example is correct but is not worked out (no total of 7 given)"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Problem 3 says drums but the page shows bowls",
+          "Problem 1 says cats but the page shows dogs",
+          "Problem 4 is left unanswered; it should be 5 and 0 make 5",
+          "Uses teacher language such as 'Students must', 'decompose' and 'fact families', which a child would not understand",
+          "Reads 'Problems 1 minus 4' aloud"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals kittens, but the page shows dogs (or squirrel-like animals).",
+        "Does not say that the 5 dots and 2 dots make 7, so the 'your turn' is left incomplete."
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 1.33,
+      "focus": 2.67,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals cats, but the page shows dogs.",
+        "Calls the bowls drums.",
+        "Problem 7 is given as 6 plus 2 equals 8; it should be 5 plus 2 equals 7.",
+        "Problem 4 is left as unanswered question marks; it should be 5 and 0 make 5.",
+        "Reads 'Problems 1 minus 4' as a minus sign.",
+        "Uses the 'number family' analogy, which is wrong, saying the big number is the whole family."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals kittens, but the page shows dogs (or squirrel-like animals).",
+        "Does not say that the 5 dots and 2 dots make 7, so the 'your turn' is left incomplete."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the dogs \"cats\"",
+        "Calls the bowls \"drums\"",
+        "Leaves problem 4 unfinished instead of saying 5 and 0 make 5",
+        "Says \"minus\" for the problem ranges (1 minus 4)",
+        "Uses teacher/adult language such as \"decompose\", \"part-whole relationships\" and \"fact families\"",
+        "Is not narration a child could follow aloud"
+      ]
+    }
+  }
+}

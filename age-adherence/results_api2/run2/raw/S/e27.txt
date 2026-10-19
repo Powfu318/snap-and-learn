@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Making a ten to add numbers",
+  "scenes": [
+    {
+      "visual": "21 shown as 2 tens and 1 one using place value disks",
+      "narration": "Look! We have 21. That's 2 tens and 1 one."
+    },
+    {
+      "visual": "9 ones shown as individual disks next to the 21",
+      "narration": "Now we're adding 9. Let's see what happens."
+    },
+    {
+      "visual": "The 1 one and 9 ones move together, combining into 10",
+      "narration": "Watch! The 1 one plus 9 ones makes 10. We made a ten!"
+    },
+    {
+      "visual": "3 tens shown together (the original 2 tens plus the new ten from combining)",
+      "narration": "Now we have 3 tens total. 30! So 21 plus 9 equals 30."
+    },
+    {
+      "visual": "22 as 2 tens and 2 ones, with 9 ones approaching",
+      "narration": "Your turn! We have 22. We're adding 9. Can you make a ten?"
+    }
+  ],
+  "check_question": "22 plus 9 equals what?",
+  "answer": "31"
+}
+```

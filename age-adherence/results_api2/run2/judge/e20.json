@@ -1,0 +1,196 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Dimes are described as 'silver' and 'round' which is fine, but the narration never uses the page's make-ten strategy (2 + 8 = 10), the page's main idea.",
+          "Formatting artifacts like '---' and headings would sound odd when read aloud."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says '2 plus 4 makes 10', which is false (2 + 4 = 6); the make-ten pair is 2 + 8.",
+          "Then says '10 plus 4 more equals 14', which does not follow from the false step and uses the 4 twice.",
+          "The 'your turn' problem 3 + 5 + 2 does not have a make-ten pair, so it doesn't practice the page's strategy."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "The 'your turn' asks which two of 3, 7 and 2 make 10 (3 + 7), which is correct, though 'Here are 3 dimes...' is a new problem rather than an error."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing description of the worksheet, with terms like 'addends', 'Key Learning Objective' and 'Exit Ticket', which a child can't follow.",
+          "Formatting such as 'Simplify - Show 10 + equals' is confusing when heard aloud."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "The line '2 plus 4 + 8 equals 14' is fine, but the phrasing 'Simplify - Show 10 + equals' is garbled and confusing for a child",
+          "Written in teacher/adult style (worksheet description), not narration for children"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "'Now we have 10 plus 4' is fine, but the narration does not clearly show that the 4 stays; no real error"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "States '2 plus 4 makes 10', which is false (2+4=6; the pair making 10 is 2+8)",
+          "Then says '10 plus 4 more equals 14', which uses the wrong grouping and is inconsistent with the stated addends",
+          "Practice problem 3+5+2 has no make-ten pair, which is off-topic"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Describes dimes as 'round silver coins', which is fine, but misses the page's main idea of making ten (2+8)",
+          "Adds 2+4=6 then 6+8=14, which is correct but ignores the 'circle 10' strategy the page asks for",
+          "Uses 'Why this is cool' and formatting such as '---' that don't work as spoken narration"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Describes dimes as 'silver coins'; this is acceptable, but the narration never mentions or uses the page's main idea of making ten (2 + 8).",
+          "Calculation order 2+4=6, 6+8=14 is correct but ignores the page's required 'circle 10' strategy, so the focus is off."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "States '2 plus 4 makes 10', which is false (2 + 4 = 6).",
+          "Says to make 10 first but then adds 10 + 4 using the wrong pair; the correct pair is 2 + 8 = 10.",
+          "The practice problem 3 + 5 + 2 is fine (=10) but does not repair the earlier error."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Written as teacher/adult description of a worksheet ('Students need to...', 'addends', 'Key Learning Objective'), not narration for a child.",
+          "Calls it a 'first-grade math worksheet', which is meta-language and not child-friendly."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 3.33,
+      "accuracy": 3.33,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Describes dimes as 'round silver coins', which is fine, but misses the page's main idea of making ten (2+8)",
+        "Adds 2+4=6 then 6+8=14, which is correct but ignores the 'circle 10' strategy the page asks for",
+        "Uses 'Why this is cool' and formatting such as '---' that don't work as spoken narration"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says '2 plus 4 makes 10', which is false (2 + 4 = 6); the make-ten pair is 2 + 8.",
+        "Then says '10 plus 4 more equals 14', which does not follow from the false step and uses the 4 twice.",
+        "The 'your turn' problem 3 + 5 + 2 does not have a make-ten pair, so it doesn't practice the page's strategy."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 4.33,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "The 'your turn' asks which two of 3, 7 and 2 make 10 (3 + 7), which is correct, though 'Here are 3 dimes...' is a new problem rather than an error."
+      ]
+    },
+    "B0": {
+      "age_fit": 1.33,
+      "accuracy": 4,
+      "focus": 3.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Written as a teacher-facing description of the worksheet, with terms like 'addends', 'Key Learning Objective' and 'Exit Ticket', which a child can't follow.",
+        "Formatting such as 'Simplify - Show 10 + equals' is confusing when heard aloud."
+      ]
+    }
+  }
+}

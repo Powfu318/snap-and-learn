@@ -1,0 +1,7 @@
+{"concept": "Count two groups to find which has more", "scenes": [
+{"visual": "Two rows of shells: 5 pointy shells on top, 6 round scallop shells on the bottom", "narration": "Look at all these shells! Which row has more?"},
+{"visual": "Count the top row one by one, 1 to 5, then a box showing 5", "narration": "Let's count the top row. 1, 2, 3, 4, 5. There are 5."},
+{"visual": "Count the bottom row one by one, 1 to 6, then a box showing 6", "narration": "Now count the bottom row. 1, 2, 3, 4, 5, 6. There are 6."},
+{"visual": "Rows lined up side by side. The bottom row has 1 extra shell that glows. Text: 6 is more than 5", "narration": "6 is more than 5. See the extra shell? The bottom row has more."},
+{"visual": "A row of 7 crabs above a row of 5 starfish", "narration": "Your turn! Here are 7 crabs and 5 starfish. Which row has more?"}
+], "check_question": "There are 7 crabs and 5 starfish. Which has more?", "answer": "Crabs"}

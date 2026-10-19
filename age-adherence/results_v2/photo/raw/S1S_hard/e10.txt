@@ -1,0 +1,8 @@
+{"concept": "A number bond shows 5 as one part", "scenes": [
+{"visual": "5 dots in a row, then 1 dot below it", "narration": "Look! Here are 5 dots in a row. And 1 more dot."},
+{"visual": "Empty number bond appears: two small boxes and one big box", "narration": "This is a number bond. The small boxes are parts. The big box is the whole."},
+{"visual": "5 dots slide into the top small box, marked 5", "narration": "Let's make 5 one part. Put 5 in the first box."},
+{"visual": "1 dot slides into the other small box, marked 1", "narration": "The other part is 1 dot. Put 1 in the next box."},
+{"visual": "Count all dots 1 to 6, then 6 appears in the big box with 5 + 1 = 6", "narration": "Now count them all. 1, 2, 3, 4, 5, 6. 5 plus 1 equals 6. The whole is 6!"},
+{"visual": "5 dots and 3 dots next to an empty number bond with 5 and 3 filled in", "narration": "Your turn! 5 is one part. 3 is the other part. What is the whole?"}
+], "check_question": "5 is one part and 3 is the other part. What is the whole?", "answer": "8"}

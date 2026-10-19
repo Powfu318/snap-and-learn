@@ -1,0 +1,218 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says to draw 1 square, then 2 squares, then 3 squares, but the page's first part asks the child to draw fish in the circles, not squares",
+          "Says 'here are 2 orange fish in another bowl' as if the blue fish is in a different bowl than described, which is fine, but the second bowl has 5 fish of which only 3 are goldfish; the problem is not stated incorrectly"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls the orange pufferfish 'orange/goldfish' and says to draw a square for each orange/goldfish and each spiky fish, but never states the counts of 3 and 2 or that they make 5",
+          "Describes the squares as a 'checklist' which is confusing",
+          "Uses teacher-like language ('Your job is to', 'Sort the Fish'), and the page is about composing numbers, not sorting",
+          "Never gives the second answer (3 and 2 make 5)"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says to draw squares in the first circles in part 1, but the page asks the child to draw the fish there; squares are for part 2",
+          "Says 'We draw 1 square in the first circle... 2 squares in the next', which mixes up the two parts of the page"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says to draw a square for each fish in the 'top circle' and 'third circle' loosely, with no counts given",
+          "Never states the numbers 1, 2, 3 or 3, 2, 5",
+          "Written as an adult description of the page rather than narration to a child"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Describes the second activity as drawing squares for orange/goldfish and spiky fish but omits the squares for the top circle and the 3 goldfish count, and never states 3 and 2 make 5",
+          "Calls the fish 'orange/goldfish' and 'spiky fish (pufferfish)' loosely, which is confusing",
+          "Says the top bowl has a blue fish and the bottom bowl has orange fish without counting them, and the 'and make' blanks are unclear",
+          "Never gives the 5 total for the second bowl",
+          "Uses adult/teacher language such as 'checklist' and 'equals'"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says to draw a square for each spiny fish in 'the third circle' instead of the last circle on the bottom, which is a minor mismatch",
+          "Never states the actual numbers 1 and 2 make 3, or 3 and 2 make 5",
+          "Written for teachers, not spoken to a child: 'Common Core', 'classification', 'decomposition', 'abstract representations'",
+          "Says 'Draw a blue fish' without noting there is only one blue fish and two orange fish"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Says to draw 1 square, then 2 squares, then 3 squares total for the first bowl, but the page asks the child to draw the fish in circles for the first bowl, with squares only in the second part",
+          "Does not give the answer 5 for 3 and 2, though it asks the child to find it"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says to draw squares in the circles for the first bowl, but the page says to draw fish in the circles for the first bowl, not squares",
+          "Does not state that 3 and 2 make 5, though it asks the child to find it"
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written in adult or teacher language (\"Page Overview\", \"Learning Objective\", \"composition and decomposition\"), which is not suitable for narration to a child",
+          "Says the second bowl's last circle is the \"third circle\" and the bowl's fish are never counted; the numbers 1, 2, 3 and 3, 2, 5 are never stated",
+          "Says the blue fish is in the first bowl, but the page shows a black fish",
+          "Calls the activity \"Fish Classification\", which is not the page's idea"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says \"We draw 1 square in the first circle\" etc. in the first part, but the first part asks the child to draw fish, not squares",
+          "Says the 2 orange fish are in another bowl, which is fine, but the first bowl with the blue fish is not shown as a bowl of 3 fish; a child may be confused by the mix of fish and squares",
+          "Does not say that 3 and 2 make 5, leaving the answer as a question (acceptable) but the second part's circles (3 goldfish, 2 spiny fish, 5 total) are not described"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says to draw one square for each orange/goldfish and each spiky fish, but omits the top circle with all 5 fish and the totals",
+          "Never states the counts 3 goldfish, 2 spiny fish, or that they make 5",
+          "Says the top bowl has a blue fish, but the fish looks black",
+          "Uses the term \"pufferfish\" and the \"checklist\" idea, which are extra and confusing for a young child",
+          "The \"Why is this fun?\" ending and the offer of help are not part of the page"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says \"1 plus 2 makes 3\" and \"3 plus 2\" using plus, while the page uses \"and ... make\"",
+          "\"We draw 1 square, then 2 squares, then 3 squares total\" mixes up the first part (draw fish) with the second part (draw squares)",
+          "Does not state the answer 5 for 3 and 2"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 3.33,
+      "focus": 4,
+      "engagement": 4.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says \"1 plus 2 makes 3\" and \"3 plus 2\" using plus, while the page uses \"and ... make\"",
+        "\"We draw 1 square, then 2 squares, then 3 squares total\" mixes up the first part (draw fish) with the second part (draw squares)",
+        "Does not state the answer 5 for 3 and 2"
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 2.33,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Describes the second activity as drawing squares for orange/goldfish and spiky fish but omits the squares for the top circle and the 3 goldfish count, and never states 3 and 2 make 5",
+        "Calls the fish 'orange/goldfish' and 'spiky fish (pufferfish)' loosely, which is confusing",
+        "Says the top bowl has a blue fish and the bottom bowl has orange fish without counting them, and the 'and make' blanks are unclear",
+        "Never gives the 5 total for the second bowl",
+        "Uses adult/teacher language such as 'checklist' and 'equals'"
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 2.33,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says \"We draw 1 square in the first circle\" etc. in the first part, but the first part asks the child to draw fish, not squares",
+        "Says the 2 orange fish are in another bowl, which is fine, but the first bowl with the blue fish is not shown as a bowl of 3 fish; a child may be confused by the mix of fish and squares",
+        "Does not say that 3 and 2 make 5, leaving the answer as a question (acceptable) but the second part's circles (3 goldfish, 2 spiny fish, 5 total) are not described"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says to draw a square for each spiny fish in 'the third circle' instead of the last circle on the bottom, which is a minor mismatch",
+        "Never states the actual numbers 1 and 2 make 3, or 3 and 2 make 5",
+        "Written for teachers, not spoken to a child: 'Common Core', 'classification', 'decomposition', 'abstract representations'",
+        "Says 'Draw a blue fish' without noting there is only one blue fish and two orange fish"
+      ]
+    }
+  }
+}

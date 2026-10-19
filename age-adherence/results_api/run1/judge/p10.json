@@ -1,0 +1,180 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'Count these coins' as if there are new coins to count, but the page's problem was already solved in the narration. This is slightly confusing, though not a math error."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "'Penny 1 cents' is grammatically incorrect",
+          "Says the method 'teaches students to count by 25s, 10s, 5s, and 1s', which is misleading because the child is adding coin values, not skip counting by 25s",
+          "Uses teacher and adult language such as 'Students learn to' and 'foundational skill', and includes table formatting that makes no sense when read aloud"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "'Penny equals 1 cents' and '+1 cents' are grammatically incorrect",
+          "Calls both the dime and the nickel 'medium coin', but on the page the dime is smaller than the nickel, so a child could learn wrongly",
+          "Says 'Always start counting with the biggest coins first', which overgeneralizes: biggest in size is not always the biggest value, and the dime is physically smaller than the nickel"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Calls the penny 'the smallest coin'. On the page (and in real life) the dime is smaller than the penny.",
+          "Calls the dime and nickel both 'medium coin', which is vague and misleading about size.",
+          "Says 'penny equals 1 cents' and '+1 cents', which is wrong grammar for a child to hear."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Says the method 'teaches students to count by 25s, 10s, 5s, and 1s'. That is misleading because the child adds each coin's value rather than skip-counting by it.",
+          "Says 'Penny 1 cents', which is wrong grammar."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Calls the penny 'the smallest coin'. On the page and in real life the dime is the smallest.",
+          "Calls both the dime and the nickel 'medium coin', which is vague and misleading. The nickel is larger than the dime.",
+          "Says 'Penny equals 1 cents' and 'Add the penny (+1 cents)'. It should be '1 cent'."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the method teaches students to 'count by 25s, 10s, 5s, and 1s'. That misdescribes the strategy of adding on coin by coin.",
+          "Says 'Penny 1 cents'. It should be '1 cent'."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4.67,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 3.33,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "'Penny 1 cents' is grammatically incorrect",
+        "Says the method 'teaches students to count by 25s, 10s, 5s, and 1s', which is misleading because the child is adding coin values, not skip counting by 25s",
+        "Uses teacher and adult language such as 'Students learn to' and 'foundational skill', and includes table formatting that makes no sense when read aloud"
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 2.33,
+      "focus": 4,
+      "engagement": 2.33,
+      "error_votes": "3/3",
+      "errors": [
+        "'Penny equals 1 cents' and '+1 cents' are grammatically incorrect",
+        "Calls both the dime and the nickel 'medium coin', but on the page the dime is smaller than the nickel, so a child could learn wrongly",
+        "Says 'Always start counting with the biggest coins first', which overgeneralizes: biggest in size is not always the biggest value, and the dime is physically smaller than the nickel"
+      ]
+    }
+  }
+}

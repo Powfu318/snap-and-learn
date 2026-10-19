@@ -1,0 +1,136 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Students create number bonds to show the parts of numbers represented by dominoes and dot groups.",
+  "strategy": "number bond; 5-group; circle 5 and count",
+  "math_words": ["number bond", "part", "whole", "5-group"],
+  "problems": [
+    {
+      "id": "9",
+      "instruction": "Make a number bond for the dominoes.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "domino with dots",
+          "count": 11,
+          "arrangement": "top half has 5 dots (arranged as a 5-group: 4 corners and 1 center), bottom half has 6 dots (arranged as 2 rows of 3)"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top: 5 dots. Count bottom: 6 dots. Number bond shows 5 and 6 as parts leading to 11 as whole.",
+      "answer": "5 and 6 (total 11)"
+    },
+    {
+      "id": "10",
+      "instruction": "Make a number bond for the dominoes.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "domino with dots",
+          "count": 8,
+          "arrangement": "top half has 1 dot, bottom half has 7 dots (arranged as 2 rows of 3 and 1 dot)"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top: 1 dot. Count bottom: 7 dots. Number bond shows 1 and 7 as parts leading to 8 as whole.",
+      "answer": "1 and 7 (total 8)"
+    },
+    {
+      "id": "11",
+      "instruction": "Make a number bond for the dominoes.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "domino with dots",
+          "count": 7,
+          "arrangement": "top half has 5 dots (arranged as a 5-group), bottom half has 2 dots"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top: 5 dots. Count bottom: 2 dots. Number bond shows 5 and 2 as parts leading to 7 as whole.",
+      "answer": "5 and 2 (total 7)"
+    },
+    {
+      "id": "12",
+      "instruction": "Make a number bond for the dominoes.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "domino with dots",
+          "count": 10,
+          "arrangement": "top half has 5 dots (arranged as a 5-group), bottom half has 5 dots (arranged as a 5-group)"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top: 5 dots. Count bottom: 5 dots. Number bond shows 5 and 5 as parts leading to 10 as whole.",
+      "answer": "5 and 5 (total 10)"
+    },
+    {
+      "id": "13",
+      "instruction": "Circle 5 and count. Then, make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black dot",
+          "count": 8,
+          "arrangement": "8 dots in a row"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Circle 5 dots. Count remaining: 3 dots. Number bond shows 5 and 3 as parts leading to 8 as whole.",
+      "answer": "5 and 3 (total 8)"
+    },
+    {
+      "id": "14",
+      "instruction": "Circle 5 and count. Then, make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black dot",
+          "count": 7,
+          "arrangement": "dots scattered in an irregular pattern"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Circle 5 dots. Count remaining: 2 dots. Number bond shows 5 and 2 as parts leading to 7 as whole.",
+      "answer": "5 and 2 (total 7)"
+    },
+    {
+      "id": "15",
+      "instruction": "Circle 5 and count. Then, make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black dot",
+          "count": 9,
+          "arrangement": "left group of 6 dots in a tight cluster (arranged as 2 columns of 3), right group of 3 dots spread apart"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Circle 5 dots from the left group. Count remaining: 4 dots. Number bond shows 5 and 4 as parts leading to 9 as whole.",
+      "answer": "5 and 4 (total 9)"
+    },
+    {
+      "id": "16",
+      "instruction": "Circle 5 and count. Then, make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black dot",
+          "count": 8,
+          "arrangement": "dots scattered in an irregular pattern"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Circle 5 dots. Count remaining: 3 dots. Number bond shows 5 and 3 as parts leading to 8 as whole.",
+      "answer": "5 and 3 (total 8)"
+    }
+  ],
+  "uncertain": [
+    "The exact number of dots on problems 14 and 16 due to their scattered arrangement; counted carefully but arrangement may allow for alternative interpretation"
+  ]
+}
+```

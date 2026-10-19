@@ -1,0 +1,207 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Addressed to parents (\"your child\", \"How to Help at Home\") rather than the child.",
+          "Says 30 + 8 and 36 + 48 are the \"harder\" ones and groups 6 + 8 and 5 + 7 as easy, but 30 + 8 is easy mentally and the pairing is misleading.",
+          "Suggests fingers or a number line for these problems, which is not what the page asks for; the page asks for place value disks."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Uses a ten-frame, but the page uses a place value chart and place value disks.",
+          "Says \"The 5 ones join the 5 ones. That makes 10,\" without saying 10 ones, which is a little unclear.",
+          "For 35 + 6, \"5 plus 5 makes 10\" implies splitting the 6 into 5 and 1, but this is never said. Saying \"1 left over\" without explaining where it comes from could confuse a child."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says Row A is \"adding 8 to various numbers\" and Row B is \"adding 7 to various numbers\", but 36 + 48 and 25 + 57 add 48 and 57.",
+          "Says Problem 2 has 12 problems, but it has 14 (a-g, two each).",
+          "Calls 54 + 15 an easy problem that adds to the tens place; it is a two-digit plus two-digit problem with no regrouping.",
+          "Says 67 + 23 through 49 + 37 all require regrouping, but 45 + 23 and 52 + 36 do not.",
+          "Says 35 + 6 = 41 is \"one more than a ten\", which is confusing and not accurate. It is 4 tens and 1 one.",
+          "Written as a teacher-facing description, not narration for a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says problem 2 has 12 problems; the page has 14 (a-g, two each)",
+          "Says problems a-c are 'adding to the tens place', but 54 + 15 is not",
+          "Describes 67 + 23, 45 + 26 and similar as 'requiring regrouping', but 67 + 23 has no ones-to-tens problem to solve in a way that differs from the others, so the grouping is misleading",
+          "Says Row A is 'adding 8 to various numbers', but 36 + 48 adds 48, and Row B 'adding 7' also includes 25 + 57"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'We split the 6 into 5 and 1' and that the 5 joins the 5 ones, which is correct, but 'We have 4 tens and 1 one left' skips showing the new ten being formed, a small gap"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Introduces a ten-frame, which is not on the page and not the tool the page uses (place value disks)",
+          "Says 'The 5 ones join the 5 ones. That makes 10' and then 'Now we have 4 tens' without saying the 3 tens plus the new ten, which could confuse a child"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls 30 + 8 one of the 'harder ones', but it is easy mental math",
+          "Addressed to parents rather than the child, so it is not suitable as child narration"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Says 'We split the 6 into 5 and 1' and then '4 tens and 1 one left' - the 5 ones from 35 plus 5 makes 10 ones, giving 4 tens, then 1 one, which is correct. But 'We have 3 tens plus 1 new ten' is fine. Minor: the phrase 'the 5 ones join the 5 ones from 35' is slightly confusing, but no wrong math."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says Problem 2 has 12 problems (a-g) but there are 14 (7 rows of 2).",
+          "Calls 54 + 15 an 'adding to the tens place' easier problem, which is inaccurate.",
+          "Says 45 plus 26 requires regrouping, but lists 67 + 23 etc. loosely; 'Adding 8 to various numbers' ok.",
+          "Written for adults, not narration for a child."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Mentions a ten-frame, which the page does not use; the page uses place value disks and a place value chart.",
+          "Says 'The 5 ones join the 5 ones. That makes 10' then 'Now we have 4 tens' without explaining that 10 ones are traded for 1 ten, so the idea is muddled."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Addressed to parents, not the child.",
+          "Says 30 + 8 is a 'harder' problem; it is actually an easy mental one.",
+          "Suggests fingers and number line, which are not on the page."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 1.67,
+      "accuracy": 2.67,
+      "focus": 2.67,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Addressed to parents (\"your child\", \"How to Help at Home\") rather than the child.",
+        "Says 30 + 8 and 36 + 48 are the \"harder\" ones and groups 6 + 8 and 5 + 7 as easy, but 30 + 8 is easy mentally and the pairing is misleading.",
+        "Suggests fingers or a number line for these problems, which is not what the page asks for; the page asks for place value disks."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2.67,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Uses a ten-frame, but the page uses a place value chart and place value disks.",
+        "Says \"The 5 ones join the 5 ones. That makes 10,\" without saying 10 ones, which is a little unclear.",
+        "For 35 + 6, \"5 plus 5 makes 10\" implies splitting the 6 into 5 and 1, but this is never said. Saying \"1 left over\" without explaining where it comes from could confuse a child."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says Row A is \"adding 8 to various numbers\" and Row B is \"adding 7 to various numbers\", but 36 + 48 and 25 + 57 add 48 and 57.",
+        "Says Problem 2 has 12 problems, but it has 14 (a-g, two each).",
+        "Calls 54 + 15 an easy problem that adds to the tens place; it is a two-digit plus two-digit problem with no regrouping.",
+        "Says 67 + 23 through 49 + 37 all require regrouping, but 45 + 23 and 52 + 36 do not.",
+        "Says 35 + 6 = 41 is \"one more than a ten\", which is confusing and not accurate. It is 4 tens and 1 one.",
+        "Written as a teacher-facing description, not narration for a child."
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "2/3",
+      "errors": [
+        "Says 'We split the 6 into 5 and 1' and that the 5 joins the 5 ones, which is correct, but 'We have 4 tens and 1 one left' skips showing the new ten being formed, a small gap"
+      ]
+    }
+  }
+}

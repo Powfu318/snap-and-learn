@@ -1,0 +1,107 @@
+```json
+{
+  "source": "Eureka Math (EngageNY), NYS Common Core Mathematics Curriculum, Grade 1 Module 1, Lesson 1 Homework (page 32)",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Find a group of 5 inside a picture or a row of dots, circle it, and write a number bond with 5 as one part, the other objects as the other part, and the total as the whole.",
+  "strategy": "5-groups and number bonds: circle the 5 (one full row of 5), count the rest as the other part, and write the parts and the whole in a number bond.",
+  "math_words": ["number bond", "part", "whole", "circle 5", "5-group"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "squirrel (gray, bushy tail, holding something)", "count": 9, "arrangement": "a top row of 5, already circled with an oval, and a bottom row of 4"}
+      ],
+      "printed_numbers": ["5 (already written in the left part box of the bond)"],
+      "solution_steps": "The circled group is 5. The bottom row is 4. 5 + 4 = 9. Bond: whole 9, parts 5 and 4. The circle and the 5 are already filled in. The whole box and the other part box are empty.",
+      "answer": "whole 9; parts 5 and 4"
+    },
+    {
+      "id": "2",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "bone", "count": 7, "arrangement": "a top row of 5 bones and, below it, a separate group of 2 bones"}
+      ],
+      "printed_numbers": ["5 (already written in the left part box)"],
+      "solution_steps": "Circle the row of 5 bones. 2 bones are left. 5 + 2 = 7. Bond: whole 7, parts 5 and 2.",
+      "answer": "whole 7; parts 5 and 2"
+    },
+    {
+      "id": "3",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "pet food bowl or can with a paw print", "count": 10, "arrangement": "two rows of 5"}
+      ],
+      "printed_numbers": ["5 (already written in the left part box)"],
+      "solution_steps": "Circle one row of 5. The other row is 5. 5 + 5 = 10. Bond: whole 10, parts 5 and 5.",
+      "answer": "whole 10; parts 5 and 5"
+    },
+    {
+      "id": "4",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "paw print", "count": 5, "arrangement": "one row of 5"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Circle all 5 paw prints. There are none left, so the other part is 0. 5 + 0 = 5. Bond: whole 5, parts 5 and 0. All three boxes are empty.",
+      "answer": "whole 5; parts 5 and 0"
+    },
+    {
+      "id": "5",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 8, "arrangement": "a row of 5 and a row of 3"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 3 = 8. Bond: parts 5 and 3, whole 8. The bond has two part boxes stacked on the left and the whole box on the right.",
+      "answer": "parts 5 and 3; whole 8"
+    },
+    {
+      "id": "6",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 6, "arrangement": "a row of 5 and 1 dot below"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 1 = 6. Bond: parts 5 and 1, whole 6.",
+      "answer": "parts 5 and 1; whole 6"
+    },
+    {
+      "id": "7",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 7, "arrangement": "a row of 5 and a row of 2"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 2 = 7. Bond: parts 5 and 2, whole 7.",
+      "answer": "parts 5 and 2; whole 7"
+    },
+    {
+      "id": "8",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 10, "arrangement": "two rows of 5"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 5 = 10. Bond: parts 5 and 5, whole 10.",
+      "answer": "parts 5 and 5; whole 10"
+    }
+  ],
+  "uncertain": [
+    "The gray animals in problem 1 look like squirrels, but could be small wolves or cats. Each seems to hold a small light object.",
+    "In problem 4 the page gives no printed 5, so the bond is assumed to be whole 5 with parts 5 and 0. The page does not say this outright.",
+    "In problems 1-3 the printed 5 is in the right-hand part box in problems 1-3 as drawn (bottom left box in the layout), and the other part box is the one beside it. Which box gets which number is not strictly fixed.",
+    "The picture in problem 3 may be pet food bowls or cans."
+  ]
+}
+```

@@ -1,0 +1,94 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the raspberries 'cherries'",
+          "Calls the whales 'blue footprints'",
+          "Says there are 9 seals; there are 10",
+          "Says 9 is more than 8; the correct comparison is 10 is more than 8"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the raspberries 'cherries'",
+          "Calls the whales 'footprints'",
+          "Says to count the cherries and strawberries in the 'top row'; the raspberries are in the top row and the strawberries are in the bottom row"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Calls the raspberries 'cherries'",
+        "Calls the whales 'blue footprints'",
+        "Says there are 9 seals; there are 10",
+        "Says 9 is more than 8; the correct comparison is 10 is more than 8"
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Calls the raspberries 'cherries'",
+        "Calls the whales 'footprints'",
+        "Says to count the cherries and strawberries in the 'top row'; the raspberries are in the top row and the strawberries are in the bottom row"
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{"concept": "Circle a group of 5, then make a number bond", "scenes": [
+{"visual": "5 bones in a top row and 2 bones in a bottom row", "narration": "Look at all these bones! Let's find a group of 5."},
+{"visual": "A circle is drawn around the 5 bones in the top row, counted 1 to 5", "narration": "Let's circle 5 bones. 1, 2, 3, 4, 5."},
+{"visual": "The 2 bones outside the circle glow", "narration": "Now look at the bones left over. There are 2."},
+{"visual": "A number bond appears with an empty top box. 5 and 2 fill the two bottom boxes.", "narration": "A number bond has parts and a whole. 5 is one part. 2 is the other part."},
+{"visual": "The parts slide together. 7 appears in the top box. 5 + 2 = 7 shows below.", "narration": "Put the parts together. 5 plus 2 equals 7. Write 7 on top!"},
+{"visual": "5 dots in a row and 3 dots in a row, with an empty number bond", "narration": "Your turn! Here are 5 dots and 3 dots. How many dots in all?"}
+], "check_question": "5 dots and 3 dots. How many dots in all?", "answer": "8"}

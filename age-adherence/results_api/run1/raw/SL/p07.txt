@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Taking away to find how many are left",
+  "scenes": [
+    {
+      "visual": "12 blue circles (birds) sitting on a fence line",
+      "narration": "Look! There are 12 birds on the fence."
+    },
+    {
+      "visual": "5 of the blue circles fade or fly away, becoming gray dotted circles",
+      "narration": "Oh no! 5 birds fly away. Goodbye, birds!"
+    },
+    {
+      "visual": "Count the remaining 7 blue circles: 1, 2, 3, 4, 5, 6, 7",
+      "narration": "Let's count the birds left. 1, 2, 3, 4, 5, 6, 7."
+    },
+    {
+      "visual": "Show the number sentence: 12 minus 5 equals 7",
+      "narration": "12 minus 5 equals 7. That's our number sentence!"
+    },
+    {
+      "visual": "10 blue circles on fence, 3 fly away (become gray dotted)",
+      "narration": "Your turn! 10 birds on the fence. 3 fly away. How many are left?"
+    }
+  ],
+  "check_question": "10 birds minus 3 birds. How many birds are left?",
+  "answer": "7"
+}
+```

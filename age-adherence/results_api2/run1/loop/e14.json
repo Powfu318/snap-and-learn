@@ -1,0 +1,61 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making equal groups with addition\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two plates of fruit shown side by side. Left plate has 2 apples plus 3 apples. Right plate has 1 apple plus 4 apples.\",\n      \"narration\": \"Look at these two plates! They both have fruit. Let's count what's on each plate.\"\n    },\n    {\n      \"visual\": \"Left plate: count 2 apples, then 3 apples. Show '2 plus 3' under the plate.\",\n      \"narration\": \"On this plate: 2 apples plus 3 apples. That's 5 apples altogether.\"\n    },\n    {\n      \"visual\": \"Right plate: count 1 apple, then 4 apples. Show '1 plus 4' under the plate.\",\n      \"narration\": \"On this plate: 1 apple plus 4 apples. That's also 5 apples altogether!\"\n    },\n    {\n      \"visual\": \"Show both expressions: '2 plus 3' and '1 plus 4' with an equals sign between them.\",\n      \"narration\": \"Both plates have the same amount! 2 plus 3 equals 1 plus 4.\"\n    },\n    {\n      \"visual\": \"New problem 1: Left plate shows 4 apples and 3 round fruits. Right plate shows 2 apples and 5 round fruits. Empty boxes and plus signs below each.\",\n      \"narration\": \"Your turn! Look at this new problem. Count the fruit on each plate. Are they the same?\"\n    }\n  ],\n  \"check_question\": \"Do both plates have the same amount of fruit?\",\n  \"answer\": \"Yes, both plates have 7 pieces of fruit.\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.43,
+      "gunning_fog": 2.89,
+      "dale_chall": 5.48,
+      "spache": 2.13,
+      "pct_unfamiliar": 10.0,
+      "words": 70,
+      "sentences": 13,
+      "avg_sentence_len": 5.38,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 2.9,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Describes the example as 2 apples plus 3 apples and 1 apple plus 4 apples, but the example plates show a mix of fruits, not all apples.",
+        "Says 'that's 5 apples altogether', which misstates the fruit types; the math (5 = 5) is correct but the objects are wrong.",
+        "The narration covers only the example and never explains the equal sign's meaning or how to write the expressions and use the equal sign on the problems.",
+        "Does not mention that the circle between the plates is where the equal sign goes, or that if the amounts are different no equal sign is written."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Writing equal signs when groups have the same amount\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two plates of fruit side by side. Left plate: 2 apples and 3 oranges. Right plate: 1 apple and 4 oranges. Empty circle between them.\",\n      \"narration\": \"Look at these two plates! Each plate has fruit. Let's count how many on each one.\"\n    },\n    {\n      \"visual\": \"Left plate with boxes below. Count: 2 plus 3. Show '2 plus 3' in the boxes.\",\n      \"narration\": \"This plate has 2 plus 3. That's 5 pieces of fruit total.\"\n    },\n    {\n      \"visual\": \"Right plate with boxes below. Count: 1 plus 4. Show '1 plus 4' in the boxes.\",\n      \"narration\": \"This plate has 1 plus 4. That's also 5 pieces of fruit total!\"\n    },\n    {\n      \"visual\": \"Show the circle between the plates. Put an equals sign in it. Display '2 plus 3 equals 1 plus 4'.\",\n      \"narration\": \"Both plates have the same amount! We put an equals sign here to show they're the same.\"\n    },\n    {\n      \"visual\": \"Problem 1: Left plate has 3 apples and 4 oranges. Right plate has 2 apples and 5 oranges. Circle and empty boxes between and below.\",\n      \"narration\": \"Now it's your turn! Count the fruit on each plate. Do they have the same amount? Write what goes in the boxes.\"\n    }\n  ],\n  \"check_question\": \"Does the left plate have the same amount as the right plate?\",\n  \"answer\": \"Yes, both have 7 pieces of fruit. Write an equals sign.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.48,
+      "gunning_fog": 2.48,
+      "dale_chall": 1.09,
+      "spache": 1.81,
+      "pct_unfamiliar": 5.0,
+      "words": 80,
+      "sentences": 13,
+      "avg_sentence_len": 6.15,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

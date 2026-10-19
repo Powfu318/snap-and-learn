@@ -1,0 +1,35 @@
+# Explaining this page to your 6-year-old
+
+## What the page is about
+The page asks your child to make a **number bond**. A number bond shows how a big number can be split into smaller numbers, called **parts**.
+
+Think of it like a family tree:
+- The **top box** is the **whole**, which is all the things together.
+- The **two bottom boxes** are the **parts**, which are the smaller groups that make the whole.
+
+The directions say to show **5 as one part**. So one bottom box should always be 5.
+
+## How to say it to your child
+> "Look at the pictures. There's a row of 5 and some extras. The row of 5 is one part. The extras are the other part. Then we count everything together to find the whole!"
+
+## Answers
+
+**Problem 1: Footballs 🏈**
+- Top row: **5** footballs (one part)
+- Bottom row: **4** footballs (other part)
+- All together: **9**
+- Number bond: top box **9**, bottom boxes **5** and **4**
+
+**Problem 2: Cleats (shoes) ⚽👟**
+- Top row: **5** cleats (one part)
+- Bottom row: **2** cleats (other part)
+- All together: **7**
+- Number bond: top box **7**, bottom boxes **5** and **2**
+
+## Tips for helping
+- Have your child **cover the bottom row** and count the top row. They should see it's 5 without counting one by one. This is called a "5-group."
+- Then have them count the **extras**.
+- Last, have them **count all** to fill in the top box. They can count on from 5: "5... 6, 7, 8, 9!"
+- You can practice at home with 5 crayons plus a few more, or 5 pennies plus a few more.
+
+**Goal of the lesson:** Your child learns to spot 5 quickly and see bigger numbers as "5 and some more."

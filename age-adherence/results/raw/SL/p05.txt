@@ -1,0 +1,7 @@
+{"concept": "Make a ten, then add the rest", "scenes": [
+ {"visual": "Yellow ten-frame with 8 yellow circles and 2 empty spots. 5 red circles beside it.", "narration": "Let's add 8 plus 5. These 5 red circles are the ones we add. Can we make a ten first?"},
+ {"visual": "Zoom in on the ten-frame. Its 2 empty spots glow.", "narration": "This box is a ten-frame. It holds 10 circles. See the 2 empty spots?"},
+ {"visual": "2 red circles slide into the 2 empty spots. The box is full. 3 red circles wait in a second box.", "narration": "Take 2 of the 5 red circles. Slide them into the empty spots. Now the box is full!"},
+ {"visual": "Under the full box: 8 + 2 = 10. Then 10 + 3 = ____.", "narration": "8 plus 2 equals 10. We made a ten! Now add the 3 that are left."},
+ {"visual": "Question card: 8 + 5 = ? with three answer buttons: 10, 13, 15.", "narration": "Your turn! Make a ten first. What is 8 plus 5? Tap your answer."}
+], "check_question": "What is 8 plus 5? Tap 10, 13, or 15.", "answer": "13"}

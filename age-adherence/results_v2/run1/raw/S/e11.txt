@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart 5 into two smaller parts",
+  "scenes": [
+    {
+      "visual": "5 footballs in a row",
+      "narration": "Look at these 5 footballs. Can we break them apart?"
+    },
+    {
+      "visual": "5 footballs split into two groups: 4 and 1",
+      "narration": "Let's move some over. Here are 4 footballs. Here is 1 football."
+    },
+    {
+      "visual": "Number bond diagram with 5 at top, 4 and 1 below",
+      "narration": "This is a number bond. It shows 5 breaks into 4 and 1."
+    },
+    {
+      "visual": "5 shoes in a row",
+      "narration": "Look! 5 shoes. How can we break these apart?"
+    },
+    {
+      "visual": "5 shoes split into 3 and 2, number bond with 5, 3, and 2",
+      "narration": "We can break 5 into 3 shoes and 2 shoes. The number bond shows this."
+    },
+    {
+      "visual": "7 objects that can be grouped",
+      "narration": "Your turn! Can you break 5 a different way?"
+    }
+  ],
+  "check_question": "Can you show 5 broken into 2 and 3?",
+  "answer": "Yes! 2 plus 3 equals 5."
+}
+```

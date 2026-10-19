@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Using 5 to break apart numbers into two parts",
+  "scenes": [
+    {
+      "visual": "Domino 9 with 5 dots on top and 3 dots on bottom",
+      "narration": "Look at this domino. It has 5 dots on top and 3 dots on bottom."
+    },
+    {
+      "visual": "Number bond showing 8 at top, 5 and 3 in boxes below",
+      "narration": "5 plus 3 equals 8. So 8 breaks into 5 and 3."
+    },
+    {
+      "visual": "Domino 10 with 1 dot on top and 5 dots on bottom",
+      "narration": "Here's another domino. It has 1 dot on top and 5 dots on bottom."
+    },
+    {
+      "visual": "Number bond showing 6 at top, 1 and 5 in boxes below",
+      "narration": "1 plus 5 equals 6. The number 6 is 1 and 5."
+    },
+    {
+      "visual": "Problem 13: 8 black dots shown, with 5 circled and 3 separate",
+      "narration": "Let's try with dots. Circle 5. Count the rest. That's 3 more. Total is 8."
+    },
+    {
+      "visual": "Domino 12 with 5 dots on top and 5 dots on bottom, empty number bond below",
+      "narration": "Your turn! Look at this domino. What two parts make this number?"
+    }
+  ],
+  "check_question": "This domino has 5 on top and 5 on bottom. What number?",
+  "answer": "10"
+}
+```

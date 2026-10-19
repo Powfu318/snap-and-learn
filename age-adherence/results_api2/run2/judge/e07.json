@@ -1,0 +1,191 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing summary with adult terms (decomposition, composition, Problem Breakdowns, Learning Objective), not narration a child could follow",
+          "Calls the lesson 'K-4' (it is Kindergarten Module 4), which could mislead",
+          "Does not speak to the child or invite them to try anything"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the monkeys are 'playing in the tree' and later 'some sleeping'; the page says 4 are swinging and 2 are napping, and the 'sleeping' monkeys blur this",
+          "The example 'There are 6 apples. 5 are red and 1 is green' is correct but the page's own pair is 4 and 2; 'numbers that add up to 6' is a restriction the page does not state",
+          "Includes formatting artifacts like 'Part 1' labels and an emoji, which don't work read aloud"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "The 'Your turn' prompt of 5 bananas and 2 bananas makes 7, which is outside this page's sums to 6 and replaces the page's task of making up your own story with a partner",
+          "Skips the instruction to draw a picture for the monkey story and the second monkey equation 4 + 2 = 6"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the monkeys are \"playing in the tree\" and \"some swinging, some sleeping\"; the page says 4 swinging and 2 napping, and the suggested drawing has the right counts but the wording is muddled.",
+          "Example story \"6 apples, 5 red and 1 green\" and \"6 birds\" are fine, but the instruction to \"write your number sentence\" skips the partner roles in the page (the partner draws and writes).",
+          "Says the page's goal is to split numbers into two smaller numbers; correct, but the narration is long and lists labels like \"Part 1\" and uses a star emoji that cannot be read aloud."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "The ending introduces \"5 bananas and 2 bananas, how many altogether?\" which is not on the page, answers to 7, and goes beyond the page's total of 6, which could confuse the child.",
+          "Does not invite the child to make up their own story with a partner as the page asks."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing summary with adult terms such as \"decomposition\" and \"composition\", not as narration a child can follow.",
+          "Calls the lesson \"K-4\" when the header means Kindergarten Module 4."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The example 'There are 6 apples. 5 are red and 1 is green' is correct, but the framing 'numbers that add up to 6' is fine. Saying the monkeys are 'playing in the tree' instead of 'swinging' is a minor change. Part labels and a long script are too much for a young child to follow. The 'breaking something into parts' summary is fine."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "The ending introduces '5 bananas and 2 bananas' (5 + 2 = 7), which is not on the page and does not fit the lesson on making 6.",
+          "It does not invite the child to make up their own story and tell a partner, as the page asks.",
+          "It is off-topic because the question 'How many altogether?' switches to a different sum."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "The text is written for teachers (lesson title, curriculum name, 'Problem Breakdowns', 'decomposed/composed'), not narration a child can follow.",
+          "It describes the page rather than talking to the child.",
+          "'K-4' is a misreading of the Kindergarten Module 4 label."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.67,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Written as a teacher-facing summary with adult terms (decomposition, composition, Problem Breakdowns, Learning Objective), not narration a child could follow",
+        "Calls the lesson 'K-4' (it is Kindergarten Module 4), which could mislead",
+        "Does not speak to the child or invite them to try anything"
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2.33,
+      "focus": 3.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the monkeys are 'playing in the tree' and later 'some sleeping'; the page says 4 are swinging and 2 are napping, and the 'sleeping' monkeys blur this",
+        "The example 'There are 6 apples. 5 are red and 1 is green' is correct but the page's own pair is 4 and 2; 'numbers that add up to 6' is a restriction the page does not state",
+        "Includes formatting artifacts like 'Part 1' labels and an emoji, which don't work read aloud"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1.67,
+      "focus": 2.33,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "The ending introduces '5 bananas and 2 bananas' (5 + 2 = 7), which is not on the page and does not fit the lesson on making 6.",
+        "It does not invite the child to make up their own story and tell a partner, as the page asks.",
+        "It is off-topic because the question 'How many altogether?' switches to a different sum."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Counting and comparing which group has more\",\n  \"scenes\": [\n    {\n      \"visual\": \"3 raspberries and 5 strawberries side by side\",\n      \"narration\": \"Let's count! Here are 3 raspberries up top.\"\n    },\n    {\n      \"visual\": \"Point to each strawberry while counting\",\n      \"narration\": \"Now count the strawberries. 1, 2, 3, 4, 5. There are 5!\"\n    },\n    {\n      \"visual\": \"3 and 5 displayed with boxes, 5 box highlighted\",\n      \"narration\": \"5 is more than 3. The strawberries are the bigger group.\"\n    },\n    {\n      \"visual\": \"7 panda heads and 8 cat faces side by side\",\n      \"narration\": \"Your turn! Count the pandas. 1, 2, 3, 4, 5, 6, 7.\"\n    },\n    {\n      \"visual\": \"Point to each cat while counting to 8\",\n      \"narration\": \"Now count the cats. 1, 2, 3, 4, 5, 6, 7, 8.\"\n    },\n    {\n      \"visual\": \"7 and 8 with comparison, 8 highlighted\",\n      \"narration\": \"Which is more? 8 is more than 7!\"\n    }\n  ],\n  \"check_question\": \"Which group has more: 7 pandas or 8 cats?\",\n  \"answer\": \"8 cats\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.4,
+      "gunning_fog": 3.39,
+      "dale_chall": 0.72,
+      "spache": 1.46,
+      "pct_unfamiliar": 3.2,
+      "words": 63,
+      "sentences": 14,
+      "avg_sentence_len": 4.5,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 4.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Does not cover the third row (8 whales and 10 seals; 10 is more than 8), so the page is only partly explained.",
+        "Says 'The strawberries are the bigger group,' which is a little ambiguous. The strawberries are the larger group in number, but each berry is also physically bigger, so a child could mix up 'more' with 'bigger.'"
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Counting and comparing which group has more\",\n  \"scenes\": [\n    {\n      \"visual\": \"3 raspberries and 5 strawberries side by side\",\n      \"narration\": \"Let's count! Here are 3 raspberries up top.\"\n    },\n    {\n      \"visual\": \"Point to each strawberry while counting\",\n      \"narration\": \"Now count the strawberries. 1, 2, 3, 4, 5. There are 5!\"\n    },\n    {\n      \"visual\": \"3 and 5 displayed with boxes, 5 box highlighted\",\n      \"narration\": \"5 is more than 3. We have more strawberries.\"\n    },\n    {\n      \"visual\": \"7 panda heads and 8 cat faces side by side\",\n      \"narration\": \"Count the pandas. 1, 2, 3, 4, 5, 6, 7. That's 7.\"\n    },\n    {\n      \"visual\": \"Point to each cat while counting to 8\",\n      \"narration\": \"Count the cats. 1, 2, 3, 4, 5, 6, 7, 8. That's 8.\"\n    },\n    {\n      \"visual\": \"7 and 8 with comparison, 8 highlighted\",\n      \"narration\": \"8 is more than 7. We have more cats.\"\n    },\n    {\n      \"visual\": \"8 whales and 10 seals side by side\",\n      \"narration\": \"Your turn! Count the whales. 1, 2, 3, 4, 5, 6, 7, 8.\"\n    },\n    {\n      \"visual\": \"Point to each seal while counting to 10\",\n      \"narration\": \"Count the seals. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.\"\n    },\n    {\n      \"visual\": \"8 and 10 with comparison question mark\",\n      \"narration\": \"Which is more? The whales or the seals?\"\n    }\n  ],\n  \"check_question\": \"Is 8 more than 10, or is 10 more than 8?\",\n  \"answer\": \"10 is more than 8\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.98,
+      "dale_chall": 0.54,
+      "spache": 1.36,
+      "pct_unfamiliar": 2.1,
+      "words": 97,
+      "sentences": 22,
+      "avg_sentence_len": 4.41,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 3.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

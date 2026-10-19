@@ -1,0 +1,178 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing document with headings such as 'Purpose', 'Educational Value' and 'Key Learning Concept', not child-directed narration",
+          "The quoted blank 'There are apples.' drops the blank",
+          "Uses the term 'cardinality' without explaining it to a child"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'Here are more apples. Count them.' but the page has no further apples to count, so this could confuse a child"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 2,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'Here are more apples. Count them.' but the page has no further apples to count, so this could confuse a child"
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Says 'Here are more apples' at the end, but the page has no additional apples."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Says 'Here are more apples' at the end, but the page has no additional apples."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 2,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing document with headings, not narration a child can hear",
+          "Uses terms like 'cardinality' and 'quantity' without child-friendly explanation",
+          "Blank quoted as 'There are apples.' with the blank missing"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'Here are more apples' but the page has no more apples to count, which misleads the child"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Addressed partly to parents ('For Your Child') and uses the word 'cardinality', which is adult language"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'Here are more apples' but the page has no more apples to count, which misleads the child"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "2/3",
+      "errors": [
+        "Written as a teacher-facing document with headings such as 'Purpose', 'Educational Value' and 'Key Learning Concept', not child-directed narration",
+        "The quoted blank 'There are apples.' drops the blank",
+        "Uses the term 'cardinality' without explaining it to a child"
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 3.67,
+      "focus": 4.33,
+      "engagement": 4.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'Here are more apples. Count them.' but the page has no further apples to count, so this could confuse a child"
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 4.67,
+      "focus": 4,
+      "engagement": 2,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 3.67,
+      "focus": 4.33,
+      "engagement": 4.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'Here are more apples. Count them.' but the page has no further apples to count, so this could confuse a child"
+      ]
+    }
+  }
+}

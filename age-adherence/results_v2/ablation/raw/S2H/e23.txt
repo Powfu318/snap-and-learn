@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Number bonds show parts and whole",
+  "strategy": "count objects and break them into two parts",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "2 bowls of popcorn and 8 popcorn kernels scattered around them",
+      "on_screen_text": "",
+      "narration": "Look! Two bowls of popcorn and kernels. A number bond shows the whole thing and its parts."
+    },
+    {
+      "visual": "2 bowls glowing, then 8 kernels glowing, with a number bond diagram below: top box empty, two bottom boxes empty",
+      "on_screen_text": "number bond",
+      "narration": "We have 2 bowls. We have 8 kernels. The top is the whole. The bottom boxes are the parts."
+    },
+    {
+      "visual": "the number bond with 2 in the left part box and 8 in the right part box, top box still empty",
+      "on_screen_text": "2 and 8",
+      "narration": "One part is 2. The other part is 8."
+    },
+    {
+      "visual": "the number bond now shows 10 in the top box, 2 in left part, 8 in right part",
+      "on_screen_text": "2 + 8 = 10",
+      "narration": "2 plus 8 equals 10. The whole is 10!"
+    },
+    {
+      "visual": "3 smiling faces and 2 socks below them, with empty number bond",
+      "on_screen_text": "3 and 2",
+      "narration": "Your turn! Count 3 smiles and 2 socks. What is the whole? Fill in the number bond!"
+    }
+  ],
+  "check_question": "3 smiles and 2 socks. What is the whole number?",
+  "answer": "5",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 1: Counted 2 bowls and 8 kernels as shown. Problem 2 used as 'your turn' with 3 faces and 2 socks. Narration focuses on the number bond strategy: identify parts, then find the whole. All arithmetic verified: 2 + 8 = 10, and 3 + 2 = 5."
+  }
+}
+```

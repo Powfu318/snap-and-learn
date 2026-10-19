@@ -1,0 +1,211 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Does not use the page's make-ten strategy (7 + 3 = 10, then 10 + 6); adds 7 + 6 first",
+          "Jim's problem leaves out Jim himself (4 + 9 + 1) and gives no answer, so a child may count only 13 people"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says to fill in 'the three numbers' as 7 + 6 + 3 but the page's make-ten strategy puts 7 + 3 first, which is slightly inconsistent",
+          "Jim problem is described as 4 + 9 + 1 rather than make-ten (1 + 9 = 10, then 10 + 4), so the strategy is not applied to problem 4"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Does not use make-ten (7 + 3 = 10, then 10 + 6) even though the page's second line starts with 10 +",
+          "Claims smelly stickers 'smell yummy' and puffy stickers are 'bumpy', details not on the page",
+          "Says 'Jim sat down too' after the others were 'already there' and sums 4 + 9 first instead of making ten with 1 + 9"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Jumps to 7 + 6 + 3 = 16 without showing any steps or the make-ten idea",
+          "Jim's problem omits Jim himself, so the question 'How many people?' with only 4 teachers and 9 children implies 13, not 14"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Describes puffy stickers as 'bumpy' and smelly stickers as 'smell yummy'; these details are invented and not on the page.",
+          "Does not use the page's make-ten strategy (7 + 3 = 10, then 10 + 6); the page shows 10 + ___, but the narration adds 7 + 6 = 13 first, so it does not match the page's equation.",
+          "Says Jim sat down 'too' after the others, but the calculation 4 + 9 + 1 ignores the make-ten step 1 + 9 = 10 shown on the page.",
+          "Ends with a vague big idea that omits making ten."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 4,
+        "errors": [
+          "Computes 7 + 6 = 13, then 13 + 3 = 16, which is correct but ignores the page's make-ten step (7 + 3 = 10, then 10 + 6), the page's main idea.",
+          "Does not solve problem 4; it only poses the question as 'your turn' and never gives the answer of 14."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "States 7 + 6 + 3 = 16 without any strategy; the make-ten idea (7 + 3 = 10) from the page is missing.",
+          "Problem 4 is not solved and does not mention that Jim also counts as a person at the table."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written in adult teacher language ('addends', 'students must do', 'Teaching Purpose'), not suitable for a child to hear.",
+          "Says the 10 + ___ line comes from 7 + 3 = 10, which is correct, but the answer for problem 4 is given as '4 plus 9 + 1 equals 14' without the make-ten pairing (1 + 9 = 10)."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Does not mention the make-ten strategy (7 + 3 = 10, then 10 + 6), which is the page's main idea",
+          "Problem 4 is left as a question with no answer, and Jim is not counted as a person at the table"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Final question 'How many people total?' leaves out that Jim counts as one of the people",
+          "Does not use the make-ten strategy; adds 7+6 first",
+          "Problem 4 is not solved"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says smelly stickers 'smell yummy' and puffy stickers are 'bumpy', details not in the problem",
+          "Says the blanks show 7 + 6 + 3, ignoring the 10 + __ line that shows make ten",
+          "Never uses make ten (7+3=10); adds 7+6 first",
+          "Problem 4 says 4 + 9 first, not 1 + 9 = 10, so the make-ten strategy is missed",
+          "Says there were 'already people' at the table, which is not stated",
+          "Big idea omits making ten"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Written as an adult/teacher explanation, not child-directed narration",
+          "Problem 4 groups 4 + 9 + 1 rather than making ten with 1 + 9",
+          "Equation in Problem 3 is written as 7 + 6 + 3 rather than ordered for making ten"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 3.33,
+      "focus": 2.67,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Final question 'How many people total?' leaves out that Jim counts as one of the people",
+        "Does not use the make-ten strategy; adds 7+6 first",
+        "Problem 4 is not solved"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.67,
+      "focus": 3.33,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Written as an adult/teacher explanation, not child-directed narration",
+        "Problem 4 groups 4 + 9 + 1 rather than making ten with 1 + 9",
+        "Equation in Problem 3 is written as 7 + 6 + 3 rather than ordered for making ten"
+      ]
+    },
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 2,
+      "focus": 2.67,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says smelly stickers 'smell yummy' and puffy stickers are 'bumpy', details not in the problem",
+        "Says the blanks show 7 + 6 + 3, ignoring the 10 + __ line that shows make ten",
+        "Never uses make ten (7+3=10); adds 7+6 first",
+        "Problem 4 says 4 + 9 first, not 1 + 9 = 10, so the make-ten strategy is missed",
+        "Says there were 'already people' at the table, which is not stated",
+        "Big idea omits making ten"
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 3.33,
+      "focus": 2.33,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Jumps to 7 + 6 + 3 = 16 without showing any steps or the make-ten idea",
+        "Jim's problem omits Jim himself, so the question 'How many people?' with only 4 teachers and 9 children implies 13, not 14"
+      ]
+    }
+  }
+}

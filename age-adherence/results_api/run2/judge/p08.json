@@ -1,0 +1,203 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Says the left clock shows 12 o'clock; it shows 3 o'clock",
+          "Says the short hand points at 12 on the left clock; it points at 3",
+          "Says the right clock is half past 9; it is half past 7",
+          "Says the short hand points at 9 on the right clock; it is between 7 and 8",
+          "Says the hour is shown by 'the big numbers', which is confusing",
+          "Addresses the parent ('Your child') rather than the child, with written formatting like 'equals' and '---'"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the short hand on the left clock points to 12 and the long hand to 3; the reverse is true",
+          "Says the right clock is half past 9, with the short hand between 9 and 10; it is half past 7, between 7 and 8",
+          "Uses adult or teacher language such as 'Learning Objective', 'Practical Application' and 'analog'",
+          "Not written as narration a child could follow aloud"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says the short hand on the first clock points to 12 and the long hand to 3; the short hand points to 3 and the long hand to 12",
+          "Says the short hand on the second clock is between 1 and 2 and the time is half past 1; it is between 7 and 8, half past 7"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the short hand points to 12 and the long hand points to 3 on the first clock. It is the reverse: the short hand points to 3 and the long hand to 12.",
+          "Says the second clock is half past 1. The short hand is between 7 and 8, so it is half past 7.",
+          "Says the short hand is between 1 and 2. It is between 7 and 8."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Says the left clock shows 12 o'clock with both hands at 12. It shows 3 o'clock, with the short hand at 3.",
+          "Says the right clock shows half past 9 with the short hand at 9. It shows half past 7.",
+          "Written for a parent ('Your child...') with headings and 'equals' wording, so it does not work as narration for a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the short hand points to 12 and the long hand to 3 on the left clock. It is the reverse, so the time is 3 o'clock but the hand positions are wrong.",
+          "Says the right clock is half past 9, with the short hand between 9 and 10. It is half past 7, with the short hand between 7 and 8.",
+          "Uses teacher and curriculum language ('Learning Objective', 'Practical Application') that a young child would not understand."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Left clock: says short hand points to 12 and long hand to 3 (reversed); the short hand is on 3 and the long hand on 12",
+          "Right clock: says half past 9 with short hand between 9 and 10; it is half past 7, short hand between 7 and 8",
+          "Written as a document outline, not child-friendly narration"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the short hand points to 12 and the long hand to 3 on the first clock (reversed)",
+          "Says the short hand is between 1 and 2 and the time is half past 1; it is half past 7"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Left clock is 3 o'clock, not 12 o'clock; the short hand points at 3",
+          "Right clock is half past 7, not half past 9",
+          "Says the short hand points at 12 on the first clock",
+          "Addressed to a parent ('Your child') rather than the child"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 1,
+      "focus": 2.33,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the left clock shows 12 o'clock; it shows 3 o'clock",
+        "Says the short hand points at 12 on the left clock; it points at 3",
+        "Says the right clock is half past 9; it is half past 7",
+        "Says the short hand points at 9 on the right clock; it is between 7 and 8",
+        "Says the hour is shown by 'the big numbers', which is confusing",
+        "Addresses the parent ('Your child') rather than the child, with written formatting like 'equals' and '---'"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the short hand on the left clock points to 12 and the long hand to 3; the reverse is true",
+        "Says the right clock is half past 9, with the short hand between 9 and 10; it is half past 7, between 7 and 8",
+        "Uses adult or teacher language such as 'Learning Objective', 'Practical Application' and 'analog'",
+        "Not written as narration a child could follow aloud"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1.33,
+      "focus": 3.33,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the short hand points to 12 and the long hand points to 3 on the first clock. It is the reverse: the short hand points to 3 and the long hand to 12.",
+        "Says the second clock is half past 1. The short hand is between 7 and 8, so it is half past 7.",
+        "Says the short hand is between 1 and 2. It is between 7 and 8."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

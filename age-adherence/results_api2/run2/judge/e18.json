@@ -1,0 +1,201 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says Maria gets 4 'dollars' instead of 4 dolls, which changes the problem and could teach the wrong thing.",
+          "Says 'He has' instead of 'he bought' (minor)."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the lesson tag '1\u20222' as '1 minus 2'.",
+          "Says Maria gets 4 'dollars' instead of 4 dolls.",
+          "Says 'apples + bananas grouped together' when there is only one apple.",
+          "Uses written-document formatting and teacher language like 'addends', 'Solution Process' and 'Key Learning Strategy', which does not work as narration for children."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says Maria gets 4 'dollars' instead of 4 dolls, then wrongly says dollars are not toys.",
+          "Gives the answer to problem 2 as 10 toys; the correct answer is 14.",
+          "Leaves out the 4 dolls, so the child learns to ignore a number."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the lesson header as \"1 minus 2\" instead of Lesson 1 (the page shows 1\u20222)",
+          "Says Maria receives \"4 dollars\" when the page says 4 dolls",
+          "Written in teacher or adult language (\"Students must\", \"Solution Process\", \"Key Learning Strategy\") and not suitable for a child to hear",
+          "Says apples and bananas are grouped to make 10, but the drawing shows a dashed loop around all of the fruit",
+          "Includes formatting artifacts such as \"---\" and \"Fill in: + + equals .\""
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Says Maria got \"4 dollars\" when the page says 4 dolls",
+          "Claims dollars are not toys and leaves them out of the count",
+          "States Maria received 10 toys; the correct answer is 14 (7+3=10, 10+4=14)",
+          "Does not use the make-ten strategy for problem 2, and the \"big idea\" is only generic addition"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says Maria gets \"4 dollars\" when the page says 4 dolls, which could lead a child to a wrong answer"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says Maria got 4 dollars instead of 4 dolls, then claims dollars aren't toys",
+          "Final answer for Maria is 10 toys; the correct answer is 14",
+          "Leaves out the 4 dolls when adding, so it teaches that 7 + 3 is the whole sum"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says Maria gets 4 dollars instead of 4 dolls",
+          "Says 'He has' fruit, a minor tense slip",
+          "Does not complete the Maria problem, which is fine as an invitation"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the lesson label '1\u20222' as '1 minus 2'",
+          "Says Maria receives 4 dollars instead of 4 dolls",
+          "Says the apples and bananas are grouped, but there is only 1 apple",
+          "Written in teacher-facing language, not for a child"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says Maria gets 4 dollars instead of 4 dolls",
+        "Says 'He has' fruit, a minor tense slip",
+        "Does not complete the Maria problem, which is fine as an invitation"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1.67,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Reads the lesson header as \"1 minus 2\" instead of Lesson 1 (the page shows 1\u20222)",
+        "Says Maria receives \"4 dollars\" when the page says 4 dolls",
+        "Written in teacher or adult language (\"Students must\", \"Solution Process\", \"Key Learning Strategy\") and not suitable for a child to hear",
+        "Says apples and bananas are grouped to make 10, but the drawing shows a dashed loop around all of the fruit",
+        "Includes formatting artifacts such as \"---\" and \"Fill in: + + equals .\""
+      ]
+    },
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 1,
+      "focus": 2.67,
+      "engagement": 2.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says Maria got \"4 dollars\" when the page says 4 dolls",
+        "Claims dollars are not toys and leaves them out of the count",
+        "States Maria received 10 toys; the correct answer is 14 (7+3=10, 10+4=14)",
+        "Does not use the make-ten strategy for problem 2, and the \"big idea\" is only generic addition"
+      ]
+    },
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

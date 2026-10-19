@@ -1,0 +1,44 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Model composition and decomposition of numbers to 5 using actions, objects, and drawings",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "Students count a group of cats and decompose them into two groups (sleeping and awake) using a number bond.",
+  "strategy": "number bond (composition and decomposition)",
+  "math_words": ["decompose", "number bond", "compose"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "How many [cat image]? [empty box]",
+      "is_worked_example": false,
+      "objects": [{"name": "tabby cat with z marking (sleeping)", "count": 1, "arrangement": "single cat"}],
+      "printed_numbers": [],
+      "solution_steps": "Count the sleeping cat shown: 1",
+      "answer": "1"
+    },
+    {
+      "id": "2",
+      "instruction": "How many [cat image]? [empty box]",
+      "is_worked_example": false,
+      "objects": [{"name": "tabby cat with z marking (sleeping)", "count": 1, "arrangement": "single cat"}],
+      "printed_numbers": [],
+      "solution_steps": "Count the sleeping cat shown: 1",
+      "answer": "1"
+    },
+    {
+      "id": "3",
+      "instruction": "Draw to show how to take apart the group of cats to show 2 groups, the ones sleeping and the ones awake.",
+      "is_worked_example": false,
+      "objects": [{"name": "tabby cat with z marking (sleeping)", "count": 5, "arrangement": "row of 5 cats in grass"}],
+      "printed_numbers": ["2"],
+      "solution_steps": "Count all cats at top: 1 + 1 + 1 + 1 + 1 = 5. Decompose into sleeping group (cats with z marking) and awake group (cats without z marking). Number bond top shows 5, left branch shows number of sleeping cats, right branch shows number of awake cats.",
+      "answer": "5 decomposed into sleeping and awake groups"
+    }
+  ],
+  "uncertain": [
+    "The exact count of sleeping vs awake cats in the top image - some cats have z markings (sleeping) and some appear to not have them (awake). Counting from left to right: cat 1 has z (sleeping), cat 2 has z (sleeping), cat 3 has z (sleeping), cat 4 has no visible z (awake), cat 5 has z (sleeping). This would make 4 sleeping and 1 awake, but visual clarity on the z markings is uncertain.",
+    "Whether the two 'How many' questions at the top are asking students to count and fill in boxes, or if they are part of a worked example"
+  ]
+}
+```

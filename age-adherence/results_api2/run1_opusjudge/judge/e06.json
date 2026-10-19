@@ -1,0 +1,76 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 2,
+        "engagement": 1,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 3,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 5,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

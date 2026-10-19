@@ -1,0 +1,7 @@
+{"concept": "Taking some away to see how many are left", "scenes": [
+ {"visual": "12 birds sitting on a fence", "narration": "Look! There are 12 birds on a fence. Wow, that is a lot!"},
+ {"visual": "5 birds fly away up and off the fence", "narration": "Now 5 birds fly away. Whoosh! Off they go, up into the sky."},
+ {"visual": "12 circles, the 5 birds that left shown in gray, count them 1 to 5", "narration": "Taking away means some birds leave. Let's count the birds that fly away. 1, 2, 3, 4, 5. Five birds are gone!"},
+ {"visual": "12 minus 5 equals 7 under the fence, 7 birds left", "narration": "12 minus 5 equals 7. Start with 12 birds and take 5 away. That leaves 7 birds on the fence."},
+ {"visual": "12 birds on the fence, 5 flying away, a question mark", "narration": "Your turn! 12 birds sit on the fence. 5 birds fly away. How many birds are left?"}
+], "check_question": "12 birds on a fence. 5 birds fly away. How many birds are left?", "answer": "7"}

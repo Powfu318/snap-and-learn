@@ -1,0 +1,166 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2H",
+      "cand_2": "S",
+      "cand_3": "S1S",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2H",
+      "cand_3": "S2",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S2",
+      "cand_2": "S2H",
+      "cand_3": "S1S",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "The 'your turn' problem leaves out Jim (4 teachers and 9 children only), which leads to 13 instead of the correct 14 people.",
+          "It never teaches the page's main idea of making 10 first (7 + 3)."
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "It refers to a 'full ten-frame', but there is no ten-frame on the page. The term is also not explained."
+        ]
+      }
+    },
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Refers to a 'full ten-frame' that is not on the page, and the term 'ten-frame' is never explained."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "The 'your turn' problem leaves out Jim, so a child would answer 13 people instead of the page's 14.",
+          "Adds 7 + 6 + 3 straight through and skips the page's main idea of making 10 first (7 + 3)."
+        ]
+      }
+    },
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "The 'your turn' problem leaves out Jim. It only mentions 4 teachers and 9 children, which leads the child to answer 13 instead of 14.",
+          "It skips the page's main strategy of making 10 first and just states 7 + 6 + 3 = 16."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S2H": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "The 'your turn' problem leaves out Jim (4 teachers and 9 children only), which leads to 13 instead of the correct 14 people.",
+        "It never teaches the page's main idea of making 10 first (7 + 3)."
+      ]
+    },
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 4.33,
+      "accuracy": 4.33,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "2/3",
+      "errors": [
+        "It refers to a 'full ten-frame', but there is no ten-frame on the page. The term is also not explained."
+      ]
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the 5 red counters are shown in the left ten-frame. The left frame has only 2 red counters, and the other 3 are in the right frame."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Says the 5 red counters are shown in the left ten-frame, but the left frame holds 8 yellow and 2 red, and the other 3 red are in the right frame."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": []
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says the first ten-frame 'almost has 10' and needs 2 more, but the page already shows the 2 red counters moved in and the frame full (minor)."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Says all 5 red counters are shown in the left ten-frame; the page shows only 2 red there and 3 in the right ten-frame."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4.33,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 3.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the 5 red counters are shown in the left ten-frame. The left frame has only 2 red counters, and the other 3 are in the right frame."
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 2.33,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 4.33,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

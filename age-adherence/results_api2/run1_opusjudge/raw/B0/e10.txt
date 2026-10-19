@@ -1,0 +1,33 @@
+# NYS Common Core Mathematics Curriculum - Lesson 1 Problem Set
+
+## Overview
+This page teaches students how to create **number bonds** to decompose numbers using 5-groups (groups of 5) as a foundational concept.
+
+## Key Learning Objective
+Students learn to "analyze and describe embedded numbers (to 10) using 5-groups and number bonds."
+
+## The Example (Top)
+Shows that **6 can be broken down as:**
+- 5 (shown as one complete group of 5 dots)
+- 1 (shown as one single dot)
+- Total = 6
+
+The number bond diagram shows these parts connected to the whole.
+
+## Problems 7-12
+Each problem presents:
+- **Dots arranged in 5-groups** (using the visual pattern of organized dots)
+- **Empty boxes** in a number bond diagram where students must fill in:
+  - The parts (how many in each group)
+  - The whole (total amount)
+
+### Examples:
+- **#7**: 5 + 1 = 6
+- **#8**: 5 + 2 = 7
+- **#9**: 5 + 5 = 10
+- **#10**: 5 + 3 = 8
+- **#11**: 5 + 4 = 9
+- **#12**: Appears to be another decomposition exercise
+
+## Purpose
+This introduces **part-whole relationships** and uses 5 as an anchor number, which helps build foundational number sense and prepares students for later addition and subtraction concepts.

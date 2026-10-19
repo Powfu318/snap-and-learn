@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Making a ten with ones and tens",
+  "scenes": [
+    {
+      "visual": "Place value disks showing 4 ones and 9 ones separately",
+      "narration": "We have 4 ones and 9 ones. Let's put them together."
+    },
+    {
+      "visual": "Move 1 one from the 4 to make 10 ones, leaving 3 ones",
+      "narration": "Take 1 from the 4. Now 9 plus 1 makes 10 ones!"
+    },
+    {
+      "visual": "Show 1 ten disk and 3 one disks together",
+      "narration": "We have 1 ten and 3 ones. That's 13. So 4 plus 9 equals 13."
+    },
+    {
+      "visual": "Place value disks showing 34 (3 tens and 4 ones) and 49 (4 tens and 9 ones)",
+      "narration": "Now let's try 34 plus 49. We line up tens and ones."
+    },
+    {
+      "visual": "Combine ones: 4 ones plus 9 ones make 10 ones (1 new ten). Combine tens: 3 plus 4 plus 1 equals 8 tens. Show 8 tens and 3 ones.",
+      "narration": "4 plus 9 ones makes 10 ones, or 1 new ten. Now add the tens: 3 plus 4 plus 1 equals 8 tens. That's 8 tens and 3 ones. That's 83!"
+    },
+    {
+      "visual": "Place value disks showing 26 (2 tens and 6 ones) and 58 (5 tens and 8 ones)",
+      "narration": "Your turn! Try 26 plus 58. Make a ten with the ones."
+    }
+  ],
+  "check_question": "26 plus 58. What's the answer?",
+  "answer": "84"
+}
+```

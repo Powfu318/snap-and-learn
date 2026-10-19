@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Finding two expressions that equal the same amount",
+  "scenes": [
+    {
+      "visual": "Domino at top showing 2 dots and 5 dots with '2+5' written below",
+      "narration": "Look! This domino shows 2 plus 5. That equals 7 dots."
+    },
+    {
+      "visual": "Two dominoes side by side: left shows 5+5 (10 dots total), right shows 6+4 (10 dots total)",
+      "narration": "Here are two different dominoes. One shows 5 plus 5. The other shows 6 plus 4."
+    },
+    {
+      "visual": "Count all dots on first domino, then all dots on second domino",
+      "narration": "Let's count both. 5 plus 5 equals 10. And 6 plus 4 equals 10!"
+    },
+    {
+      "visual": "Expression line showing '5 + 5 = 6 + 4' with equals sign between them",
+      "narration": "They both make 10! So we write 5 plus 5 equals 6 plus 4."
+    },
+    {
+      "visual": "Two more dominoes: left shows 6+2 (8 dots), right shows 1+7 (8 dots)",
+      "narration": "Your turn! Look at these two dominoes. Count the dots on each one."
+    },
+    {
+      "visual": "Blank line with equals sign ready for the child's answer",
+      "narration": "Do they both make the same number? Can you write the equals sentence?"
+    }
+  ],
+  "check_question": "Do 6 plus 2 and 1 plus 7 equal the same number?",
+  "answer": "Yes, they both equal 8"
+}
+```

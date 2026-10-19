@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Making a ten to add numbers",
+  "scenes": [
+    {
+      "visual": "A ten-frame with 9 dots filled, and 1 dot empty",
+      "narration": "Look! We have 9 dots in our ten-frame. That's almost full!"
+    },
+    {
+      "visual": "1 more dot appears in the empty space, completing the ten-frame",
+      "narration": "We add 1 more. Now we have 10! We made a ten."
+    },
+    {
+      "visual": "Show 4 plus 9 with place value disks: 4 ones and 9 ones",
+      "narration": "Let's try 4 plus 9. We have 4 ones and 9 ones."
+    },
+    {
+      "visual": "Move 1 one from the 4 to the 9, showing 10 ones and 3 ones",
+      "narration": "Move 1 one to the 9. Now we have 10 and 3 more. That's 13!"
+    },
+    {
+      "visual": "Show 6 plus 8 with place value disks",
+      "narration": "Your turn! 6 plus 8. Can you make a ten?"
+    }
+  ],
+  "check_question": "6 plus 8. Do you make a ten? What's the answer?",
+  "answer": "Yes, 6 plus 8 equals 14"
+}
+```

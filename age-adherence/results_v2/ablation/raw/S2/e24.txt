@@ -1,0 +1,41 @@
+{
+  "concept": "10 ones make 1 ten",
+  "strategy": "add the ones, trade 10 ones for 1 ten (compose a ten), then add the tens",
+  "problem_taught": "1a",
+  "your_turn_problem": "1b",
+  "scenes": [
+    {
+      "visual": "Place value chart with a tens column and a ones column. 36 shown as 3 tens rods and 6 ones cubes. Then 8 more ones cubes slide in next to the 6 cubes.",
+      "on_screen_text": "36 + 8",
+      "narration": "Let's add 36 plus 8. We will use tens and ones."
+    },
+    {
+      "visual": "The 3 tens rods and 6 ones cubes glow. Then the 8 new cubes join the 6 cubes, making 14 ones cubes in a row.",
+      "on_screen_text": "6 + 8 = 14 ones",
+      "narration": "36 is 3 tens and 6 ones. Add 8 more ones. 6 plus 8 equals 14 ones."
+    },
+    {
+      "visual": "10 of the 14 ones cubes squeeze together and turn into 1 tens rod. The rod moves to the tens column. 4 ones cubes stay in the ones column.",
+      "on_screen_text": "10 ones = 1 ten",
+      "narration": "10 ones make 1 ten. Let's trade 10 ones for 1 ten. Now 4 ones are left."
+    },
+    {
+      "visual": "The tens column shows 3 rods plus 1 new rod, making 4 rods. The ones column shows 4 cubes. The equation fills in.",
+      "on_screen_text": "3 tens + 1 ten = 4 tens; 36 + 8 = 44",
+      "narration": "Now count the tens. 3 tens plus 1 ten is 4 tens. 4 tens and 4 ones make 44!"
+    },
+    {
+      "visual": "Place value chart with 2 tens rods and 5 ones cubes, then 7 more ones cubes beside it.",
+      "on_screen_text": "25 + 7",
+      "narration": "Your turn! Try 25 plus 7. Can you make a ten from the ones? What do you get?"
+    }
+  ],
+  "check_question": "25 + 7. How many do you get?",
+  "answer": "32",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "The page has no pictures, so the rods and cubes stand in for the place value disks the page mentions. The taught problem is 36 + 8 from 1a. The your-turn problem is 25 + 7 from 1b, and its answer is not given in the narration."
+  }
+}

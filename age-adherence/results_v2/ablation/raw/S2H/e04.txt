@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Breaking apart a group of cats",
+  "strategy": "use a number bond to show sleeping and awake cats",
+  "problem_taught": "3",
+  "your_turn_problem": "none - this page has one main task",
+  "scenes": [
+    {
+      "visual": "5 tabby cats in a row in grass. 4 cats have z markings on their heads. 1 cat has no z marking.",
+      "on_screen_text": "",
+      "narration": "Look at these cats! Some are sleeping. Some are awake. Let's count them all."
+    },
+    {
+      "visual": "5 cats with a bouncing dot counting each one from left to right",
+      "on_screen_text": "1, 2, 3, 4, 5",
+      "narration": "One, two, three, four, five. There are 5 cats!"
+    },
+    {
+      "visual": "A number bond with 5 at the top. The top circle shows 5. Two circles below it, empty.",
+      "on_screen_text": "5",
+      "narration": "Now let's break apart the 5 cats. We use this shape to show how many are sleeping and how many are awake."
+    },
+    {
+      "visual": "Number bond: top shows 5. Left bottom circle shows 4 sleeping cats with z markings. Right bottom circle shows 1 awake cat without z marking.",
+      "on_screen_text": "4    1",
+      "narration": "Four cats are sleeping. One cat is awake. That makes 5!"
+    },
+    {
+      "visual": "The full number bond with 5 at top, 4 on left branch, 1 on right branch.",
+      "on_screen_text": "5",
+      "narration": "You can break apart any group into two smaller groups. Then put them back together!"
+    }
+  ],
+  "check_question": "If 5 cats break apart into 4 sleeping and 1 awake, how many cats in all?",
+  "answer": "5",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Page reading shows 4 sleeping (with z marks) and 1 awake cat from the top image. The number bond in problem 3 shows how to decompose 5 cats into these two groups. I taught the main task (problem 3) and avoided the two 'How many' problems which appear to be setup questions. Longest sentence is in scene 4: 'Four cats are sleeping. One cat is awake. That makes 5!' which is 12 words total across three sentences, each under 8 words."
+  }
+}
+```

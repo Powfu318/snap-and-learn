@@ -1,0 +1,45 @@
+```json
+{
+  "concept": "Counting and comparing which group has more",
+  "scenes": [
+    {
+      "visual": "3 raspberries and 5 strawberries side by side",
+      "narration": "Let's count! Here are 3 raspberries up top."
+    },
+    {
+      "visual": "Point to each strawberry while counting",
+      "narration": "Now count the strawberries. 1, 2, 3, 4, 5. There are 5!"
+    },
+    {
+      "visual": "3 and 5 displayed with boxes, 5 box highlighted",
+      "narration": "5 is more than 3. We have more strawberries."
+    },
+    {
+      "visual": "7 panda heads and 8 cat faces side by side",
+      "narration": "Count the pandas. 1, 2, 3, 4, 5, 6, 7. That's 7."
+    },
+    {
+      "visual": "Point to each cat while counting to 8",
+      "narration": "Count the cats. 1, 2, 3, 4, 5, 6, 7, 8. That's 8."
+    },
+    {
+      "visual": "7 and 8 with comparison, 8 highlighted",
+      "narration": "8 is more than 7. We have more cats."
+    },
+    {
+      "visual": "8 whales and 10 seals side by side",
+      "narration": "Your turn! Count the whales. 1, 2, 3, 4, 5, 6, 7, 8."
+    },
+    {
+      "visual": "Point to each seal while counting to 10",
+      "narration": "Count the seals. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10."
+    },
+    {
+      "visual": "8 and 10 with comparison question mark",
+      "narration": "Which is more? The whales or the seals?"
+    }
+  ],
+  "check_question": "Is 8 more than 10, or is 10 more than 8?",
+  "answer": "10 is more than 8"
+}
+```

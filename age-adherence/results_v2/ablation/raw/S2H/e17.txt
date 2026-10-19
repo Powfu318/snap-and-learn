@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Matching numbers that are equal",
+  "strategy": "pairing equivalent expressions by counting dots on dominoes and matching equal totals",
+  "problem_taught": "1a",
+  "your_turn_problem": "1b",
+  "scenes": [
+    {
+      "visual": "two dominoes side by side, each with 4 dots on top and 3 dots on bottom",
+      "on_screen_text": "4 + 3",
+      "narration": "Look at these two dominoes. Both have 4 dots on top and 3 dots on bottom."
+    },
+    {
+      "visual": "the left domino glows; a bouncing dot counts: 1, 2, 3, 4 on top, then 1, 2, 3 on bottom",
+      "on_screen_text": "4 + 3 = 7",
+      "narration": "Count the top: 4 dots. Count the bottom: 3 dots. That is 7 altogether."
+    },
+    {
+      "visual": "the right domino glows; a bouncing dot counts: 1, 2, 3, 4 on top, then 1, 2, 3 on bottom",
+      "on_screen_text": "4 + 3 = 7",
+      "narration": "Count the top: 4 dots. Count the bottom: 3 dots. That is 7 altogether."
+    },
+    {
+      "visual": "both dominoes side by side, both highlighted",
+      "on_screen_text": "4 + 3 = 4 + 3",
+      "narration": "Both dominoes are equal! We write: 4 plus 3 equals 4 plus 3."
+    },
+    {
+      "visual": "a new domino on left with 5 dots on top and 5 dots on bottom; a new domino on right with 6 dots on top and 4 dots on bottom",
+      "on_screen_text": "5 + 5 and 6 + 4",
+      "narration": "Your turn! Count the dots on both dominoes. Do they match?"
+    }
+  ],
+  "check_question": "Does 5 plus 5 equal 6 plus 4? Write a number sentence.",
+  "answer": "5 + 5 = 6 + 4 (both equal 10)",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "Problem 1a has two identical dominoes (4 top, 3 bottom). Problem 1b is chosen for 'your turn' because it requires matching different-looking dominoes that have equal totals (5+5=10 and 6+4=10), which teaches the core concept. The page reading had one 'uncertain' note about the printed marks; I used only what is clearly visible on the dominoes themselves."
+  }
+}
+```

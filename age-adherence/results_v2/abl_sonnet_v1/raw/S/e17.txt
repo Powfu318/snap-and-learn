@@ -1,0 +1,7 @@
+{"concept": "The equal sign means both sides have the same amount", "scenes": [
+{"visual": "Two dominoes side by side. One shows 4 dots over 4 dots. The other shows 5 dots over 3 dots.", "narration": "Look at these two dominoes. Do they have the same number of dots? Let's find out!"},
+{"visual": "Domino with 4 dots on top and 4 on the bottom. Dots are counted. 4 + 4 = 8 appears.", "narration": "This domino has 4 dots and 4 dots. 4 plus 4 equals 8."},
+{"visual": "Domino with 5 dots on top and 3 on the bottom. Dots are counted. 5 + 3 = 8 appears.", "narration": "This one has 5 dots and 3 dots. 5 plus 3 equals 8."},
+{"visual": "Both dominoes glow with 8. A balance scale is level. 4 + 4 = 5 + 3 is written below.", "narration": "Both dominoes make 8! They are equal. So we write 4 plus 4 equals 5 plus 3. The equal sign means the same amount."},
+{"visual": "Two hearts: 5 + 2 and 4 + 3. A third heart shows 8 + 2.", "narration": "Your turn! 5 plus 2 is 7. Which one is also 7? 4 plus 3, or 8 plus 2?"}
+], "check_question": "5 + 2 equals 7. Which one is also 7: 4 + 3 or 8 + 2?", "answer": "4 + 3"}

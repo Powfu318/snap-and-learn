@@ -1,0 +1,26 @@
+# How Many Apples? - Lesson Explanation
+
+## Purpose
+This is a **kindergarten counting and cardinality lesson** designed to teach students that:
+- Counting objects in order (1, 2, 3...)
+- The **last number said equals the total quantity** of objects
+
+## The Activity
+
+**What students do:**
+1. **Count the apples** shown in the image
+2. **Point to each apple** while counting aloud (1, 2, 3, 4, 5, 6, 7)
+3. **Write the answer** in the blank: "There are ___ apples"
+
+## Answer
+**There are 7 apples.**
+
+## Key Learning Concept
+The instructions emphasize: *"Point to each apple as you count. The last number you say tells how many in all."*
+
+This teaches **cardinality** - the understanding that the final number in a count sequence represents the total quantity of objects, not just the name of that item.
+
+## Skill Level
+✓ Counting up to 20 objects  
+✓ One-to-one correspondence (pointing to each object while counting)  
+✓ Understanding total quantity

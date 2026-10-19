@@ -1,0 +1,195 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says \"5 plus 1 plus 1 equals 7 tens\" but never explains that the second 1 is the new ten made from 12 ones, so a child could be confused about where it came from.",
+          "Says 3 plus 9 is \"1 whole ten and 2 ones\" correctly, but the tens count is not tied to the regrouped ten."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says \"two-digit addition problems\" and \"three problems\" in a mixed-up way; the overview says \"Solve two-digit addition problems\" and lists teacher/assessment language that is not child-appropriate.",
+          "Read aloud, the table formatting (\"Problem Question Focus. ----\") makes no sense."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says \"5 plus 1 plus 1 equals 7 tens\" but never explains that the second 1 is the new ten made from 12 ones, so a child could be confused about where it came from.",
+          "Says 3 plus 9 is \"1 whole ten and 2 ones\" correctly, but the tens count is not tied to the regrouped ten."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Suggests \"50 plus 3 + 19\" as a mental strategy, which is an incomplete and confusing example.",
+          "Does not mention composing a ten, the page's main idea; says the main idea is just adding bigger numbers.",
+          "Says the page is about adding \"two numbers\" and describes the exit ticket as a way for teachers to see what you learned, which is adult-focused."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Suggests thinking '50 plus 3 + 19' or 'count up by tens' without explaining that the ones make a new ten, which misses the page's main idea",
+          "Describes place value disks only vaguely as 'special circles' and never mentions composing a ten, so the main idea is lost"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says 'two' problems in the objective list context but the page has three; the wording is adult and not suited for a child",
+          "The table is garbled and gives no answers to the problems"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says '5 plus 1 plus 1 equals 7 tens'. The numbers are right (5 tens + 1 ten + the new ten = 7 tens), but a child hearing it won't know where the second 1 comes from, so it is confusing.",
+          "The ones are '3 ones and 9 ones', which is fine, but the narration never says it is regrouping 10 ones into a ten disk."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Uses teacher and adult language (formative assessment, objective, manipulatives) and a table format that makes no sense when heard aloud.",
+          "Describes the page as 'two-digit addition problems' with 'three problems' but the objective list says 'two' in one place. Does not give the answers."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says '5 plus 1 plus 1 equals 7 tens'. The numbers are right (5 tens + 1 ten + the new ten = 7 tens), but a child hearing it won't know where the second 1 comes from, so it is confusing.",
+          "The ones are '3 ones and 9 ones', which is fine, but the narration never says it is regrouping 10 ones into a ten disk."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Frames the problems as 'add 19 more of something', which is okay, but the narration never mentions that the ones make a new ten, the page's main idea.",
+          "'Think 50 plus 3 + 19' is a muddled mental strategy and does not lead to composing a ten.",
+          "'Count up by tens' is vague and not a correct description of how to solve these problems.",
+          "Says 'Let me explain this page to your child', which is adult-directed, not aimed at the child."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 3.67,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Says \"5 plus 1 plus 1 equals 7 tens\" but never explains that the second 1 is the new ten made from 12 ones, so a child could be confused about where it came from.",
+        "Says 3 plus 9 is \"1 whole ten and 2 ones\" correctly, but the tens count is not tied to the regrouped ten."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.67,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says \"two-digit addition problems\" and \"three problems\" in a mixed-up way; the overview says \"Solve two-digit addition problems\" and lists teacher/assessment language that is not child-appropriate.",
+        "Read aloud, the table formatting (\"Problem Question Focus. ----\") makes no sense."
+      ]
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 3.67,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Says \"5 plus 1 plus 1 equals 7 tens\" but never explains that the second 1 is the new ten made from 12 ones, so a child could be confused about where it came from.",
+        "Says 3 plus 9 is \"1 whole ten and 2 ones\" correctly, but the tens count is not tied to the regrouped ten."
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2.67,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Frames the problems as 'add 19 more of something', which is okay, but the narration never mentions that the ones make a new ten, the page's main idea.",
+        "'Think 50 plus 3 + 19' is a muddled mental strategy and does not lead to composing a ten.",
+        "'Count up by tens' is vague and not a correct description of how to solve these problems.",
+        "Says 'Let me explain this page to your child', which is adult-directed, not aimed at the child."
+      ]
+    }
+  }
+}

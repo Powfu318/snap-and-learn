@@ -1,0 +1,8 @@
+{"concept": "Two parts make a whole number", "scenes": [
+{"visual": "A fish bowl with 1 blue fish. A circle with 1 square appears.", "narration": "Look! 1 blue fish swims in a bowl."},
+{"visual": "A second bowl with 2 orange fish. Another circle with 2 squares appears.", "narration": "Another bowl has 2 orange fish. Splash!"},
+{"visual": "Both circles slide down into a big circle with 3 squares. Count 1, 2, 3.", "narration": "Let's put them together. Count them all. 1, 2, 3."},
+{"visual": "Number bond: 1 and 2 in top circles, 3 in the bottom circle. Boxes read 1 and 2 make 3.", "narration": "1 and 2 make 3. The small circles are parts. The big circle is all the fish."},
+{"visual": "A bowl with 3 goldfish and 2 spiny fish. Number bond with 3, 2, and 5.", "narration": "Now look at this bowl. 3 goldfish and 2 spiny fish. 3 and 2 make 5."},
+{"visual": "A bowl with 2 fish and 2 more fish. Empty number bond with a question mark.", "narration": "Your turn! 2 fish and 2 more fish. How many fish?"}
+], "check_question": "2 fish and 2 fish make how many fish?", "answer": "4"}

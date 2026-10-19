@@ -1,0 +1,43 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade 2 Module 4, Lesson 6 Homework, page 85 (engageny)",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends.",
+  "page_type": "homework",
+  "grade": "2",
+  "main_idea": "Solve addition word problems with two-digit numbers by using a place value chart, where 10 ones are composed into 1 ten.",
+  "strategy": "Use a place value chart (tens and ones) to add two-digit numbers and compose 10 ones as 1 ten (make a new ten).",
+  "math_words": ["place value chart", "more than", "in all", "tens", "ones", "add", "how many", "compose"],
+  "problems": [
+    {
+      "id": "3",
+      "instruction": "Melissa has 36 more crayons than her brother. Her brother has 49 crayons. How many crayons does Melissa have?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["36", "49"],
+      "solution_steps": "Melissa has 36 more than 49, so add 49 + 36. Ones: 9 + 6 = 15 ones, which is 1 ten and 5 ones. Tens: 4 tens + 3 tens + 1 new ten = 8 tens. 8 tens 5 ones = 85. Check: 49 + 36 = 85.",
+      "answer": "85 crayons"
+    },
+    {
+      "id": "4",
+      "instruction": "There were 67 candles on Grandma's birthday cake and 26 left in the box. How many candles were there in all?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["67", "26"],
+      "solution_steps": "67 + 26. Ones: 7 + 6 = 13 ones, which is 1 ten and 3 ones. Tens: 6 tens + 2 tens + 1 new ten = 9 tens. 9 tens 3 ones = 93. Check: 67 + 26 = 93.",
+      "answer": "93 candles"
+    },
+    {
+      "id": "5",
+      "instruction": "Frank's mother gave him $25 to save. If he already had $38 saved, how much money does Frank have saved now?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["$25", "$38"],
+      "solution_steps": "25 + 38. Ones: 5 + 8 = 13 ones, which is 1 ten and 3 ones. Tens: 2 tens + 3 tens + 1 new ten = 6 tens. 6 tens 3 ones = 63. Check: 25 + 38 = 63.",
+      "answer": "$63"
+    }
+  ],
+  "uncertain": [
+    "The page starts at problem 3; problems 1 and 2 are not on this page.",
+    "The instruction 'Solve using a place value chart.' is printed once above problem 3 and presumably applies to problems 3-5.",
+    "No pictures and no place value chart are printed; the blank space is for the child's work."
+  ]
+}

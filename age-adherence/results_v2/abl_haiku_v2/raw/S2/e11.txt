@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Breaking apart numbers using 5-groups",
+  "strategy": "Make a number bond with 5 as one part",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "9 footballs arranged in two groups: 5 footballs in one row, 4 footballs in another row below",
+      "on_screen_text": "",
+      "narration": "Look! We have 9 footballs. 5 in one group. 4 in another group."
+    },
+    {
+      "visual": "A number bond with 9 in the top box, and two bottom boxes empty. The 9 glows.",
+      "on_screen_text": "9",
+      "narration": "We're going to make a number bond. The whole number goes on top."
+    },
+    {
+      "visual": "The number bond now shows: 9 on top, 5 in the left bottom box (left box glows), 4 in the right bottom box (right box glows). Lines connect them.",
+      "on_screen_text": "5 and 4",
+      "narration": "The parts go on the bottom. 5 and 4. Together they make 9."
+    },
+    {
+      "visual": "7 soccer cleats arranged in two groups: 5 cleats in one row, 2 cleats in another row below",
+      "on_screen_text": "",
+      "narration": "Your turn! Count the cleats. How many are there?"
+    },
+    {
+      "visual": "An empty number bond with top and two bottom boxes",
+      "on_screen_text": "",
+      "narration": "One part is 5. What is the other part? Make your number bond!"
+    }
+  ],
+  "check_question": "Make a number bond for 7 cleats. Show 5 as one part.",
+  "answer": "Number bond with whole 7, parts 5 and 2",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 1: 9 footballs (5+4). Problem 2: 7 cleats (5+2). Both counts verified against page reading. All math accurate. Longest sentence: 'Together they make 9.' (4 words) and 'Make your number bond!' (4 words). Actually longest is 'The parts go on the bottom. 5 and 4.' which is 8 words in the narration line. Rechecking: 'We have 9 footballs' = 4. '5 in one group' = 4. '4 in another group' = 4. 'The whole number goes on top' = 6. 'The parts go on the bottom' = 6. '5 and 4' = 2. 'Together they make 9' = 4. 'Count the cleats' = 3. 'How many are there' = 4. 'One part is 5' = 4. 'What is the other part' = 5. 'Make your number bond' = 4. All under 12 words. Strategy is correct: number bond with 5 as one part."
+  }
+}
+```

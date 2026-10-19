@@ -1,0 +1,41 @@
+{
+  "concept": "Two parts make a whole",
+  "strategy": "number bond with domino halves as parts, using 5-groups",
+  "problem_taught": "9",
+  "your_turn_problem": "11",
+  "scenes": [
+    {
+      "visual": "A domino with 5 dots in the top half and 3 dots in the bottom half. Beside it, an empty number bond: 1 big box and 2 small boxes.",
+      "on_screen_text": "",
+      "narration": "Look at this domino! It has dots on top and dots on the bottom. Let's find how many dots in all."
+    },
+    {
+      "visual": "The top half glows. Its 5 dots are in a 5-group (2 on top, 1 in the middle, 2 on the bottom). The number 5 appears in the first small box of the number bond.",
+      "on_screen_text": "5",
+      "narration": "A number bond has parts and a whole. The top has 5 dots. That is one part."
+    },
+    {
+      "visual": "The bottom half glows. Its 3 dots in a diagonal line are counted one by one. The number 3 appears in the second small box.",
+      "on_screen_text": "3",
+      "narration": "Now the bottom. Count with me: 1, 2, 3. That is the other part."
+    },
+    {
+      "visual": "Arrows from the boxes 5 and 3 go to the big box. The number 8 appears in the big box. All 8 dots of the domino bounce once.",
+      "on_screen_text": "5 + 3 = 8",
+      "narration": "Put the parts together. 5 plus 3 equals 8. The whole is 8 dots!"
+    },
+    {
+      "visual": "A new domino with 5 dots in a 5-group on top and 2 dots on the bottom. Next to it, an empty number bond with 1 big box and 2 small boxes.",
+      "on_screen_text": "5 + 2 = ?",
+      "narration": "Your turn! Here is a new domino. Find the two parts. What is the whole?"
+    }
+  ],
+  "check_question": "This domino has 5 dots on top and 2 dots on the bottom. What is the whole?",
+  "answer": "7",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Checked the image against the page reading. Problem 9 has 5 dots on top and 3 on the bottom, and problem 11 has 5 on top and 2 on the bottom. Both match the reading."
+  }
+}

@@ -1,0 +1,17 @@
+This page teaches a first-grade addition strategy called "make a ten." The goal is to add numbers within 20 by first building a ten, then adding what is left over.
+
+**The problem:** 8 + 5 = ?
+
+**The pictures:** Each group of boxes is a ten-frame, a grid of 10 spaces in 2 rows of 5.
+- The left ten-frame shows 8 yellow counters. The 2 red counters are the ones being moved over from the 5, and they fill the empty spaces to make 10.
+- The right ten-frame shows the 5 we are adding. Two of its counters have moved to the left frame, so 3 red counters remain on the right.
+
+**The steps:**
+1. Start with the number closer to 10. 8 is 2 away from 10, so fill the first ten-frame up to 10.
+2. Split the 5 into 2 and 3. Move 2 counters to fill the first ten-frame. Now it holds 10 counters, and 8 + 2 = 10.
+3. Add the remaining 3 to the ten: 10 + 3 = 13.
+4. So, 8 + 5 = 13.
+
+**Why it helps:** Ten is easy to work with, and knowing how many more it takes to make 10 is a key skill. Once a child sees that 8 needs 2 more, they can break 5 into 2 + 3 and add without counting all the way up from 8.
+
+**Teaching tip:** Ask the child to explain why they split the 5 into 2 and 3. You can also check the answer by counting on from 8: 9, 10, 11, 12, 13.

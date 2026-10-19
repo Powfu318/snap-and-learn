@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart 10 into smaller groups",
+  "scenes": [
+    {
+      "visual": "A ten-frame with 4 yellow circles filled, 6 empty spaces",
+      "narration": "Look! This frame holds 10 spots. Right now 4 are filled."
+    },
+    {
+      "visual": "The same ten-frame with 6 more circles filled in, all 10 spots now full",
+      "narration": "Now we fill 6 more spots. Count: 4 plus 6 equals 10!"
+    },
+    {
+      "visual": "Two hands shown, each with 5 fingers up, totaling 10 fingers",
+      "narration": "Here's another way to show 10. Each hand has 5 fingers. 5 plus 5 equals 10."
+    },
+    {
+      "visual": "The number sentence displayed: 10 = 8 + 2",
+      "narration": "We can break 10 into 8 and 2. That's another way!"
+    },
+    {
+      "visual": "A ten-frame with 6 circles filled, 4 empty spaces",
+      "narration": "Your turn! This frame has 6 filled. How many empty spaces?"
+    }
+  ],
+  "check_question": "6 circles are filled. How many empty spaces to make 10?",
+  "answer": "4"
+}
+```

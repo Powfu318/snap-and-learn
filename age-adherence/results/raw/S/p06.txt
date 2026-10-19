@@ -1,0 +1,8 @@
+{"concept": "A two-digit number is tens and ones", "scenes": [
+ {"visual": "Tall blue sticks and small yellow cubes appear on a white background", "narration": "Look at these blocks! Let's find the number they make."},
+ {"visual": "One tall blue stick with 10 squares, labeled 1 ten", "narration": "Each tall stick is 1 ten. A ten is 10 little squares stuck together."},
+ {"visual": "Count the 3 tall sticks one by one, showing 1 ten, 2 tens, 3 tens", "narration": "Count the tall sticks. 1 ten, 2 tens, 3 tens. Good counting!"},
+ {"visual": "Count the 4 small yellow cubes one by one, showing 1, 2, 3, 4", "narration": "Each small cube is 1 one. Count them: 1, 2, 3, 4. Those are 4 ones!"},
+ {"visual": "3 tens and 4 ones, with 34 written under the blocks. The 3 points to the tall sticks and the 4 points to the cubes", "narration": "3 tens and 4 ones make 34. The 3 means tens. The 4 means ones."},
+ {"visual": "Blocks for 3 tens and 4 ones, with a question mark and the choices 34, 43 and 37 to tap", "narration": "Your turn! Look at 3 tens and 4 ones. What number is it? Tap it!"}
+], "check_question": "3 tens and 4 ones. Tap the number: 34, 43, or 37?", "answer": "34"}

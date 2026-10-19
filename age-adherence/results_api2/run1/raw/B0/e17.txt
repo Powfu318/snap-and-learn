@@ -1,0 +1,39 @@
+# Lesson 17 Homework Explanation
+
+This is a **NYS Common Core Mathematics Curriculum** worksheet focused on understanding **equal expressions** and **true number sentences**.
+
+## Problem 1: Matching Equal Dominoes
+
+Students must:
+- **Match** domino pairs that show equal totals
+- **Write true number sentences** (equations) for each match
+
+**Example shown:** 4+1 = 5+3 is marked as incorrect, demonstrating that students should only match dominoes with truly equal values.
+
+### Parts a, b, and c:
+Each section shows two dominoes that need to be compared and matched if equal, then written as number sentences.
+
+---
+
+## Problem 2: Finding Equal Expressions
+
+Students identify which expressions equal the same value:
+
+**The four expressions given:**
+- 5 + 2 = 7
+- 8 + 2 = 10
+- 4 + 3 = 7
+- 7 + 3 = 10
+
+**The matches:**
+- **a.** 5 + 2 = 4 + 3 (both equal 7)
+- **b.** 8 + 2 = 7 + 3 (both equal 10)
+
+---
+
+## Learning Objective
+
+Students learn to:
+- Recognize **equivalent expressions** (different combinations that equal the same amount)
+- Construct **true number sentences** using the equal sign (=)
+- Understand that the equal sign means "is the same as"

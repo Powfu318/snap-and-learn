@@ -1,0 +1,9 @@
+{"concept": "Add 3 numbers by making a ten first", "scenes": [
+{"visual": "Mary at school holding 3 sticker groups: 7 puffy, 6 smelly, 3 flat stickers", "narration": "Mary got stickers at school! She got 7 puffy stickers, 6 smelly stickers, and 3 flat stickers."},
+{"visual": "Question mark over all the stickers", "narration": "How many stickers did Mary get? Let's find out."},
+{"visual": "The 7 puffy and 3 flat stickers glow and slide together, a ten-frame fills up", "narration": "Look for two numbers that make 10. 7 and 3 do! Let's add them first."},
+{"visual": "7 + 3 = 10 appears, stickers fill a ten-frame", "narration": "7 plus 3 equals 10. That fills a ten-frame. A ten-frame holds 10."},
+{"visual": "10 + 6 = 16, the ten-frame joins the 6 smelly stickers", "narration": "Now add the 6 smelly stickers. 10 plus 6 equals 16."},
+{"visual": "Number sentence 7 + 6 + 3 = 16 and 'Mary got 16 stickers'", "narration": "Mary got 16 stickers at school. Making a 10 first helps a lot!"},
+{"visual": "Three groups: 2 stars, 8 stars, 5 stars", "narration": "Your turn! You have 2, 8, and 5. Which two make 10?"}
+], "check_question": "Which two numbers make 10: 2, 8, or 5?", "answer": "2 and 8"}

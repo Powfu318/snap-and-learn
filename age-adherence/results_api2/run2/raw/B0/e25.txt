@@ -1,0 +1,31 @@
+# Lesson 6 Problem Set Explanation
+
+This is a mathematics worksheet from the NYS Common Core Mathematics Curriculum (Grade 2-4 level) focused on addition and word problems.
+
+## Main Problems:
+
+### Problem 3 (Standard difficulty)
+**Question:** Find the total number of buttons in Sean's drawer.
+- 47 blue buttons + 25 black buttons = **72 total buttons**
+- This is a straightforward addition problem combining two groups.
+
+### Problem 4 (For Early Finishers - Extension problems)
+This is a multi-part problem about Leslie's hair ribbons:
+
+**Part a:** How many blue hair ribbons does Leslie have now?
+- Started with: 24 blue ribbons
+- Bought: 17 more blue ribbons
+- Total: 24 + 17 = **41 blue ribbons**
+
+**Part b:** How many pink hair ribbons does she have now?
+- Started with: 24 pink ribbons
+- Bought: 13 more pink ribbons
+- Total: 24 + 13 = **37 pink ribbons**
+
+**Part c:** How many pink ribbons does Jada have?
+- Jada has 29 more pink ribbons than Leslie
+- Leslie has 37 pink ribbons (from part b)
+- Jada's total: 37 + 29 = **66 pink ribbons**
+
+## Purpose:
+This worksheet reinforces **addition skills** and **real-world problem-solving** using two-digit addends, as noted in the footer.

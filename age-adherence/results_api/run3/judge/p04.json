@@ -1,0 +1,150 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing summary with headings and terms like 'decomposed', not narration a child can follow when heard aloud."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 2,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4.33,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4.33,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 4.33,
+      "focus": 3.33,
+      "engagement": 2,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

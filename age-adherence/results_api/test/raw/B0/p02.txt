@@ -1,0 +1,24 @@
+# How Many Apples? - Textbook Page Explanation
+
+## Purpose
+This is a **Kindergarten math lesson** designed to teach students about **counting and cardinality** (understanding that the last number counted represents the total quantity).
+
+## What Students Do
+
+1. **Count the apples** shown in the image (there are 7 apples in a row)
+2. **Write the number** in the blank: "There are ___ apples."
+3. **Point to each apple** while counting to reinforce one-to-one correspondence
+4. Understand that the **last number said = total amount**
+
+## Learning Goal
+Students practice:
+- ✓ Counting objects up to 20
+- ✓ Understanding cardinality (the final count = total quantity)
+- ✓ One-to-one correspondence (touching each object while counting)
+
+## Answer
+**There are 7 apples.**
+
+---
+
+This is a foundational math skill for kindergarteners, helping them build number sense before moving on to addition and subtraction.

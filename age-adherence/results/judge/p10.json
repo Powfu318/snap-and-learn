@@ -1,0 +1,36 @@
+{
+  "key": {
+    "cand_1": "B1",
+    "cand_2": "S",
+    "cand_3": "B0"
+  },
+  "scores": {
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'So 25 cents means 25 cents', which is circular and does not explain the cent sign",
+        "Says 'there is 41 cents' (grammar slip, not a math error)"
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 5,
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 2,
+      "engagement": 1,
+      "errors": [
+        "Writes 'a penny (1 cents)' instead of 1 cent",
+        "Discusses page layout and label misalignment, which is not part of the math idea"
+      ]
+    }
+  }
+}

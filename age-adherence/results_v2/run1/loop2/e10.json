@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\"concept\": \"Two parts make a whole, and 5 can be one part\", \"strategy\": \"number bond with 5-groups: the row of 5 dots is one part, the other row is the other part\", \"problem_taught\": \"Example\", \"your_turn_problem\": \"10\",\n\"scenes\": [\n{\"visual\": \"A row of 5 black dots on top and a row of 1 black dot below it\", \"on_screen_text\": \"\", \"narration\": \"Look at these dots! There is a row of 5 and a row of 1.\"},\n{\"visual\": \"The row of 5 dots glows. An empty number bond appears beside the dots. A 5 appears in the top small box.\", \"on_screen_text\": \"5\", \"narration\": \"This is a number bond. It shows parts and a whole. The row of 5 is one part.\"},\n{\"visual\": \"The row of 1 dot glows. A 1 appears in the bottom small box.\", \"on_screen_text\": \"1\", \"narration\": \"The other row is 1 dot. That is the other part.\"},\n{\"visual\": \"Both rows slide together as 6 dots, counted by a bouncing dot. A 6 appears in the big box.\", \"on_screen_text\": \"5 + 1 = 6\", \"narration\": \"Put the parts together. 5 plus 1 equals 6! The whole is 6.\"},\n{\"visual\": \"A row of 5 black dots on top and a row of 3 black dots below it, next to an empty number bond\", \"on_screen_text\": \"5 + 3\", \"narration\": \"Your turn! Here is a row of 5 and a row of 3. What is the whole?\"}\n],\n\"check_question\": \"A row of 5 dots and a row of 3 dots. What is the whole?\", \"answer\": \"8\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 12, \"notes\": \"Taught the worked example (5 and 1 make 6). Your turn is problem 10 (5 and 3 make 8), not answered in the narration.\"}}",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.48,
+      "gunning_fog": 2.48,
+      "dale_chall": 0.71,
+      "spache": 1.57,
+      "pct_unfamiliar": 2.7,
+      "words": 74,
+      "sentences": 13,
+      "avg_sentence_len": 5.69,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 1.4,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

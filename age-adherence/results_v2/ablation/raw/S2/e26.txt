@@ -1,0 +1,41 @@
+{
+  "concept": "Make a new ten when you have 10 ones",
+  "strategy": "Use a place value chart with tens disks and ones disks. Add the ones first, and compose a ten if there are 10 or more ones.",
+  "problem_taught": "1",
+  "your_turn_problem": "3",
+  "scenes": [
+    {
+      "visual": "A place value chart with two columns, Tens and Ones. The equation 53 + 19 appears above it.",
+      "on_screen_text": "53 + 19",
+      "narration": "Let's add 53 plus 19! We will use tens disks and ones disks."
+    },
+    {
+      "visual": "In the chart, 53 is shown as 5 tens disks and 3 ones disks. Beside it, 19 is shown as 1 tens disk and 9 ones disks.",
+      "on_screen_text": "53 = 5 tens 3 ones, 19 = 1 ten 9 ones",
+      "narration": "53 is 5 tens and 3 ones. 19 is 1 ten and 9 ones."
+    },
+    {
+      "visual": "The 3 ones and 9 ones slide together into 12 ones disks. 10 of them circle and turn into 1 new tens disk. 2 ones disks stay in the Ones column.",
+      "on_screen_text": "3 + 9 = 12 ones, 10 ones = 1 ten",
+      "narration": "Add the ones first. 3 plus 9 equals 12 ones. 10 ones make 1 new ten! 2 ones are left."
+    },
+    {
+      "visual": "The Tens column shows 5 tens disks, 1 tens disk, and 1 new glowing tens disk, which together make 7 tens disks. Next to them are 2 ones disks. Then the equation 53 + 19 = 72 appears.",
+      "on_screen_text": "5 + 1 + 1 = 7 tens, 7 tens 2 ones = 72",
+      "narration": "Now count the tens. 5 tens, 1 ten, and 1 new ten make 7 tens. 7 tens and 2 ones is 72. So 53 plus 19 equals 72!"
+    },
+    {
+      "visual": "An empty place value chart with the equation 64 + 28. Under it, 6 tens disks and 4 ones disks sit beside 2 tens disks and 8 ones disks.",
+      "on_screen_text": "64 + 28 = ?",
+      "narration": "Your turn! Try 64 plus 28. Add the ones. Do you make a new ten?"
+    }
+  ],
+  "check_question": "64 + 28 = ? Use tens and ones. Do you make a new ten?",
+  "answer": "92",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "The page has no pictures, so the disks are drawn as simple icons. Checked: 3+9=12, 5+1+1=7 tens, 70+2=72. The your-turn answer is not said in the narration."
+  }
+}

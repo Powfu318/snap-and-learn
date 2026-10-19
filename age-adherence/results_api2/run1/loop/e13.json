@@ -1,0 +1,95 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a number into two smaller parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino with 4 dots on top and 3 dots on bottom\",\n      \"narration\": \"Look at this domino. It has 4 dots and 3 dots.\"\n    },\n    {\n      \"visual\": \"The domino splits into two parts: one box showing 4, one box showing 3\",\n      \"narration\": \"We can break apart 7 into 4 and 3. That's a number bond!\"\n    },\n    {\n      \"visual\": \"A number bond tree with 7 at top, 4 and 3 in boxes below\",\n      \"narration\": \"See? 4 plus 3 equals 7. The number bond shows how numbers fit together.\"\n    },\n    {\n      \"visual\": \"Eight black dots arranged in a group, with a dotted line showing 5 and 3\",\n      \"narration\": \"Let's count these dots. 1, 2, 3, 4, 5. That's 5! And 3 more.\"\n    },\n    {\n      \"visual\": \"A number bond tree with 8 at top, empty boxes below waiting to be filled\",\n      \"narration\": \"Your turn! Count the dots. What two parts make 8?\"\n    }\n  ],\n  \"check_question\": \"If you have 8 dots split into 5 and 3, what number bond do you make?\",\n  \"answer\": \"5 and 3 make 8\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 108.09,
+      "gunning_fog": 2.24,
+      "dale_chall": 4.87,
+      "spache": 1.72,
+      "pct_unfamiliar": 6.5,
+      "words": 62,
+      "sentences": 14,
+      "avg_sentence_len": 4.43,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.6,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Says the domino has 4 dots and 3 dots making 7; the page's dominoes are 5 and 3 (8), 1 and 5 (6), 5 and 2 (7), and 5 and 5 (10).",
+        "Uses 4 and 3 for 7, but the page's key fact is 7 is 5 and 2.",
+        "The narration is inconsistent: it says 7, then asks what two parts make 8.",
+        "Does not clearly teach the page's idea of seeing 5 as one part and the rest as the other part (5-groups)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Seeing 5 as one part, then the rest as another part\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino with 5 dots on top and 3 dots on bottom\",\n      \"narration\": \"Look at this domino. It has 5 dots and 3 dots.\"\n    },\n    {\n      \"visual\": \"The domino splits into two boxes: one showing 5, one showing 3\",\n      \"narration\": \"We can break apart 8 into 5 and 3. That's a number bond!\"\n    },\n    {\n      \"visual\": \"A number bond tree with 8 at top, 5 and 3 in boxes below\",\n      \"narration\": \"5 plus 3 equals 8. See how we always start with 5?\"\n    },\n    {\n      \"visual\": \"Eight black dots: 5 arranged in a line, then 3 more dots below\",\n      \"narration\": \"Here are 8 dots. We circle 5 first. Then count the rest.\"\n    },\n    {\n      \"visual\": \"Eight black dots with 5 circled, 3 remaining. Empty number bond above\",\n      \"narration\": \"Your turn! We have 8 dots. What number bond shows 5 and the rest?\"\n    }\n  ],\n  \"check_question\": \"8 dots split into 5 and how many more?\",\n  \"answer\": \"3\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 108.09,
+      "gunning_fog": 2.24,
+      "dale_chall": 4.91,
+      "spache": 1.81,
+      "pct_unfamiliar": 6.5,
+      "words": 62,
+      "sentences": 12,
+      "avg_sentence_len": 5.17,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'we always start with 5' which is a loose claim; on the page, 1 and 5 (domino 10) has the 1 on top, so 5 isn't always first",
+        "Only covers one domino and the 8-dot group; does not mention the other dominoes or groups (6, 7, 9, 10), though not strictly an error",
+        "'Break apart 8' is slightly confusing since the page asks to make a number bond from the domino rather than break apart a number"
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Making number bonds with 5 as one part\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino with 5 dots on top and 3 dots on bottom\",\n      \"narration\": \"Look at this domino. It has 5 dots and 3 dots.\"\n    },\n    {\n      \"visual\": \"The domino with boxes showing 5 and 3, connected to a number bond tree with 8 at top\",\n      \"narration\": \"5 and 3 make 8. We make a number bond to show it.\"\n    },\n    {\n      \"visual\": \"Four dominoes: 5+3=8, 1+5=6, 5+2=7, 5+5=10\",\n      \"narration\": \"Look at all these dominoes. Each one has dots we can bond.\"\n    },\n    {\n      \"visual\": \"Eight black dots arranged in a group: 5 in one part, 3 in another. Empty number bond tree above\",\n      \"narration\": \"Here are 8 dots. Circle 5 dots. Count the rest. Make a number bond!\"\n    },\n    {\n      \"visual\": \"Nine black dots arranged in a group: 5 in one part, 4 in another. Empty number bond tree above\",\n      \"narration\": \"Your turn! Look at these 9 dots. Circle 5. How many are left?\"\n    }\n  ],\n  \"check_question\": \"9 dots with 5 circled. How many more dots?\",\n  \"answer\": \"4\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.4,
+      "gunning_fog": 2.12,
+      "dale_chall": 5.11,
+      "spache": 1.85,
+      "pct_unfamiliar": 7.9,
+      "words": 63,
+      "sentences": 14,
+      "avg_sentence_len": 4.5,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says the first domino has 5 dots and 3 dots, but the page's top domino (problem 9) shows 5 and 3; this is fine. However, 'Look at all these dominoes. Each one has dots we can bond' is vague and gives no further facts (1 and 5 make 6, 5 and 2 make 7, 5 and 5 make 10) from the page, so it is incomplete rather than wrong.",
+        "'Count the rest' is vague, and the narration never says that 5 and 3 are the parts and 8 is the whole."
+      ]
+    },
+    "kept": true
+  }
+]

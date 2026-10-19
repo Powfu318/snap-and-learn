@@ -1,0 +1,7 @@
+{"concept": "Add 3 numbers by making 10 first", "scenes": [
+{"visual": "Pond scene: 8 bugs, 3 frogs, 2 tadpoles appear in groups", "narration": "Maddy goes to the pond. She catches 8 bugs, 3 frogs, and 2 tadpoles."},
+{"visual": "Number sentence 8 + 3 + 2 = ? appears under the animals", "narration": "How many animals in all? Let's add 8 plus 3 plus 2."},
+{"visual": "Bugs and tadpoles glow and slide into a ten-frame, filling all 10 spots. 8 + 2 = 10", "narration": "Look for two numbers that make 10. 8 and 2 make 10! A ten-frame has 10 spots."},
+{"visual": "The 10 box sits next to 3 frogs. 10 + 3 = 13 appears", "narration": "Now we have 10 and 3 more frogs. 10 plus 3 equals 13. Maddy caught 13 animals!"},
+{"visual": "4 red, 2 green, 6 blue balloons. Red and blue balloons wiggle", "narration": "Your turn! Molly has 4 red balloons. Kenny has 2 green. Dara has 6 blue. Which two make 10? How many balloons in all?"}
+], "check_question": "4 red, 2 green, and 6 blue balloons. How many balloons in all?", "answer": "12"}

@@ -1,0 +1,52 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade K Module 3, Lesson 25 Homework, page 254",
+  "lesson_objective": "Match and count to compare a number of objects. State which quantity is more.",
+  "page_type": "homework",
+  "grade": "K",
+  "main_idea": "The child counts the objects in two lines, writes each count in a box, and then says which number is more than the other.",
+  "strategy": "Count the objects in each line, write how many in the box, then compare the two numbers using the sentence frame '___ is more than ___'. The two lines are stacked so they can be compared.",
+  "math_words": ["count", "how many", "more than", "compare", "quantity"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below. (Sentence frame under the box: ___ is more than ___.)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "cone shell", "count": 5, "arrangement": "top row of 5 in a line"},
+        {"name": "scallop shell (fan-shaped clam shell)", "count": 6, "arrangement": "bottom row of 6 in a line"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Cone shells: 1, 2, 3, 4, 5, so 5 goes in the top box. Scallop shells: 1, 2, 3, 4, 5, 6, so 6 goes in the bottom box. 6 is more than 5.",
+      "answer": "Top box 5, bottom box 6. Blanks: 6 is more than 5."
+    },
+    {
+      "id": "2",
+      "instruction": "Same instruction as above, with the sentence frame ___ is more than ___.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "crab", "count": 7, "arrangement": "top row of 7 in a line, touching or close together"},
+        {"name": "starfish", "count": 5, "arrangement": "bottom row of 5 in a line, spaced farther apart"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Crabs: 1 to 7, so 7 goes in the top box. Starfish: 1 to 5, so 5 goes in the bottom box. 7 is more than 5.",
+      "answer": "Top box 7, bottom box 5. Blanks: 7 is more than 5."
+    },
+    {
+      "id": "3",
+      "instruction": "Same instruction as above, with the sentence frame ___ is more than ___.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "turtle", "count": 5, "arrangement": "top row of 5 in a line"},
+        {"name": "hermit crab in a spiral shell", "count": 6, "arrangement": "bottom row of 6 in a line"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Turtles: 1 to 5, so 5 goes in the top box. Hermit crabs: 1 to 6, so 6 goes in the bottom box. 6 is more than 5.",
+      "answer": "Top box 5, bottom box 6. Blanks: 6 is more than 5."
+    }
+  ],
+  "uncertain": [
+    "No numbers are printed in the problems. The boxes and blanks are empty for the child to fill in.",
+    "In box 1, the scallop shells touch or overlap slightly, so the count of 6 depends on seeing each shell separately.",
+    "In box 2, the crabs are packed close together and the starfish are spaced farther apart. The longer-looking row (starfish) has fewer objects, so spacing could mislead a child."
+  ]
+}

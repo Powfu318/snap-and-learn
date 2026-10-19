@@ -1,0 +1,202 @@
+[
+ {
+  "id": "r01",
+  "condition": "S2H",
+  "page": "e24"
+ },
+ {
+  "id": "r02",
+  "condition": "S2",
+  "page": "e17"
+ },
+ {
+  "id": "r03",
+  "condition": "S2H",
+  "page": "e14"
+ },
+ {
+  "id": "r04",
+  "condition": "B1",
+  "page": "e22"
+ },
+ {
+  "id": "r05",
+  "condition": "S1S",
+  "page": "e12"
+ },
+ {
+  "id": "r06",
+  "condition": "S",
+  "page": "e03"
+ },
+ {
+  "id": "r07",
+  "condition": "S2",
+  "page": "e04"
+ },
+ {
+  "id": "r08",
+  "condition": "S2",
+  "page": "e13"
+ },
+ {
+  "id": "r09",
+  "condition": "B1",
+  "page": "e02"
+ },
+ {
+  "id": "r10",
+  "condition": "S",
+  "page": "e22"
+ },
+ {
+  "id": "r11",
+  "condition": "S2H",
+  "page": "e21"
+ },
+ {
+  "id": "r12",
+  "condition": "S1S",
+  "page": "e27"
+ },
+ {
+  "id": "r13",
+  "condition": "S",
+  "page": "e19"
+ },
+ {
+  "id": "r14",
+  "condition": "S",
+  "page": "e09"
+ },
+ {
+  "id": "r15",
+  "condition": "B1",
+  "page": "e27"
+ },
+ {
+  "id": "r16",
+  "condition": "S1S",
+  "page": "e15"
+ },
+ {
+  "id": "r17",
+  "condition": "S1S",
+  "page": "e10"
+ },
+ {
+  "id": "r18",
+  "condition": "S",
+  "page": "e07"
+ },
+ {
+  "id": "r19",
+  "condition": "S1S",
+  "page": "e01"
+ },
+ {
+  "id": "r20",
+  "condition": "S2",
+  "page": "e09"
+ },
+ {
+  "id": "r21",
+  "condition": "B1",
+  "page": "e06"
+ },
+ {
+  "id": "r22",
+  "condition": "S1S",
+  "page": "e02"
+ },
+ {
+  "id": "r23",
+  "condition": "S",
+  "page": "e13"
+ },
+ {
+  "id": "r24",
+  "condition": "S2",
+  "page": "e07"
+ },
+ {
+  "id": "r25",
+  "condition": "S2",
+  "page": "e03"
+ },
+ {
+  "id": "r26",
+  "condition": "S2",
+  "page": "e11"
+ },
+ {
+  "id": "r27",
+  "condition": "B1",
+  "page": "e05"
+ },
+ {
+  "id": "r28",
+  "condition": "S2H",
+  "page": "e20"
+ },
+ {
+  "id": "r29",
+  "condition": "B1",
+  "page": "e19"
+ },
+ {
+  "id": "r30",
+  "condition": "S1S",
+  "page": "e23"
+ },
+ {
+  "id": "r31",
+  "condition": "S1S",
+  "page": "e05"
+ },
+ {
+  "id": "r32",
+  "condition": "S2H",
+  "page": "e18"
+ },
+ {
+  "id": "r33",
+  "condition": "S",
+  "page": "e06"
+ },
+ {
+  "id": "r34",
+  "condition": "S2H",
+  "page": "e08"
+ },
+ {
+  "id": "r35",
+  "condition": "S",
+  "page": "e25"
+ },
+ {
+  "id": "r36",
+  "condition": "B1",
+  "page": "e25"
+ },
+ {
+  "id": "r37",
+  "condition": "S2",
+  "page": "e26"
+ },
+ {
+  "id": "r38",
+  "condition": "B1",
+  "page": "e12"
+ },
+ {
+  "id": "r39",
+  "condition": "S2H",
+  "page": "e28"
+ },
+ {
+  "id": "r40",
+  "condition": "S2H",
+  "page": "e16"
+ }
+]

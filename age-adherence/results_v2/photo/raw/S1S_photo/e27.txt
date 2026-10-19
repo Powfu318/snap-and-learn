@@ -1,0 +1,8 @@
+{"concept": "When ones make 10 or more, swap 10 ones for 1 ten", "scenes": [
+{"visual": "3 ten-sticks and 4 single cubes on the left, 9 single cubes on the right, with 34 + 9 shown", "narration": "Look! We have 34 and 9 more. Let's add them."},
+{"visual": "The 4 cubes and 9 cubes slide together. A counter shows 4 + 9 = 13", "narration": "First, add the ones. 4 plus 9 equals 13."},
+{"visual": "10 of the 13 cubes glow, then squeeze into 1 new ten-stick", "narration": "13 ones is a lot of ones! 10 ones make 1 ten. Let's swap them."},
+{"visual": "Now 4 ten-sticks and 3 cubes. Labels: 4 tens, 3 ones", "narration": "Now we have 3 tens and 1 new ten. That makes 4 tens. 3 ones are left."},
+{"visual": "Number sentence 34 + 9 = 43 appears with a sparkle", "narration": "4 tens and 3 ones is 43. So 34 plus 9 equals 43!"},
+{"visual": "2 ten-sticks and 6 cubes, plus 8 cubes coming in, with 26 + 8 shown", "narration": "Your turn! Try 26 plus 8. Add the ones first. How many?"}
+], "check_question": "What is 26 + 8?", "answer": "34"}

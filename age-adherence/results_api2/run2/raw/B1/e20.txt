@@ -1,0 +1,27 @@
+# Let me explain this math problem in a simple way!
+
+## The Story 🍦
+
+Toby has money to buy ice cream. Let's count all his dimes (those round silver coins):
+
+- He starts with **2 dimes**
+- He finds **4 more dimes** in his jacket
+- He finds **8 more dimes** on the table
+
+## The Math 🧮
+
+We need to add them all together:
+
+**2 + 4 + 8 = ?**
+
+First: 2 + 4 = 6
+Then: 6 + 8 = 14
+
+## The Answer ✓
+
+**Toby has 14 dimes!**
+
+---
+
+### Why this is cool:
+Imagine having 14 shiny dimes in your hand! That's a lot of coins to jingle in your pocket. 💰

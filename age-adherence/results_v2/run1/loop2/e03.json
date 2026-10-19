@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\"concept\": \"Put two parts together to make a whole\", \"strategy\": \"number bond: draw the two parts in the top circles, then put them together in the bottom circle\", \"problem_taught\": \"1 (top number bond, unnumbered)\", \"your_turn_problem\": \"2 (bottom number bond, unnumbered; same instruction applies)\",\n\"scenes\": [\n{\"visual\": \"2 light butterflies on the left and 3 dark butterflies on the right, fluttering in place\", \"on_screen_text\": \"\", \"narration\": \"Look at all these butterflies! 2 are light. 3 are dark.\"},\n{\"visual\": \"An empty number bond: 2 circles on top, joined by lines to 1 circle below. The top circles pulse, then the bottom circle pulses\", \"on_screen_text\": \"number bond\", \"narration\": \"This is a number bond. It shows parts that go together. Two parts on top. One whole below.\"},\n{\"visual\": \"The 2 light butterflies fly into the top-left circle. The 3 dark butterflies fly into the top-right circle\", \"on_screen_text\": \"2   3\", \"narration\": \"Put the 2 light butterflies in one circle. Put the 3 dark butterflies in the other circle.\"},\n{\"visual\": \"All 5 butterflies (2 light, 3 dark) slide down into the bottom circle. A bouncing dot counts them 1 to 5\", \"on_screen_text\": \"2 + 3 = 5\", \"narration\": \"Now put them together! Let's count. 1, 2, 3, 4, 5. 2 plus 3 equals 5!\"},\n{\"visual\": \"A new empty number bond. 1 light butterfly sits by the left circle and 3 dark butterflies sit by the right circle\", \"on_screen_text\": \"1 + 3\", \"narration\": \"Your turn! Here is 1 light butterfly. Here are 3 dark butterflies. How many together?\"}\n],\n\"check_question\": \"1 light butterfly and 3 dark butterflies. How many butterflies together?\", \"answer\": \"4\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 8, \"notes\": \"Page prints no numbers; counts (2 light, 3 dark; 1 light, 3 dark) match the image and the reading. The your-turn answer is not said in the narration.\"}}",
+    "metrics": {
+      "fk_grade": 1.7,
+      "reading_ease": 91.68,
+      "gunning_fog": 2.56,
+      "dale_chall": 0.63,
+      "spache": 1.42,
+      "pct_unfamiliar": 2.6,
+      "words": 77,
+      "sentences": 17,
+      "avg_sentence_len": 4.53,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 10.4,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

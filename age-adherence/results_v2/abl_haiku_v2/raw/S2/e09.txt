@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Break a number into 5 and the rest",
+  "strategy": "Circle 5 objects, then use a number bond to show 5 and the remaining part",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "8 soccer balls arranged in two groups: 5 on top, 3 below",
+      "on_screen_text": "",
+      "narration": "Look! Here are 8 soccer balls. Let's circle a group of 5."
+    },
+    {
+      "visual": "5 soccer balls circled with a loop; 3 soccer balls separate below",
+      "on_screen_text": "",
+      "narration": "Great! We circled 5. Now count the rest. 1, 2, 3. There are 3 more."
+    },
+    {
+      "visual": "Number bond with 8 at top, 5 in left box below, 3 in right box below",
+      "on_screen_text": "5 and 3",
+      "narration": "The number bond shows it! 8 breaks into 5 and 3."
+    },
+    {
+      "visual": "6 butterflies arranged in two groups: 5 on top, 1 below",
+      "on_screen_text": "",
+      "narration": "Your turn! Here are 6 butterflies. Circle 5 of them."
+    },
+    {
+      "visual": "Empty number bond outline with 6 at top and two empty boxes below",
+      "on_screen_text": "6 = 5 and __",
+      "narration": "How many are left? Fill in the number bond!"
+    }
+  ],
+  "check_question": "6 butterflies. Circle 5. How many are left? What are the 2 parts?",
+  "answer": "5 and 1",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "Problem 1 has 8 soccer balls (5 circled, 3 left). Problem 2 has 6 butterflies (5 circled, 1 left). The strategy of circling 5 first, then showing the remaining part in a number bond is exactly what the page teaches. Narration stays under 150 words and uses only concrete language for Grade 1."
+  }
+}
+```

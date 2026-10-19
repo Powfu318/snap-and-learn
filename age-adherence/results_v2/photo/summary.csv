@@ -1,0 +1,4 @@
+condition,name,n,fk_grade,fk_grade_sd,reading_ease,reading_ease_sd,gunning_fog,gunning_fog_sd,dale_chall,dale_chall_sd,spache,spache_sd,words,words_sd,avg_sentence_len,avg_sentence_len_sd,max_sentence_len,max_sentence_len_sd,pct_3plus_syllable,pct_3plus_syllable_sd,pct_unfamiliar,pct_unfamiliar_sd,pass_rate,answer_rate,age_fit,accuracy,focus,engagement,items_with_errors
+S1S,v1 prompt on Sonnet 5.5,28,-0.69,0.88,109.54,6.07,2.4,0.34,3.05,2.3,1.71,0.32,79.96,10.06,5.03,0.51,8.93,1.59,1.21,2.47,5.4,3.47,100,93,4.71,4.93,4.86,4.21,1
+S1S_photo,"Sonnet 5.5, phone photo",28,-0.78,0.91,109.94,6.23,2.3,0.29,2.78,2.36,1.7,0.34,78.29,7.96,4.94,0.53,8.71,1.65,0.94,1.79,5.39,3.84,100,86,4.71,4.68,4.68,4.32,4
+S1S_hard,"Sonnet 5.5, hard photo",28,-0.7,0.89,109.35,5.69,2.29,0.33,2.75,2.32,1.68,0.3,79.75,10.05,4.92,0.43,8.61,2.02,0.89,1.97,5.19,3.5,100,79,4.75,4.11,4.29,4.18,9

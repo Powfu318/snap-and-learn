@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Putting three groups together to find how many",
+  "scenes": [
+    {
+      "visual": "Mary holding 3 different types of stickers: puffy, smelly, and flat",
+      "narration": "Mary got stickers for good work at school. She got different kinds!"
+    },
+    {
+      "visual": "7 puffy stickers shown, then 6 smelly stickers, then 3 flat stickers",
+      "narration": "Mary has 7 puffy stickers, 6 smelly stickers, and 3 flat stickers."
+    },
+    {
+      "visual": "All stickers together in one pile, counting them",
+      "narration": "Let's put them all together. 7 plus 6 plus 3. How many is that?"
+    },
+    {
+      "visual": "Number sentence: 7 + 6 + 3 = 16, then 10 + 6 = 16",
+      "narration": "7 plus 6 is 13. Then 13 plus 3 is 16. Mary got 16 stickers!"
+    },
+    {
+      "visual": "4 teachers and 9 children at a table with Jim sitting down",
+      "narration": "Your turn! Jim sits with 4 teachers and 9 children. How many people total?"
+    }
+  ],
+  "check_question": "4 teachers plus 9 children. How many people are at the table?",
+  "answer": "13 people"
+}
+```

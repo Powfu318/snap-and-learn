@@ -1,0 +1,8 @@
+{"concept": "A story with 6 can be a number sentence: two groups put together make 6", "scenes": [
+{"visual": "6 green geckos on a rock: 3 with black spots, 3 with no spots", "narration": "Look at these 6 geckos! 3 have black spots. 3 have no spots."},
+{"visual": "The 3 spotted geckos glow, then the 3 plain geckos glow", "narration": "There are two groups. Each group has 3 geckos."},
+{"visual": "Count all geckos 1 to 6, then the number sentence 3 + 3 = 6 appears with 6 filling the box", "narration": "Let's put them together. 1, 2, 3, 4, 5, 6. 3 plus 3 equals 6."},
+{"visual": "The sentence flips to 6 = 3 + 3", "narration": "We can flip it too. 6 equals 3 plus 3."},
+{"visual": "6 monkeys: 4 swinging on a tree, 2 napping on the ground", "narration": "Your turn! 6 monkeys. 4 are swinging. 2 are taking a nap."},
+{"visual": "Empty boxes: 4 + 2 = _ with the last box blinking", "narration": "4 plus 2 equals what number?"}
+], "check_question": "4 monkeys are swinging and 2 are napping. 4 plus 2 equals what?", "answer": "6"}

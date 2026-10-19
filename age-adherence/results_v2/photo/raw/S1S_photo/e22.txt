@@ -1,0 +1,8 @@
+{"concept": "Add 3 numbers by making a 10 first", "scenes": [
+{"visual": "Mary with a sticker sheet: 7 puffy stickers, 6 smelly stickers, 3 flat stickers, in 3 groups", "narration": "Mary got stickers at school! She got 7 puffy, 6 smelly, and 3 flat stickers."},
+{"visual": "Number sentence 7 + 6 + 3 = ? appears under the groups", "narration": "Let's add all 3 numbers. First, look for two that make 10."},
+{"visual": "7 puffy and 3 flat stickers slide together into a ten-frame, filling all 10 spots. The 6 waits to the side.", "narration": "7 and 3 make 10! Let's put them together."},
+{"visual": "10 + 6 shown, 6 more stickers join the full ten-frame, counting up to 16", "narration": "Now add the 6. 10 plus 6 equals 16."},
+{"visual": "7 + 6 + 3 = 16 and Mary holding 16 stickers", "narration": "So 7 plus 6 plus 3 equals 16. Mary got 16 stickers!"},
+{"visual": "Table with 4 teachers, 9 children, and Jim as 1 more person. 4 + 9 + 1 = ?", "narration": "Your turn! 4 teachers, 9 children, and Jim sit down. Jim is 1 more. How many people?"}
+], "check_question": "4 teachers plus 9 children plus Jim, who is 1 more. How many people are at the table?", "answer": "14"}

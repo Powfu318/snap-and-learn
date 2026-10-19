@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a group into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 cats sitting in grass, some sleeping with Z's, some awake\",\n      \"narration\": \"Look at all these cats! Let's count them. 1, 2, 3, 4, 5. There are 5 cats.\"\n    },\n    {\n      \"visual\": \"Point to the 3 sleeping cats on the left with Z's above their heads\",\n      \"narration\": \"Some cats are sleeping. Zzz. Let's count: 1, 2, 3. There are 3 sleeping cats.\"\n    },\n    {\n      \"visual\": \"Point to the 2 awake cats on the right with open eyes\",\n      \"narration\": \"Some cats are awake. Let's count: 1, 2. There are 2 awake cats.\"\n    },\n    {\n      \"visual\": \"Show the number sentence: 3 sleeping cats and 2 awake cats make 5 cats\",\n      \"narration\": \"We broke apart 5 cats into 2 groups. 3 plus 2 equals 5.\"\n    },\n    {\n      \"visual\": \"6 cats in grass, some with different poses or markings\",\n      \"narration\": \"Your turn! Here are 6 cats. Can you break them into 2 groups? How many in each group?\"\n    }\n  ],\n  \"check_question\": \"If you have 5 cats and break them into a group of 3 and a group of 2, how many cats altogether?\",\n  \"answer\": \"5 cats\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.7,
+      "reading_ease": 108.6,
+      "gunning_fog": 2.04,
+      "dale_chall": 0.64,
+      "spache": 1.42,
+      "pct_unfamiliar": 2.6,
+      "words": 76,
+      "sentences": 17,
+      "avg_sentence_len": 4.47,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Says 'Here are 6 cats' for the 'your turn' activity, but the page shows only 5 cats and no group of 6.",
+        "Says 'We broke apart 5 cats' without telling the child to draw the groups in the circles, so the page's task is not reflected."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a group into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 cats sitting in grass, some sleeping with Z's, some awake\",\n      \"narration\": \"Look at all these cats! Let's count them. 1, 2, 3, 4, 5. There are 5 cats.\"\n    },\n    {\n      \"visual\": \"Point to the 3 sleeping cats on the left with Z's above their heads\",\n      \"narration\": \"Some cats are sleeping. Zzz. Let's count: 1, 2, 3. There are 3 sleeping cats.\"\n    },\n    {\n      \"visual\": \"Point to the 2 awake cats on the right with open eyes\",\n      \"narration\": \"Some cats are awake. Let's count: 1, 2. There are 2 awake cats.\"\n    },\n    {\n      \"visual\": \"Show the three circles (one at top, two at bottom) with Zzz in the top circle\",\n      \"narration\": \"We can draw to show our groups. The 3 sleeping cats go in one circle. The 2 awake cats go in another circle.\"\n    },\n    {\n      \"visual\": \"Point to both circles filled with the correct cats, then show: 3 plus 2 equals 5\",\n      \"narration\": \"We broke apart 5 into 2 groups. 3 plus 2 equals 5.\"\n    },\n    {\n      \"visual\": \"Empty circles diagram with 5 cats above ready to sort\",\n      \"narration\": \"Your turn! You have 5 cats. Draw them in the circles to make 2 groups. Which group has 3? Which group has 2?\"\n    }\n  ],\n  \"check_question\": \"How many cats are in the sleeping group?\",\n  \"answer\": \"3 cats\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 0.55,
+      "spache": 1.41,
+      "pct_unfamiliar": 1.9,
+      "words": 103,
+      "sentences": 21,
+      "avg_sentence_len": 4.9,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

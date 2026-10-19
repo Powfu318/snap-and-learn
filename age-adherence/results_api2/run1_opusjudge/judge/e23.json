@@ -1,0 +1,100 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says 2 baskets of strawberries plus 8 loose make 10 total; it is 28 (20 and 8)",
+          "Calls the crayon boxes 'smiles' and says 3 + 7 = 10; it is 3 boxes of 10 crayons and 2 more, which makes 32",
+          "Says 4 bundles plus 6 bundles make 10 bundles; there are 4 bundles of 10, which makes 40",
+          "Gives no total for problem 4; it is 36 (30 and 6)"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Calls the crayon boxes 'smiling faces/emoticons'; they are 3 boxes of 10 crayons and 2 more crayons"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls problem 3 '4 bundles of 10 cubes'; the picture shows bundles of sticks, not cubes"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the strawberries 'popcorn'",
+          "Never gives the totals or the tens and ones (28 is 20 and 8)"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Says 2 baskets of strawberries plus 8 loose make 10 total; it is 28 (20 and 8)",
+        "Calls the crayon boxes 'smiles' and says 3 + 7 = 10; it is 3 boxes of 10 crayons and 2 more, which makes 32",
+        "Says 4 bundles plus 6 bundles make 10 bundles; there are 4 bundles of 10, which makes 40",
+        "Gives no total for problem 4; it is 36 (30 and 6)"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Calls the crayon boxes 'smiling faces/emoticons'; they are 3 boxes of 10 crayons and 2 more crayons"
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Calls problem 3 '4 bundles of 10 cubes'; the picture shows bundles of sticks, not cubes"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Calls the strawberries 'popcorn'",
+        "Never gives the totals or the tens and ones (28 is 20 and 8)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a number into two smaller parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 footballs on screen\",\n      \"narration\": \"Look at all these footballs! Let's count them. 1, 2, 3, 4, 5, 6, 7, 8, 9.\"\n    },\n    {\n      \"visual\": \"5 footballs move to the left, 4 stay on the right\",\n      \"narration\": \"Watch! We split them into two groups. 5 footballs here. 4 footballs there.\"\n    },\n    {\n      \"visual\": \"Number bond showing 9 at top, 5 and 4 below connected by lines\",\n      \"narration\": \"This is a number bond. It shows 9 broke apart into 5 and 4.\"\n    },\n    {\n      \"visual\": \"5 shoes in one group, 2 shoes in another group\",\n      \"narration\": \"Here are 5 shoes. And 2 more shoes. That's 7 shoes altogether!\"\n    },\n    {\n      \"visual\": \"Number bond showing 7 at top, 5 and 2 below connected by lines\",\n      \"narration\": \"Our number bond shows 7 split into 5 and 2. Nice work!\"\n    },\n    {\n      \"visual\": \"6 items shown, waiting to be split\",\n      \"narration\": \"Your turn! Can you split 6 into two groups?\"\n    }\n  ],\n  \"check_question\": \"If 6 breaks apart into 4 and 2, is that right?\",\n  \"answer\": \"Yes!\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.9,
+      "reading_ease": 99.33,
+      "gunning_fog": 2.88,
+      "dale_chall": 5.11,
+      "spache": 1.88,
+      "pct_unfamiliar": 7.8,
+      "words": 77,
+      "sentences": 16,
+      "avg_sentence_len": 4.81,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 1.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'Here are 5 shoes. And 2 more shoes.' This is fine, but the closing prompt to split 6 is not on the page; it is a harmless extension.",
+        "Minor: the narration never says that 5 is one part on the page, which is the page's stated goal."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a number into two smaller parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 footballs on screen\",\n      \"narration\": \"Look at all these footballs! Let's count them. 1, 2, 3, 4, 5, 6, 7, 8, 9.\"\n    },\n    {\n      \"visual\": \"5 footballs move to the left, 4 stay on the right\",\n      \"narration\": \"Watch! We split them into two groups. 5 footballs here. 4 footballs there.\"\n    },\n    {\n      \"visual\": \"Number bond showing 9 at top, 5 and 4 below connected by lines\",\n      \"narration\": \"This is a number bond. It shows that 5 is one part of 9.\"\n    },\n    {\n      \"visual\": \"7 football shoes: 5 shoes in one group, 2 in another\",\n      \"narration\": \"Now look at these shoes. We have 7 shoes. Let's split them too.\"\n    },\n    {\n      \"visual\": \"Number bond showing 7 at top, 5 and 2 below connected by lines\",\n      \"narration\": \"Here 5 is one part. And 2 is the other part. 5 and 2 make 7!\"\n    },\n    {\n      \"visual\": \"Blank number bond template\",\n      \"narration\": \"You can make number bonds too. Find two parts that make a number.\"\n    }\n  ],\n  \"check_question\": \"What are the two parts that make 9?\",\n  \"answer\": \"5 and 4\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 0.99,
+      "spache": 1.65,
+      "pct_unfamiliar": 4.7,
+      "words": 86,
+      "sentences": 17,
+      "avg_sentence_len": 5.06,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

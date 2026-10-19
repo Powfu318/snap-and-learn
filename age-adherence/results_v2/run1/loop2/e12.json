@@ -1,0 +1,63 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Find a group of 5, then count the rest\",\n  \"strategy\": \"circle the 5-group, count the rest, and write a number bond with 2 parts and a whole\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 gray squirrel icons: a top row of 5 and a bottom row of 4\",\n      \"on_screen_text\": \"9\",\n      \"narration\": \"Look at all these squirrels! Let's find out how many. We can use a group of 5.\"\n    },\n    {\n      \"visual\": \"An oval circles the top row of 5 squirrels. A bouncing dot counts them 1, 2, 3, 4, 5.\",\n      \"on_screen_text\": \"5\",\n      \"narration\": \"This row has 5 squirrels. Let's circle them. Count with me: 1, 2, 3, 4, 5.\"\n    },\n    {\n      \"visual\": \"The bottom row of 4 squirrels glows. A dot bounces on each one, counting 1, 2, 3, 4.\",\n      \"on_screen_text\": \"4\",\n      \"narration\": \"Now look at the squirrels left over. 1, 2, 3, 4. There are 4 more.\"\n    },\n    {\n      \"visual\": \"A number bond appears: a whole box on top and two part boxes below. 5 flies into the left part box, 4 into the right part box, then 9 into the whole box.\",\n      \"on_screen_text\": \"5 + 4 = 9\",\n      \"narration\": \"This is a number bond. It shows two parts and one whole. The parts are 5 and 4. 5 plus 4 equals 9. The whole is 9 squirrels!\"\n    },\n    {\n      \"visual\": \"7 bone icons: a row of 5 and a separate group of 2. An empty number bond with 5 in the left part box.\",\n      \"on_screen_text\": \"5 + ? = ?\",\n      \"narration\": \"Your turn! Here are some bones. Circle the 5. How many bones are left? How many bones in all?\"\n    }\n  ],\n  \"check_question\": \"Circle the row of 5 bones. How many bones are left, and how many bones in all?\",\n  \"answer\": \"2 bones are left; 7 bones in all (parts 5 and 2, whole 7)\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 9,\n    \"notes\": \"Image matches the page reading: 9 squirrels (5 circled + 4), 7 bones (5 + 2). The animals are called squirrels as in the page reading. The page's bond layout has the whole on top with two part boxes below, and I followed that.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.4,
+      "gunning_fog": 2.12,
+      "dale_chall": 0.58,
+      "spache": 1.44,
+      "pct_unfamiliar": 2.1,
+      "words": 95,
+      "sentences": 19,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "The narration never says which box holds which number, so it does not match the page's layout of the number bond, but this is a minor omission.",
+        "It says 'Here are some bones' as the child's turn, but does not mention bones total 7, which is acceptable."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\n  \"concept\": \"Find a group of 5, then count the rest\",\n  \"strategy\": \"circle the 5-group, count the rest, and write a number bond with two parts at the bottom and the whole on top\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 gray squirrel icons: a top row of 5 and a bottom row of 4\",\n      \"on_screen_text\": \"\",\n      \"narration\": \"Look at these squirrels! How many are there? Let's find a group of 5.\"\n    },\n    {\n      \"visual\": \"An oval circles the top row of 5 squirrels. A bouncing dot counts them 1, 2, 3, 4, 5.\",\n      \"on_screen_text\": \"5\",\n      \"narration\": \"This row has 5 squirrels. We circle them. Count with me: 1, 2, 3, 4, 5.\"\n    },\n    {\n      \"visual\": \"The bottom row of 4 squirrels glows. A bouncing dot counts them 1, 2, 3, 4.\",\n      \"on_screen_text\": \"4\",\n      \"narration\": \"The squirrels left over are in the bottom row. Count: 1, 2, 3, 4. That is 4.\"\n    },\n    {\n      \"visual\": \"An empty number bond appears: one big box on top, two small boxes at the bottom. The number 5 flies into the bottom left box. The number 4 flies into the bottom right box. The top box stays empty.\",\n      \"on_screen_text\": \"5   4\",\n      \"narration\": \"This is a number bond. The two bottom boxes are the parts. Parts are the smaller groups. 5 goes in the left box. 4 goes in the right box.\"\n    },\n    {\n      \"visual\": \"The top box of the bond glows. All 9 squirrels appear together. The number 9 flies into the top box. The equation appears under the bond.\",\n      \"on_screen_text\": \"5 + 4 = 9\",\n      \"narration\": \"The top box is the whole. The whole is all the squirrels together. 5 plus 4 equals 9.\"\n    },\n    {\n      \"visual\": \"7 bone icons: a top row of 5 bones and, below it, a separate group of 2 bones. Next to them, an empty number bond with a 5 in the bottom left box.\",\n      \"on_screen_text\": \"5 + ? = ?\",\n      \"narration\": \"Your turn! Here are some bones. Circle the row of 5. How many are left over? And how many bones in all?\"\n    }\n  ],\n  \"check_question\": \"Circle the row of 5 bones. How many bones are left over, and how many bones in all?\",\n  \"answer\": \"2 bones are left over; 7 bones in all (parts 5 and 2, whole 7)\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 9,\n    \"notes\": \"Problem 1 matches the image: 9 squirrels (top row of 5 circled, bottom row of 4). The bond has the whole box on top and two part boxes below, with the 5 already in the bottom left box. The narration now says which box holds which number. The your-turn line does not give the answer. The bones on the page are 5 in a top row and 2 below. The animals could be squirrels, wolves or cats, so I used the page reading's name, squirrels.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.19,
+      "gunning_fog": 2.2,
+      "dale_chall": 0.53,
+      "spache": 1.44,
+      "pct_unfamiliar": 1.7,
+      "words": 116,
+      "sentences": 22,
+      "avg_sentence_len": 5.27,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.9,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says the parts are 'the smaller groups', which is slightly imprecise. In 5 + 5 or 5 + 0 a part is not smaller than the other, and a part is not always smaller in a way a child can check.",
+        "Never says the whole is 9 aloud, only that 5 plus 4 equals 9. It never tells the child to write 9 in the top box.",
+        "Says 'Here are some bones' as a 'your turn' but does not note that the page's problem 2 has 7 bones, so the child is not told the answer. That is fine as practice, though."
+      ]
+    },
+    "kept": false
+  }
+]

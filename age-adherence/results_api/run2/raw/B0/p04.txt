@@ -1,0 +1,30 @@
+# Ways to Make 5 - Textbook Explanation
+
+## Learning Goal
+Students learn to **decompose (break apart) numbers** into pairs in multiple ways and write equations to show these decompositions.
+
+## The Page Content
+
+### Visual Examples
+
+**Ten Frame Diagram:**
+- Shows 2 yellow circles and 3 red circles = 5 total
+- Helps students see the number pairs visually
+
+**Number Bond Diagram:**
+- The top circle shows **5** (the whole)
+- The bottom circles show **2** and **?** (the parts)
+
+### Fill-in-the-Blanks
+
+1. **"2 yellow and ___ red make 5"**
+   - Answer: **3**
+
+2. **"5 = 2 + ___"**
+   - Answer: **3**
+
+3. **"Find another way to make 5: 5 = ___ + ___"**
+   - Possible answers: 1+4, 0+5, 3+2, 4+1, etc.
+
+## Key Concept
+Students discover that the same number (5) can be made by adding different pairs of numbers. This develops **number flexibility** and understanding of **part-whole relationships** — essential foundations for addition, subtraction, and later arithmetic.

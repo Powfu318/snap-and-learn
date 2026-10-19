@@ -1,0 +1,26 @@
+# Tens and Ones - Textbook Page Explanation
+
+## Learning Goal
+Students are learning that two-digit numbers are made up of:
+- **Tens** (the first digit) - groups of 10
+- **Ones** (the second digit) - individual units
+
+## Visual Example
+
+The page shows:
+- **3 tall blue sticks** = 3 tens = 30
+- **4 small yellow cubes** = 4 ones = 4
+
+## How to Find the Number
+
+Students should count:
+1. The tens: 3 sticks × 10 = 30
+2. The ones: 4 cubes × 1 = 4
+3. Add them together: 30 + 4 = **34**
+
+**Answer: The number is 34**
+
+## Key Concept
+This lesson teaches **place value** - understanding that the position of a digit determines its value. In the number 34:
+- The "3" is in the tens place (worth 30)
+- The "4" is in the ones place (worth 4)

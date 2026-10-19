@@ -1,0 +1,177 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "The final tip says to count 'the 1, 2, 3, 4' after 10, 20, 30, which is fine, but 'tall sticks equals bigger numbers' and 'small squares equals tiny numbers' is a loose, misleading idea about place value",
+          "The narration never says that each tall stick is made of 10 small squares, and it says 'equals' for sticks and squares in a way that is awkward when spoken aloud"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "'Each tall stick bundle' is imprecise wording; the page shows sticks, not bundles",
+          "'10 units' is confusing wording for a child"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says 'equals' in a way that is confusing and ungrammatical (e.g., 'The blue sticks equals TENS'), which could blur the idea of what a ten is.",
+          "Says 'Tall sticks equals bigger numbers' and 'Small squares equals tiny numbers', which is misleading because ones are not 'tiny numbers'.",
+          "Ends with 'Try counting: 10, 20, 30... and then 1, 2, 3, 4!', which is fine, but the narration includes headers and '---' that are not suited to being heard aloud."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the tens 'tall stick bundle', which is not what the page shows.",
+          "Uses teacher-facing language such as 'Teaching Purpose' and 'helps first graders', which is not addressed to a child."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing summary with headings and adult terms (\"Teaching Purpose\", \"abstract number concepts\", \"fundamentally\") that a child could not follow when heard aloud",
+          "Calls the sticks \"tall stick bundle\", which is not on the page",
+          "Says each ten is \"10 units\", which confuses ones and tens for a young child"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says \"Tall sticks equals bigger numbers (tens). Small squares equals tiny numbers (ones)\", which is misleading: ones are not tiny numbers and tens are not simply bigger numbers",
+          "Written with headings and the symbol \"---\", so it reads badly when spoken aloud",
+          "Uses \"equals\" ungrammatically (\"The blue sticks equals TENS\")"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 3.33,
+      "focus": 3.67,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'equals' in a way that is confusing and ungrammatical (e.g., 'The blue sticks equals TENS'), which could blur the idea of what a ten is.",
+        "Says 'Tall sticks equals bigger numbers' and 'Small squares equals tiny numbers', which is misleading because ones are not 'tiny numbers'.",
+        "Ends with 'Try counting: 10, 20, 30... and then 1, 2, 3, 4!', which is fine, but the narration includes headers and '---' that are not suited to being heard aloud."
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.33,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Written as a teacher-facing summary with headings and adult terms (\"Teaching Purpose\", \"abstract number concepts\", \"fundamentally\") that a child could not follow when heard aloud",
+        "Calls the sticks \"tall stick bundle\", which is not on the page",
+        "Says each ten is \"10 units\", which confuses ones and tens for a young child"
+      ]
+    }
+  }
+}

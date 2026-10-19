@@ -1,0 +1,53 @@
+```json
+{
+  "concept": "Make a ten to add two-digit numbers",
+  "strategy": "Look at the ones. If they make 10, compose a ten. Use place value disks or mental math.",
+  "problem_taught": "2.a",
+  "your_turn_problem": "2.b",
+  "scenes": [
+    {
+      "visual": "A place value chart with tens and ones columns. 3 ten-rods and 5 ones-dots in the tens and ones columns. Then 5 more ones-dots appear next to the 5.",
+      "on_screen_text": "35 + 5",
+      "narration": "Look! We have 35. We add 5 more. Let's look at the ones."
+    },
+    {
+      "visual": "The 5 ones-dots and the 5 new ones-dots glow and bundle together into one ten-rod. All 10 ones become 1 new ten-rod.",
+      "on_screen_text": "5 + 5 = 10",
+      "narration": "5 ones plus 5 ones makes 10. That's a whole ten!"
+    },
+    {
+      "visual": "The place value chart now shows 4 ten-rods in the tens column and 0 ones-dots in the ones column.",
+      "on_screen_text": "35 + 5 = 40",
+      "narration": "Now we have 4 tens and 0 ones. 35 plus 5 equals 40."
+    },
+    {
+      "visual": "The place value chart resets. 3 ten-rods and 5 ones-dots. Then 6 ones-dots appear next to the 5.",
+      "on_screen_text": "35 + 6",
+      "narration": "Now try 35 plus 6. The ones are 5 and 6."
+    },
+    {
+      "visual": "The 5 ones-dots and 6 ones-dots are shown. 5 bundle with 5 of the 6 to make one new ten-rod. 1 one-dot is left over.",
+      "on_screen_text": "5 + 6 = 11",
+      "narration": "5 and 6 make 11. That's 10 and 1 more."
+    },
+    {
+      "visual": "The place value chart shows 4 ten-rods and 1 ones-dot.",
+      "on_screen_text": "35 + 6 = 41",
+      "narration": "So 35 plus 6 equals 41. We composed a ten!"
+    },
+    {
+      "visual": "A place value chart with 2 ten-rods and 6 ones-dots. Then 4 ones-dots appear.",
+      "on_screen_text": "26 + 4 = ?",
+      "narration": "Your turn! 26 plus 4. Look at the ones: 6 and 4. What happens?"
+    }
+  ],
+  "check_question": "26 + 4. Do the ones make 10? What is 26 plus 4?",
+  "answer": "30",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Taught problem 2.a (35 + 5 = 40 and 35 + 6 = 41) which shows the compose-a-ten strategy clearly. Your-turn problem is 2.b (26 + 4 = 30), the first part, which is analogous and requires composing a ten with 6 + 4 = 10. Math verified: 5 + 5 = 10 ✓, 35 + 5 = 40 ✓, 5 + 6 = 11 ✓, 35 + 6 = 41 ✓, 6 + 4 = 10 ✓, 26 + 4 = 30 ✓. All counts match page reading."
+  }
+}
+```

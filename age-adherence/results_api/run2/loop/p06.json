@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Tens and ones make a number\",\n  \"scenes\": [\n    {\n      \"visual\": \"3 tall blue sticks (tens blocks) appear on screen\",\n      \"narration\": \"Look at these tall sticks. Each one is a ten.\"\n    },\n    {\n      \"visual\": \"Count the 3 sticks: 10, 20, 30\",\n      \"narration\": \"Let's count by tens. 10, 20, 30. We have 3 tens.\"\n    },\n    {\n      \"visual\": \"4 small yellow cubes appear next to the sticks\",\n      \"narration\": \"Now look at these small cubes. Each one is 1 one.\"\n    },\n    {\n      \"visual\": \"Count the 4 cubes: 1, 2, 3, 4\",\n      \"narration\": \"Let's count them. 1, 2, 3, 4. We have 4 ones.\"\n    },\n    {\n      \"visual\": \"Show 3 tens and 4 ones together with number 34 below\",\n      \"narration\": \"3 tens and 4 ones make 34. That's our number!\"\n    },\n    {\n      \"visual\": \"2 tens and 5 ones appear on screen\",\n      \"narration\": \"Your turn! Count the tens and ones. What number is this?\"\n    }\n  ],\n  \"check_question\": \"2 tens and 5 ones. What number?\",\n  \"answer\": \"25\"\n}\n```",
+    "metrics": {
+      "fk_grade": -2.1,
+      "reading_ease": 117.57,
+      "gunning_fog": 1.84,
+      "dale_chall": 0.21,
+      "spache": 1.18,
+      "pct_unfamiliar": 0.0,
+      "words": 64,
+      "sentences": 15,
+      "avg_sentence_len": 4.27,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

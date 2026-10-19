@@ -1,0 +1,27 @@
+# Lesson 13 Problem Set - K-4 Explanation
+
+This is a **number bond and decomposition worksheet** for kindergarten/early elementary students. Here's what each section teaches:
+
+## **Problem 1: Cornstalks**
+- **Concept**: Breaking apart a number into parts
+- **Given information**: 6 total cornstalks (5 in first row, 1 in second row)
+- **Task**: Complete the number bond showing 6 splits into two parts
+- **Answer**: 6 = 5 + 1
+- **Visual**: Circular number bond diagram where 6 is the whole and 5 and 1 are the parts
+
+## **Problem 2: Cars**
+- **Concept**: Representing a story problem with equations
+- **Given information**: 6 total cars (2 big cars, 4 small cars)
+- **Tasks**: 
+  1. Fill in blanks: "6 **is** **2** and **4**"
+  2. Fill in equation: "**6** = **2** + **4**"
+- **Purpose**: Helps students understand that stories can be represented as number sentences
+
+## **Learning Objective**
+Students learn to:
+- Decompose numbers (break them apart)
+- Compose numbers (put parts together)
+- Connect visual representations to written equations
+- Understand that the same number can be broken into different parts
+
+This builds foundation skills for addition and subtraction.

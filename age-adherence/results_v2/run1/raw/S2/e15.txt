@@ -1,0 +1,41 @@
+{
+  "concept": "A domino shows two parts. Write the parts as a plus problem.",
+  "strategy": "Read each domino as two parts (left dots and right dots), write them as part + part, then see that the expression equals the total",
+  "problem_taught": "5 example",
+  "your_turn_problem": "5a",
+  "scenes": [
+    {
+      "visual": "A domino with a line in the middle. 2 dots on the left half, 5 dots in a row on the right half.",
+      "on_screen_text": "",
+      "narration": "Look at this domino! It has dots on two sides."
+    },
+    {
+      "visual": "The 2 left dots glow and a bouncing dot counts 1, 2. Then the 5 right dots glow and are counted 1, 2, 3, 4, 5. A number bond appears with parts 2 and 5.",
+      "on_screen_text": "2   5",
+      "narration": "The left side has 2 dots. The right side has 5 dots. Those are the two parts."
+    },
+    {
+      "visual": "The 2 and the 5 slide together under the domino.",
+      "on_screen_text": "2 + 5",
+      "narration": "Let's write the parts. 2 plus 5. That is an expression. It shows the two parts."
+    },
+    {
+      "visual": "All 7 dots are counted one by one by a bouncing dot. The equation fills in.",
+      "on_screen_text": "2 + 5 = 7",
+      "narration": "Now count all the dots. 2 plus 5 equals 7. Equals means the same as."
+    },
+    {
+      "visual": "A new domino with 4 dots in a row on the left half and 3 dots in a row on the right half.",
+      "on_screen_text": "? + ?",
+      "narration": "Your turn! This domino has 4 dots and 3 dots. What expression matches?"
+    }
+  ],
+  "check_question": "This domino has 4 dots on the left and 3 dots on the right. What expression matches it?",
+  "answer": "4 + 3",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 8,
+    "notes": "Taught the worked example 2+5 (=7). The your-turn domino 5a has 4 dots and 3 dots, and its answer is not given in the narration. The word 'expression' is explained as 'it shows the two parts'."
+  }
+}

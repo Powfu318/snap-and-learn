@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Writing equal signs when groups have the same amount",
+  "scenes": [
+    {
+      "visual": "Two plates of fruit side by side. Left plate: 2 apples and 3 oranges. Right plate: 1 apple and 4 oranges. Empty circle between them.",
+      "narration": "Look at these two plates! Each plate has fruit. Let's count how many on each one."
+    },
+    {
+      "visual": "Left plate with boxes below. Count: 2 plus 3. Show '2 plus 3' in the boxes.",
+      "narration": "This plate has 2 plus 3. That's 5 pieces of fruit total."
+    },
+    {
+      "visual": "Right plate with boxes below. Count: 1 plus 4. Show '1 plus 4' in the boxes.",
+      "narration": "This plate has 1 plus 4. That's also 5 pieces of fruit total!"
+    },
+    {
+      "visual": "Show the circle between the plates. Put an equals sign in it. Display '2 plus 3 equals 1 plus 4'.",
+      "narration": "Both plates have the same amount! We put an equals sign here to show they're the same."
+    },
+    {
+      "visual": "Problem 1: Left plate has 3 apples and 4 oranges. Right plate has 2 apples and 5 oranges. Circle and empty boxes between and below.",
+      "narration": "Now it's your turn! Count the fruit on each plate. Do they have the same amount? Write what goes in the boxes."
+    }
+  ],
+  "check_question": "Does the left plate have the same amount as the right plate?",
+  "answer": "Yes, both have 7 pieces of fruit. Write an equals sign."
+}
+```

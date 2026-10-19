@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Put together tens and ones",
+  "strategy": "use place value chart and place value disks; compose a ten when needed",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "53 and 19 written large",
+      "on_screen_text": "53 + 19 = ?",
+      "narration": "We need to add 53 plus 19. Let's use tens and ones!"
+    },
+    {
+      "visual": "place value chart with 5 ten-disks in tens column, 3 one-disks in ones column; below it 1 ten-disk in tens column, 9 one-disks in ones column",
+      "on_screen_text": "53 = 50 + 3   19 = 10 + 9",
+      "narration": "53 is 5 tens and 3 ones. 19 is 1 ten and 9 ones."
+    },
+    {
+      "visual": "5 ten-disks and 1 ten-disk glowing together in tens column; 3 one-disks and 9 one-disks in ones column",
+      "on_screen_text": "50 + 10 = 60   3 + 9 = 12",
+      "narration": "Add the tens: 5 tens plus 1 ten is 6 tens. Add the ones: 3 plus 9 is 12."
+    },
+    {
+      "visual": "6 ten-disks; 12 one-disks, with 10 of them glowing and turning into 1 ten-disk",
+      "on_screen_text": "60 + 12 = 72",
+      "narration": "We have 12 ones. That's 1 more ten! So 6 tens plus 1 more ten is 7 tens. And 2 ones left. 72!"
+    },
+    {
+      "visual": "44 and 27 written large",
+      "on_screen_text": "44 + 27 = ?",
+      "narration": "Your turn! Add 44 plus 27. Use tens and ones."
+    }
+  ],
+  "check_question": "44 + 27. What is the answer?",
+  "answer": "71",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 1: 53 + 19 = 72. Broke it down as (50+3) + (10+9) = (50+10) + (3+9) = 60 + 12 = 72. Showed composing the 12 ones into 1 ten and 2 ones. Your turn is problem 2: 44 + 27 = 71. All math verified."
+  }
+}
+```

@@ -1,0 +1,35 @@
+# Lesson 1 Homework Explanation
+
+This is a **NYS Common Core Mathematics Curriculum** homework page designed for early elementary students (Grade 1-2) learning addition with three addends.
+
+## Page Overview
+
+**Learning Objective:** Solve word problems with three addends, where two of the addends make 10.
+
+## Problem 1: Chris's Treats
+
+**Story:** Chris bought 5 granola bars, 6 boxes of raisins, and 4 cookies.
+
+**Task:** Find the total number of treats.
+
+**Solution Structure:**
+- Students write: **5 + 6 + 4 = ___**
+- They reorganize to: **10 + ___ = ___**
+  - (Notice: 6 + 4 = 10, so they can regroup)
+- **Answer: Chris bought 15 treats**
+
+## Problem 2: Cindy's Pets
+
+**Story:** Cindy has 5 cats, 7 goldfish, and 5 dogs.
+
+**Task:** Find the total number of pets.
+
+**Solution Structure:**
+- Students write: **5 + 7 + 5 = ___**
+- They reorganize to: **10 + ___ = ___**
+  - (Notice: 5 + 5 = 10, so they can regroup)
+- **Answer: Cindy has 17 pets**
+
+## Key Teaching Strategy
+
+The worksheet emphasizes the **"make 10" strategy** — recognizing that two of the three numbers add to 10, making mental math easier and faster.

@@ -1,0 +1,88 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 1,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says there are 4 dark butterflies in the top bond; the page shows 3",
+          "States 2 plus 4 equals 6 butterflies total; the correct top bond is 2 + 3 = 5"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 1,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 1,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says there are 4 dark butterflies in the top bond; the page shows 3",
+          "States 2 plus 4 equals 6 butterflies total; the correct top bond is 2 + 3 = 5"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 1,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Says there are 4 dark butterflies in the top bond; the page shows 3",
+        "States 2 plus 4 equals 6 butterflies total; the correct top bond is 2 + 3 = 5"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 1,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Says there are 4 dark butterflies in the top bond; the page shows 3",
+        "States 2 plus 4 equals 6 butterflies total; the correct top bond is 2 + 3 = 5"
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

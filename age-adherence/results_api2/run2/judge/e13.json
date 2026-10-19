@@ -1,0 +1,211 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Uses the example 'top has 6 dots and bottom has 7 dots', which does not match any domino on the page",
+          "Says 'add them together' for a number bond, which blurs the idea that a number bond splits a total into parts",
+          "Uses adult/teacher phrasing like 'Top Section (Problems 9 minus 12)' and 'Counting & Number Bonds', which is read aloud as 'minus'",
+          "Does not give the actual page answers (8, 6, 7, 10; 5 and 3, etc.)"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says Problem 9 has 6 dots on top and 5 on the bottom, making 11; the real domino is 5 and 3 making 8",
+          "Says to circle groups of 5 and count the remaining dots, but each problem circles only one group of 5",
+          "Says the 13 dots are 8 total, which happens to be right, but the 'remaining' framing is confusing",
+          "Uses adult terms such as 'subitizing' and 'foundational skills', plus 'minus' for a range of problems",
+          "The narration reads like a teacher's description, not a script for a child"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Uses 4 and 3 making 7, which is not a domino on the page (the page has 5 and 2 for 7)",
+          "The second example, 5 and 2 making 7, is correct but doesn't match the 4+3 first example as a domino shown",
+          "The 'Your turn' domino with 6 and 1 is not on the page; it should be 1 and 5 for 6"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'Problems 9 minus 12' (should be 9 to 12), which could confuse a child",
+          "Example of a domino with 6 dots on top and 7 on bottom is impossible on these pages (max 5 per half) and the total of 13 is not stated",
+          "Says 'add them together' but never states the total",
+          "Mixes adult/teacher instruction language (what to do, fill in boxes)"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Describes a domino with 4 and 3 dots, which is not on the page",
+          "Domino with 5 dots and 2 dots is on the page, but the 4 and 3 example does not match any page problem",
+          "Asks about a 6 and 1 domino, but the page has 1 and 5 (total 6), so 6 and 1 is not on the page and makes 7"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Problem 9 is 5 and 3 making 8, not 6 and 5 making 11",
+          "Says 'Problems 9 minus 12' instead of 9 to 12",
+          "Says the dots in 13 are 'scattered' and implies circling several groups of 5, but you circle one group of 5",
+          "Uses teacher jargon such as subitizing and learning goal"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'Problems 9 minus 12' (should be 9 to 12)",
+          "Example of 6 dots and 7 dots 'add them together' does not match any domino on the page, and a domino half has at most 5 dots here",
+          "Says dots 'in total' goes in a box without clarifying the top box is the whole",
+          "Uses adult wording like 'Counting & Number Bonds' and headings, not child-friendly narration"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Domino with 4 and 3 dots is not on the page",
+          "Domino with 5 dots on top and 2 on bottom is described, but it is not the page's 5 and 2 domino in the order shown (page problem 10 shows 1 and 5)",
+          "Says top has 4 dots and bottom 3 then 'Here's another domino 5 and 2' yet both make 7, not matching the page's problems",
+          "Final prompt '6 dots and 1 dot' is the reverse of the page's 1 and 5 domino and does not match problem dot counts exactly"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Problem 9 is 5 and 3 making 8, not 6 and 5 making 11",
+          "Says 'Problems 9 minus 12'",
+          "Uses 'subitizing' and teacher/adult language",
+          "Problem 13 has 8 dots, which is correct, but the 6 and 5 example for 9 is wrong",
+          "Narration is written for teachers, not children"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says a domino has 1 dot on top and 5 on bottom for a 6 domino; on the page the 1-and-5 domino (problem 11) has 5 on top and 1 on bottom, a minor ordering difference"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 2.33,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Uses the example 'top has 6 dots and bottom has 7 dots', which does not match any domino on the page",
+        "Says 'add them together' for a number bond, which blurs the idea that a number bond splits a total into parts",
+        "Uses adult/teacher phrasing like 'Top Section (Problems 9 minus 12)' and 'Counting & Number Bonds', which is read aloud as 'minus'",
+        "Does not give the actual page answers (8, 6, 7, 10; 5 and 3, etc.)"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says Problem 9 has 6 dots on top and 5 on the bottom, making 11; the real domino is 5 and 3 making 8",
+        "Says to circle groups of 5 and count the remaining dots, but each problem circles only one group of 5",
+        "Says the 13 dots are 8 total, which happens to be right, but the 'remaining' framing is confusing",
+        "Uses adult terms such as 'subitizing' and 'foundational skills', plus 'minus' for a range of problems",
+        "The narration reads like a teacher's description, not a script for a child"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Domino with 4 and 3 dots is not on the page",
+        "Domino with 5 dots on top and 2 on bottom is described, but it is not the page's 5 and 2 domino in the order shown (page problem 10 shows 1 and 5)",
+        "Says top has 4 dots and bottom 3 then 'Here's another domino 5 and 2' yet both make 7, not matching the page's problems",
+        "Final prompt '6 dots and 1 dot' is the reverse of the page's 1 and 5 domino and does not match problem dot counts exactly"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4.67,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies\",\n      \"narration\": \"Chris bought treats. He got 5 granola bars, 6 boxes of raisins, and 4 cookies.\"\n    },\n    {\n      \"visual\": \"Three circles showing 5, 6, and 4 items separately\",\n      \"narration\": \"Let's count what Chris bought. We have 5, then 6, then 4.\"\n    },\n    {\n      \"visual\": \"First two groups combine into 10, then the third group of 4\",\n      \"narration\": \"5 plus 6 makes 10. Then we add 4 more.\"\n    },\n    {\n      \"visual\": \"All items together, counting 14 total treats\",\n      \"narration\": \"10 plus 4 equals 14. Chris bought 14 treats in all!\"\n    },\n    {\n      \"visual\": \"Cindy with 5 cats, 7 goldfish, 5 dogs shown separately\",\n      \"narration\": \"Now it's your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets does she have?\"\n    }\n  ],\n  \"check_question\": \"Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets in all?\",\n  \"answer\": \"17 pets\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.58,
+      "gunning_fog": 2.44,
+      "dale_chall": 5.59,
+      "spache": 2.25,
+      "pct_unfamiliar": 10.4,
+      "words": 67,
+      "sentences": 11,
+      "avg_sentence_len": 6.09,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Says 5 plus 6 makes 10, but 5 + 6 = 11.",
+        "Says 10 + 4 = 14 and that Chris bought 14 treats, but the correct total is 15 (6 + 4 = 10, then 10 + 5 = 15).",
+        "Does not use the make-ten strategy of circling 6 and 4 that the page teaches.",
+        "Does not solve problem 2 (Cindy's pets, answer 17), only restates it."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making ten to add three groups together\",\n  \"scenes\": [\n    {\n      \"visual\": \"Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies\",\n      \"narration\": \"Chris bought treats. He got 5 granola bars, 6 boxes of raisins, and 4 cookies.\"\n    },\n    {\n      \"visual\": \"Circle around 6 raisins and 4 cookies, showing they make 10\",\n      \"narration\": \"Look! 6 plus 4 makes 10. We circled them.\"\n    },\n    {\n      \"visual\": \"The circled group of 10 plus the 5 granola bars separate\",\n      \"narration\": \"Now we have 10 and 5 granola bars left.\"\n    },\n    {\n      \"visual\": \"All groups combined, showing 10 plus 5 equals 15\",\n      \"narration\": \"10 plus 5 equals 15. Chris bought 15 treats in all!\"\n    },\n    {\n      \"visual\": \"Cindy with 5 cats, 7 goldfish, and 5 dogs shown in three groups\",\n      \"narration\": \"Your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. Can you make ten first?\"\n    }\n  ],\n  \"check_question\": \"How many pets does Cindy have in all?\",\n  \"answer\": \"17 pets\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.0,
+      "reading_ease": 106.97,
+      "gunning_fog": 2.68,
+      "dale_chall": 5.75,
+      "spache": 2.28,
+      "pct_unfamiliar": 11.7,
+      "words": 60,
+      "sentences": 11,
+      "avg_sentence_len": 5.45,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

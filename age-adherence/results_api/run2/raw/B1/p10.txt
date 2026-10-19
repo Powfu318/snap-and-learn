@@ -1,0 +1,27 @@
+# Count the Coins - Explanation for Your Child
+
+## What This Lesson Teaches
+Your child is learning to **count money** using four types of coins!
+
+## The Four Coins
+
+🪙 **Quarter** = 25¢ (the biggest coin worth the most!)
+🪙 **Dime** = 10¢ 
+🪙 **Nickel** = 5¢
+🪙 **Penny** = 1¢ (the smallest coin)
+
+## How to Count the Coins on This Page
+
+The lesson says to start counting from the **biggest coin first**:
+
+- Start with the **quarter**: 25¢
+- Add the **dime**: 25¢ + 10¢ = 35¢
+- Add the **nickel**: 35¢ + 5¢ = 40¢
+- Add the **penny**: 40¢ + 1¢ = **41¢**
+
+## The Answer
+**How much money is there in all? 41¢**
+
+---
+
+**💡 Tip for your child:** When counting coins, start with the coins worth the most (biggest value) first. It's easier that way!

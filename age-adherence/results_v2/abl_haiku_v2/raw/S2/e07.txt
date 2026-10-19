@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Breaking apart and putting together numbers to 6",
+  "strategy": "decomposition and composition with pictures and number sentences",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "6 green geckos arranged in two rows of 3: top row with 3 geckos with black spots, bottom row with 3 geckos with no spots",
+      "on_screen_text": "",
+      "narration": "Three geckos have black spots. Three geckos have no spots. How many geckos are there?"
+    },
+    {
+      "visual": "3 geckos with black spots glow, then 3 geckos with no spots glow",
+      "on_screen_text": "3 + 3 = ?",
+      "narration": "We can write this as a number sentence. 3 plus 3 equals how many?"
+    },
+    {
+      "visual": "All 6 geckos glow together, then the number 6 appears",
+      "on_screen_text": "3 + 3 = 6",
+      "narration": "Three plus 3 equals 6."
+    },
+    {
+      "visual": "6 geckos shown, then separated into two groups: 3 with spots and 3 without spots",
+      "on_screen_text": "6 = 3 + 3",
+      "narration": "We can also write it this way. 6 equals 3 plus 3. We broke 6 apart into two parts."
+    },
+    {
+      "visual": "6 monkeys: 4 monkeys swinging on a tree, 2 monkeys lying down napping",
+      "on_screen_text": "6 = 4 + 2",
+      "narration": "Your turn! There are 6 monkeys. 4 are swinging on the tree. 2 are napping. Can you write the number sentence?"
+    }
+  ],
+  "check_question": "There are 6 monkeys. 4 are swinging on the tree, 2 are napping. What number sentence matches?",
+  "answer": "6 = 4 + 2 or 4 + 2 = 6",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 1 is the gecko story with clear decomposition and composition. Problem 2 (monkeys) is chosen as 'your turn' because it teaches the same concept and students draw the picture themselves. The longest sentence is in scene 1: 'Three geckos have black spots. Three geckos have no spots. How many geckos are there?' counting as 12 words total across the narration."
+  }
+}
+```

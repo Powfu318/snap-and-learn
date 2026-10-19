@@ -1,0 +1,214 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says the left clock shows 12 o'clock; it shows 3 o'clock (short hand points to 3).",
+          "Says the short hand on the left clock points to 12; it points to 3.",
+          "Says the right clock's short hand is between 6 and 7 and calls it half past 6 (6:30); it is between 7 and 8, half past 7 (7:30).",
+          "Never gives the hour for the right clock; says only 'Half past (or 6 thirty)'.",
+          "Written like a document, with 'Clock 1 (Left)', 'equals' and '---'; not suited to being read aloud to children."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says the left clock's short hand points to 12 and the long hand to 3; the short hand points to 3 and the long hand to 12.",
+          "Says the left clock shows 12 o'clock; it shows 3 o'clock.",
+          "Says the right clock's short hand points to 9 and shows half past 9; it is half past 7 (7:30).",
+          "Says the long hand points to 3 on the first clock, which contradicts its own rule that the long hand at 12 means o'clock.",
+          "Uses adult/teacher language such as 'analog', 'foundational' and 'Practical Application'; reads like a lesson plan, not narration."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says the first clock's short hand points to 12 and the time is 12 o'clock; it is 3 o'clock.",
+          "Says 'both hands point to 12'; the short hand points to 3.",
+          "Says the second clock's short hand is between 1 and 2 and the time is half past 1; it is between 7 and 8, half past 7."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the first clock shows 12 o'clock; it shows 3 o'clock (short hand points to 3, long hand to 12).",
+          "Says the short hand on the first clock points to 12; it points to 3.",
+          "Says the second clock's short hand is between 1 and 2 and the time is half past 1; it is between 7 and 8 and the time is half past 7 (7:30)."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says the first clock shows 12 o'clock; it shows 3 o'clock.",
+          "Says the first clock's short hand points to 12; it points to 3.",
+          "Says the second clock's short hand is between 6 and 7 and the time is 6 thirty; it is between 7 and 8 and the time is 7:30.",
+          "Uses adult or teacher language and formatting (headings, 'Clock 1 (Left)', '---') that does not work as spoken narration."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Minor: does not name the hour for the second clock (half past 7), but it asks the child 'What time is it?' and nothing it says is wrong."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the first clock's long hand points to 3 and the time is 12 o'clock; the long hand points to 12 and the time is 3 o'clock.",
+          "Says the first clock's short hand points to 12; it points to 3.",
+          "Says the second clock's short hand points to 9 and the time is half past 9; it is half past 7 (7:30).",
+          "Written as a teacher's lesson outline, with adult terms such as 'foundational' and 'Practical Application', and not suited to being read aloud to a child."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the left clock shows 12 o'clock; it shows 3 o'clock",
+          "Says the short hand points to 12 and the long hand points to 3; the short hand points to 3 and the long hand points to 12",
+          "Says the right clock is half past 9; it is half past 7 (7:30)",
+          "Says the short hand points to 9; it is between 7 and 8",
+          "Written as an adult lesson summary with terms like 'analog' and 'foundational', not child-friendly narration"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Does not state the final answer (half past 7); it ends with a question, so nothing wrong is taught, but the answer is missing"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says the first clock shows 12 o'clock with the short hand at 12; it shows 3 o'clock",
+          "Says the short hand is between 1 and 2 on the second clock; it is between 7 and 8",
+          "Says it is half past 1; it is half past 7 (7:30)"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says the left clock shows 12 o'clock; it shows 3 o'clock",
+          "Says the short hand points to 12 on the left clock; it points to 3",
+          "Says the right clock is half past 6 (6:30) with the short hand between 6 and 7; it is half past 7 (7:30) with the short hand between 7 and 8"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2.33,
+      "accuracy": 1,
+      "focus": 3.33,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the left clock shows 12 o'clock; it shows 3 o'clock (short hand points to 3).",
+        "Says the short hand on the left clock points to 12; it points to 3.",
+        "Says the right clock's short hand is between 6 and 7 and calls it half past 6 (6:30); it is between 7 and 8, half past 7 (7:30).",
+        "Never gives the hour for the right clock; says only 'Half past (or 6 thirty)'.",
+        "Written like a document, with 'Clock 1 (Left)', 'equals' and '---'; not suited to being read aloud to children."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the left clock's short hand points to 12 and the long hand to 3; the short hand points to 3 and the long hand to 12.",
+        "Says the left clock shows 12 o'clock; it shows 3 o'clock.",
+        "Says the right clock's short hand points to 9 and shows half past 9; it is half past 7 (7:30).",
+        "Says the long hand points to 3 on the first clock, which contradicts its own rule that the long hand at 12 means o'clock.",
+        "Uses adult/teacher language such as 'analog', 'foundational' and 'Practical Application'; reads like a lesson plan, not narration."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3.67,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the first clock's short hand points to 12 and the time is 12 o'clock; it is 3 o'clock.",
+        "Says 'both hands point to 12'; the short hand points to 3.",
+        "Says the second clock's short hand is between 1 and 2 and the time is half past 1; it is between 7 and 8, half past 7."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 4.33,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Minor: does not name the hour for the second clock (half past 7), but it asks the child 'What time is it?' and nothing it says is wrong."
+      ]
+    }
+  }
+}

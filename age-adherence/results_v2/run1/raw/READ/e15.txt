@@ -1,0 +1,187 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade 1 Module 1, Lesson 17 Problem Set, page 220, from engageNY",
+  "lesson_objective": "Understand the meaning of the equal sign by pairing equivalent expressions and constructing true number sentences.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Children write an addition expression for the dots on each side of a domino, then find two dominoes whose expressions have the same total and join them with = to make a true number sentence.",
+  "strategy": "Read each domino as a number bond or part-part-whole: the dots on the left half and the dots on the right half are the two parts. Write them as an expression (part + part), then compare expressions that have the same value and connect them with the equal sign.",
+  "math_words": ["expression", "equal", "equal sign (=)", "true number sentence", "domino", "equivalent", "sets of expressions"],
+  "problems": [
+    {
+      "id": "5 example",
+      "instruction": "Example domino at top right of page, with the expression 2+5 written beneath it",
+      "is_worked_example": true,
+      "objects": [
+        {"name": "dots on left half", "count": 2, "arrangement": "2 dots in a row"},
+        {"name": "dots on right half", "count": 5, "arrangement": "a row of 5 dots at the bottom"}
+      ],
+      "printed_numbers": ["2+5"],
+      "solution_steps": "2 + 5 = 7",
+      "answer": "2+5"
+    },
+    {
+      "id": "5a",
+      "instruction": "Write an expression to match each domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 4, "arrangement": "a row of 4 at the top"},
+        {"name": "dots on right half", "count": 3, "arrangement": "a row of 3 at the bottom"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "4 + 3 = 7",
+      "answer": "4 + 3"
+    },
+    {
+      "id": "5b",
+      "instruction": "Write an expression to match each domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 0, "arrangement": "blank"},
+        {"name": "dots on right half", "count": 9, "arrangement": "a row of 4 on top and a row of 5 below"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "0 + 9 = 9",
+      "answer": "0 + 9"
+    },
+    {
+      "id": "5c",
+      "instruction": "Write an expression to match each domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 5, "arrangement": "a row of 5 at the top"},
+        {"name": "dots on right half", "count": 5, "arrangement": "a row of 5 at the bottom"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 5 = 10",
+      "answer": "5 + 5"
+    },
+    {
+      "id": "5d",
+      "instruction": "Write an expression to match each domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 4, "arrangement": "a row of 4 at the top"},
+        {"name": "dots on right half", "count": 4, "arrangement": "a row of 4 at the bottom"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "4 + 4 = 8",
+      "answer": "4 + 4"
+    },
+    {
+      "id": "5e",
+      "instruction": "Write an expression to match each domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 6, "arrangement": "a row of 5 with 1 more dot below"},
+        {"name": "dots on right half", "count": 4, "arrangement": "a row of 4 at the bottom"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 1 = 6, 6 + 4 = 10",
+      "answer": "6 + 4"
+    },
+    {
+      "id": "5f",
+      "instruction": "Write an expression to match each domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 3, "arrangement": "a row of 3"},
+        {"name": "dots on right half", "count": 3, "arrangement": "a row of 3"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "3 + 3 = 6",
+      "answer": "3 + 3"
+    },
+    {
+      "id": "5g",
+      "instruction": "Find two sets of expressions from (a)–(f) that are equal. Connect them below with = to make true number sentences.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "Totals: a = 7, b = 9, c = 10, d = 8, e = 10, f = 6. Only c and e are equal: 5 + 5 = 10 and 6 + 4 = 10, so 5 + 5 = 6 + 4.",
+      "answer": "5 + 5 = 6 + 4"
+    },
+    {
+      "id": "6a",
+      "instruction": "Write an expression to match each domino. (instruction printed on 5; problem 6 has the same domino layout)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 10, "arrangement": "two rows of 5"},
+        {"name": "dots on right half", "count": 0, "arrangement": "blank"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 5 = 10, 10 + 0 = 10",
+      "answer": "10 + 0"
+    },
+    {
+      "id": "6b",
+      "instruction": "Same as 5: write an expression to match the domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 5, "arrangement": "a row of 5"},
+        {"name": "dots on right half", "count": 2, "arrangement": "2 dots at the bottom"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 2 = 7",
+      "answer": "5 + 2"
+    },
+    {
+      "id": "6c",
+      "instruction": "Same as 5: write an expression to match the domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 3, "arrangement": "a row of 3 at the bottom"},
+        {"name": "dots on right half", "count": 6, "arrangement": "a row of 5 with 1 more dot below"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 1 = 6, 3 + 6 = 9",
+      "answer": "3 + 6"
+    },
+    {
+      "id": "6d",
+      "instruction": "Same as 5: write an expression to match the domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 6, "arrangement": "a row of 5 with 1 more dot below"},
+        {"name": "dots on right half", "count": 2, "arrangement": "2 dots at the bottom"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 1 = 6, 6 + 2 = 8",
+      "answer": "6 + 2"
+    },
+    {
+      "id": "6e",
+      "instruction": "Same as 5: write an expression to match the domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 1, "arrangement": "1 dot"},
+        {"name": "dots on right half", "count": 7, "arrangement": "a row of 5 with 2 more dots below"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "5 + 2 = 7, 1 + 7 = 8",
+      "answer": "1 + 7"
+    },
+    {
+      "id": "6f",
+      "instruction": "Same as 5: write an expression to match the domino.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dots on left half", "count": 1, "arrangement": "1 dot"},
+        {"name": "dots on right half", "count": 0, "arrangement": "blank"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "1 + 0 = 1",
+      "answer": "1 + 0"
+    },
+    {
+      "id": "6g",
+      "instruction": "Find two sets of expressions from (a)–(f) that are equal. Connect them below with = to make true number sentences.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "Totals: a = 10, b = 7, c = 9, d = 8, e = 8, f = 1. Only d and e are equal: 6 + 2 = 8 and 1 + 7 = 8, so 6 + 2 = 1 + 7.",
+      "answer": "6 + 2 = 1 + 7"
+    }
+  ],
+  "uncertain": [
+    "The instruction 'Write an expression to match each domino' is printed only on problem 5; problem 6 has no printed instruction of its own, only its dominoes and part (g).",
+    "Blank dom

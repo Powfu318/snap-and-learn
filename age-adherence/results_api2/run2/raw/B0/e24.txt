@@ -1,0 +1,25 @@
+# Lesson 6 Problem Set - Place Value Addition
+
+This is a **Grade 2 mathematics worksheet** focused on addition using place value strategies. Here's what it contains:
+
+## **Problem 1: Mental Math Addition**
+Students solve simple addition problems mentally, organized in two rows:
+
+**Row A:** Adding 8 to various numbers (6+8, 30+8, 36+8, 36+48)
+**Row B:** Adding 7 to various numbers (5+7, 20+7, 25+7, 25+57)
+
+The instruction encourages mental math first, with place value disks as a backup tool.
+
+## **Problem 2: Two-Digit Addition with Place Value**
+Students solve 12 addition problems (a-g) using place value charts and place value disks. Problems progress in difficulty:
+
+- **Easier problems** (a-c): Adding to the tens place (35+5, 26+4, 54+15)
+- **More challenging** (d-g): Adding larger two-digit numbers requiring regrouping (67+23, 45+26, 58+23, 49+37)
+
+### Key Strategy
+Each row pairs similar problems to show how composing a ten makes solving easier:
+- 35 + 5 = 40 (makes a ten)
+- 35 + 6 = 41 (one more than a ten)
+
+## **Purpose**
+This lesson teaches students to break apart numbers by place value (tens and ones) to solve addition problems systematically, building foundational understanding for larger arithmetic.

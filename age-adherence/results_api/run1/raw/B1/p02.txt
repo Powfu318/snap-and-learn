@@ -1,0 +1,24 @@
+# How to Count the Apples! 🍎
+
+## What We're Doing:
+We're going to **count** all the apples in the picture and write down how many there are.
+
+## How to Do It:
+
+1. **Point to each apple** as you count - start with the first one on the left
+2. **Say the numbers out loud**: "1, 2, 3, 4, 5, 6, 7..."
+3. **The LAST number you say** tells you how many apples there are in total
+
+## Example:
+- Point to the 1st apple and say "**1**"
+- Point to the 2nd apple and say "**2**"
+- Point to the 3rd apple and say "**3**"
+- Keep going until you point to the very last apple...
+- The last number = **how many apples total**
+
+## Then:
+Write that number in the blank: "There are **___** apples."
+
+---
+
+**The Magic Rule:** The last number you say when counting tells you how many things you have altogether! 🎉

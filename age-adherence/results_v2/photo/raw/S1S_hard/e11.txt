@@ -1,0 +1,7 @@
+{"concept": "A number bond shows a whole and its two parts. Here, 5 is one part.", "scenes": [
+{"visual": "A row of 5 footballs, and a row of 4 footballs below it", "narration": "Look at the footballs! There are 5 in one row. There are 4 in another row."},
+{"visual": "Circle the row of 5 footballs. Count 1 to 5.", "narration": "Let's circle the row of 5. 1, 2, 3, 4, 5. That is one part."},
+{"visual": "An empty number bond appears. 5 slides into the bottom left box. 4 slides into the bottom right box.", "narration": "This is a number bond. The little boxes are the parts. Put 5 in one box. Put 4 in the other."},
+{"visual": "Count all 9 footballs one by one. 9 appears in the top box. Show 5 + 4 = 9.", "narration": "Now count all the footballs. 1, 2, 3, 4, 5, 6, 7, 8, 9. The top box is the whole. 5 plus 4 equals 9."},
+{"visual": "A row of 5 shoes and a row of 2 shoes, with an empty number bond", "narration": "Your turn! Here are shoes. 5 shoes in one row, and 2 shoes in another. How many shoes in all?"}
+], "check_question": "5 shoes and 2 shoes. How many shoes in all?", "answer": "7"}

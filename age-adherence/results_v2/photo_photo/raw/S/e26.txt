@@ -1,0 +1,8 @@
+{"concept": "10 ones make 1 new ten", "scenes": [
+{"visual": "Place value chart. 53 shown as 5 tens and 3 ones. 19 shown as 1 ten and 9 ones.", "narration": "Let's add 53 plus 19. 53 is 5 tens and 3 ones. 19 is 1 ten and 9 ones."},
+{"visual": "3 ones disks and 9 ones disks slide together into the ones column. 12 ones glow.", "narration": "First, put the ones together. 3 plus 9 equals 12 ones."},
+{"visual": "10 of the ones disks circle and swap into 1 ten disk, which hops to the tens column. 2 ones disks stay.", "narration": "10 ones make 1 new ten! Swap them. 2 ones are left."},
+{"visual": "Tens column shows 5 tens, 1 ten, and 1 new ten. Count 1 to 7.", "narration": "Now count the tens. 5 plus 1 plus the new ten equals 7 tens."},
+{"visual": "7 tens and 2 ones make 72. Equation 53 + 19 = 72 appears.", "narration": "7 tens and 2 ones is 72. So 53 plus 19 equals 72!"},
+{"visual": "44 as 4 tens and 4 ones, 27 as 2 tens and 7 ones, with a question mark.", "narration": "Your turn! Try 44 plus 27. Do you make a new ten?"}
+], "check_question": "What is 44 plus 27?", "answer": "71"}

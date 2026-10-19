@@ -1,0 +1,207 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "The ten-frame on the page has 10 boxes, but the narration says 4 circles and then 6 more fill the rest. Only 5 boxes in the top row are shown, with 4 filled. This matches the key fact that 6 more make 10, so it is mostly fine.",
+          "Counting '1 through 6' for the extra circles is correct.",
+          "The 10 = 8 + 2 transition is fine but is not linked to the pictured objects."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the boxes show '4 are filled and 1 is empty', but the ten-frame has 10 boxes (5 on top, 5 on bottom). The ten-frame is described as only 5 boxes, which is wrong and misleading.",
+          "Spends most of the narration on the unit's sections A-D instead of the page's visual math idea.",
+          "Uses adult terms such as 'unit', 'equation' and 'tool for counting'."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Written in teacher/adult language, with no child-friendly phrasing.",
+          "Does not say that 6 more make 10 in the ten-frame, and calls it only 'counting and quantity'.",
+          "Covers the unit description rather than teaching a math idea."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says one hand has 8 fingers and the other has 2. Each hand shows 5 fingers, so this is false.",
+          "Says the ten-frame has some boxes filled and some empty and links it to 8 + 2, but the ten-frame shows 4 filled dots and does not show 8 and 2.",
+          "Asks 'how many on each hand?' after claiming 8 and 2, which would confuse a child."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the ten-frame shows '4 are filled and 1 is empty', but the frame has 10 boxes, so 6 are empty, not 1.",
+          "'Two hands with 5 fingers each' is fine, but the 10-frame description is miscounted and shows the child a wrong picture.",
+          "Frames the page as a unit overview with section list, which is adult-oriented and not the page's main idea for a child."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Written in teacher/adult language (consolidate, composing/decomposing, place value, base-ten) with no child-friendly explanation.",
+          "Says 'Two hands with 10 fingers - showing the concept of ten as a unit', which is vague, but the number facts are correct."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'Now 6 more circles fill the rest' while the ten-frame has 5 boxes in each row, so the rest is 6 boxes; this is correct, though counting '1 to 6' is fine. No real errors.",
+          "Mentions 'We can break apart 10 this way' for 4+6 then jumps to 8+2 without linking them to the fingers, which is a small gap."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says one hand has 8 fingers and the other has 2, but the picture shows two hands with 5 fingers each.",
+          "Says the ten-frame shows 10 boxes with some filled, but doesn't give 4 filled, and ties it to 8+2 though the frame shows 4 dots.",
+          "Asks 'How many on each hand?' after wrongly stating 8 and 2, which leads to confusion."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the ten-frame has 4 filled and 1 empty box; the ten-frame has 10 boxes, 4 filled and 6 empty.",
+          "Does not say that 6 more make 10, which is a key fact for the page."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says one hand has 8 fingers and the other has 2; each hand has 5 fingers, so this is wrong and a child could learn it.",
+          "Says the ten-frame shows 10 boxes with some filled, but never gives the 4 filled dots or the 6 more needed.",
+          "Links 8 + 2 to the two hands, which show 5 + 5, so the picture and the equation are mismatched."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Does not say that the two hands are 5 fingers each, but nothing stated is wrong."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Written in teacher/adult language, not for a child.",
+          "Does not state that 4 dots plus 6 more make 10.",
+          "Describes the ten-frame as 'counting and quantity' only, which misses the main idea of making 10."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 3.67,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "The ten-frame on the page has 10 boxes, but the narration says 4 circles and then 6 more fill the rest. Only 5 boxes in the top row are shown, with 4 filled. This matches the key fact that 6 more make 10, so it is mostly fine.",
+        "Counting '1 through 6' for the extra circles is correct.",
+        "The 10 = 8 + 2 transition is fine but is not linked to the pictured objects."
+      ]
+    },
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 2.67,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the boxes show '4 are filled and 1 is empty', but the ten-frame has 10 boxes (5 on top, 5 on bottom). The ten-frame is described as only 5 boxes, which is wrong and misleading.",
+        "Spends most of the narration on the unit's sections A-D instead of the page's visual math idea.",
+        "Uses adult terms such as 'unit', 'equation' and 'tool for counting'."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.33,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Written in teacher/adult language, with no child-friendly phrasing.",
+        "Does not say that 6 more make 10 in the ten-frame, and calls it only 'counting and quantity'.",
+        "Covers the unit description rather than teaching a math idea."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1.33,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says one hand has 8 fingers and the other has 2. Each hand shows 5 fingers, so this is false.",
+        "Says the ten-frame has some boxes filled and some empty and links it to 8 + 2, but the ten-frame shows 4 filled dots and does not show 8 and 2.",
+        "Asks 'how many on each hand?' after claiming 8 and 2, which would confuse a child."
+      ]
+    }
+  }
+}

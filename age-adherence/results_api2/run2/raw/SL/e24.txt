@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Making a ten to add bigger numbers",
+  "scenes": [
+    {
+      "visual": "35 shown with place value disks (3 tens, 5 ones) and 5 more ones beside it",
+      "narration": "Look! We have 35 and we're adding 5. Let's use place value disks to see what happens."
+    },
+    {
+      "visual": "The 5 loose ones move to join the 5 ones in 35, making 10 ones together",
+      "narration": "The 5 ones join the 5 ones from 35. That makes 10 ones. We made a ten!"
+    },
+    {
+      "visual": "The 10 ones become 1 ten disk; now showing 4 tens total (3 original tens plus 1 new ten)",
+      "narration": "We change 10 ones into 1 ten. Now look! We have 3 tens plus 1 new ten. That's 4 tens. 35 plus 5 equals 40."
+    },
+    {
+      "visual": "35 shown with place value disks (3 tens, 5 ones) and 6 more ones beside it",
+      "narration": "Now we have 35 and we add 6. We need to make a ten again."
+    },
+    {
+      "visual": "5 of the 6 ones move to join the 5 ones in 35, making 10; 1 one stays separate",
+      "narration": "We split the 6 into 5 and 1. The 5 joins the 5 ones from 35. That makes 10 ones!"
+    },
+    {
+      "visual": "10 ones become 1 ten; 4 tens total showing, plus 1 one remaining",
+      "narration": "We have 4 tens and 1 one left. 35 plus 6 equals 41. Now you try! What is 26 plus 4?"
+    }
+  ],
+  "check_question": "26 plus 4. What is the answer?",
+  "answer": "30"
+}
+```

@@ -1,0 +1,238 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "5b is 0+9, not 5+5",
+          "5d is 4+4, not 4+5",
+          "5e is 6+4, not 6+1",
+          "5f is 3+3, not 2+2",
+          "6c is 3+6, not 4+1",
+          "6d is 6+2 and 6e is 1+7 (OK), but 6f is 1+0, not '1 equals'",
+          "There is no Problem 7; the matching task is part g of problems 5 and 6",
+          "The correct equal pairs (5+5=6+4 and 6+2=1+7) are never given; 4+3=5+2 is not a pair on this page",
+          "Reads like an adult description of the page, not narration for a child"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "There is no Problem 7; matching is part g of problems 5 and 6",
+          "Problem 6 asks for expressions, not just the total number",
+          "The example of 6a (10) equal to 6d is wrong, because 6d is 6+2 = 8",
+          "Matching is described as just matching totals, and the real pairs (5+5=6+4, 6+2=1+7) are not given",
+          "Problem 5 example of 4 and 3 is fine, but nothing else is specific to the page"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 3,
+        "errors": [
+          "Domino 6f has 1 dot on the left and an empty right side; saying 'something on the right' is misleading (it is 1+0)"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "After describing the 4 + 3 domino, it says 'This domino shows 5 dots and 5 dots' as if it were the same domino. That is a different domino (5c), so it is confusing.",
+          "It never reaches the page's main idea of equal expressions, such as 5 + 5 = 6 + 4."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 3,
+        "errors": [
+          "It says 6f has 'something on the right', but the right half is blank (0 dots), so the expression is 1 + 0."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "5d is 4 + 4, not 4 + 5.",
+          "5e is 6 + 4, not 6 + 1 'and 4'.",
+          "5f is 3 + 3, not 2 + 2.",
+          "5b is 0 + 9, but it is given as 5 + 5.",
+          "6a is 10 + 0, but it is given as '10 (double five)'.",
+          "6c is 3 + 6, not 4 + 1.",
+          "6d is 6 + 2, which is correct, but 6f is 1 + 0, not '1 equals'.",
+          "It calls the final task 'Problem 7', and the page's problem is 5g/6g.",
+          "The matching example, 4 + 3 = 5 + 2, does not match the page's equal pairs (5 + 5 = 6 + 4 and 6 + 2 = 1 + 7).",
+          "It uses adult, teacher language and reads like a page summary rather than narration for a child."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "It invents a 'Problem 7'. The page's matching tasks are 5g and 6g.",
+          "It says Problem 6 is only counting totals. The page asks for expressions.",
+          "The example says domino (a) has 10 dots and domino (d) also has 10, but 6d is 6 + 2 = 8.",
+          "The example claims 6a = 6d, which is false.",
+          "It says to find matching dominos only in problem 6, but there is also a matching task in problem 5.",
+          "It never gives the real equal pairs, 5 + 5 = 6 + 4 and 6 + 2 = 1 + 7.",
+          "It uses meta-language such as 'Let me explain this page' and '---'."
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls a single domino both '4 and 3' and '5 and 5' with 'This domino', which is contradictory; 5 and 5 is a different domino (5c).",
+          "Says the domino shows '5 dots and 5 dots' right after describing 4 and 3, so a child could not tell which domino is meant.",
+          "Never reaches the page's main idea of equal expressions, such as 5+5 = 6+4."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Refers to a 'Problem 7' that does not exist; the matching task is part (g) of problems 5 and 6.",
+          "Says to find matching pairs only from problem 6, but part (g) appears in both problems 5 and 6.",
+          "Example says domino 6a and 6d both have 10 dots; 6d is 6+2 = 8, so the claimed match is wrong.",
+          "Describes problem 6 as 'write down what number they make', but the task is to write expressions.",
+          "Uses heading-style and adult wording ('Let Me Explain This Page Simply', 'Problem 5:'), which does not suit a spoken script for young children."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "5d is 4+4, not 4 plus 5.",
+          "5e is 6+4, not '6 plus 1 equals and 4'.",
+          "5f is 3+3, not 2 plus 2.",
+          "5c is 5+5 and the 2+5 is the worked example above it, not part of 5c.",
+          "5b is 0+9 and is missing or wrongly given as 5+5.",
+          "6b is 5+2 and is correct, but 6c is 3+6, not 4 plus 1.",
+          "6d is 6+2 and is correct, but 6f is 1+0, not '1 equals'.",
+          "The example match 4+3 = 5+2 is wrong because 4+3 is not on the page as a pair with 5+2 in any way the page asks for, and the real pairs are 5+5 = 6+4 and 6+2 = 1+7.",
+          "Refers to a nonexistent 'Problem 7'.",
+          "Uses adult and teacher language ('students', 'equivalent expressions', 'learning objective') and reads like a lesson summary, not narration for a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 3,
+        "errors": [
+          "Says 6f has 'something on the right', but the right side is empty (0 dots), which could mislead a child."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "5d is 4 + 4, not 4 + 5.",
+        "5e is 6 + 4, not 6 + 1 'and 4'.",
+        "5f is 3 + 3, not 2 + 2.",
+        "5b is 0 + 9, but it is given as 5 + 5.",
+        "6a is 10 + 0, but it is given as '10 (double five)'.",
+        "6c is 3 + 6, not 4 + 1.",
+        "6d is 6 + 2, which is correct, but 6f is 1 + 0, not '1 equals'.",
+        "It calls the final task 'Problem 7', and the page's problem is 5g/6g.",
+        "The matching example, 4 + 3 = 5 + 2, does not match the page's equal pairs (5 + 5 = 6 + 4 and 6 + 2 = 1 + 7).",
+        "It uses adult, teacher language and reads like a page summary rather than narration for a child."
+      ]
+    },
+    "B1": {
+      "age_fit": 2.33,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 2.33,
+      "error_votes": "3/3",
+      "errors": [
+        "It invents a 'Problem 7'. The page's matching tasks are 5g and 6g.",
+        "It says Problem 6 is only counting totals. The page asks for expressions.",
+        "The example says domino (a) has 10 dots and domino (d) also has 10, but 6d is 6 + 2 = 8.",
+        "The example claims 6a = 6d, which is false.",
+        "It says to find matching dominos only in problem 6, but there is also a matching task in problem 5.",
+        "It never gives the real equal pairs, 5 + 5 = 6 + 4 and 6 + 2 = 1 + 7.",
+        "It uses meta-language such as 'Let me explain this page' and '---'."
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Domino 6f has 1 dot on the left and an empty right side; saying 'something on the right' is misleading (it is 1+0)"
+      ]
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 3.67,
+      "error_votes": "2/3",
+      "errors": [
+        "Calls a single domino both '4 and 3' and '5 and 5' with 'This domino', which is contradictory; 5 and 5 is a different domino (5c).",
+        "Says the domino shows '5 dots and 5 dots' right after describing 4 and 3, so a child could not tell which domino is meant.",
+        "Never reaches the page's main idea of equal expressions, such as 5+5 = 6+4."
+      ]
+    }
+  }
+}

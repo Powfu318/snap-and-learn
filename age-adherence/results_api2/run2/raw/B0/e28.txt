@@ -1,0 +1,26 @@
+# Lesson 6 Homework - NYS Common Core Mathematics Curriculum (2•4)
+
+This is a homework page featuring three word problems that students should solve using a **place value chart**.
+
+## Problems:
+
+### Problem 3: Melissa's Crayons
+- **Given:** Melissa has 36 more crayons than her brother
+- **Given:** Her brother has 49 crayons
+- **Question:** How many crayons does Melissa have?
+- **Solution:** 49 + 36 = **85 crayons**
+
+### Problem 4: Grandma's Birthday Candles
+- **Given:** 67 candles were on the birthday cake
+- **Given:** 26 candles were left in the box
+- **Question:** How many candles were there in all?
+- **Solution:** 67 + 26 = **93 candles**
+
+### Problem 5: Frank's Savings
+- **Given:** Frank's mother gave him $25 to save
+- **Given:** He already had $38 saved
+- **Question:** How much money does Frank have saved now?
+- **Solution:** $38 + $25 = **$63**
+
+## Key Learning Objective:
+Students practice using a **place value chart** to solve two-digit addition problems, which helps them understand the composition of numbers and supports multi-digit addition strategies.

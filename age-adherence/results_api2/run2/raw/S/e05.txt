@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Putting groups together to make a bigger group",
+  "scenes": [
+    {
+      "visual": "A fishbowl with 1 blue fish and colorful plants",
+      "narration": "Look at this fishbowl! There is 1 blue fish."
+    },
+    {
+      "visual": "A second fishbowl with 2 orange fish",
+      "narration": "This fishbowl has 2 orange fish inside."
+    },
+    {
+      "visual": "Top circle with 1 blue fish drawn, next circle with 2 orange fish drawn",
+      "narration": "We drew the blue fish here. We drew the orange fish here."
+    },
+    {
+      "visual": "Bottom circle now shows all fish together: 1 blue and 2 orange",
+      "narration": "When we put them together, we have 3 fish total!"
+    },
+    {
+      "visual": "Number sentence boxes: empty square, 'and', empty square, 'make', empty square",
+      "narration": "1 and 2 make 3. That's putting groups together!"
+    },
+    {
+      "visual": "A fishbowl with 3 goldfish and 2 spiny fish. Three empty circles with connecting lines",
+      "narration": "Your turn! Draw the goldfish and spiny fish. How many altogether?"
+    }
+  ],
+  "check_question": "3 goldfish and 2 spiny fish. How many fish?",
+  "answer": "5"
+}
+```

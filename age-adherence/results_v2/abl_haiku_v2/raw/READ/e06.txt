@@ -1,0 +1,44 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math, Lesson 13",
+  "lesson_objective": "Represent decomposition and composition addition stories to 6 with drawings and equations with no unknown.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "Students fill in number bonds and number sentences to show how a total of 6 can be decomposed into two parts.",
+  "strategy": "number bond",
+  "math_words": ["number bond", "decomposition", "composition", "addition", "part", "whole"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "There are 6 cornstalks. 5 cornstalks are in the first row. 1 cornstalk is in the second. Fill in the number bond and number sentences.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "cornstalk",
+          "count": 6,
+          "arrangement": "5 cornstalks in a row on the left, 1 cornstalk in a row on the right, with a gray rectangle separating them"
+        }
+      ],
+      "printed_numbers": ["6", "5", "1"],
+      "solution_steps": "The number bond shows 6 at the top, with two circles below connected by lines. The left circle should be filled with 5, the right circle should be filled with 1. The number sentence: 6 = 5 + 1",
+      "answer": "5 and 1"
+    },
+    {
+      "id": "2",
+      "instruction": "There are 6 cars on the road. 2 cars are big, and 4 are small. Fill in the number sentences.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "car",
+          "count": 6,
+          "arrangement": "2 dark blue cars and 4 orange cars in a row. The text states: 2 cars are big, and 4 are small"
+        }
+      ],
+      "printed_numbers": ["6", "2", "4"],
+      "solution_steps": "First sentence: 6 is 2 and 4. Second sentence: 6 = 2 + 4",
+      "answer": "2, 4, 6, 2, 4"
+    }
+  ],
+  "uncertain": []
+}
+```

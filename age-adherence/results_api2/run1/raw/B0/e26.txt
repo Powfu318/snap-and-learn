@@ -1,0 +1,26 @@
+# Lesson 6 Exit Ticket Explanation
+
+## Overview
+This is a **NYS Common Core Mathematics Curriculum** exit ticket for Grade 2, Module 4, Lesson 6. It's a formative assessment tool to check student understanding of addition using place value strategies.
+
+## Objective
+Students should be able to solve two-digit addition problems by:
+- Using a **place value chart**
+- Using **place value disks** (manipulatives)
+- **Composing a ten** when necessary (when ones add up to 10 or more)
+- Solving mentally when possible
+
+## The Three Problems
+
+| Problem | Question | Focus |
+|---------|----------|-------|
+| 1 | 53 + 19 = _____ | Adding when composing a ten is needed (3 + 9 = 12) |
+| 2 | 44 + 27 = _____ | Adding when composing a ten is needed (4 + 7 = 11) |
+| 3 | 64 + 28 = _____ | Adding when composing a ten is needed (4 + 8 = 12) |
+
+## Key Learning Points
+- **Compose a ten**: When the ones place adds to 10 or more, exchange 10 ones for 1 ten
+- **Place value thinking**: Breaking numbers into tens and ones
+- **Mental math**: Encouraging students to think flexibly about which problems they can solve mentally
+
+This exit ticket assesses whether students can apply place value understanding to solve addition problems efficiently.

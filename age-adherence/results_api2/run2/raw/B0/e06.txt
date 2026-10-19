@@ -1,0 +1,34 @@
+# Lesson 13 Problem Set Explanation
+
+This is a **K-4 Common Core Mathematics** worksheet focused on **decomposition and composition of numbers to 6** using visual representations.
+
+## Problem 1: Cornstalks (Number Bond)
+
+**Setup:** There are 6 cornstalks total:
+- 5 in the first row
+- 1 in the second row
+
+**Task:** Fill in the number bond showing how 6 breaks apart:
+- **Answer:** 6 = **5** + **1**
+- The diagram shows how the total (6) connects to its two parts (5 and 1)
+
+---
+
+## Problem 2: Cars (Number Sentence)
+
+**Setup:** There are 6 cars total:
+- 2 cars are **big** (blue)
+- 4 cars are **small** (orange)
+
+**Task:** Write a number sentence describing the cars:
+- **First line:** **2** is **4** and **2** (or "2 big and 4 small")
+- **Second line:** **6** = **2** + **4**
+
+---
+
+## Learning Objective
+
+This worksheet teaches students to:
+- **Recognize** that numbers can be broken into parts
+- **Represent** decomposition visually (pictures) and symbolically (equations)
+- **Understand** that different combinations make the same total

@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Two parts make a whole\",\n  \"strategy\": \"number bond with domino halves as parts, using 5-groups\",\n  \"problem_taught\": \"9\",\n  \"your_turn_problem\": \"11\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino with 5 dots in the top half and 3 dots in the bottom half. Beside it, an empty number bond: 1 big box and 2 small boxes.\",\n      \"on_screen_text\": \"\",\n      \"narration\": \"Look at this domino! It has dots on top and dots on the bottom. Let's find how many dots in all.\"\n    },\n    {\n      \"visual\": \"The top half glows. Its 5 dots are in a 5-group (2 on top, 1 in the middle, 2 on the bottom). The number 5 appears in the first small box of the number bond.\",\n      \"on_screen_text\": \"5\",\n      \"narration\": \"A number bond has parts and a whole. The top has 5 dots. That is one part.\"\n    },\n    {\n      \"visual\": \"The bottom half glows. Its 3 dots in a diagonal line are counted one by one. The number 3 appears in the second small box.\",\n      \"on_screen_text\": \"3\",\n      \"narration\": \"Now the bottom. Count with me: 1, 2, 3. That is the other part.\"\n    },\n    {\n      \"visual\": \"Arrows from the boxes 5 and 3 go to the big box. The number 8 appears in the big box. All 8 dots of the domino bounce once.\",\n      \"on_screen_text\": \"5 + 3 = 8\",\n      \"narration\": \"Put the parts together. 5 plus 3 equals 8. The whole is 8 dots!\"\n    },\n    {\n      \"visual\": \"A new domino with 5 dots in a 5-group on top and 2 dots on the bottom. Next to it, an empty number bond with 1 big box and 2 small boxes.\",\n      \"on_screen_text\": \"5 + 2 = ?\",\n      \"narration\": \"Your turn! Here is a new domino. Find the two parts. What is the whole?\"\n    }\n  ],\n  \"check_question\": \"This domino has 5 dots on top and 2 dots on the bottom. What is the whole?\",\n  \"answer\": \"7\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 12,\n    \"notes\": \"Checked the image against the page reading. Problem 9 has 5 dots on top and 3 on the bottom, and problem 11 has 5 on top and 2 on the bottom. Both match the reading.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 1.03,
+      "spache": 1.68,
+      "pct_unfamiliar": 4.9,
+      "words": 81,
+      "sentences": 16,
+      "avg_sentence_len": 5.06,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

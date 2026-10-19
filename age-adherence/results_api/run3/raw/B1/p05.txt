@@ -1,0 +1,26 @@
+# Let me explain this in a simple way for your child:
+
+## What's happening here?
+
+Imagine you have **8 yellow circles** and **5 red circles** that you want to count together.
+
+## The trick (called "Make a Ten"):
+
+1. **We need to make a group of 10 first** because 10 is easy to work with!
+
+2. **Look at the 5 red circles** — we only need **2 more** to make 10 (since 8 + 2 = 10)
+
+3. **So we take 2 red circles** and move them over to join the 8 yellow circles
+
+4. **Now we have a full group of 10!** ✅
+
+5. **We have 3 red circles left over**
+
+6. **10 + 3 = 13** ✨
+
+## So the answer is: **8 + 5 = 13**
+
+---
+
+### Why is this helpful?
+It's much easier for our brain to add when we start with a group of 10, then add the rest! It's like filling up a juice box to the top line, then adding a little more.

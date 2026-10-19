@@ -1,0 +1,64 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, engageny), Grade 1 Module 4, Lesson 1 Exit Ticket, page 19",
+  "lesson_objective": "Compare the efficiency of counting by ones and counting by tens.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "The child looks at groups of 10 (full bowls, full crayon boxes, bundles, ten-sticks) plus loose single items, and fills in a number bond with the total and its two parts, tens and ones.",
+  "strategy": "Number bonds: the whole on top is split into two parts below. The page uses groups of ten (bowls, boxes, bundles, ten-sticks) and ones, so counting by tens is quicker than counting by ones.",
+  "math_words": ["number bond", "whole", "part", "tens", "ones", "counting by tens", "counting by ones"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "bowl of strawberries (full)", "count": 2, "arrangement": "two full bowls stacked one above the other on the left; each bowl presumably holds 10 strawberries"},
+        {"name": "loose strawberry", "count": 8, "arrangement": "scattered to the right of the bowls: 2 on top, 2 in the middle, 4 below"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "2 bowls of 10 = 20; 20 + 8 = 28",
+      "answer": "Whole 28; parts 20 and 8"
+    },
+    {
+      "id": "2",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "box of crayons (full)", "count": 3, "arrangement": "two boxes in a top row, one box below on the left; each presumably holds 10 crayons"},
+        {"name": "loose crayon", "count": 2, "arrangement": "two crayons standing side by side next to the bottom box"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "3 boxes of 10 = 30; 30 + 2 = 32",
+      "answer": "Whole 32; parts 30 and 2"
+    },
+    {
+      "id": "3",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "bundle of sticks (tied with string)", "count": 4, "arrangement": "2 bundles in a top row and 2 bundles in a bottom row; each presumably holds 10 sticks"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "4 bundles of 10 = 40. As two parts, 20 + 20 = 40 (top row and bottom row) or 30 + 10 = 40.",
+      "answer": "Whole 40; parts such as 20 and 20 (or 30 and 10)"
+    },
+    {
+      "id": "4",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "ten-stick (cube stick of 10)", "count": 3, "arrangement": "2 standing upright side by side, 1 lying flat along the bottom"},
+        {"name": "single unit cube", "count": 6, "arrangement": "a row of 5 cubes and 1 cube below the row, at the left"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "3 tens = 30; 6 ones; 30 + 6 = 36",
+      "answer": "Whole 36; parts 30 and 6"
+    }
+  ],
+  "uncertain": [
+    "The strawberries inside the bowls, the crayons in the boxes, the sticks in the bundles and the cubes in the ten-sticks are too small to count in the picture. I assumed each group is 10, as in this lesson.",
+    "In problem 1 the loose strawberries are scattered. I counted 8 both ways.",
+    "In problem 3 the page does not show which two parts to use. Possible splits are 20 and 20, or 30 and 10. The answer key may show a different split.",
+    "The number bonds are all blank. There are no printed answers."
+  ]
+}

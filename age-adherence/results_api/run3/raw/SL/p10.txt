@@ -1,0 +1,37 @@
+```json
+{
+  "concept": "Counting coins from highest value to lowest",
+  "scenes": [
+    {
+      "visual": "Four coins displayed: quarter (25¢), dime (10¢), nickel (5¢), penny (1¢)",
+      "narration": "Do you know about coins? A quarter is worth 25 cents. A dime is worth 10 cents. A nickel is worth 5 cents. A penny is worth 1 cent."
+    },
+    {
+      "visual": "The four coins from the page highlighted in order: quarter, dime, nickel, penny",
+      "narration": "Look at these coins. We start with the quarter. It's worth the most money. Then the dime, nickel, and penny."
+    },
+    {
+      "visual": "Point to quarter, then show: 25",
+      "narration": "The quarter is worth 25 cents. Let's start counting there. Say 25."
+    },
+    {
+      "visual": "Add dime to the count, show: 25, 35",
+      "narration": "Now we add a dime. That's 10 more cents. 25 plus 10 equals 35 cents."
+    },
+    {
+      "visual": "Add nickel to the count, show: 25, 35, 40",
+      "narration": "Now a nickel. That's 5 more cents. 35 plus 5 equals 40 cents."
+    },
+    {
+      "visual": "Add penny to the count, show: 25, 35, 40, 41",
+      "narration": "Last is a penny. That's 1 more cent. 40 plus 1 equals 41 cents total."
+    },
+    {
+      "visual": "All four coins with a question mark above them",
+      "narration": "Your turn! Count the quarter, dime, nickel, and penny. How much money is there?"
+    }
+  ],
+  "check_question": "How much money is there in all?",
+  "answer": "41 cents"
+}
+```

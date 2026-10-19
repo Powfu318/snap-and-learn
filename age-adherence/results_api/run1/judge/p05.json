@@ -1,0 +1,160 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 1,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 1,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 3,
+        "errors": []
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'We have 8 yellow and 5 red', but the page shows 8 counters in the first frame, 2 of them red and 6 yellow (so not 8 yellow), and only 3 red in the second frame. The counter colors don't match the 8 and 5 groups as described. It then says 'Move 2 red circles over', which is slightly confusing since the 2 red are already in the first frame."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says 'You have 8 (the yellow circles)', but the first frame has 6 yellow and 2 red counters, so the colors are described wrongly.",
+          "Says 'Take 2 of those red circles and move them over' and 'You need to add 5 more (the red circles)', which does not match the page, where the first frame already holds 2 red counters and the second frame holds 3 red.",
+          "Uses parent-facing, written-document language ('Simple Explanation for Your Child', 'Step 1', '---')."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'We have 8 yellow and 5 red', but the page shows 6 yellow and 5 red, with 2 of the red in the first frame and 3 in the second frame. It then says 'Move 2 red circles over', which is confusing."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Says 'Start with 8 (shown as yellow circles)', but the first frame shows 6 yellow and 2 red.",
+          "Says 'Take 2 from the 5 red circles and move them to the first ten-frame', but the page already shows 2 red in the first frame, which is confusing.",
+          "Uses teacher and adult language ('decompose', 'number sense', 'landmark', 'students', 'mental math strategy')."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 4.33,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 1,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 2.67,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 4.33,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    }
+  }
+}

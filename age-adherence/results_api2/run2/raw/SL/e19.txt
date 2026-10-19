@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Adding three groups to make ten",
+  "scenes": [
+    {
+      "visual": "Maddy at a pond with 8 bugs flying around",
+      "narration": "Maddy is at the pond. She catches 8 bugs."
+    },
+    {
+      "visual": "3 frogs hopping into view",
+      "narration": "Then she catches 3 frogs. Look at all of them!"
+    },
+    {
+      "visual": "2 tadpoles swimming in",
+      "narration": "And she catches 2 tadpoles too. Now count!"
+    },
+    {
+      "visual": "Show 8 plus 3 plus 2, with boxes showing 8 plus 2 equals 10",
+      "narration": "8 plus 3 plus 2. Let's make a ten first. 8 plus 2 equals 10."
+    },
+    {
+      "visual": "Show 10 plus 3 equals 13, all animals grouped",
+      "narration": "Now 10 plus 3 equals 13. Maddy caught 13 animals!"
+    },
+    {
+      "visual": "4 red balloons, 2 green balloons, 6 blue balloons in separate groups",
+      "narration": "Your turn! 4 balloons plus 2 balloons plus 6 balloons. How many altogether?"
+    }
+  ],
+  "check_question": "4 plus 2 plus 6 equals how many balloons?",
+  "answer": "12"
+}
+```

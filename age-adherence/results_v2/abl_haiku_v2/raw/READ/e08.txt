@@ -1,0 +1,63 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Represent decomposition and composition addition stories to 6 with drawings and equations with no unknown",
+  "page_type": "homework",
+  "grade": "K",
+  "main_idea": "Students decompose and compose numbers to 6 using pictures, number sentences, and number bonds.",
+  "strategy": "number bond, decomposition and composition",
+  "math_words": ["number bond", "number sentence", "decomposition", "composition", "and", "is", "equals"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "There are 6 animals. 4 are tigers, and 2 are lions. Fill in the number sentences and the number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "tiger",
+          "count": 4,
+          "arrangement": "a row of 4 tigers on the left"
+        },
+        {
+          "name": "lion",
+          "count": 2,
+          "arrangement": "a row of 2 lions on the right"
+        }
+      ],
+      "printed_numbers": ["6", "4", "2"],
+      "solution_steps": "4 and 2 is 6; 6 = 4 + 2",
+      "answer": "First blank: 6, Second blank: 4, Third blank: 2, Fourth blank: 6, Fifth blank: 4, Sixth blank: 2"
+    },
+    {
+      "id": "2",
+      "instruction": "There 3 are monkeys and 3 elephants. All 6 animals are going into the circus tent. Fill in the number sentences and the number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "monkey",
+          "count": 3,
+          "arrangement": "a row of 3 monkeys on top"
+        },
+        {
+          "name": "elephant",
+          "count": 3,
+          "arrangement": "a row of 3 elephants on bottom"
+        }
+      ],
+      "printed_numbers": ["3", "3", "6"],
+      "solution_steps": "3 and 3 is 6; 3 + 3 = 6",
+      "answer": "First blank: 3, Second blank: 3, Third blank: 6, Fourth blank: 3, Fifth blank: 3, Sixth blank: 6"
+    },
+    {
+      "id": "3",
+      "instruction": "On the back of your paper, draw some animals. Make a number bond to match your picture.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "Student draws animals and creates a number bond to decompose the total",
+      "answer": "Student created response"
+    }
+  ],
+  "uncertain": []
+}
+```

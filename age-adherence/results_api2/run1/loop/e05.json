@@ -1,0 +1,95 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting groups together to make a total\",\n  \"scenes\": [\n    {\n      \"visual\": \"A fish bowl with 1 blue fish and colorful plants\",\n      \"narration\": \"Look at this fish bowl! There is 1 blue fish.\"\n    },\n    {\n      \"visual\": \"Another fish bowl with 2 orange fish\",\n      \"narration\": \"And here are 2 orange fish in another bowl.\"\n    },\n    {\n      \"visual\": \"1 blue fish and 2 orange fish together, then count each one\",\n      \"narration\": \"Let's put them together. 1 blue plus 2 orange. Count with me. 1, 2, 3.\"\n    },\n    {\n      \"visual\": \"Three circles showing 1 plus 2 equals 3, with squares being drawn in each circle\",\n      \"narration\": \"1 plus 2 makes 3 fish. We draw 1 square, then 2 squares, then 3 squares total.\"\n    },\n    {\n      \"visual\": \"A fish bowl with 3 goldfish and 2 spiny fish\",\n      \"narration\": \"Your turn! Here are 3 goldfish and 2 spiny fish. How many fish altogether?\"\n    },\n    {\n      \"visual\": \"Empty circles and squares waiting to be filled\",\n      \"narration\": \"Can you show 3 plus 2? Draw the squares to find out!\"\n    }\n  ],\n  \"check_question\": \"If you have 3 goldfish and 2 spiny fish, how many fish do you have?\",\n  \"answer\": \"5 fish\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.79,
+      "gunning_fog": 2.88,
+      "dale_chall": 5.14,
+      "spache": 1.96,
+      "pct_unfamiliar": 7.8,
+      "words": 77,
+      "sentences": 14,
+      "avg_sentence_len": 5.5,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 3.9,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Calls the black fish 'blue fish', which is how the page words it, but the narration doesn't explain this; minor.",
+        "Says 'Look at this fish bowl! There is 1 blue fish. And here are 2 orange fish in another bowl', which is fine, but the narration says 'We draw 1 square, then 2 squares, then 3 squares total' without saying the squares go in the top circles and the bottom circle; the circle step is skipped.",
+        "Uses 'plus', while the page uses 'and ... make'; minor mismatch.",
+        "Never gives the answer 3 and 2 make 5 for the second bowl, and it doesn't make clear that the second bowl has 5 fish in total."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Putting groups together to make a total\",\n  \"scenes\": [\n    {\n      \"visual\": \"A fish bowl with 1 blue fish and colorful plants\",\n      \"narration\": \"Look at this fish bowl! There is 1 blue fish.\"\n    },\n    {\n      \"visual\": \"Another fish bowl with 2 orange fish\",\n      \"narration\": \"And here are 2 orange fish in another bowl.\"\n    },\n    {\n      \"visual\": \"1 blue fish and 2 orange fish together, then count each one\",\n      \"narration\": \"Let's put them together. 1 blue fish and 2 orange fish. Count with me. 1, 2, 3.\"\n    },\n    {\n      \"visual\": \"Three circles at top and one circle at bottom. Draw 1 square in top left circle, 2 squares in top right circle, then 3 squares in bottom circle\",\n      \"narration\": \"1 and 2 make 3. We draw 1 square in the first circle. We draw 2 squares in the next circle. Now we draw all 3 in the bottom circle.\"\n    },\n    {\n      \"visual\": \"A fish bowl with 3 goldfish and 2 spiny fish, and circles with empty squares below\",\n      \"narration\": \"Now look at this bowl. There are 3 goldfish and 2 spiny fish.\"\n    },\n    {\n      \"visual\": \"Three circles arranged in a triangle pattern, with empty squares ready to fill\",\n      \"narration\": \"Can you draw the squares? 3 and 2 make how many?\"\n    }\n  ],\n  \"check_question\": \"3 goldfish and 2 spiny fish. 3 and 2 make how many?\",\n  \"answer\": \"5\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.69,
+      "gunning_fog": 2.4,
+      "dale_chall": 0.47,
+      "spache": 1.48,
+      "pct_unfamiliar": 1.1,
+      "words": 90,
+      "sentences": 15,
+      "avg_sentence_len": 6.0,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 2.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "The first half of the page asks the child to draw the fish in the circles, not squares. The narration says to draw squares there, which mixes up the two tasks.",
+        "The narration never says that 3 and 2 make 5. It only asks the question, so the child is not shown the final answer."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Putting groups together to make a total\",\n  \"scenes\": [\n    {\n      \"visual\": \"A fish bowl with 1 blue fish and colorful plants\",\n      \"narration\": \"Look at this fish bowl! There is 1 blue fish.\"\n    },\n    {\n      \"visual\": \"Another fish bowl with 2 orange fish\",\n      \"narration\": \"And here are 2 orange fish in another bowl.\"\n    },\n    {\n      \"visual\": \"Three circles arranged with 1 blue fish drawn in top left circle, 2 orange fish drawn in top right circle, and all 3 fish drawn in bottom circle\",\n      \"narration\": \"Let's draw the fish! Draw 1 blue fish in the first circle. Draw 2 orange fish in the next circle. Now draw all the fish in the bottom circle.\"\n    },\n    {\n      \"visual\": \"Below the circles, show the number sentence: 1 and 2 make 3\",\n      \"narration\": \"1 and 2 make 3. That's how many fish we have together!\"\n    },\n    {\n      \"visual\": \"A fish bowl with 3 orange goldfish and 2 spiny fish\",\n      \"narration\": \"Now look at this bowl. There are 3 goldfish and 2 spiny fish. That is 5 fish.\"\n    },\n    {\n      \"visual\": \"Three circles arranged in triangle, with spaces to draw squares. Show: 3 and 2 make how many?\",\n      \"narration\": \"Your turn! This bowl has 3 goldfish and 2 spiny fish. How many altogether?\"\n    }\n  ],\n  \"check_question\": \"3 goldfish and 2 spiny fish. How many altogether?\",\n  \"answer\": \"5\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.1,
+      "reading_ease": 98.72,
+      "gunning_fog": 3.04,
+      "dale_chall": 0.82,
+      "spache": 1.66,
+      "pct_unfamiliar": 3.3,
+      "words": 91,
+      "sentences": 15,
+      "avg_sentence_len": 6.07,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 3.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says the blue fish and orange fish are in different bowls ('2 orange fish in another bowl'), which matches the page, but the page's blue fish looks black/dark in the top bowl. This could confuse a child.",
+        "Says '1 and 2 make 3' but does not say that the 3 goes in the bottom circle or the last box. It also does not mention drawing squares for the fish.",
+        "Gives the answer '3 goldfish and 2 spiny fish. That is 5 fish' and then asks 'How many altogether?', which repeats the answer. It never says '3 and 2 make 5'."
+      ]
+    },
+    "kept": false
+  }
+]

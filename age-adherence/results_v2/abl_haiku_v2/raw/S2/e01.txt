@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Count and compare using more than",
+  "strategy": "count each group, then use 'more than' to say which is bigger",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "3 raspberries in a row at the top, 5 strawberries in a row below",
+      "on_screen_text": "",
+      "narration": "Let's count and compare! Count the raspberries at the top. 1, 2, 3. That's 3 raspberries."
+    },
+    {
+      "visual": "3 raspberries, then 5 strawberries highlighted with a bouncing dot",
+      "on_screen_text": "3",
+      "narration": "Now count the strawberries. 1, 2, 3, 4, 5. That's 5 strawberries."
+    },
+    {
+      "visual": "box showing 3, then box showing 5, with both numbers visible",
+      "on_screen_text": "3     5",
+      "narration": "We write 3 and 5 in our boxes. Now let's compare."
+    },
+    {
+      "visual": "5 strawberries glowing brighter than 3 raspberries, an arrow pointing from 5 to 3",
+      "on_screen_text": "5 is more than 3",
+      "narration": "5 is more than 3. The strawberries are more!"
+    },
+    {
+      "visual": "7 panda faces in a row, 9 cat faces in a row below",
+      "on_screen_text": "",
+      "narration": "Your turn! Count the panda faces and the cat faces. Which group is more than the other?"
+    }
+  ],
+  "check_question": "Count the pandas and cats. Which number is more than the other?",
+  "answer": "9 is more than 7",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 1 has 3 small raspberries and 5 large strawberries. Taught this problem fully with counting steps, comparison, and 'more than' language. Problem 2 (your turn) has 7 pandas and 9 cats—child must count both groups and determine which is more. All counts verified twice against page reading."
+  }
+}
+```

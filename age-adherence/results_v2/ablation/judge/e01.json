@@ -1,0 +1,153 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2",
+      "cand_2": "S",
+      "cand_3": "S2H",
+      "cand_4": "S1S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S1S",
+      "cand_3": "S2",
+      "cand_4": "S2H"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S2",
+      "cand_3": "S2H",
+      "cand_4": "S1S"
+    }
+  ],
+  "runs": [
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the strawberries 'the bigger group,' which a child could mix up with the strawberries being bigger in size.",
+          "Says 'Your turn!' but then gives the panda and cat answer right away, so the child never gets to try."
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The 'Your turn' asks about 4 apples and 2 apples, but there are no apples on the page. It skips the pandas, cats, whales and seals the child is meant to count."
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 4.67,
+      "focus": 4.67,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "S2H": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 4.67,
+      "focus": 3.67,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    }
+  }
+}

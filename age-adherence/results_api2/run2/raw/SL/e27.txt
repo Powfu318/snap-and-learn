@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Making a ten to add numbers",
+  "scenes": [
+    {
+      "visual": "21 shown as 2 tens and 1 one using place value disks",
+      "narration": "Look! We have 21. That's 2 tens and 1 one."
+    },
+    {
+      "visual": "9 ones shown as individual disks next to the 21",
+      "narration": "Now we're adding 9. Let's see what happens."
+    },
+    {
+      "visual": "The 1 one and 9 ones move together, combining into 10",
+      "narration": "Watch! The 1 one plus 9 ones makes 10. We made a ten!"
+    },
+    {
+      "visual": "3 tens shown together (the original 2 tens plus the new ten from combining)",
+      "narration": "Now we have 3 tens total. 21 plus 9 equals 30."
+    },
+    {
+      "visual": "22 shown as 2 tens and 2 ones, with 9 ones approaching",
+      "narration": "Now let's try 22 plus 9. We start with 22."
+    },
+    {
+      "visual": "The 2 ones and 9 ones move together, making 11. That's 1 ten and 1 one. Count all the tens: 3 tens and 1 one.",
+      "narration": "We add 9. The 2 ones plus 9 ones makes 11. That's 1 new ten and 1 one. So 22 plus 9 equals 31."
+    }
+  ],
+  "check_question": "What is 28 plus 2?",
+  "answer": "30"
+}
+```

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart and putting together groups of animals",
+  "scenes": [
+    {
+      "visual": "4 tigers and 2 lions shown separately",
+      "narration": "Look! There are 4 tigers and 2 lions. Let's count all the animals."
+    },
+    {
+      "visual": "All 6 animals together, counting 1 to 6",
+      "narration": "1, 2, 3, 4, 5, 6. There are 6 animals altogether."
+    },
+    {
+      "visual": "Number sentence boxes: 6 is 4 and 2, with number bond diagram",
+      "narration": "We can show this! 6 is 4 and 2. See how the groups break apart?"
+    },
+    {
+      "visual": "Addition sentence boxes: 4 plus 2 equals 6",
+      "narration": "We can also write it this way. 4 plus 2 equals 6."
+    },
+    {
+      "visual": "3 monkeys and 3 elephants shown, then all 6 together",
+      "narration": "Your turn! There are 3 monkeys and 3 elephants. How many animals?"
+    },
+    {
+      "visual": "Empty boxes ready for child to fill in the number sentence",
+      "narration": "Fill in the boxes! 3 plus 3 equals how many?"
+    }
+  ],
+  "check_question": "3 plus 3 equals how many?",
+  "answer": "6"
+}
+```

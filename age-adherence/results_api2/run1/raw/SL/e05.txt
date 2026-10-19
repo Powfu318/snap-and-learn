@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Putting groups together to make a total",
+  "scenes": [
+    {
+      "visual": "A fish bowl with 1 blue fish and colorful plants",
+      "narration": "Look at this fish bowl! There is 1 blue fish."
+    },
+    {
+      "visual": "Another fish bowl with 2 orange fish",
+      "narration": "And here are 2 orange fish in another bowl."
+    },
+    {
+      "visual": "1 blue fish and 2 orange fish together, then count each one",
+      "narration": "Let's put them together. 1 blue fish and 2 orange fish. Count with me. 1, 2, 3."
+    },
+    {
+      "visual": "Three circles at top and one circle at bottom. Draw 1 square in top left circle, 2 squares in top right circle, then 3 squares in bottom circle",
+      "narration": "1 and 2 make 3. We draw 1 square in the first circle. We draw 2 squares in the next circle. Now we draw all 3 in the bottom circle."
+    },
+    {
+      "visual": "A fish bowl with 3 goldfish and 2 spiny fish, and circles with empty squares below",
+      "narration": "Now look at this bowl. There are 3 goldfish and 2 spiny fish."
+    },
+    {
+      "visual": "Three circles arranged in a triangle pattern, with empty squares ready to fill",
+      "narration": "Can you draw the squares? 3 and 2 make how many?"
+    }
+  ],
+  "check_question": "3 goldfish and 2 spiny fish. 3 and 2 make how many?",
+  "answer": "5"
+}
+```

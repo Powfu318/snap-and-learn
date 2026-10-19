@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Finding number sentences that are equal",
+  "scenes": [
+    {
+      "visual": "Two hearts side by side: one shows '5 plus 2', the other shows '4 plus 3'",
+      "narration": "Look at these two number sentences. Do they make the same answer?"
+    },
+    {
+      "visual": "First heart: count 5 plus 2 with dots or fingers, showing 7",
+      "narration": "Let's try 5 plus 2. Count with me: 1, 2, 3, 4, 5... plus 2 more... 6, 7."
+    },
+    {
+      "visual": "Second heart: count 4 plus 3 with dots or fingers, showing 7",
+      "narration": "Now try 4 plus 3. Count: 1, 2, 3, 4... plus 3 more... 5, 6, 7."
+    },
+    {
+      "visual": "Both hearts light up together with the number 7 showing between them",
+      "narration": "Both equal 7! So 5 plus 2 equals 4 plus 3. They are equal!"
+    },
+    {
+      "visual": "Two more hearts: '8 plus 2' and '7 plus 3'",
+      "narration": "Your turn! Do 8 plus 2 and 7 plus 3 equal the same number?"
+    }
+  ],
+  "check_question": "Do 8 plus 2 and 7 plus 3 equal the same?",
+  "answer": "Yes, both equal 10"
+}
+```

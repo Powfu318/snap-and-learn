@@ -1,0 +1,62 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart 5 into two smaller parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 footballs in a row\",\n      \"narration\": \"Look at these 5 footballs. Can we break them apart?\"\n    },\n    {\n      \"visual\": \"5 footballs split into two groups: 4 and 1\",\n      \"narration\": \"Let's move some over. Here are 4 footballs. Here is 1 football.\"\n    },\n    {\n      \"visual\": \"Number bond diagram with 5 at top, 4 and 1 below\",\n      \"narration\": \"This is a number bond. It shows 5 breaks into 4 and 1.\"\n    },\n    {\n      \"visual\": \"5 shoes in a row\",\n      \"narration\": \"Look! 5 shoes. How can we break these apart?\"\n    },\n    {\n      \"visual\": \"5 shoes split into 3 and 2, number bond with 5, 3, and 2\",\n      \"narration\": \"We can break 5 into 3 shoes and 2 shoes. The number bond shows this.\"\n    },\n    {\n      \"visual\": \"7 objects that can be grouped\",\n      \"narration\": \"Your turn! Can you break 5 a different way?\"\n    }\n  ],\n  \"check_question\": \"Can you show 5 broken into 2 and 3?\",\n  \"answer\": \"Yes! 2 plus 3 equals 5.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.48,
+      "gunning_fog": 2.48,
+      "dale_chall": 0.71,
+      "spache": 1.49,
+      "pct_unfamiliar": 2.9,
+      "words": 68,
+      "sentences": 14,
+      "avg_sentence_len": 4.86,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 1.5,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Says there are 5 footballs, but the page shows 9 footballs (a row of 5 and a row of 4).",
+        "Says 5 breaks into 4 and 1 for the footballs; the page's bond is 9 as the whole, with parts 5 and 4.",
+        "Says there are 5 shoes, but the page shows 7 shoes (a row of 5 and a row of 2).",
+        "Says 5 breaks into 3 and 2 for the shoes; the page's bond is 7 as the whole, with parts 5 and 2.",
+        "Misses the page's main idea: 5 is one part of each number bond, found by using the 5-group row."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Finding 5 as one part in a number bond\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 footballs: a row of 5 and a row of 4\",\n      \"narration\": \"Look! Here are 9 footballs. See the 5-group? That's one part.\"\n    },\n    {\n      \"visual\": \"Number bond diagram with 9 at top, 5 and 4 below\",\n      \"narration\": \"This is a number bond. 9 is the whole. 5 is one part. 4 is the other part.\"\n    },\n    {\n      \"visual\": \"7 soccer shoes: a row of 5 and a row of 2\",\n      \"narration\": \"Now look at 7 shoes. Can you find the 5-group? There it is!\"\n    },\n    {\n      \"visual\": \"Number bond diagram with 7 at top, 5 and 2 below\",\n      \"narration\": \"This number bond shows 7. It has 5 as one part. The other part is 2.\"\n    },\n    {\n      \"visual\": \"A pile of objects with a 5-group visible\",\n      \"narration\": \"When you see a 5-group, it helps you know the other part.\"\n    },\n    {\n      \"visual\": \"6 objects with a 5-group and 1 more\",\n      \"narration\": \"Your turn! What number bond goes with these?\"\n    }\n  ],\n  \"check_question\": \"What is the whole number when you have a 5-group and 1 more?\",\n  \"answer\": \"6. The number bond is 6, with 5 and 1.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.7,
+      "reading_ease": 108.5,
+      "gunning_fog": 2.08,
+      "dale_chall": 0.82,
+      "spache": 1.54,
+      "pct_unfamiliar": 3.7,
+      "words": 81,
+      "sentences": 17,
+      "avg_sentence_len": 4.76,
+      "max_sentence_len": 13,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

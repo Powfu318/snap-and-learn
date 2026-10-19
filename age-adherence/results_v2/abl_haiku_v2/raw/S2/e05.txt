@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Put parts together to make a whole",
+  "strategy": "Draw fish by type in circles, then use squares to show how many and write a number sentence",
+  "problem_taught": "Problem 1",
+  "your_turn_problem": "Problem 2",
+  "scenes": [
+    {
+      "visual": "Fishbowl with 1 blue fish at top, fishbowl with 2 orange fish at bottom",
+      "on_screen_text": "",
+      "narration": "Look! One blue fish and two orange fish. Let's count all the fish."
+    },
+    {
+      "visual": "Three circles: first circle has 1 blue fish, second circle has 2 orange fish, third circle at bottom is empty",
+      "on_screen_text": "",
+      "narration": "Draw the blue fish here. Draw the orange fish here. Now draw all the fish together at the bottom."
+    },
+    {
+      "visual": "Bottom circle now shows 3 fish (1 blue, 2 orange combined)",
+      "on_screen_text": "1 and 2 make 3",
+      "narration": "One and two make three! We put the parts together to make the whole."
+    },
+    {
+      "visual": "Three empty squares in a row, with a plus sign, then an equals sign and a box",
+      "on_screen_text": "1 and 2 make 3",
+      "narration": "Write one and two make three."
+    },
+    {
+      "visual": "Fishbowl with 3 orange goldfish and 2 spiny fish",
+      "on_screen_text": "",
+      "narration": "Your turn! Here are goldfish and spiny fish. Draw squares for the goldfish. Draw squares for the spiny fish. Then write the number sentence."
+    }
+  ],
+  "check_question": "How many goldfish? How many spiny fish? What number sentence shows how many altogether?",
+  "answer": "3 goldfish, 2 spiny fish. 3 and 2 make 5.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Scene 4 narration is exactly 12 words (at limit). Problem 1 teaches composition: 1 + 2 = 3. Problem 2 (your turn) uses 3 + 2 = 5 with different objects (goldfish and spiny fish). The strategy uses circles for drawing fish by type, then squares to represent quantities symbolically, matching the page's part-whole model approach."
+  }
+}
+```

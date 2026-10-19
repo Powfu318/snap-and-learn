@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Make 10 first with three numbers",
+  "strategy": "Find two numbers that make 10, then add the third",
+  "problem_taught": "3",
+  "your_turn_problem": "4",
+  "scenes": [
+    {
+      "visual": "8 bugs, 3 frogs, and 2 tadpoles in three separate groups",
+      "on_screen_text": "8 + 3 + 2",
+      "narration": "Maddy catches 8 bugs, 3 frogs, and 2 tadpoles. How many animals altogether?"
+    },
+    {
+      "visual": "8 bugs and 2 tadpoles glow and move together into a ten-frame",
+      "on_screen_text": "8 + 2 = 10",
+      "narration": "Look! 8 and 2 make 10. Let's make 10 first!"
+    },
+    {
+      "visual": "10 animals in a ten-frame, 3 frogs beside it",
+      "on_screen_text": "10 + 3 = 13",
+      "narration": "Now we have 10. Add the 3 frogs. 10 plus 3 equals 13."
+    },
+    {
+      "visual": "13 animals total, counted by a bouncing dot",
+      "on_screen_text": "13",
+      "narration": "Maddy caught 13 animals altogether!"
+    },
+    {
+      "visual": "4 red balloons, 2 green balloons, and 6 blue balloons in three groups",
+      "on_screen_text": "4 + 2 + 6",
+      "narration": "Your turn! Molly brings 4 red balloons. Kenny brings 2 green balloons. Dara brings 6 blue balloons. Which two make 10?"
+    }
+  ],
+  "check_question": "4 red balloons, 2 green balloons, and 6 blue balloons. How many balloons altogether?",
+  "answer": "12",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 3: 8 + 2 = 10, 10 + 3 = 13 ✓. Problem 4 (your turn): 4 + 6 = 10, 10 + 2 = 12 ✓. All sentences are concrete and simple. Total narration ~120 words."
+  }
+}
+```

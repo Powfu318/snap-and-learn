@@ -1,0 +1,7 @@
+{"concept": "A number bond shows a whole and its two parts", "scenes": [
+{"visual": "4 bundles of sticks on a table, each bundle tied with a ribbon, labeled 10 sticks", "narration": "Look! 4 bundles of sticks. Each bundle has 10 sticks."},
+{"visual": "An empty number bond appears: one box on top, two boxes below, joined by lines. Top box glows, then bottom boxes glow.", "narration": "This is a number bond. The top box is the whole. The bottom boxes are the parts."},
+{"visual": "The 4 bundles slide: 2 bundles go to the left, 2 bundles go to the right", "narration": "Let's break the bundles apart. 2 bundles go here. 2 bundles go there."},
+{"visual": "Number 4 appears in the top box, 2 in the left box, 2 in the right box, with the word 'tens' next to each", "narration": "Now fill in the bond. 2 tens and 2 tens make 4 tens. The whole is 4 tens."},
+{"visual": "3 bundles on screen, 1 bundle in one part box, an empty box with a question mark", "narration": "Your turn! There are 3 bundles. 1 bundle is in one part. How many are in the other part?"}
+], "check_question": "3 bundles in all. 1 is in one part. How many are in the other part?", "answer": "2"}

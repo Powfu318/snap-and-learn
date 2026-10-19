@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart a number into two smaller parts",
+  "scenes": [
+    {
+      "visual": "6 cornstalks in a field, 5 in one group and 1 in another group",
+      "narration": "Look at these 6 cornstalks. 5 are here in one row. 1 is here by itself. The 6 broke apart into 2 groups!"
+    },
+    {
+      "visual": "Number bond showing 6 at top, with 5 and empty circle below",
+      "narration": "We can show this with a number bond. 6 is our big number at the top. One part is 5. What's the other part?"
+    },
+    {
+      "visual": "Fill in the circle with 1, completing the number bond",
+      "narration": "The other part is 1! So 6 breaks into 5 and 1."
+    },
+    {
+      "visual": "6 cars: 2 big cars and 4 small cars",
+      "narration": "Here are 6 cars. 2 are big. 4 are small. We can break 6 into 2 and 4."
+    },
+    {
+      "visual": "Number sentence boxes showing 6 = __ + __",
+      "narration": "Let's write it as a number sentence. 6 equals 2 plus 4."
+    },
+    {
+      "visual": "8 mixed objects, asking to break into two groups",
+      "narration": "Your turn! Can you break 6 into two different parts?"
+    }
+  ],
+  "check_question": "How can you break 6 into two parts?",
+  "answer": "6 can break into 5 and 1, or 2 and 4, or other pairs like 3 and 3."
+}
+```

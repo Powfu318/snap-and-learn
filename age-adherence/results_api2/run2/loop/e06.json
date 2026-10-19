@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a number into two smaller parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"6 cornstalks in a field, 5 in one group and 1 in another group\",\n      \"narration\": \"Look at these 6 cornstalks. 5 are here in one row. 1 is here by itself. The 6 broke apart into 2 groups!\"\n    },\n    {\n      \"visual\": \"Number bond showing 6 at top, with 5 and empty circle below\",\n      \"narration\": \"We can show this with a number bond. 6 is our big number at the top. One part is 5. What's the other part?\"\n    },\n    {\n      \"visual\": \"Fill in the circle with 1, completing the number bond\",\n      \"narration\": \"The other part is 1! So 6 breaks into 5 and 1.\"\n    },\n    {\n      \"visual\": \"6 cars: 2 big cars and 4 small cars\",\n      \"narration\": \"Here are 6 cars. 2 are big. 4 are small. We can break 6 into 2 and 4.\"\n    },\n    {\n      \"visual\": \"Number sentence boxes showing 6 = __ + __\",\n      \"narration\": \"Let's write it as a number sentence. 6 equals 2 plus 4.\"\n    },\n    {\n      \"visual\": \"8 mixed objects, asking to break into two groups\",\n      \"narration\": \"Your turn! Can you break 6 into two different parts?\"\n    }\n  ],\n  \"check_question\": \"How can you break 6 into two parts?\",\n  \"answer\": \"6 can break into 5 and 1, or 2 and 4, or other pairs like 3 and 3.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 0.75,
+      "spache": 1.57,
+      "pct_unfamiliar": 3.0,
+      "words": 99,
+      "sentences": 18,
+      "avg_sentence_len": 5.5,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 1.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says '5 are here in one row. 1 is here by itself' and then 'The 6 broke apart into 2 groups', which is fine, but it never writes the cornstalk sentence 6 = 5 + 1, so the page's equation for the first problem is missing.",
+        "It does not mention the 'is ... and' sentence form (6 is 2 and 4) for the cars, though the key facts include it."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a number into two smaller parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"6 cornstalks in a field, 5 in one group and 1 in another group\",\n      \"narration\": \"Look at these 6 cornstalks. 5 are in the first row. 1 is in the second row.\"\n    },\n    {\n      \"visual\": \"Number bond showing 6 at top, with 5 and 1 in circles below\",\n      \"narration\": \"We can show this with a number bond. 6 equals 5 plus 1.\"\n    },\n    {\n      \"visual\": \"6 cars: 2 big cars and 4 small cars\",\n      \"narration\": \"Here are 6 cars. 2 cars are big and 4 are small. So 6 is 2 and 4.\"\n    },\n    {\n      \"visual\": \"Number sentence boxes showing 6 = 2 + 4\",\n      \"narration\": \"We can write this too. 6 equals 2 plus 4.\"\n    },\n    {\n      \"visual\": \"Empty number bond with 6 at top and two empty circles\",\n      \"narration\": \"Now it's your turn! Look at this number bond.\"\n    },\n    {\n      \"visual\": \"Child fills in the two empty circles to break apart 6\",\n      \"narration\": \"Can you break 6 into two parts? What numbers go in the circles?\"\n    }\n  ],\n  \"check_question\": \"Break 6 into two parts. What are your numbers?\",\n  \"answer\": \"5 and 1, or 2 and 4, or 3 and 3, or other pairs that make 6.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 4.91,
+      "spache": 1.86,
+      "pct_unfamiliar": 6.2,
+      "words": 80,
+      "sentences": 14,
+      "avg_sentence_len": 5.71,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

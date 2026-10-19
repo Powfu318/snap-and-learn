@@ -1,0 +1,63 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers using 5 and a partner\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 soccer balls circled together, then 3 more soccer balls below\",\n      \"narration\": \"Look at this group! We have 5 soccer balls circled here.\"\n    },\n    {\n      \"visual\": \"Number bond showing 8 at top, 5 and 3 in boxes below\",\n      \"narration\": \"Below we have 3 more. Let's make a number bond to show this.\"\n    },\n    {\n      \"visual\": \"Two hands shown, one hand has 5 fingers, other hand has 3 fingers\",\n      \"narration\": \"You have 5 fingers on one hand. That's your group of 5!\"\n    },\n    {\n      \"visual\": \"Two hands with 5 fingers highlighted on left, 3 fingers on right\",\n      \"narration\": \"Now count 3 more fingers on your other hand. 5 and 3 makes 8!\"\n    },\n    {\n      \"visual\": \"Number bond with 6 at top, empty boxes below, two hands visible\",\n      \"narration\": \"Your turn! You have 6 total. One hand has 5 fingers. How many on the other hand?\"\n    }\n  ],\n  \"check_question\": \"If one hand shows 5 fingers, how many fingers on the other hand to make 6?\",\n  \"answer\": \"1\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.58,
+      "gunning_fog": 2.44,
+      "dale_chall": 0.98,
+      "spache": 1.7,
+      "pct_unfamiliar": 4.5,
+      "words": 67,
+      "sentences": 12,
+      "avg_sentence_len": 5.58,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says \"You have 6 total\" without saying what the 6 refers to (the 6 butterflies or 6 fingernails on the page). Could confuse a child.",
+        "Says \"We have 5 soccer balls circled here. Below we have 3 more\" and does not clearly say the total is 8 until later. The 8 is only mentioned after the fingers are introduced, so the soccer ball number bond is not finished."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers using 5 and a partner\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 soccer balls circled together, then 3 more soccer balls below\",\n      \"narration\": \"Look! We have 5 soccer balls circled here. And 3 more below.\"\n    },\n    {\n      \"visual\": \"Number bond showing 8 at top, 5 and 3 in boxes below\",\n      \"narration\": \"We can show this with a number bond. 5 plus 3 equals 8 soccer balls.\"\n    },\n    {\n      \"visual\": \"Two hands shown, one hand has 5 fingers, other hand has 3 fingers\",\n      \"narration\": \"Here's another way to see it. One hand has 5 fingers.\"\n    },\n    {\n      \"visual\": \"Two hands with 5 fingers highlighted on left, 3 fingers on right\",\n      \"narration\": \"The other hand has 3 fingers. 5 and 3 makes 8 fingers total!\"\n    },\n    {\n      \"visual\": \"Number bond with 6 at top, empty boxes below, two hands visible\",\n      \"narration\": \"Now look at these 2 hands. They show 6 fingernails. One hand has 5.\"\n    },\n    {\n      \"visual\": \"Number bond with 6 at top, empty boxes waiting to be filled\",\n      \"narration\": \"How many fingernails are on the other hand?\"\n    }\n  ],\n  \"check_question\": \"6 fingernails total. One hand has 5. How many on the other hand?\",\n  \"answer\": \"1\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.9,
+      "reading_ease": 99.12,
+      "gunning_fog": 2.99,
+      "dale_chall": 5.43,
+      "spache": 2.12,
+      "pct_unfamiliar": 9.6,
+      "words": 73,
+      "sentences": 13,
+      "avg_sentence_len": 5.62,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 4.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says 'The other hand has 3 fingers' for 8, which is loosely worded, since a hand has 5 fingers and only 3 nails get polish",
+        "Says the hands 'show 6 fingernails' without saying that polish goes on 6 nails, and the 5 and 1 split is left for the child to find",
+        "Only covers the soccer balls and the hands, skipping the butterflies, strawberries and pencils"
+      ]
+    },
+    "kept": false
+  }
+]

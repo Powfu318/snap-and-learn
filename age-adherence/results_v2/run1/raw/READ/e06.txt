@@ -1,0 +1,40 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade K Module 4, Lesson 13 Problem Set, page 131, engageNY",
+  "lesson_objective": "Represent decomposition and composition addition stories to 6 with drawings and equations with no unknown.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "Read a short story about 6 things split into two groups, then write the parts and whole in a number bond and in number sentences.",
+  "strategy": "Number bond (whole 6 with two parts) and matching number sentences, 6 = part + part and '6 is part and part'. Groups are shown in an arrangement: a group of 5 with 1 apart, and 2 big with 4 small.",
+  "math_words": ["number bond", "number sentence", "is", "and", "=", "+", "6", "cornstalks", "cars", "big", "small", "first row", "second"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Fill in the number bond and number sentences. There are 6 cornstalks. 5 cornstalks are in the first row. 1 cornstalk is in the second.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "cornstalk", "count": 6, "arrangement": "a close group of 5 cornstalks on the left, and 1 cornstalk standing apart on the right"}
+      ],
+      "printed_numbers": ["6", "6 (in the top circle of the number bond)", "6 = ☐ + ☐ (two empty boxes)", "number bond with 2 empty circles"],
+      "solution_steps": "Number bond: whole 6, parts 5 and 1. Number sentence: 6 = 5 + 1. Check: 5 + 1 = 6. (The order 6 = 1 + 5 is also true.)",
+      "answer": "Number bond: 6 on top, 5 and 1 in the bottom circles. 6 = 5 + 1"
+    },
+    {
+      "id": "2",
+      "instruction": "There are 6 cars on the road. 2 cars are big, and 4 are small.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "car", "count": 6, "arrangement": "2 rows of 3 cars. Top row: blue, orange, orange. Bottom row: orange, orange, blue."},
+        {"name": "blue car (looks bigger)", "count": 2, "arrangement": "one at the left end of the top row, one at the right end of the bottom row"},
+        {"name": "orange car (looks smaller)", "count": 4, "arrangement": "2 in the middle and right of the top row, 2 at the left and middle of the bottom row"}
+      ],
+      "printed_numbers": ["6", "2", "4", "'☐ is ☐ and ☐' (three empty boxes)", "'☐ = ☐ + ☐' (three empty boxes)"],
+      "solution_steps": "6 is 2 and 4. 6 = 2 + 4. Check: 2 + 4 = 6. (The order 4 and 2 is also true.)",
+      "answer": "6 is 2 and 4; 6 = 2 + 4"
+    }
+  ],
+  "uncertain": [
+    "The page does not say which cars are big. The 2 blue cars look bigger and the 4 orange cars look smaller, which matches 2 big and 4 small.",
+    "The cornstalk groups are described as 'first row' and 'second', but the picture shows a group of 5 with 1 apart, not clear rows.",
+    "Name and Date lines are blank for the child to fill in."
+  ]
+}

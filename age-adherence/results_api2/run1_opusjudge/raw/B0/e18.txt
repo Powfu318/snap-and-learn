@@ -1,0 +1,30 @@
+# NYS Common Core Mathematics Curriculum - Lesson 1 Problem Set 1-2
+
+## Overview
+This is a first-grade math worksheet focused on **solving word problems with three addends**, where two of the addends make 10.
+
+## Problem 1: Bill's Fruit Purchase
+
+**Story:** Bill bought 1 apple, 9 bananas, and 6 pears.
+
+**Visual Aid:** Circle drawings show the quantities of each fruit.
+
+**Solution Strategy:**
+- Group the amounts that make 10: 1 + 9 = 10
+- Add the remaining amount: 10 + 6 = 16
+- **Answer: Bill bought 16 pieces of fruit**
+
+## Problem 2: Maria's Birthday Toys
+
+**Story:** Maria receives 4 dollars, 7 balls, and 3 games for her birthday.
+
+**Task:** Students must:
+1. Make a simple drawing with circles (not shown in solution)
+2. Set up the equation: ___ + ___ + ___ = ___
+3. Apply the "make 10" strategy: 10 + ___ = ___
+4. **Answer: Maria received 14 toys**
+
+(Note: Dollars aren't typically counted as "toys," so the answer focuses on balls and games: 7 + 3 = 10, then 10 + 4 = 14)
+
+## Teaching Goal
+This lesson teaches students an efficient addition strategy by recognizing and using combinations that equal 10.

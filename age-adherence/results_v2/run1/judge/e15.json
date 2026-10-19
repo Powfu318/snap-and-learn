@@ -1,0 +1,158 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL2",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S2",
+      "cand_2": "SL2",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S2",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "SL2"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Calls '4 plus 3' and '5 plus 5' number sentences; on this page they are expressions, and a number sentence needs an equal sign"
+        ]
+      },
+      "SL2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 2,
+        "engagement": 2,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Calls '4 plus 3' and '5 plus 5' a 'number sentence', but they are expressions. The page separates expressions from number sentences, which need an equal sign."
+        ]
+      }
+    },
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the expression '4 plus 3' (and '5 plus 5') a number sentence. A number sentence needs an equal sign, and this page teaches exactly that difference."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says 'To write a number sentence for it' when describing 2 plus 5, which is an expression, not a number sentence. It later uses 'expression' correctly."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 4.33,
+      "focus": 2.33,
+      "engagement": 1.67,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 2.67,
+      "focus": 3,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls '4 plus 3' and '5 plus 5' number sentences; on this page they are expressions, and a number sentence needs an equal sign"
+      ]
+    },
+    "SL2": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

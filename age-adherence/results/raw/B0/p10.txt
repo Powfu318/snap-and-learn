@@ -1,0 +1,7 @@
+This is a Grade 2 lesson (Unit 9, Lesson 3) called "Count the Coins." The learning goal is for students to solve problems with quarters, dimes, nickels, and pennies, and to write amounts using the ¢ symbol.
+
+The page shows four coins, with their values printed on them: a quarter (25¢), a dime (10¢), a nickel (5¢), and a penny (1¢). The coin sizes don't follow their values. The dime is the smallest coin, and the nickel is bigger than the dime, so students need to read the value on each coin rather than judge it by size.
+
+The problem gives a counting-on strategy: start with the biggest coin and add the rest. Start at 25 for the quarter, add the dime to get 35, add the nickel to get 40, then add the penny to get 41. So the total is 41¢, which fills the blank as "41 ¢."
+
+One layout issue: the coin names under the pictures don't line up with the coins above them. "Dime" sits under the quarter, "nickel" sits under the dime, and "penny" sits between the nickel and the penny. A teacher may want to move the labels so students don't match the names to the wrong coins.

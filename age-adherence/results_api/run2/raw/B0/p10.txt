@@ -1,0 +1,33 @@
+# Count the Coins - Explanation
+
+## Overview
+This is a Grade 2 math lesson teaching students how to count money using different coin denominations.
+
+## Key Components
+
+**Coin Values:**
+- **Quarter** = 25¢
+- **Dime** = 10¢
+- **Nickel** = 5¢
+- **Penny** = 1¢
+
+## The Problem
+Students are given coins to count and must find the total value:
+- **Counting sequence provided:** 25, 35, 40, 41
+
+This tells us there are:
+1. **1 quarter** (25¢)
+2. **1 dime** (25 + 10 = 35¢)
+3. **1 nickel** (35 + 5 = 40¢)
+4. **1 penny** (40 + 1 = 41¢)
+
+## Answer
+**How much money is there in all? 41¢**
+
+## Learning Strategy
+The lesson teaches students to:
+- Start with the **largest coin value**
+- Count up by adding each coin's value
+- Use the ¢ (cents) symbol correctly
+
+This method makes counting easier than adding all values at once!

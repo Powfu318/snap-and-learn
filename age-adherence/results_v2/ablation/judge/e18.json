@@ -1,0 +1,159 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2H",
+      "cand_2": "S",
+      "cand_3": "S1S",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S1S",
+      "cand_3": "S2",
+      "cand_4": "S2H"
+    },
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2",
+      "cand_3": "S2H",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says Maria got '4 dollars' instead of '4 dolls', which makes 'How many toys?' confusing.",
+          "Never names the make-10 strategy or circling the 10, which is the page's main idea."
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says Maria got '4 dollars' instead of '4 dolls', which changes the story so the items are no longer all toys.",
+          "Never names the page's main strategy of finding and circling the 10. It adds 1 + 9 only because they come first, not because they make 10."
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says Maria got '4 dollars' instead of '4 dolls', so dollars are wrongly counted as toys."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S2H": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 2,
+      "focus": 3.33,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says Maria got '4 dollars' instead of '4 dolls', which makes 'How many toys?' confusing.",
+        "Never names the make-10 strategy or circling the 10, which is the page's main idea."
+      ]
+    },
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

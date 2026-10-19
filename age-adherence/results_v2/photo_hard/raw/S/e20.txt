@@ -1,0 +1,31 @@
+{
+  "concept": "Find a ten first, then add the rest",
+  "scenes": [
+    {
+      "visual": "Toby the kid with an ice cream cone sign and 2 dimes in his hand",
+      "narration": "Meet Toby! He wants ice cream. Toby has 2 dimes."
+    },
+    {
+      "visual": "4 dimes pop out of a jacket pocket, then 6 dimes appear on a table",
+      "narration": "He finds 4 more dimes in his jacket. Then he finds 6 more on the table."
+    },
+    {
+      "visual": "The 4 dimes and 6 dimes slide together and get circled. Label: 10",
+      "narration": "Let's look for a ten. 4 plus 6 equals 10. Let's circle that 10!"
+    },
+    {
+      "visual": "The circle of 10 dimes sits next to the 2 dimes. Number sentence 10 + 2 = 12 appears",
+      "narration": "Now we have 10 and 2 more. 10 plus 2 equals 12."
+    },
+    {
+      "visual": "All dimes counted, big 12 shown under Toby with the number sentence 2 + 4 + 6 = 12",
+      "narration": "Toby has 12 dimes. Making a ten made it easy!"
+    },
+    {
+      "visual": "1 dime, then 3 dimes, then 7 dimes appear. 3 and 7 glow",
+      "narration": "Your turn! You see 1 dime, 3 dimes, and 7 dimes. How many in all?"
+    }
+  ],
+  "check_question": "1 dime, 3 dimes, and 7 dimes. How many dimes in all?",
+  "answer": "11"
+}

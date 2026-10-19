@@ -1,0 +1,39 @@
+# Lesson 17 Homework Explanation
+
+This is a **1st Grade Common Core Mathematics** worksheet focused on understanding equality and equivalent expressions.
+
+## Question 1: Match Equal Dominoes
+
+Students must:
+- **Match domino pairs** that show the same total
+- **Write true number sentences** for each pair
+
+**Example given:** 4+1 = 5+3 (though this appears to be an example showing the format)
+
+**Parts a, b, and c** show different domino combinations where students need to identify which pairs are equal and write matching equations.
+
+---
+
+## Question 2: Find Equal Expressions
+
+Students are given **four expressions in hearts:**
+- 5 + 2
+- 8 + 2
+- 4 + 3
+- 7 + 3
+
+**Tasks:**
+- **Part a:** Find two expressions that equal each other and write a true number sentence
+  - *Answer: **5 + 2 = 4 + 3** (both equal 7)*
+
+- **Part b:** Find another pair of equal expressions
+  - *Answer: **8 + 2 = 7 + 3** (both equal 10)*
+
+---
+
+## Learning Objective
+
+This lesson teaches students to:
+✓ Recognize that different addition expressions can have the same value
+✓ Understand the **meaning of the equal sign** (=)
+✓ Create true number sentences using equivalent expressions

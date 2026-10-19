@@ -1,0 +1,99 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade 1 Module 1, Lesson 1 Problem Set (page 30, published by Engage NY)",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Each picture shows a row of 5 dots and a second row of dots; the child writes the two parts in the small boxes of a number bond and the whole in the big box, with 5 as one part.",
+  "strategy": "Number bond with 5-groups: the top row is a group of 5 dots (one part), the other row is the other part, and the two parts join to make the whole.",
+  "math_words": ["number bond", "part", "whole", "5-group", "one part"],
+  "problems": [
+    {
+      "id": "Example",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": true,
+      "objects": [
+        {"name": "black dot", "count": 5, "arrangement": "top row of 5"},
+        {"name": "black dot", "count": 1, "arrangement": "bottom row of 1"}
+      ],
+      "printed_numbers": ["5", "1", "6"],
+      "solution_steps": "Parts 5 and 1 are written in the small boxes, 5 + 1 = 6, whole 6 in the big box (written in blue handwriting).",
+      "answer": "5 and 1 make 6"
+    },
+    {
+      "id": "7",
+      "instruction": "Make a number bond that shows 5 as one part. (instruction carried from the top of the page)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 5, "arrangement": "top row of 5"},
+        {"name": "black dot", "count": 1, "arrangement": "bottom row of 1"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Parts: 5 and 1. 5 + 1 = 6.",
+      "answer": "Parts 5 and 1, whole 6"
+    },
+    {
+      "id": "8",
+      "instruction": "Make a number bond that shows 5 as one part. (instruction carried from the top of the page)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 5, "arrangement": "top row of 5"},
+        {"name": "black dot", "count": 2, "arrangement": "bottom row of 2"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Parts: 5 and 2. 5 + 2 = 7.",
+      "answer": "Parts 5 and 2, whole 7"
+    },
+    {
+      "id": "9",
+      "instruction": "Make a number bond that shows 5 as one part. (instruction carried from the top of the page)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 5, "arrangement": "top row of 5"},
+        {"name": "black dot", "count": 5, "arrangement": "bottom row of 5"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Parts: 5 and 5. 5 + 5 = 10.",
+      "answer": "Parts 5 and 5, whole 10"
+    },
+    {
+      "id": "10",
+      "instruction": "Make a number bond that shows 5 as one part. (instruction carried from the top of the page)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 5, "arrangement": "top row of 5"},
+        {"name": "black dot", "count": 3, "arrangement": "bottom row of 3"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Parts: 5 and 3. 5 + 3 = 8.",
+      "answer": "Parts 5 and 3, whole 8"
+    },
+    {
+      "id": "11",
+      "instruction": "Make a number bond that shows 5 as one part. (instruction carried from the top of the page)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 5, "arrangement": "top row of 5"},
+        {"name": "black dot", "count": 4, "arrangement": "bottom row of 4"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Parts: 5 and 4. 5 + 4 = 9.",
+      "answer": "Parts 5 and 4, whole 9"
+    },
+    {
+      "id": "12",
+      "instruction": "Make a number bond that shows 5 as one part. (instruction carried from the top of the page)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "black dot", "count": 5, "arrangement": "one row of 5, no second row"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "There is only one row of 5 dots, so the other part is 0. 5 + 0 = 5.",
+      "answer": "Parts 5 and 0, whole 5"
+    }
+  ],
+  "uncertain": [
+    "Problem 12 has no second row of dots, so the other part is 0 (the page does not show it).",
+    "The instruction is printed once at the top beside the example, not repeated for each problem.",
+    "The example numbers 5, 1 and 6 are in blue handwriting; all other boxes are empty."
+  ]
+}

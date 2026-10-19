@@ -1,0 +1,83 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, engageNY), Grade 1 Module 1, Lesson 1 Problem Set (1•1), page 29",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Use a group of 5 (circled objects or one hand of fingernails) as one part of a number bond, and the leftover objects as the other part, so the whole is 5 plus some more.",
+  "strategy": "5-groups and number bonds: circle a group of 5, then write the whole and the two parts in a number bond. For 5 and 6, use the five fingers on one hand as a part.",
+  "math_words": ["number bond", "part", "whole", "circle 5", "5-group", "left to right"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "soccer ball", "count": 8, "arrangement": "a row of 5 (already circled with an oval) and a row of 3 below, not circled"}
+      ],
+      "printed_numbers": ["5 (printed in the bottom-left part box of the bond)"],
+      "solution_steps": "The 5 balls are already circled. 5 balls are circled and 3 are left. 5 + 3 = 8. Bond: whole 8, parts 5 and 3.",
+      "answer": "Whole 8, parts 5 and 3 (the top box gets 8, the empty part box gets 3)"
+    },
+    {
+      "id": "2",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "butterfly", "count": 6, "arrangement": "a row of 5 and 1 butterfly below"}
+      ],
+      "printed_numbers": ["5 (printed in the bottom-left part box)"],
+      "solution_steps": "Circle the row of 5 butterflies, 1 is left. 5 + 1 = 6.",
+      "answer": "Whole 6, parts 5 and 1"
+    },
+    {
+      "id": "3",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "strawberry", "count": 7, "arrangement": "a row of 5 and a row of 2 below"}
+      ],
+      "printed_numbers": ["5 (printed in the bottom-left part box)"],
+      "solution_steps": "Circle the row of 5 strawberries, 2 are left. 5 + 2 = 7.",
+      "answer": "Whole 7, parts 5 and 2"
+    },
+    {
+      "id": "4",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "pencil", "count": 9, "arrangement": "a row of 5 slanted pencils on top and a row of 4 below"}
+      ],
+      "printed_numbers": ["5 (printed in the bottom-left part box)"],
+      "solution_steps": "Circle the top 5 pencils, 4 are left. 5 + 4 = 9.",
+      "answer": "Whole 9, parts 5 and 4"
+    },
+    {
+      "id": "5",
+      "instruction": "Put nail polish on the number of fingernails shown from left to right. Then, fill in the parts. Make the number of fingernails on one hand a part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "hand outline (5 fingers each)", "count": 2, "arrangement": "left hand and right hand side by side in a box, 10 fingernails in all"}
+      ],
+      "printed_numbers": ["8 (whole, in the top box of the bond)"],
+      "solution_steps": "Color 8 fingernails from left to right: all 5 on the left hand, then 3 on the right hand. 5 + 3 = 8.",
+      "answer": "Parts 5 and 3 (one hand is 5 and 3 fingernails on the other hand)"
+    },
+    {
+      "id": "6",
+      "instruction": "Put nail polish on the number of fingernails shown from left to right. Then, fill in the parts. Make the number of fingernails on one hand a part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "hand outline (5 fingers each)", "count": 2, "arrangement": "left hand and right hand side by side in a box, 10 fingernails in all"}
+      ],
+      "printed_numbers": ["6 (whole, in the top box of the bond)"],
+      "solution_steps": "Color 6 fingernails from left to right: all 5 on the left hand, then 1 on the right hand. 5 + 1 = 6.",
+      "answer": "Parts 5 and 1 (one hand is 5 and 1 fingernail on the other hand)"
+    }
+  ],
+  "uncertain": [
+    "In problems 1-4 the number bond has the whole box at top empty, the 5 pre-printed in the bottom-left part box, and the bottom-right part box empty.",
+    "In problem 1 the oval around 5 soccer balls is already drawn, but the bond is not filled in, so it is partly shown rather than fully worked.",
+    "Problems 5 and 6 leave both part boxes empty. The answer order (5 then the other part) follows the instruction to make one hand a part and the left-to-right order.",
+    "The hand drawings are outlines; I am assuming each hand has 5 fingers, thumb included."
+  ]
+}

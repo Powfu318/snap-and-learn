@@ -1,0 +1,186 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says '4 plus 9 means: I have 4 things and 4 more things' \u2014 should be 9 more things",
+          "Calls 4 + 9 'easy' and says it can be solved with fingers, but the page's section 1 includes problems like 34 + 49",
+          "Describes place value disks as 'big circle' and 'small circle', which is not how they are shown",
+          "Addressed to a parent, not a child"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says Section 1 is about 'numbers ending in 9 and 8', which is only partly accurate",
+          "Labels 28 + 2 as 'make a ten' and 47 + 23 as 'compose a ten', which are inconsistent or loose strategy labels",
+          "Says 32 + 16 uses 'add tens and ones separately' and 53 + 35 'combine tens and ones', which are unclear",
+          "Written as teacher-facing text with a table, not child-friendly narration"
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes 34 + 9 and 34 + 49 etc. as 'simple additions with 9' and the section as 'numbers ending in 8 and 9', which is loose",
+          "Labels 47 + 23 as 'Compose a ten' and 53 + 35 as 'Combine tens and ones' \u2014 strategy labels are invented and not on the page",
+          "Says 'Add tens and ones separately' for 32 + 16, which is fine but strategy table is not on the page",
+          "Part b labeled 'Simple additions with 8' though 26 + 58 is not simple"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "'4 plus 9 means: I have 4 things and 4 more things' is wrong; it should be 9 more things",
+          "Describes place value disks as 'big circle' and 'small circle', which is inaccurate (disks are labeled with 10 and 1 values)",
+          "Says 4 + 9 is easy to solve with fingers and small numbers, but the section 1 problems include 34 + 49 which is not easy mentally",
+          "Addressed to parents, not the child"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says '4 plus 9 means: I have 4 things and 4 more things', but it should be 4 and 9 more",
+          "Says 1 big circle equals 10 ones and 1 small circle equals 1 one, which misdescribes place value disks",
+          "Addressed to parents, not the child",
+          "Says section 1 problems are 'small numbers' to do with fingers, but 34 + 49 is not easy"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Labels 47 + 23 = 70 as 'compose a ten' and 32 + 16 as no regrouping; fine, but 'numbers ending in 9 and 8' is wrong because 34 + 49 and 26 + 58 add numbers ending in 9 and 8 only in one addend, and 20 + 8 and 30 + 9 are not 'ending in' tricky cases",
+          "Written in teacher or adult language with a table, not suitable as narration for a child"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4.67,
+      "engagement": 5,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 1.67,
+      "accuracy": 1.67,
+      "focus": 2.67,
+      "engagement": 1.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says '4 plus 9 means: I have 4 things and 4 more things' \u2014 should be 9 more things",
+        "Calls 4 + 9 'easy' and says it can be solved with fingers, but the page's section 1 includes problems like 34 + 49",
+        "Describes place value disks as 'big circle' and 'small circle', which is not how they are shown",
+        "Addressed to a parent, not a child"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.33,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says Section 1 is about 'numbers ending in 9 and 8', which is only partly accurate",
+        "Labels 28 + 2 as 'make a ten' and 47 + 23 as 'compose a ten', which are inconsistent or loose strategy labels",
+        "Says 32 + 16 uses 'add tens and ones separately' and 53 + 35 'combine tens and ones', which are unclear",
+        "Written as teacher-facing text with a table, not child-friendly narration"
+      ]
+    }
+  }
+}

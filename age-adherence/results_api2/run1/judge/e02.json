@@ -1,0 +1,206 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the 5 cone shells 'leaves'",
+          "Calls the first row 'leaves' and compares '5 leaves or 6 shells' when the 6 are scallop shells",
+          "Calls the hermit crabs 'snails'",
+          "Does not state that 7 is more than 5 for the crabs and starfish"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Calls the cone shells 'leaves'",
+          "Calls the 6 scallop shells just 'shells'",
+          "Calls the hermit crabs 'snails'",
+          "Written as a teacher-facing worksheet summary, not narration a child could follow"
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Calls the cone shells 'leaves'",
+          "Calls the hermit crabs 'snails'",
+          "Advises 'write the bigger number in the more than sentence' which misdirects; the sentence needs the bigger group named first",
+          "Gives no actual counts or answers"
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the top row of cone shells 'leaves'; they are cone shells",
+          "Calls the hermit crabs 'snails'; they are hermit crabs in shells",
+          "Written as a teacher-facing worksheet summary with headings, not child-friendly narration"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the cone shells 'leaves'; they are cone shells",
+          "Calls the hermit crabs 'snails'",
+          "Does not say '7 is more than 5' for the crabs and starfish, leaving that comparison incomplete"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls the cone shells 'leaves'",
+          "Calls the hermit crabs 'snails'",
+          "Tip 'Write the bigger number in the more than sentence' is misleading; the bigger number goes only in the first blank",
+          "Addressed to parents ('Your Child') with no counts given, so it is not child-directed narration"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Describes the top row as leaves; it is cone shells.",
+          "Calls the hermit crabs snails.",
+          "Gives no counts or answers.",
+          "Speaks to a parent (\"Your child\") rather than the child.",
+          "Includes formatting artifacts and empty blanks (\"---\", \" is more than \")."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the cone shells leaves.",
+          "Calls the hermit crabs snails.",
+          "Reads like an adult/teacher overview, not narration for a child."
+        ]
+      },
+      "S": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the cone shells leaves.",
+          "Calls the hermit crabs snails.",
+          "Does not state the crabs-vs-starfish comparison (7 is more than 5)."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 3.67,
+      "accuracy": 2,
+      "focus": 3.33,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the 5 cone shells 'leaves'",
+        "Calls the first row 'leaves' and compares '5 leaves or 6 shells' when the 6 are scallop shells",
+        "Calls the hermit crabs 'snails'",
+        "Does not state that 7 is more than 5 for the crabs and starfish"
+      ]
+    },
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the cone shells 'leaves'",
+        "Calls the 6 scallop shells just 'shells'",
+        "Calls the hermit crabs 'snails'",
+        "Written as a teacher-facing worksheet summary, not narration a child could follow"
+      ]
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 1.67,
+      "focus": 2.33,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Describes the top row as leaves; it is cone shells.",
+        "Calls the hermit crabs snails.",
+        "Gives no counts or answers.",
+        "Speaks to a parent (\"Your child\") rather than the child.",
+        "Includes formatting artifacts and empty blanks (\"---\", \" is more than \")."
+      ]
+    }
+  }
+}

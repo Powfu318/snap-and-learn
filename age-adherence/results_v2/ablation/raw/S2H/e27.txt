@@ -1,0 +1,48 @@
+```json
+{
+  "concept": "Make a ten to add bigger numbers",
+  "strategy": "Look at the ones. Make a ten first. Then add the rest.",
+  "problem_taught": "2a",
+  "your_turn_problem": "2b",
+  "scenes": [
+    {
+      "visual": "Two ten-frames side by side, both empty",
+      "on_screen_text": "21 + 9",
+      "narration": "Let's add 21 plus 9. Watch how we make a ten."
+    },
+    {
+      "visual": "Left ten-frame shows 1 dot in the ones place (representing the ones in 21). Right ten-frame empty. Number bond drawn: 21 at top, branching to 20 and 1.",
+      "on_screen_text": "21 = 20 + 1",
+      "narration": "21 is 20 and 1. We have 1 one."
+    },
+    {
+      "visual": "Left ten-frame: 1 dot in ones place. These 1 dot and 9 dots shown separately, then together fill a ten-frame to make 10.",
+      "on_screen_text": "1 + 9 = 10",
+      "narration": "We add 1 and 9. That makes 10!"
+    },
+    {
+      "visual": "One full ten-frame (showing 10) and 2 base-ten rods (showing 20) side by side.",
+      "on_screen_text": "20 + 10 = 30",
+      "narration": "Now we have 20 and 10. That makes 30!"
+    },
+    {
+      "visual": "Two base-ten rods and one full ten-frame arranged together, with 30 shown.",
+      "on_screen_text": "21 + 9 = 30",
+      "narration": "21 plus 9 equals 30. Making a ten first helps!"
+    },
+    {
+      "visual": "Empty place value chart with tens and ones columns. Numbers 28, 2, 28, 4 written above.",
+      "on_screen_text": "28 + 2 = ?  |  28 + 4 = ?",
+      "narration": "Your turn! Solve 28 plus 2 and 28 plus 4. Make a ten first!"
+    }
+  ],
+  "check_question": "What is 28 + 2? What is 28 + 4?",
+  "answer": "30 and 32",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "Problem 2a uses 21 + 9 = 30 (confirmed). Problem 2b (your turn) uses 28 + 2 = 30 and 28 + 4 = 32 (confirmed). Both require composing a ten. The strategy matches the page's instruction to 'compose a ten, if needed.' All counts and math are verified."
+  }
+}
+```

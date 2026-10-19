@@ -1,0 +1,162 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "S1S",
+      "cand_3": "S2",
+      "cand_4": "S2H"
+    },
+    {
+      "cand_1": "S2H",
+      "cand_2": "S2",
+      "cand_3": "S",
+      "cand_4": "S1S"
+    },
+    {
+      "cand_1": "S2H",
+      "cand_2": "S1S",
+      "cand_3": "S",
+      "cand_4": "S2"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "States a domino with 0 dots on the left and 10 dots on the right (0 plus 10). No domino on the page shows this. Domino 5b is 0 + 9, with 9 dots, and domino 6a is 10 + 0, with 10 dots on the left and 0 on the right."
+        ]
+      }
+    },
+    {
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the second domino (5b) has 10 dots on the right side and writes 0 plus 10. It actually has 9 dots, so the expression is 0 + 9."
+        ]
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls '4 plus 3' a number sentence. It is an expression; the page says a true number sentence comes from joining two equal expressions with '=', like 5 + 5 = 6 + 4."
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Domino 5b has 9 dots on the right side (4 + 5), not 10; the expression should be 0 + 9, not 0 + 10."
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "It calls '4 plus 3' a number sentence. On this page it is an expression, because it has no equal sign. The page asks children to join two expressions with = to make number sentences."
+        ]
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 3.67,
+      "focus": 3.67,
+      "engagement": 3.67,
+      "error_votes": "2/3",
+      "errors": [
+        "Calls '4 plus 3' a number sentence. It is an expression; the page says a true number sentence comes from joining two equal expressions with '=', like 5 + 5 = 6 + 4."
+      ]
+    },
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4.33,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4.67,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2H": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "States a domino with 0 dots on the left and 10 dots on the right (0 plus 10). No domino on the page shows this. Domino 5b is 0 + 9, with 9 dots, and domino 6a is 10 + 0, with 10 dots on the left and 0 on the right."
+      ]
+    }
+  }
+}

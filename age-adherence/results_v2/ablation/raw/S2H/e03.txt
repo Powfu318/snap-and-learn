@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Put together two groups to make one bigger group",
+  "strategy": "number bond showing how parts make a whole",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "2 light butterflies above a number bond's top left circle, 4 dark butterflies above the top right circle",
+      "on_screen_text": "",
+      "narration": "Look! We have 2 light butterflies and 4 dark butterflies. Let's put them together."
+    },
+    {
+      "visual": "2 light butterflies drawn inside the top left circle of the number bond, 4 dark butterflies drawn inside the top right circle",
+      "on_screen_text": "2     4",
+      "narration": "First, draw the 2 light butterflies here. Then draw the 4 dark butterflies here."
+    },
+    {
+      "visual": "6 butterflies (2 light and 4 dark mixed together) drawn inside the bottom circle of the number bond",
+      "on_screen_text": "2 + 4 = 6",
+      "narration": "Now put them together. 2 plus 4 equals 6 butterflies!"
+    },
+    {
+      "visual": "Complete number bond: top circles show 2 and 4, bottom circle shows 6",
+      "on_screen_text": "2 + 4 = 6",
+      "narration": "The number bond shows us the two parts and the whole."
+    },
+    {
+      "visual": "1 light butterfly above a second number bond's bottom left circle, 4 dark butterflies above the bottom right circle",
+      "on_screen_text": "",
+      "narration": "Your turn! 1 light butterfly and 4 dark butterflies. Draw them in the circles. Then put them together."
+    }
+  ],
+  "check_question": "1 light butterfly and 4 dark butterflies put together. How many butterflies?",
+  "answer": "5",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 1: 2 + 4 = 6 ✓. Problem 2 (your turn): 1 + 4 = 5 ✓. The page reading had an 'uncertain' note about whether students draw butterflies or use the pictured ones; the instruction 'Draw the light butterflies' and 'draw the dark butterflies' makes clear the student draws them into the circles. All language is concrete and appropriate for kindergarten."
+  }
+}
+```

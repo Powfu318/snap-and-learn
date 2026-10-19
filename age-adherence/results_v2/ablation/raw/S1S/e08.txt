@@ -1,0 +1,7 @@
+{"concept": "A number bond shows how a big group breaks into two smaller groups", "scenes": [
+ {"visual": "6 animals: 4 tigers on the left, 2 lions on the right", "narration": "Look! There are 6 animals at the circus."},
+ {"visual": "Tigers circled in one color, lions in another. Count 4 tigers, then 2 lions", "narration": "4 are tigers. 2 are lions. Let's count each group."},
+ {"visual": "Number bond appears: 6 on top, 4 and 2 in the two circles below, lines connecting", "narration": "This is a number bond. It shows the whole and its two parts. The whole is 6. The parts are 4 and 2."},
+ {"visual": "Boxes fill in: 6 is 4 and 2. Then 6 = 4 + 2", "narration": "We can say it too. 6 is 4 and 2. 6 equals 4 plus 2."},
+ {"visual": "3 monkeys and 3 elephants, with an empty number bond beside them", "narration": "Your turn! 3 monkeys and 3 elephants go into the tent. How many animals in all?"}
+], "check_question": "3 monkeys and 3 elephants. How many animals in all?", "answer": "6"}

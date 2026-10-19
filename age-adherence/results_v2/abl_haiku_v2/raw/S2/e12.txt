@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Breaking numbers into 5 and more",
+  "strategy": "Circle 5, then make a number bond to show the parts",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "9 cats arranged in two rows: 5 on top (circled), 4 on bottom",
+      "on_screen_text": "",
+      "narration": "Look! Here are 9 cats. Let's circle a group of 5."
+    },
+    {
+      "visual": "The 5 circled cats glow. The 4 cats below stay still.",
+      "on_screen_text": "",
+      "narration": "We found 5 cats in a group. How many more? 4 more!"
+    },
+    {
+      "visual": "A number bond appears: top-left box shows 5, bottom-left box shows 4, right box shows 9. Lines connect them.",
+      "on_screen_text": "5   4   9",
+      "narration": "A number bond shows the parts and the whole. 5 and 4 are the parts. 9 is the whole."
+    },
+    {
+      "visual": "The number bond glows. All 9 cats appear again below it.",
+      "on_screen_text": "5 + 4 = 9",
+      "narration": "5 and 4 make 9. That's how we break it apart!"
+    },
+    {
+      "visual": "7 bones arranged in two rows: 5 on top, 2 on bottom. Empty number bond next to them.",
+      "on_screen_text": "",
+      "narration": "Your turn! Here are 7 bones. Circle 5 first. Then make a number bond."
+    }
+  ],
+  "check_question": "What parts make 7?",
+  "answer": "5 and 2 make 7",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 1 has 9 cats (5 circled + 4 below). The strategy is to circle 5 first, then use a number bond to show 5 as one part and the remaining count as the other part. Problem 2 (your turn) has 7 bones (5 + 2). All math is accurate."
+  }
+}
+```

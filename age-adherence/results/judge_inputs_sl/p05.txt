@@ -1,0 +1,8 @@
+Key facts for this page: 8 + 2 = 10; 10 + 3 = 13; 8 + 5 = 13
+
+Candidates:
+[cand_1]
+Let's add 8 plus 5. Get ready to make a ten! This box is a ten-frame. It has 10 spots for circles. Let's fill it up! Take 2 red circles. Move them into the box. Now it is full! 8 plus 2 equals 10. We made a ten! Now 3 red circles are left. 10 plus 3 equals 13. So 8 plus 5 equals 13. You made a ten to help you add! Your turn! What is 8 plus 5? Tap your answer. What is 8 plus 5? Tap 10, 13, or 15.
+
+[cand_2]
+Let's add 8 plus 5. These 5 red circles are the ones we add. Can we make a ten first? This box is a ten-frame. It holds 10 circles. See the 2 empty spots? Take 2 of the 5 red circles. Slide them into the empty spots. Now the box is full! 8 plus 2 equals 10. We made a ten! Now add the 3 that are left. Your turn! Make a ten first. What is 8 plus 5? Tap your answer. What is 8 plus 5? Tap 10, 13, or 15.

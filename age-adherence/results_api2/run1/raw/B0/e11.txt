@@ -1,0 +1,42 @@
+# Lesson 1 Exit Ticket Explanation
+
+## Purpose
+This is an assessment tool from the NYS Common Core Mathematics Curriculum designed to check student understanding of **number bonds** and **part-whole relationships**.
+
+## Instructions
+Students are asked to: **"Make a number bond for the pictures that shows 5 as one part."**
+
+## What Students See
+
+### Problem 1: Footballs
+- **Top row:** 5 footballs
+- **Bottom row:** 4 footballs
+- **Total:** 9 footballs
+
+### Problem 2: Soccer Cleats
+- **Top row:** 5 soccer cleats
+- **Bottom row:** 2 soccer cleats
+- **Total:** 7 soccer cleats
+
+## Expected Student Response
+
+Students should create a **number bond** diagram showing:
+- **Whole** (top box): The total number of objects
+- **Parts** (bottom boxes): One part must be labeled as **5**, and the other part shows the remaining amount
+
+### Example Answer for Problem 1:
+```
+      9 (whole)
+     /  \
+    5    4 (parts)
+```
+
+### Example Answer for Problem 2:
+```
+      7 (whole)
+     /  \
+    5    2 (parts)
+```
+
+## Learning Goal
+This exit ticket assesses whether students can decompose numbers and understand that a whole number can be broken into smaller parts using visual representations.

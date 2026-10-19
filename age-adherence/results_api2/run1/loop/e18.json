@@ -1,0 +1,58 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Bill at a store with 1 apple, 9 bananas, and 6 pears in groups\",\n      \"narration\": \"Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears. Let's find how many pieces of fruit he bought in all.\"\n    },\n    {\n      \"visual\": \"Circle showing 1 apple and 9 bananas together, labeled as 10\",\n      \"narration\": \"First, let's put the apple and bananas together. 1 plus 9 equals 10.\"\n    },\n    {\n      \"visual\": \"10 circled, then 6 pears shown separately\",\n      \"narration\": \"Now we have 10 pieces. We still need to add the 6 pears.\"\n    },\n    {\n      \"visual\": \"Number sentence: 10 plus 6 equals blank, with circles showing the count\",\n      \"narration\": \"10 plus 6 equals 16. Bill bought 16 pieces of fruit in all!\"\n    },\n    {\n      \"visual\": \"Maria with 4 dollars, 7 balls, and 3 games\",\n      \"narration\": \"Your turn! Maria got 4 dollars, 7 balls, and 3 games. How many toys did she receive? Try it!\"\n    }\n  ],\n  \"check_question\": \"How many toys did Maria receive altogether?\",\n  \"answer\": \"14 toys\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.3,
+      "reading_ease": 106.16,
+      "gunning_fog": 3.0,
+      "dale_chall": 0.89,
+      "spache": 1.73,
+      "pct_unfamiliar": 3.6,
+      "words": 83,
+      "sentences": 13,
+      "avg_sentence_len": 6.38,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says Maria got '4 dollars' instead of '4 dolls' - dollars are money, not toys, and this misstates the page's problem."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Bill at a store with 1 apple, 9 bananas, and 6 pears in groups\",\n      \"narration\": \"Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears. Let's find how many pieces of fruit he bought in all.\"\n    },\n    {\n      \"visual\": \"Circle showing 1 apple and 9 bananas together, labeled as 10\",\n      \"narration\": \"First, let's put the apple and bananas together. 1 plus 9 equals 10.\"\n    },\n    {\n      \"visual\": \"10 circled, then 6 pears shown separately\",\n      \"narration\": \"Now we have 10 pieces. We still need to add the 6 pears.\"\n    },\n    {\n      \"visual\": \"Number sentence: 10 plus 6 equals blank, with circles showing the count\",\n      \"narration\": \"10 plus 6 equals 16. Bill bought 16 pieces of fruit in all!\"\n    },\n    {\n      \"visual\": \"Maria with 4 dolls, 7 balls, and 3 games\",\n      \"narration\": \"Now let's try with Maria. She got 4 dolls, 7 balls, and 3 games. How many toys did she receive in all?\"\n    }\n  ],\n  \"check_question\": \"How many toys did Maria receive altogether?\",\n  \"answer\": \"14 toys\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.2,
+      "reading_ease": 106.47,
+      "gunning_fog": 2.88,
+      "dale_chall": 0.91,
+      "spache": 1.81,
+      "pct_unfamiliar": 3.5,
+      "words": 86,
+      "sentences": 12,
+      "avg_sentence_len": 7.17,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

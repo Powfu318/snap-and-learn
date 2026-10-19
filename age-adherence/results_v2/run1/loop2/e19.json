@@ -1,0 +1,60 @@
+[
+  {
+    "round": 0,
+    "output": "{\"concept\": \"Make 10 first\", \"strategy\": \"find the two numbers that make 10, add them first, then add the last number (10 + __ = __)\", \"problem_taught\": \"3\", \"your_turn_problem\": \"4\",\n\"scenes\": [\n{\"visual\": \"A pond scene. 8 bug icons, 3 frog icons and 2 tadpole icons appear in three separate groups\", \"on_screen_text\": \"8 + 3 + 2\", \"narration\": \"Maddy is at the pond. She catches 8 bugs, 3 frogs, and 2 tadpoles.\"},\n{\"visual\": \"The three groups stay on screen. A question mark appears above all 13 animals\", \"on_screen_text\": \"How many altogether?\", \"narration\": \"How many animals did she catch altogether? Let's make 10 first!\"},\n{\"visual\": \"The 8 bugs sit in a ten-frame. The 2 tadpoles move into the 2 empty spaces. The ten-frame fills with 10 and glows. The 3 frogs stay to the side\", \"on_screen_text\": \"8 + 2 = 10\", \"narration\": \"8 and 2 make 10. The ten-frame is full!\"},\n{\"visual\": \"The full ten-frame shrinks to the number 10. The 3 frogs slide in beside it. A bouncing dot counts 11, 12, 13\", \"on_screen_text\": \"10 + 3 = 13\", \"narration\": \"Now add the 3 frogs. 10 plus 3 equals 13.\"},\n{\"visual\": \"13 animal icons in a row with the number 13 beneath\", \"on_screen_text\": \"Maddy caught 13 animals\", \"narration\": \"Maddy caught 13 animals. Making 10 first is easy!\"},\n{\"visual\": \"Party scene with 4 red balloons, 2 green balloons and 6 blue balloons in three groups. The 4 red and 6 blue balloons glow\", \"on_screen_text\": \"4 + 2 + 6\", \"narration\": \"Your turn! 4 red, 2 green, and 6 blue balloons. Which two make 10?\"}\n],\n\"check_question\": \"4 + 2 + 6. How many balloons altogether?\", \"answer\": \"12\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 11, \"notes\": \"The page has no pictures, so the animals and balloons are shown as simple icons. Problem 3 uses 8 + 2 = 10, then 10 + 3 = 13. The narration does not say the your-turn answer.\"}}",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.63,
+      "gunning_fog": 3.43,
+      "dale_chall": 5.06,
+      "spache": 1.89,
+      "pct_unfamiliar": 7.4,
+      "words": 68,
+      "sentences": 13,
+      "avg_sentence_len": 5.23,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 4.4,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 5,
+      "engagement": 4,
+      "errors": [
+        "Says \"The ten-frame is full!\" but the page has no ten-frame, so this refers to something the child cannot see.",
+        "Calls the 3 frogs the leftover addend and says \"add the 3 frogs\", which is fine, but calls the bugs, frogs, and tadpoles \"animals\" without noting that bugs are not obviously the same kind of animal; this is minor and matches the page.",
+        "Never states the final answer for problem 4 (12 balloons), so the second problem is left incomplete."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\"concept\": \"Make 10 first\", \"strategy\": \"find the two numbers that make 10, add them first, then add the last number (10 + __ = __)\", \"problem_taught\": \"3\", \"your_turn_problem\": \"4\",\n\"scenes\": [\n{\"visual\": \"A simple pond. 8 bug icons, 3 frog icons and 2 tadpole icons appear in three separate groups\", \"on_screen_text\": \"8 bugs, 3 frogs, 2 tadpoles\", \"narration\": \"Maddy goes to the pond. She catches 8 bugs, 3 frogs, and 2 tadpoles.\"},\n{\"visual\": \"The three groups stay on screen. A question mark appears over them\", \"on_screen_text\": \"8 + 3 + 2 = ?\", \"narration\": \"How many animals did she catch altogether? Let's make 10 first!\"},\n{\"visual\": \"The 8 bugs and the 2 tadpoles glow and slide together into two rows of 5 icons. A counting dot touches each one up to 10. The 3 frogs wait to the side\", \"on_screen_text\": \"8 + 2 = 10\", \"narration\": \"8 bugs and 2 tadpoles make 10. 8 plus 2 equals 10.\"},\n{\"visual\": \"The 10 icons shrink into the number 10. The 3 frog icons slide in beside it. A bouncing dot counts 11, 12, 13\", \"on_screen_text\": \"10 + 3 = 13\", \"narration\": \"Now add the 3 frogs. 10 plus 3 equals 13.\"},\n{\"visual\": \"13 animal icons in a row with the number 13 beneath\", \"on_screen_text\": \"Maddy caught 13 animals.\", \"narration\": \"Maddy caught 13 animals. Making 10 first helps!\"},\n{\"visual\": \"A party scene with 3 separate groups of balloon icons: 4 red, 2 green and 6 blue\", \"on_screen_text\": \"4 + 2 + 6 = ?\", \"narration\": \"Your turn! Molly has 4 red balloons. Kenny has 2 green. Dara has 6 blue. Which two make 10 first?\"}\n],\n\"check_question\": \"4 + 2 + 6. How many balloons altogether?\", \"answer\": \"12\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 8, \"notes\": \"Removed the ten-frame, which is not on the page. Now uses only the page's objects (bugs, frogs, tadpoles, balloons) as icons, grouped in 5s, and the page's own 10 + __ = __ line. Kept the word 'animals' because the page uses it. The your-turn answer (12) is deliberately not said in the narration, and no hint glow shows which two make 10; the answer appears only in the answer field.\"}}",
+    "metrics": {
+      "fk_grade": 0.7,
+      "reading_ease": 99.83,
+      "gunning_fog": 3.23,
+      "dale_chall": 5.99,
+      "spache": 2.36,
+      "pct_unfamiliar": 13.3,
+      "words": 75,
+      "sentences": 15,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 4.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

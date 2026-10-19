@@ -1,0 +1,34 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Students solve word problems with three addends by making ten with two of the addends first, then adding the third.",
+  "strategy": "Make 10 first (making ten strategy with three addends)",
+  "math_words": ["addends", "make ten"],
+  "problems": [
+    {
+      "id": "3",
+      "instruction": "Maddy goes to the pond and catches 8 bugs, 3 frogs, and 2 tadpoles. How many animals did she catch altogether?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["8", "3", "2"],
+      "solution_steps": "8 + 2 = 10, 10 + 3 = 13",
+      "answer": "13",
+      "template": "____ + ____ + ____ = ____, 10 + ____ = ____, Maddy caught ____ animals."
+    },
+    {
+      "id": "4",
+      "instruction": "Molly arrived at the party first with 4 red balloons. Kenny came next with 2 green balloons. Dara came last with 6 blue balloons. How many balloons did these friends bring?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["4", "2", "6"],
+      "solution_steps": "4 + 6 = 10, 10 + 2 = 12",
+      "answer": "12",
+      "template": "____ + ____ + ____ = ____, 10 + ____ = ____, There are ____ balloons."
+    }
+  ],
+  "uncertain": []
+}
+```

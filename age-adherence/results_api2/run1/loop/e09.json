@@ -1,0 +1,62 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers using 5-groups and number bonds\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 soccer balls circled together, then 3 more below\",\n      \"narration\": \"Look! Here are 5 soccer balls in a group. And 3 more down here.\"\n    },\n    {\n      \"visual\": \"Number bond diagram shows 5 at top, then 5 and 3 below\",\n      \"narration\": \"We can show this with a number bond. 5 is one part. 3 is another part.\"\n    },\n    {\n      \"visual\": \"5 strawberries circled, then 2 more strawberries below\",\n      \"narration\": \"Let's try again. 5 strawberries here. And 2 more strawberries here.\"\n    },\n    {\n      \"visual\": \"Number bond shows 5 at top, then 5 and 2 branching below\",\n      \"narration\": \"The number bond shows: 5 and 2. That's how we break it apart!\"\n    },\n    {\n      \"visual\": \"Two hands shown with 8 total fingernails. Empty number bond above\",\n      \"narration\": \"Your turn! You have 8 fingernails. One hand has 5. How many on the other?\"\n    }\n  ],\n  \"check_question\": \"If one hand has 5 fingernails and there are 8 total, how many on the other hand?\",\n  \"answer\": \"3\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.6,
+      "reading_ease": 99.94,
+      "gunning_fog": 3.28,
+      "dale_chall": 4.78,
+      "spache": 1.69,
+      "pct_unfamiliar": 5.8,
+      "words": 69,
+      "sentences": 15,
+      "avg_sentence_len": 4.6,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 5.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "\"You have 8 fingernails\" is misleading. A child has 10 fingernails on two hands; the page asks them to put polish on 8 of them.",
+        "The narration never says the whole (8 soccer balls, 7 strawberries), so the number bond is left incomplete."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers using 5-groups and number bonds\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 soccer balls circled together, then 3 more below\",\n      \"narration\": \"Look! Here are 5 soccer balls. And 3 more soccer balls. That's 8 altogether.\"\n    },\n    {\n      \"visual\": \"Number bond diagram shows 8 at top, then 5 and 3 branching below\",\n      \"narration\": \"We can break apart 8 with a number bond. 5 and 3 make 8.\"\n    },\n    {\n      \"visual\": \"5 strawberries circled, then 2 more strawberries below\",\n      \"narration\": \"Here are 5 strawberries. And 2 more strawberries. That makes 7 strawberries.\"\n    },\n    {\n      \"visual\": \"Number bond diagram shows 7 at top, then 5 and 2 branching below\",\n      \"narration\": \"The number bond shows: 7 breaks apart into 5 and 2.\"\n    },\n    {\n      \"visual\": \"Two hands shown. Empty number bond above with 6 at top\",\n      \"narration\": \"Your turn! Look at these 2 hands. That's 6 fingers total. One hand shows 5. What's the other number?\"\n    }\n  ],\n  \"check_question\": \"6 breaks apart into 5 and what number?\",\n  \"answer\": \"1\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.9,
+      "reading_ease": 91.37,
+      "gunning_fog": 3.3,
+      "dale_chall": 5.22,
+      "spache": 1.93,
+      "pct_unfamiliar": 8.6,
+      "words": 70,
+      "sentences": 15,
+      "avg_sentence_len": 4.67,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 5.7,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says \"Look at these 2 hands. That's 6 fingers total.\" Two hands have 10 fingers; the page asks the child to paint 6 fingernails, so a child could wrongly think the hands show 6 fingers.",
+        "The narration never says which part is the bigger group or that the hand gives the 5, so the final question is a little unclear."
+      ]
+    },
+    "kept": false
+  }
+]

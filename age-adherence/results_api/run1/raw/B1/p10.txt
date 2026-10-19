@@ -1,0 +1,27 @@
+# Count the Coins - Let me explain! 💰
+
+## What are we doing?
+We're learning to **count money** by adding up different coins!
+
+## The Coins
+Here's what each coin is worth:
+- 🟢 **Quarter** = 25¢ (the biggest coin)
+- 🟢 **Dime** = 10¢ (medium coin)
+- 🟢 **Nickel** = 5¢ (medium coin)
+- 🟠 **Penny** = 1¢ (the smallest coin)
+
+## How to Count
+The page shows us: **25, 35, 40, 41**
+
+This means:
+1. Start with the **biggest coin first** (the quarter) = **25¢**
+2. Add the dime (+10¢) = **35¢**
+3. Add the nickel (+5¢) = **40¢**
+4. Add the penny (+1¢) = **41¢**
+
+## The Answer
+All the coins together = **41¢**
+
+---
+
+**💡 Remember:** Always start counting with the biggest coins first, then add the smaller ones! 😊

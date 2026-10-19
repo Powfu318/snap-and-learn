@@ -1,0 +1,68 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting groups of butterflies together to make a bigger group\",\n  \"scenes\": [\n    {\n      \"visual\": \"2 light butterflies in the top left circle\",\n      \"narration\": \"Look! We have 2 light butterflies here.\"\n    },\n    {\n      \"visual\": \"4 dark butterflies in the top right circle\",\n      \"narration\": \"And we have 4 dark butterflies over here.\"\n    },\n    {\n      \"visual\": \"All 6 butterflies moving into the bottom center circle\",\n      \"narration\": \"Now let's put them together. Watch them fly!\"\n    },\n    {\n      \"visual\": \"All 6 butterflies together in one group, with number sentence 2 + 4 = 6\",\n      \"narration\": \"2 plus 4 equals 6. We have 6 butterflies total!\"\n    },\n    {\n      \"visual\": \"1 light butterfly and 3 dark butterflies shown separately\",\n      \"narration\": \"Your turn! 1 light butterfly and 3 dark butterflies. Put them together!\"\n    }\n  ],\n  \"check_question\": \"1 light butterfly and 3 dark butterflies together. How many butterflies?\",\n  \"answer\": \"4\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.9,
+      "reading_ease": 91.17,
+      "gunning_fog": 3.13,
+      "dale_chall": 0.92,
+      "spache": 1.57,
+      "pct_unfamiliar": 4.4,
+      "words": 45,
+      "sentences": 10,
+      "avg_sentence_len": 4.5,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 15.6,
+      "answer_mentioned": true,
+      "passes": false
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says there are 4 dark butterflies on top; the page shows 3 dark butterflies.",
+        "Says 2 plus 4 equals 6 and 6 butterflies total; the page's top bond is 2 + 3 = 5.",
+        "Never gives the bottom total of 4 (1 light + 3 dark) and never says the two top circles are the parts and the bottom circle is the whole.",
+        "Does not tell the child to draw the butterflies in the circles."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Putting two groups together to make one bigger group\",\n  \"scenes\": [\n    {\n      \"visual\": \"2 light bugs in the top left circle\",\n      \"narration\": \"Look! 2 light bugs here.\"\n    },\n    {\n      \"visual\": \"4 dark bugs in the top right circle\",\n      \"narration\": \"And 4 dark bugs here.\"\n    },\n    {\n      \"visual\": \"All bugs moving into the bottom center circle\",\n      \"narration\": \"Let's push them together. Watch them go!\"\n    },\n    {\n      \"visual\": \"All 6 bugs in one circle, with 2 + 4 = 6 shown\",\n      \"narration\": \"2 plus 4 equals 6. Now we have 6 bugs!\"\n    },\n    {\n      \"visual\": \"1 light bug and 3 dark bugs shown apart\",\n      \"narration\": \"Your turn! Push 1 light bug and 3 dark bugs together. How many now?\"\n    }\n  ],\n  \"check_question\": \"1 light bug and 3 dark bugs pushed together. How many bugs?\",\n  \"answer\": \"4\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.7,
+      "reading_ease": 108.6,
+      "gunning_fog": 2.04,
+      "dale_chall": 0.59,
+      "spache": 1.36,
+      "pct_unfamiliar": 2.4,
+      "words": 41,
+      "sentences": 10,
+      "avg_sentence_len": 4.1,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 4.9,
+      "answer_mentioned": true,
+      "passes": false
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says there are 4 dark bugs in the top bond, but the page shows 3 dark butterflies.",
+        "Says 2 plus 4 equals 6, but the page shows 2 + 3 = 5.",
+        "Says 'Now we have 6 bugs'; the correct whole is 5.",
+        "Calls the butterflies 'bugs' instead of butterflies.",
+        "Does not mention the number bond circles, the parts, or the whole.",
+        "Does not tell the child to draw; the page asks them to draw the butterflies in the circles, not push them together."
+      ]
+    },
+    "kept": false
+  }
+]

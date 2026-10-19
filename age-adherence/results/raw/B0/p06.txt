@@ -1,0 +1,14 @@
+This page teaches place value: the two digits of a two-digit number tell you how many tens and how many ones it has.
+
+The picture shows:
+- **3 tall sticks.** Each stick is a bundle of 10 ones, so 3 sticks = 3 tens (30).
+- **4 small cubes.** Each cube is 1 one, so 4 cubes = 4 ones.
+
+So there are 3 tens and 4 ones, which makes the number **34**.
+
+To fill in the blanks:
+- ___ tens: **3**
+- ___ ones: **4**
+- The number is **34**.
+
+The key idea is that the digit on the left stands for tens and the digit on the right stands for ones. In 34, the 3 is worth 30 and the 4 is worth 4.

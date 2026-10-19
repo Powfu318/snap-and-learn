@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Solving take-away problems\",\n  \"scenes\": [\n    {\n      \"visual\": \"12 blue birds sitting on a fence\",\n      \"narration\": \"Look! There are 12 birds on a fence.\"\n    },\n    {\n      \"visual\": \"5 birds flying away (shown as gray dotted circles)\",\n      \"narration\": \"Oh no! 5 birds fly away. Goodbye, birds!\"\n    },\n    {\n      \"visual\": \"7 blue birds remain on the fence\",\n      \"narration\": \"Now let's count the birds left. 1, 2, 3, 4, 5, 6, 7.\"\n    },\n    {\n      \"visual\": \"Number sentence: 12 minus 5 equals 7\",\n      \"narration\": \"12 minus 5 equals 7. That's our number sentence!\"\n    },\n    {\n      \"visual\": \"A fence with 10 birds, then 3 fly away\",\n      \"narration\": \"Your turn! 10 birds on a fence. 3 fly away. How many left?\"\n    }\n  ],\n  \"check_question\": \"10 birds minus 3 birds. How many birds are left?\",\n  \"answer\": \"7\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 0.5,
+      "spache": 1.29,
+      "pct_unfamiliar": 2.0,
+      "words": 51,
+      "sentences": 13,
+      "avg_sentence_len": 3.92,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

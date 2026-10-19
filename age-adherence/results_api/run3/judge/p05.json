@@ -1,0 +1,174 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written for teachers or parents, not for a child. It uses terms like 'number sense' and 'mental math strategy' and reads like a lesson summary rather than narration.",
+          "Says the 8 is shown as yellow circles and the 5 as red circles, but the first frame has 2 red counters, so it holds 8 yellow and 2 red."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says the 8 yellow and 5 red circles are all there, but the first frame already shows 2 red counters in it. The 5 red counters are not all in the second frame.",
+          "Says to 'move them over to join the 8 yellow circles', which does not match the page. The 2 counters are already in the first frame, so the page moves them to fill the first ten-frame.",
+          "Addresses the parent ('for your child'), which is not child-directed narration."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Says 'We have 3 more spots to make 10', but 8 needs only 2 more to make 10. This contradicts 8 + 2 = 10 and the rest of the narration."
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says there are 3 more spots to make 10 with 8; it takes 2 more (the frame has 2 empty spots). This contradicts the later 'move 2' and 8 + 2 = 10."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing lesson summary, not child-directed narration; wording such as 'mental math strategy' and 'number sense' is not suitable for children."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Addressed to a parent ('your child'), not the child. The juice-box analogy is loose. The text says 'we only need 2 more' and 'a group of 10', which is fine, but the yellow circles are described as 8 when 8 is correct; no math error."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says there are 3 more spots to make 10, but 8 needs 2 more to make 10. This also contradicts the later line about moving 2 counters."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4.67,
+      "engagement": 5,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "2/3",
+      "errors": [
+        "Written for teachers or parents, not for a child. It uses terms like 'number sense' and 'mental math strategy' and reads like a lesson summary rather than narration.",
+        "Says the 8 is shown as yellow circles and the 5 as red circles, but the first frame has 2 red counters, so it holds 8 yellow and 2 red."
+      ]
+    },
+    "B1": {
+      "age_fit": 2.33,
+      "accuracy": 3.67,
+      "focus": 4,
+      "engagement": 3,
+      "error_votes": "2/3",
+      "errors": [
+        "Says the 8 yellow and 5 red circles are all there, but the first frame already shows 2 red counters in it. The 5 red counters are not all in the second frame.",
+        "Says to 'move them over to join the 8 yellow circles', which does not match the page. The 2 counters are already in the first frame, so the page moves them to fill the first ten-frame.",
+        "Addresses the parent ('for your child'), which is not child-directed narration."
+      ]
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 2,
+      "focus": 4.33,
+      "engagement": 4.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'We have 3 more spots to make 10', but 8 needs only 2 more to make 10. This contradicts 8 + 2 = 10 and the rest of the narration."
+      ]
+    }
+  }
+}

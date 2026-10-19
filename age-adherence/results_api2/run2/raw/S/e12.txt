@@ -1,0 +1,25 @@
+```json
+{
+  "concept": "Number bonds show parts that make 5",
+  "scenes": [
+    {
+      "visual": "9 cats in a circle, with 5 circled and 4 below",
+      "narration": "Look at these cats! We can circle 5 cats. That's one part."
+    },
+    {
+      "visual": "The circled 5 and the 4 below, with a number bond diagram showing 5 and a blank box pointing to 5",
+      "narration": "We have 5 in this part. We have 4 in this part. A number bond shows the parts."
+    },
+    {
+      "visual": "7 bones: 5 on top, 2 on bottom, with number bond showing 5 and empty box both pointing to 7",
+      "narration": "Here are 7 bones. We split them into 5 and 2. That's a number bond for 7!"
+    },
+    {
+      "visual": "5 black dots on top, 1 black dot below, with empty boxes in the number bond",
+      "narration": "Your turn! Here are 5 dots and 1 dot. How many dots are there in all?"
+    }
+  ],
+  "check_question": "5 and 1. How many altogether?",
+  "answer": "6"
+}
+```

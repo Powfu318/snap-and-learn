@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Making number bonds with 5 as one part",
+  "scenes": [
+    {
+      "visual": "A domino with 5 dots on top and 3 dots on bottom",
+      "narration": "Look at this domino. It has 5 dots and 3 dots."
+    },
+    {
+      "visual": "The domino with boxes showing 5 and 3, connected to a number bond tree with 8 at top",
+      "narration": "5 and 3 make 8. We make a number bond to show it."
+    },
+    {
+      "visual": "Four dominoes: 5+3=8, 1+5=6, 5+2=7, 5+5=10",
+      "narration": "Look at all these dominoes. Each one has dots we can bond."
+    },
+    {
+      "visual": "Eight black dots arranged in a group: 5 in one part, 3 in another. Empty number bond tree above",
+      "narration": "Here are 8 dots. Circle 5 dots. Count the rest. Make a number bond!"
+    },
+    {
+      "visual": "Nine black dots arranged in a group: 5 in one part, 4 in another. Empty number bond tree above",
+      "narration": "Your turn! Look at these 9 dots. Circle 5. How many are left?"
+    }
+  ],
+  "check_question": "9 dots with 5 circled. How many more dots?",
+  "answer": "4"
+}
+```

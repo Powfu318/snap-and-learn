@@ -1,0 +1,8 @@
+{"concept": "Make a number bond with 5 as one part", "scenes": [
+{"visual": "A row of 5 dots, and below it a row of 3 dots", "narration": "Look! We have 5 dots on top. And 3 dots below."},
+{"visual": "A circle draws around the 5 dots in the top row", "narration": "Let's circle 5 dots. This is one group of 5."},
+{"visual": "A number bond appears: big box on the right, two small boxes on the left. 5 slides into the top small box and 3 into the bottom one", "narration": "This is a number bond. It shows parts and the whole. Put 5 in one part. Put 3 in the other part."},
+{"visual": "All 8 dots are counted one by one, starting from 5: 5, 6, 7, 8. Then 8 appears in the big box", "narration": "Now count all the dots. Start at 5. Then 6, 7, 8. Put 8 in the big box."},
+{"visual": "5 + 3 = 8 shown under the number bond", "narration": "5 plus 3 equals 8. The parts make the whole."},
+{"visual": "A row of 5 dots and a row of 2 dots, with an empty number bond", "narration": "Your turn! 5 dots and 2 dots. How many in all?"}
+], "check_question": "5 dots and 2 dots. How many dots in all?", "answer": "7"}

@@ -1,0 +1,93 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart 10 into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two hands appear on screen, fingers wiggling\",\n      \"narration\": \"Look at your two hands! You have 10 fingers.\"\n    },\n    {\n      \"visual\": \"Left hand shows 8 fingers up, right hand shows 2 fingers up\",\n      \"narration\": \"One hand has 8 fingers. The other hand has 2 fingers.\"\n    },\n    {\n      \"visual\": \"Ten-frame with 4 yellow circles in top row, 1 empty box in corner\",\n      \"narration\": \"See this ten-frame? It shows 10 boxes. Some are filled, some are empty.\"\n    },\n    {\n      \"visual\": \"Number sentence appears: 10 = 8 + 2\",\n      \"narration\": \"8 plus 2 equals 10. We broke 10 into 8 and 2.\"\n    },\n    {\n      \"visual\": \"Two hands again: 5 fingers on left, 5 fingers on right\",\n      \"narration\": \"Your turn! Both hands up. How many on each hand?\"\n    }\n  ],\n  \"check_question\": \"If one hand has 5 fingers and the other has 5, how many fingers total?\",\n  \"answer\": \"10 fingers\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.8,
+      "reading_ease": 108.7,
+      "gunning_fog": 2.0,
+      "dale_chall": 0.51,
+      "spache": 1.37,
+      "pct_unfamiliar": 1.8,
+      "words": 56,
+      "sentences": 12,
+      "avg_sentence_len": 4.67,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Says one hand has 8 fingers and the other has 2; a hand has 5 fingers, so this is wrong and teaches a false fact.",
+        "Does not say the ten-frame shows 4 dots and that 6 more make 10; it only says 'some are filled, some are empty'.",
+        "Says 'Look at your two hands' and then asks 'How many on each hand?', but the hands on the page show 5 and 5, which conflicts with the 8 and 2 split in the narration.",
+        "Does not connect the ten-frame to the equation 10 = 8 + 2; the ten-frame shows 4 and 6, a different split."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart 10 into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"Ten-frame appears with 4 yellow circles filled in top row\",\n      \"narration\": \"Here is a ten-frame. It has 10 boxes. See 4 circles?\"\n    },\n    {\n      \"visual\": \"6 more yellow circles fill the remaining boxes\",\n      \"narration\": \"Now we add 6 more circles. Let's count: 4 plus 6 equals 10.\"\n    },\n    {\n      \"visual\": \"Number sentence appears below ten-frame: 10 = 8 + 2\",\n      \"narration\": \"Here is another way to break apart 10. 8 plus 2 equals 10.\"\n    },\n    {\n      \"visual\": \"Two open hands appear side by side\",\n      \"narration\": \"10 can be many things! You have 10 fingers on two hands.\"\n    },\n    {\n      \"visual\": \"Blank number sentence: 10 = ___ + ___\",\n      \"narration\": \"Your turn! How can you break apart 10?\"\n    }\n  ],\n  \"check_question\": \"Can you break 10 into two groups? What numbers work?\",\n  \"answer\": \"Many answers work, like 8 and 2, or 4 and 6, or 5 and 5.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 0.81,
+      "spache": 1.58,
+      "pct_unfamiliar": 3.4,
+      "words": 58,
+      "sentences": 11,
+      "avg_sentence_len": 5.27,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 1.7,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "errors": [
+        "The narration says 'Now we add 6 more circles' and says 'Let's count' without showing or explaining where the 6 go, but the math is correct (4+6=10).",
+        "The ten-frame is described as having '10 boxes' which is correct; no numeric errors found."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart 10 into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"Ten-frame with 4 yellow circles in the top row, 6 empty boxes below\",\n      \"narration\": \"Here is a ten-frame. It has 10 boxes. We see 4 circles.\"\n    },\n    {\n      \"visual\": \"6 more yellow circles appear filling the remaining 6 empty boxes\",\n      \"narration\": \"Now 6 more circles fill the rest. 1, 2, 3, 4, 5, 6. All full!\"\n    },\n    {\n      \"visual\": \"Number sentence appears: 4 + 6 = 10\",\n      \"narration\": \"4 plus 6 equals 10. We can break apart 10 this way.\"\n    },\n    {\n      \"visual\": \"Number sentence appears: 10 = 8 + 2. Two hands below show 10 fingers\",\n      \"narration\": \"Here is another way. 10 equals 8 plus 2. Look at these 10 fingers!\"\n    },\n    {\n      \"visual\": \"Blank number sentence appears: 10 = ___ + ___\",\n      \"narration\": \"What other numbers make 10? You decide!\"\n    }\n  ],\n  \"check_question\": \"What two numbers make 10?\",\n  \"answer\": \"Many answers work, like 5 and 5, or 7 and 3, or 9 and 1.\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.7,
+      "reading_ease": 99.73,
+      "gunning_fog": 2.2,
+      "dale_chall": 0.75,
+      "spache": 1.5,
+      "pct_unfamiliar": 3.3,
+      "words": 61,
+      "sentences": 13,
+      "avg_sentence_len": 4.69,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 1.6,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says \"Now 6 more circles fill the rest. 1, 2, 3, 4, 5, 6,\" which is fine, but the page's ten-frame shows only 4 dots, so the 6 more are not pictured; this is a minor mismatch rather than a math error."
+      ]
+    },
+    "kept": true
+  }
+]

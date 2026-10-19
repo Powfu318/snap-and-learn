@@ -1,0 +1,178 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Says \"Penny equals 1 cents\" (grammar error)",
+          "Dime line says \"1 dime (25 plus 10 equals 35 cents)\", which mislabels the running total as the dime's value",
+          "Calls the page a lesson overview with teacher language, not narration for a child"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says \"Penny equals 1 cents\" and \"40 cents + 1 cents\" (grammar error)",
+          "Addressed to the parent (\"Your child\"), not to the child",
+          "Calls the quarter the \"biggest coin\" without explaining that it is worth the most, not the physically largest"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says \"1 cents\" and \"40 cents + 1 cents\" (should be 1 cent)",
+          "Addressed to a parent (\"Your child\"), not to the child, and uses written headings and formatting that don't work when heard aloud"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says \"Penny equals 1 cents\" (should be 1 cent)",
+          "Uses words like \"denominations\" and \"Learning Strategy\", teacher language a child wouldn't follow",
+          "Claims counting from the largest coin is easier than adding all the values at once, which is unsupported"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says '1 cents' for penny instead of '1 cent' (repeated, grammatical error a child could learn)",
+          "Written as a parent-facing document ('Your child'), not narration to a child"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Says '1 cents' instead of '1 cent'",
+          "Uses teacher/adult language such as 'denominations' and 'Students'",
+          "Claims counting is easier than adding all values at once, which is an unsupported claim"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1.33,
+      "accuracy": 3.67,
+      "focus": 3.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says \"Penny equals 1 cents\" (grammar error)",
+        "Dime line says \"1 dime (25 plus 10 equals 35 cents)\", which mislabels the running total as the dime's value",
+        "Calls the page a lesson overview with teacher language, not narration for a child"
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 3.67,
+      "focus": 4,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says \"Penny equals 1 cents\" and \"40 cents + 1 cents\" (grammar error)",
+        "Addressed to the parent (\"Your child\"), not to the child",
+        "Calls the quarter the \"biggest coin\" without explaining that it is worth the most, not the physically largest"
+      ]
+    }
+  }
+}

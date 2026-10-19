@@ -1,0 +1,170 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says \"2 is 4 and 2\", which is wrong. It should be \"6 is 2 and 4\".",
+          "Written as a teacher-facing worksheet summary rather than narration a child can follow aloud."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'We can show this with a number bond. 6 equals 5 plus 1.' This blurs the number bond and the number sentence, which are two different ways to show the idea."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "States the first cars line as '2 is 4 and 2'. The correct sentence is '6 is 2 and 4'."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says 'First line: 2 is 4 and 2', which is wrong; the key fact is 6 is 2 and 4",
+          "Calls the cars 'blue' (big) and 'orange' (small), which does not match the page; the cars are a mix of colors and sizes",
+          "Written as a teacher's worksheet summary with terms like 'decomposition' and 'composition' and not as narration for a child"
+        ]
+      },
+      "B1": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says the big cars are the blue ones and the small cars are the orange ones, but the page shows mixed colors and does not say this",
+          "Says the 5 cornstalks are 'in one group' and 1 'alone', which is acceptable but leaves out the rows",
+          "Closing line about sharing things in different ways is an odd analogy"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Says 'The 6 broke apart into 2 groups', then later breaks 6 into 2 and 4, which could confuse a child about the number of parts",
+          "Does not mention the 'is ... and' sentence for the cars, though it does give 6 = 2 + 4"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 4.33,
+      "focus": 4.67,
+      "engagement": 4.67,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'First line: 2 is 4 and 2', which is wrong; the key fact is 6 is 2 and 4",
+        "Calls the cars 'blue' (big) and 'orange' (small), which does not match the page; the cars are a mix of colors and sizes",
+        "Written as a teacher's worksheet summary with terms like 'decomposition' and 'composition' and not as narration for a child"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4.67,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3.33,
+      "accuracy": 3.67,
+      "focus": 4,
+      "engagement": 3.33,
+      "error_votes": "1/3",
+      "errors": []
+    }
+  }
+}

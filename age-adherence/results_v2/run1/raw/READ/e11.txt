@@ -1,0 +1,38 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, engageny), Grade 1 Module 1, Lesson 1 Exit Ticket",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "The child looks at pictures arranged as a row of 5 and a second row with fewer objects, and fills in a number bond that uses 5 as one part, the other row as the other part, and the total as the whole.",
+  "strategy": "Number bond with 5-groups: the full row of 5 is one part, the remaining objects are the other part, and the whole is the total of both rows.",
+  "math_words": ["number bond", "part", "whole", "5 as one part"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Make a number bond for the pictures that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "football", "count": 9, "arrangement": "a row of 5 footballs on top and a row of 4 footballs below"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top row 5 footballs, bottom row 4 footballs. 5 + 4 = 9. Number bond: whole 9 (top box), parts 5 and 4 (bottom boxes, either order).",
+      "answer": "Whole 9; parts 5 and 4"
+    },
+    {
+      "id": "2",
+      "instruction": "Make a number bond for the pictures that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "cleat (soccer or football shoe)", "count": 7, "arrangement": "a row of 5 cleats on top and a row of 2 cleats below"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top row 5 cleats, bottom row 2 cleats. 5 + 2 = 7. Number bond: whole 7 (top box), parts 5 and 2 (bottom boxes, either order).",
+      "answer": "Whole 7; parts 5 and 2"
+    }
+  ],
+  "uncertain": [
+    "The shoes are drawn as cleats; unsure whether they are soccer or football cleats, so a child could just call them shoes or cleats.",
+    "The instruction is printed once above both problems, and each problem has an empty number bond (one top box, two bottom boxes). No numbers are printed in the boxes.",
+    "Either order of the two parts in the bottom boxes should be fine; the page does not specify."
+  ]
+}

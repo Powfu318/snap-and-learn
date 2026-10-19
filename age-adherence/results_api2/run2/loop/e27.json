@@ -1,0 +1,58 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"21 shown as 2 tens and 1 one using place value disks\",\n      \"narration\": \"Look! We have 21. That's 2 tens and 1 one.\"\n    },\n    {\n      \"visual\": \"9 ones shown as individual disks next to the 21\",\n      \"narration\": \"Now we're adding 9. Let's see what happens.\"\n    },\n    {\n      \"visual\": \"The 1 one and 9 ones move together, combining into 10\",\n      \"narration\": \"Watch! The 1 one plus 9 ones makes 10. We made a ten!\"\n    },\n    {\n      \"visual\": \"3 tens shown together (the original 2 tens plus the new ten from combining)\",\n      \"narration\": \"Now we have 3 tens total. 30! So 21 plus 9 equals 30.\"\n    },\n    {\n      \"visual\": \"22 as 2 tens and 2 ones, with 9 ones approaching\",\n      \"narration\": \"Your turn! We have 22. We're adding 9. Can you make a ten?\"\n    }\n  ],\n  \"check_question\": \"22 plus 9 equals what?\",\n  \"answer\": \"31\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.9,
+      "reading_ease": 116.96,
+      "gunning_fog": 2.08,
+      "dale_chall": 4.66,
+      "spache": 1.55,
+      "pct_unfamiliar": 5.3,
+      "words": 57,
+      "sentences": 15,
+      "avg_sentence_len": 3.8,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'The 1 one plus 9 ones makes 10' and 'Now we have 3 tens total' \u2014 correct (2 tens + 1 ten = 3 tens), no actual math error, but it covers only 21 + 9 and does not give the answer to 22 + 9 (31); it leaves the child's turn unfinished."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"21 shown as 2 tens and 1 one using place value disks\",\n      \"narration\": \"Look! We have 21. That's 2 tens and 1 one.\"\n    },\n    {\n      \"visual\": \"9 ones shown as individual disks next to the 21\",\n      \"narration\": \"Now we're adding 9. Let's see what happens.\"\n    },\n    {\n      \"visual\": \"The 1 one and 9 ones move together, combining into 10\",\n      \"narration\": \"Watch! The 1 one plus 9 ones makes 10. We made a ten!\"\n    },\n    {\n      \"visual\": \"3 tens shown together (the original 2 tens plus the new ten from combining)\",\n      \"narration\": \"Now we have 3 tens total. 21 plus 9 equals 30.\"\n    },\n    {\n      \"visual\": \"22 shown as 2 tens and 2 ones, with 9 ones approaching\",\n      \"narration\": \"Now let's try 22 plus 9. We start with 22.\"\n    },\n    {\n      \"visual\": \"The 2 ones and 9 ones move together, making 11. That's 1 ten and 1 one. Count all the tens: 3 tens and 1 one.\",\n      \"narration\": \"We add 9. The 2 ones plus 9 ones makes 11. That's 1 new ten and 1 one. So 22 plus 9 equals 31.\"\n    }\n  ],\n  \"check_question\": \"What is 28 plus 2?\",\n  \"answer\": \"30\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.8,
+      "reading_ease": 116.75,
+      "gunning_fog": 2.16,
+      "dale_chall": 5.12,
+      "spache": 1.88,
+      "pct_unfamiliar": 7.9,
+      "words": 76,
+      "sentences": 16,
+      "avg_sentence_len": 4.75,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

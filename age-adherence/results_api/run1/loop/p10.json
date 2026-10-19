@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Counting coins by starting with the biggest\",\n  \"scenes\": [\n    {\n      \"visual\": \"A quarter, dime, nickel, and penny appear one by one\",\n      \"narration\": \"Let's learn about coins! Here's a quarter. It's worth 25 cents.\"\n    },\n    {\n      \"visual\": \"All four coins show: quarter (25\u00a2), dime (10\u00a2), nickel (5\u00a2), penny (1\u00a2)\",\n      \"narration\": \"A dime is 10 cents. A nickel is 5 cents. A penny is 1 cent.\"\n    },\n    {\n      \"visual\": \"The quarter is highlighted, then numbers appear: 25\",\n      \"narration\": \"Start with the biggest coin. It's the quarter. That's 25.\"\n    },\n    {\n      \"visual\": \"Each coin lights up in order: quarter, dime, nickel, penny with running total\",\n      \"narration\": \"Now count up. 25, then add the dime. 35. Add the nickel. 40. Add the penny. 41 cents total!\"\n    },\n    {\n      \"visual\": \"All four coins with '41\u00a2' displayed below them\",\n      \"narration\": \"See? We counted from the biggest coin. That makes it easy!\"\n    },\n    {\n      \"visual\": \"Three coins appear: a quarter, dime, and penny\",\n      \"narration\": \"Your turn! Count these coins. Start big. What's the total?\"\n    }\n  ],\n  \"check_question\": \"What's the total of 1 quarter, 1 dime, and 1 penny?\",\n  \"answer\": \"36 cents\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.0,
+      "reading_ease": 109.21,
+      "gunning_fog": 1.8,
+      "dale_chall": 0.58,
+      "spache": 1.27,
+      "pct_unfamiliar": 2.6,
+      "words": 76,
+      "sentences": 23,
+      "avg_sentence_len": 3.3,
+      "max_sentence_len": 6,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "errors": [
+        "Says 'Start with the biggest coin' and calls the quarter the biggest in value, which is fine, but the closing 'Count these coins... What's the total?' invites the child to find a total that was already given as 41 cents, which is slightly confusing.",
+        "Says 'Count these coins. Start big.' after already answering the page's question (41 cents), so it is redundant rather than a factual error."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Counting coins by starting with the biggest\",\n  \"scenes\": [\n    {\n      \"visual\": \"A quarter, dime, nickel, and penny appear one by one\",\n      \"narration\": \"Let's learn about coins! Here's a quarter. It's worth 25 cents.\"\n    },\n    {\n      \"visual\": \"All four coins show: quarter (25\u00a2), dime (10\u00a2), nickel (5\u00a2), penny (1\u00a2)\",\n      \"narration\": \"A dime is 10 cents. A nickel is 5 cents. A penny is 1 cent.\"\n    },\n    {\n      \"visual\": \"The quarter is highlighted, then numbers appear: 25\",\n      \"narration\": \"Start with the biggest coin. It's the quarter. That's 25.\"\n    },\n    {\n      \"visual\": \"Each coin lights up in order: quarter, dime, nickel, penny with running total\",\n      \"narration\": \"Now count up. 25, then add the dime. 35. Add the nickel. 40. Add the penny. 41 cents total!\"\n    },\n    {\n      \"visual\": \"All four coins with '41\u00a2' displayed below them\",\n      \"narration\": \"We counted from the biggest coin first. That makes it easy!\"\n    },\n    {\n      \"visual\": \"A different set of coins appears: quarter, dime, and nickel\",\n      \"narration\": \"Try this! Start with the biggest coin. Count up from there.\"\n    }\n  ],\n  \"check_question\": \"Start with the quarter. Count up. What's the total?\",\n  \"answer\": \"40 cents\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.0,
+      "reading_ease": 109.21,
+      "gunning_fog": 1.8,
+      "dale_chall": 0.39,
+      "spache": 1.21,
+      "pct_unfamiliar": 1.3,
+      "words": 77,
+      "sentences": 21,
+      "avg_sentence_len": 3.67,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

@@ -1,0 +1,35 @@
+# Lesson 1 Problem Set: 1-2 Explanation
+
+This is a **first-grade math worksheet** focused on solving **word problems with three addends** (numbers being added together), where two of the addends make ten.
+
+## Problem 1: Bill's Fruit Purchase
+
+**Story:** Bill bought 1 apple, 9 bananas, and 6 pears.
+
+**Visual Learning:**
+- The worksheet shows circles representing each fruit
+- Students can see the grouping: apples + bananas grouped together = 10, plus pears
+
+**Solution Process:**
+1. **Group to make 10:** 1 + 9 = 10 (this combination makes ten)
+2. **Add remaining:** 10 + 6 = 16
+3. **Answer:** Bill bought **16 pieces of fruit**
+
+---
+
+## Problem 2: Maria's Birthday Toys
+
+**Story:** Maria receives 4 dollars, 7 balls, and 3 games.
+
+**Solution Process:**
+Students must:
+1. Fill in: ___ + ___ + ___ = ___
+2. Identify which two numbers make 10 (7 + 3 = 10)
+3. Complete: 10 + ___ = ___
+4. **Answer:** Maria received **14 toys**
+
+---
+
+## Key Learning Strategy
+
+The worksheet emphasizes finding **combinations that make 10** first, then adding the remaining number—a fundamental early math strategy that makes addition easier and builds number sense.

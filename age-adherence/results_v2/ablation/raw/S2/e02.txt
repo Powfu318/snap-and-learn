@@ -1,0 +1,41 @@
+{
+  "concept": "Count each row, then say which number is more",
+  "strategy": "count the objects in each line, write how many in the box, then say '___ is more than ___'",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "A top row of 5 cone shells and a bottom row of 6 scallop shells, each row in a line",
+      "on_screen_text": "",
+      "narration": "Look at all these shells! Which row has more?"
+    },
+    {
+      "visual": "A bouncing dot touches each of the 5 cone shells one at a time. A box at the end of the row shows 5.",
+      "on_screen_text": "5",
+      "narration": "Let's count the cone shells. 1, 2, 3, 4, 5. We write 5 in the box."
+    },
+    {
+      "visual": "A bouncing dot touches each of the 6 scallop shells one at a time. A box at the end of the row shows 6.",
+      "on_screen_text": "6",
+      "narration": "Now count the scallop shells. 1, 2, 3, 4, 5, 6. We write 6 in the box."
+    },
+    {
+      "visual": "Each of the 5 cone shells is joined by a line to a scallop shell. 1 scallop shell is left over and glows. Below the rows: 6 is more than 5.",
+      "on_screen_text": "6 is more than 5",
+      "narration": "Match each cone shell to a scallop shell. One scallop shell is left over! So 6 is more than 5."
+    },
+    {
+      "visual": "A top row of 7 crabs close together and a bottom row of 5 starfish spaced far apart",
+      "on_screen_text": "___ is more than ___",
+      "narration": "Your turn! Count the crabs. Then count the starfish. Which number is more?"
+    }
+  ],
+  "check_question": "Count the crabs and the starfish. Which number is more than the other?",
+  "answer": "7 is more than 5 (7 crabs, 5 starfish)",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Image matches the page reading: problem 1 has 5 cone shells and 6 scallop shells. The your-turn problem 2 has 7 crabs and 5 starfish, and its answer is not given in the narration. Problem 2 is a good your-turn choice because the starfish row is spread out and looks longer, so the child has to count."
+  }
+}

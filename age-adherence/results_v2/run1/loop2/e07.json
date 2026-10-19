@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Break 6 into two smaller groups, then write it as a number sentence\",\n  \"strategy\": \"break a total of 6 into two parts and write it as addition number sentences, with the total on either side of the equals sign (3 + 3 = 6 and 6 = 3 + 3)\",\n  \"problem_taught\": \"1 (unnumbered)\",\n  \"your_turn_problem\": \"2 (unnumbered)\",\n  \"scenes\": [\n    {\n      \"visual\": \"6 gecko icons in 2 rows of 3, a bouncing dot counts them 1 to 6\",\n      \"on_screen_text\": \"6\",\n      \"narration\": \"Look at all these geckos! Let's count them. There are 6 geckos.\"\n    },\n    {\n      \"visual\": \"The top row of 3 geckos gets black spots and a circle around it. The bottom row of 3 plain geckos gets its own circle.\",\n      \"on_screen_text\": \"3   3\",\n      \"narration\": \"3 geckos have black spots. 3 geckos have no spots.\"\n    },\n    {\n      \"visual\": \"The two circled groups slide together. The equation 3 + 3 = 6 appears, with the 6 filling an empty box.\",\n      \"on_screen_text\": \"3 + 3 = 6\",\n      \"narration\": \"Put them together. 3 plus 3 equals 6. That is a number sentence!\"\n    },\n    {\n      \"visual\": \"The 6 geckos split back into 3 and 3. The equation 6 = 3 + 3 appears, with the 6 filling an empty box on the left.\",\n      \"on_screen_text\": \"6 = 3 + 3\",\n      \"narration\": \"Now break them apart. 6 equals 3 plus 3. Same geckos, new way to write it!\"\n    },\n    {\n      \"visual\": \"A tree with 4 monkey icons on it and 2 monkey icons napping beside it. Two rows of empty boxes: box = box + box, and box + box = box.\",\n      \"on_screen_text\": \"6 monkeys: 4 and 2\",\n      \"narration\": \"Your turn! There are 6 monkeys. 4 are swinging on the tree. 2 are taking a nap. Fill the boxes. Write a number sentence!\"\n    }\n  ],\n  \"check_question\": \"6 monkeys: 4 are swinging and 2 are napping. What number sentences can you write?\",\n  \"answer\": \"6 = 4 + 2 and 4 + 2 = 6 (2 + 4 = 6 and 6 = 2 + 4 also work)\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 11,\n    \"notes\": \"The page does not clearly show which 3 geckos have spots, so the video shows the top row spotted and the bottom row plain. The narration does not name the rows. The your-turn answer is not given in the narration.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": 0.4,
+      "reading_ease": 100.54,
+      "gunning_fog": 1.88,
+      "dale_chall": 5.33,
+      "spache": 1.96,
+      "pct_unfamiliar": 9.3,
+      "words": 75,
+      "sentences": 17,
+      "avg_sentence_len": 4.41,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 1.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

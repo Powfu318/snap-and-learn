@@ -1,0 +1,11 @@
+Hi there! This page is a math story about birds. Let's read it together.
+
+The story says: There are 12 birds on a fence. Then 5 birds fly away. How many birds are left on the fence?
+
+Look at the row of circles. The blue circles are the birds that stay on the fence, and the gray dotted circles are the birds that fly away. Let's count them. The blue ones are 1, 2, 3, 4, 5, 6, 7, so 7 birds stay. The gray ones are 1, 2, 3, 4, 5, so 5 birds fly away. And 7 plus 5 makes 12, which is how many birds there were at the start.
+
+When some things go away, we use a math sign called subtraction. The sentence at the bottom says 12 minus 5 equals ___. Start with 12 and take away 5, and you get 7.
+
+So there are 7 birds left on the fence!
+
+Want to try one? If there are 10 cookies and you eat 3, how many are left? Count back from 10 three times, and you should get 7.

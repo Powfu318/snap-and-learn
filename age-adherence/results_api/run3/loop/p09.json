@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Adding by tens and ones separately\",\n  \"scenes\": [\n    {\n      \"visual\": \"The problem 46 + 27 = ? appears with a question mark\",\n      \"narration\": \"Let's add 46 plus 27. How can we do this?\"\n    },\n    {\n      \"visual\": \"A chart shows: Tens column has 4 and 2, Ones column has 6 and 7\",\n      \"narration\": \"First, we split the numbers by tens and ones. 46 has 4 tens and 6 ones. 27 has 2 tens and 7 ones.\"\n    },\n    {\n      \"visual\": \"The ones column (6 and 7) is highlighted. Numbers show: 6 plus 7 equals 13\",\n      \"narration\": \"Let's add the ones first. 6 plus 7 equals 13. That's 1 ten and 3 ones!\"\n    },\n    {\n      \"visual\": \"The tens column shows: 4 tens plus 2 tens plus 1 ten equals 7 tens\",\n      \"narration\": \"Now add the tens. 4 tens plus 2 tens plus 1 ten equals 7 tens.\"\n    },\n    {\n      \"visual\": \"The answer appears: 46 + 27 = 73. Show 7 tens and 3 ones\",\n      \"narration\": \"7 tens and 3 ones makes 73. So 46 plus 27 equals 73!\"\n    },\n    {\n      \"visual\": \"A new problem: 35 + 28 = ? with a chart ready for filling\",\n      \"narration\": \"Your turn! What is 35 plus 28? Use tens and ones to find it.\"\n    }\n  ],\n  \"check_question\": \"What is 35 plus 28?\",\n  \"answer\": \"63\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.4,
+      "reading_ease": 115.64,
+      "gunning_fog": 2.6,
+      "dale_chall": 5.15,
+      "spache": 2.02,
+      "pct_unfamiliar": 7.7,
+      "words": 91,
+      "sentences": 15,
+      "avg_sentence_len": 6.07,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

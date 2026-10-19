@@ -1,0 +1,28 @@
+# Let me explain this page in a simple way! 🌽🚗
+
+## **Problem 1: The Cornstalks**
+Look at the picture! There are **6 cornstalks total**.
+- **5 are standing together** in one group
+- **1 is standing alone** in another group
+
+So we can write: **6 = 5 + 1**
+
+The circles below show the same idea - one big circle on top (that's 6), and two circles below (5 and 1).
+
+---
+
+## **Problem 2: The Cars** 🚗
+There are **6 cars on the road**.
+- **2 cars are BIG** (the blue ones)
+- **4 cars are SMALL** (the orange ones)
+
+So we can write: **6 = 2 + 4**
+
+---
+
+## **Why does this matter?**
+We're learning that the same number (6) can be split up into different groups! 
+- 6 can be 5 + 1
+- 6 can also be 2 + 4
+
+It's like learning that you can share things in different ways! 😊

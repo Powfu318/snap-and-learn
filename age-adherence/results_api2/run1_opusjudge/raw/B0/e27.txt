@@ -1,0 +1,31 @@
+# Lesson 6 Homework: Addition with Place Value
+
+This is a **2nd grade mathematics worksheet** focused on **two-digit addition strategies** using place value understanding.
+
+## Structure:
+
+### **Problem Set 1 (Part A & B)**
+Simple addition problems designed to be solved **mentally** when possible:
+- Single-digit + single-digit (4+9)
+- Multiples of 10 + single-digit (30+9)
+- Two-digit + single-digit (34+9, 26+8)
+- Two-digit + two-digit (34+49, 26+58)
+
+### **Problem Set 2 (Parts A-I)**
+More complex two-digit addition problems that typically require **composing a ten** (regrouping):
+- Problems like 21+9, 28+2, 32+16, 47+23, etc.
+
+## Key Learning Objectives:
+
+1. **Mental Math**: Recognize which problems can be solved without manipulatives
+2. **Place Value Strategies**: Use a place value chart and disks to visualize:
+   - Tens and ones
+   - When ones combine to make 10 (composing a ten)
+3. **Flexible Problem-Solving**: Develop multiple strategies for addition
+
+## How to Use:
+Students should use **place value disks** (physical or drawn) to represent the tens and ones, physically showing when ones combine to make a new ten.
+
+---
+
+*This is from the Eureka Math curriculum, licensed under Creative Commons.*

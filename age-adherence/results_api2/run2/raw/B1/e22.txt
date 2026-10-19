@@ -1,0 +1,35 @@
+# Let me explain this homework page in a simple way!
+
+## **Problem 3: Mary's Stickers** 🌟
+
+Mary got three different types of stickers as rewards:
+- **7 puffy stickers** (the bumpy ones!)
+- **6 smelly stickers** (the ones that smell yummy)
+- **3 flat stickers** (the regular smooth ones)
+
+**What we need to do:** Count them all together!
+
+The blanks show us how to solve it:
+- **7 + 6 + 3 = ?**
+- First add: 7 + 6 = 13
+- Then add: 13 + 3 = **16 stickers total!** ✨
+
+---
+
+## **Problem 4: Jim at the Table** 👥
+
+There were already people sitting at a table:
+- **4 teachers**
+- **9 children**
+
+Then **Jim sat down too!**
+
+**What we need to do:** Count everyone!
+
+The blanks show us:
+- **4 + 9 = 13** people were already there
+- Then add Jim: **13 + 1 = 14 people** at the table! 
+
+---
+
+**The big idea:** We're practicing adding three numbers together! 🎉

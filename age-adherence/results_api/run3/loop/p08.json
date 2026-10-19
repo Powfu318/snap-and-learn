@@ -1,0 +1,61 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Reading a clock to tell time on the hour and half past\",\n  \"scenes\": [\n    {\n      \"visual\": \"First clock with short hand on 12 and long hand on 12\",\n      \"narration\": \"Look at this clock! The short hand points to 12. The long hand points to 12.\"\n    },\n    {\n      \"visual\": \"Zoom in on the short hand, highlight it\",\n      \"narration\": \"The short hand tells us the hour. It's pointing to 12.\"\n    },\n    {\n      \"visual\": \"Zoom in on the long hand, highlight it\",\n      \"narration\": \"The long hand tells us the minutes. It's pointing to 12 too.\"\n    },\n    {\n      \"visual\": \"First clock with both hands, show '12 o'clock' label below\",\n      \"narration\": \"When both hands point to 12, the time is 12 o'clock.\"\n    },\n    {\n      \"visual\": \"Second clock with short hand between 1 and 2, long hand on 6\",\n      \"narration\": \"Now look at this clock. The short hand is between 1 and 2. The long hand points to 6.\"\n    },\n    {\n      \"visual\": \"Second clock highlighted, show 'half past 1' label below\",\n      \"narration\": \"When the long hand points to 6, it means half past. This is half past 1.\"\n    }\n  ],\n  \"check_question\": \"The long hand points to 6. What does that mean?\",\n  \"answer\": \"It means half past the hour.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.4,
+      "reading_ease": 115.64,
+      "gunning_fog": 2.6,
+      "dale_chall": 0.32,
+      "spache": 1.45,
+      "pct_unfamiliar": 0.0,
+      "words": 85,
+      "sentences": 13,
+      "avg_sentence_len": 6.54,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 2,
+      "errors": [
+        "Says the first clock has both hands pointing to 12 and shows 12 o'clock; the page shows the short hand at 3 and the long hand at 12, so the time is 3 o'clock.",
+        "Says the short hand on the second clock is between 1 and 2; it is between 7 and 8.",
+        "Says the second clock is half past 1; the page shows half past 7 (7:30).",
+        "Says the short hand points to 12 on the first clock, but it points to 3."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Reading a clock to tell time on the hour and half past\",\n  \"scenes\": [\n    {\n      \"visual\": \"First clock with short hand on 3 and long hand on 12\",\n      \"narration\": \"Look at this clock! The short hand points to 3. The long hand points to 12.\"\n    },\n    {\n      \"visual\": \"Zoom in on the short hand pointing to 3\",\n      \"narration\": \"The short hand tells us the hour. It points to 3.\"\n    },\n    {\n      \"visual\": \"Zoom in on the long hand pointing to 12\",\n      \"narration\": \"The long hand tells us the minutes. It points to 12.\"\n    },\n    {\n      \"visual\": \"First clock with both hands, show '3 o'clock' label below\",\n      \"narration\": \"When the long hand points to 12, the time is 3 o'clock.\"\n    },\n    {\n      \"visual\": \"Second clock with short hand between 7 and 8, long hand on 6\",\n      \"narration\": \"Now look at this clock. The short hand is between 7 and 8. The long hand points to 6.\"\n    },\n    {\n      \"visual\": \"Second clock highlighted, show 'half past 7' label below\",\n      \"narration\": \"When the long hand points to 6, it means half past. What time is it?\"\n    }\n  ],\n  \"check_question\": \"The short hand is between 7 and 8, and the long hand points to 6. What time is it?\",\n  \"answer\": \"Half past 7.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.4,
+      "reading_ease": 115.64,
+      "gunning_fog": 2.6,
+      "dale_chall": 0.32,
+      "spache": 1.44,
+      "pct_unfamiliar": 0.0,
+      "words": 84,
+      "sentences": 13,
+      "avg_sentence_len": 6.46,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

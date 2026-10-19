@@ -1,0 +1,8 @@
+{"concept": "Breaking apart 5 into 2 smaller groups", "scenes": [
+{"visual": "5 cats in the grass, 3 sleeping with zzz and 2 sitting awake. Five circles shown above them.", "narration": "Look! There are 5 cats in the grass."},
+{"visual": "The 3 sleeping cats glow one at a time, counted 1, 2, 3, with zzz floating up", "narration": "Some cats are sleeping. Let's count them. 1, 2, 3. Shh! 3 cats are sleeping."},
+{"visual": "The 2 awake cats glow one at a time, counted 1, 2", "narration": "Some cats are awake. Let's count them. 1, 2. 2 cats are awake."},
+{"visual": "A big circle with 5 dots splits with two lines into a small circle with 3 dots and a small circle with 2 dots", "narration": "Now we break apart the 5 cats. We make 2 groups. One group has 3. One group has 2."},
+{"visual": "3 + 2 = 5 appears under the circles, with the cats joining back together", "narration": "3 plus 2 equals 5. The 2 groups make 5 cats again!"},
+{"visual": "5 cats, 2 awake, the rest hidden by question marks and a sleeping cat icon", "narration": "Your turn! There are 5 cats. 2 are awake. How many are sleeping?"}
+], "check_question": "5 cats. 2 are awake. How many are sleeping?", "answer": "3"}

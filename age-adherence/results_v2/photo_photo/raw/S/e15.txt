@@ -1,0 +1,8 @@
+{"concept": "A domino shows a plus problem, and different dominoes can have the same total", "scenes": [
+{"visual": "A domino with 2 dots on the left side and an empty right side. The 2 dots glow.", "narration": "Look at this domino! One side has 2 dots."},
+{"visual": "5 dots appear on the right side. The two sides light up in different colors.", "narration": "The other side has 5 dots. That makes two groups."},
+{"visual": "2 + 5 is written under the domino. Arrows point from each side to its number.", "narration": "We write 2 plus 5. It matches the domino."},
+{"visual": "Each dot is counted from 1 to 7. Then 2 + 5 = 7 appears.", "narration": "Let's count all the dots. 1, 2, 3, 4, 5, 6, 7. 2 plus 5 equals 7."},
+{"visual": "A second domino with 4 dots and 3 dots. 4 + 3 = 7 appears. An equal sign joins it with 2 + 5.", "narration": "Here is another domino. It has 4 dots and 3 dots. 4 plus 3 equals 7 too! So 2 plus 5 equals 4 plus 3."},
+{"visual": "A domino with 3 dots on each side and a question mark below it.", "narration": "Your turn! This domino has 3 dots and 3 dots. What plus problem matches it?"}
+], "check_question": "A domino has 3 dots and 3 dots. Which plus problem matches it?", "answer": "3 + 3"}

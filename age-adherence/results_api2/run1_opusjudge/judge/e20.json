@@ -1,0 +1,90 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Skips the page's make-ten strategy (2 + 8 = 10, then 10 + 4) and adds in order instead, so it doesn't match the 10 + ___ frame on the page"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "States 2 plus 4 equals 10 (it is 6)",
+          "States Toby has 18 dimes (correct answer is 14)"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls making 10 from 2 and 8 'decomposing numbers', but the page combines two addends to make ten; no number is decomposed"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Skips the page's make-ten strategy (2 + 8 = 10, then 10 + 4) and adds in order instead, so it doesn't match the 10 + ___ frame on the page"
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "States 2 plus 4 equals 10 (it is 6)",
+        "States Toby has 18 dimes (correct answer is 14)"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Calls making 10 from 2 and 8 'decomposing numbers', but the page combines two addends to make ten; no number is decomposed"
+      ]
+    }
+  }
+}

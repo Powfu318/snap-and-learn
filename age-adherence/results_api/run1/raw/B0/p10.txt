@@ -1,0 +1,33 @@
+# Count the Coins - Explanation
+
+## What This Lesson Teaches
+
+This is a **Grade 2 math lesson** focused on counting money using U.S. coins. Students learn to:
+- Identify coin values (quarter, dime, nickel, penny)
+- Add up different coins to find the total amount
+- Write amounts using the cent (¢) symbol
+
+## The Coins Shown
+
+| Coin | Value |
+|------|-------|
+| Quarter | 25¢ |
+| Dime | 10¢ |
+| Nickel | 5¢ |
+| Penny | 1¢ |
+
+## How to Count
+
+The instruction says: **"Count from the biggest coin: 25, 35, 40, 41"**
+
+This shows the **counting-on strategy**:
+1. Start with the quarter: **25¢**
+2. Add the dime: 25 + 10 = **35¢**
+3. Add the nickel: 35 + 5 = **40¢**
+4. Add the penny: 40 + 1 = **41¢**
+
+## Answer
+
+**How much money is there in all? 41¢**
+
+This method teaches students to count by 25s, 10s, 5s, and 1s—a foundational money-counting skill.

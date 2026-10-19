@@ -1,0 +1,41 @@
+{
+  "concept": "Make 10 first, then add the last number",
+  "strategy": "Find the two numbers that make 10, circle them, then add 10 plus the other number",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "Three groups of simple circle icons with labels: 1 circle labeled apple, 9 circles labeled banana (a row of 5 and a row of 4), 6 circles labeled pears (a row of 5 and 1 circle below)",
+      "on_screen_text": "1 + 9 + 6",
+      "narration": "Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears. How many fruits in all?"
+    },
+    {
+      "visual": "The 1 apple circle and the 9 banana circles glow. A dashed loop is drawn around them. The number 10 appears above the loop. The 6 pears stay outside the loop.",
+      "on_screen_text": "1 + 9 = 10",
+      "narration": "Let's make a 10 first. Look for two numbers that make 10. 1 and 9 make 10! Let's circle them."
+    },
+    {
+      "visual": "The circled 10 moves into a ten-frame with 10 filled spots. The 6 pear circles (5 in a row, then 1) are placed beside the ten-frame. A bouncing dot counts 11, 12, 13, 14, 15, 16 on the pears.",
+      "on_screen_text": "10 + 6 = 16",
+      "narration": "Now we have 10, and 6 pears. Start at 10. Count 6 more. 10 plus 6 equals 16."
+    },
+    {
+      "visual": "All 16 circles shown together: 10 in the ten-frame and 6 beside it. The equation 1 + 9 + 6 = 16 appears.",
+      "on_screen_text": "1 + 9 + 6 = 16",
+      "narration": "Bill bought 16 pieces of fruit. Making 10 first made it easy!"
+    },
+    {
+      "visual": "4 doll icons, 7 ball icons, and 3 game icons, each in their own labeled group",
+      "on_screen_text": "4 + 7 + 3",
+      "narration": "Your turn! Maria gets 4 dolls, 7 balls, and 3 games. Which two make 10? Then how many toys?"
+    }
+  ],
+  "check_question": "4 + 7 + 3. How many toys did Maria get?",
+  "answer": "14",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "The page does not show the answer to problem 1. The answer 16 comes from 1 + 9 = 10 and 10 + 6 = 16. Objects on the page are drawn as empty circles, so they are shown as simple circle icons with the page's labels."
+  }
+}

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart a number into two smaller parts",
+  "scenes": [
+    {
+      "visual": "6 cornstalks in a field, 5 in one group and 1 in another group",
+      "narration": "Look at these 6 cornstalks. 5 are in the first row. 1 is in the second row."
+    },
+    {
+      "visual": "Number bond showing 6 at top, with 5 and 1 in circles below",
+      "narration": "We can show this with a number bond. 6 equals 5 plus 1."
+    },
+    {
+      "visual": "6 cars: 2 big cars and 4 small cars",
+      "narration": "Here are 6 cars. 2 cars are big and 4 are small. So 6 is 2 and 4."
+    },
+    {
+      "visual": "Number sentence boxes showing 6 = 2 + 4",
+      "narration": "We can write this too. 6 equals 2 plus 4."
+    },
+    {
+      "visual": "Empty number bond with 6 at top and two empty circles",
+      "narration": "Now it's your turn! Look at this number bond."
+    },
+    {
+      "visual": "Child fills in the two empty circles to break apart 6",
+      "narration": "Can you break 6 into two parts? What numbers go in the circles?"
+    }
+  ],
+  "check_question": "Break 6 into two parts. What are your numbers?",
+  "answer": "5 and 1, or 2 and 4, or 3 and 3, or other pairs that make 6."
+}
+```

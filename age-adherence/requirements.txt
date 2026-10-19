@@ -1,0 +1,5 @@
+textstat==0.7.3
+pillow
+matplotlib
+anthropic
+openai

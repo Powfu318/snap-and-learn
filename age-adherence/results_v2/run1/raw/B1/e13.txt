@@ -1,0 +1,52 @@
+# Lesson 1 Homework: Number Bonds
+
+## The big idea
+A **number bond** shows how a number can be split into two smaller numbers, called **parts**. Together the parts make the **whole**.
+
+- The **big box** holds the **whole**, which is the total.
+- The **two small boxes** hold the **parts**.
+
+Think of it like having 8 crayons, with 5 in one hand and 3 in the other. It is still 8 crayons.
+
+---
+
+## Part 1: Dominoes (problems 9–12)
+**Directions:** *Make a number bond for the dominoes.*
+
+1. Count the dots on the **top half**. Write that number in one small box.
+2. Count the dots on the **bottom half**. Write that number in the other small box.
+3. Add them together and write the total in the big box.
+
+**Tip:** The dots are arranged like the dots on a dice. A group of 5 looks like a flower, with 4 corners and 1 in the middle. Your child can learn to recognize 5 at a glance without counting each dot.
+
+| # | Top | Bottom | Whole |
+|---|---|---|---|
+| 9 | 5 | 3 | **8** |
+| 10 | 1 | 5 | **6** |
+| 11 | 5 | 2 | **7** |
+| 12 | 5 | 5 | **10** |
+
+---
+
+## Part 2: Circle 5 and count (problems 13–16)
+**Directions:** *Circle 5 and count. Then, make a number bond.*
+
+1. Draw a circle around **5** of the black dots.
+2. Count the dots that are **left over** outside the circle.
+3. Put **5** in one small box and the leftover number in the other.
+4. Put the total in the big box.
+
+| # | Total dots | Circled | Left over | Number bond |
+|---|---|---|---|---|
+| 13 | 8 | 5 | 3 | 5 and 3 make **8** |
+| 14 | 6 | 5 | 1 | 5 and 1 make **6** |
+| 15 | 9 | 5 | 4 | 5 and 4 make **9** |
+| 16 | 7 | 5 | 2 | 5 and 2 make **7** |
+
+---
+
+## Tips for helping
+- Let your child do the counting and writing. Ask, "How many on top? How many on the bottom?"
+- Use the words **part**, **part**, and **whole**.
+- Ask, "Can you see the 5 without counting?" Using 5 as a building block helps with later addition.
+- If your child gets stuck, use real objects like coins or cereal pieces to make the groups.

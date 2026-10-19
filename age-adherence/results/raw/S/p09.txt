@@ -1,0 +1,8 @@
+{"concept": "Add the ones first. Then add the tens.", "scenes": [
+ {"visual": "46 + 27 on the screen, with 4 tens and 6 ones blocks", "narration": "Let's add 46 plus 27. Are you ready? Let's go!"},
+ {"visual": "Table with Tens 4 and 2, Ones 6 and 7. Ones column lights up.", "narration": "Let's start with the ones. We have 6 ones and 7 ones."},
+ {"visual": "6 + 7 = 13, shown as 1 ten and 3 ones", "narration": "6 plus 7 equals 13. That is 1 ten and 3 ones. A ten is 10 ones put together."},
+ {"visual": "Tens column: 4 tens, 2 tens, and the 1 ten we made, adding up to 7 tens", "narration": "Now let's add the tens. 4 tens, plus 2 tens, plus the 1 ten we made. That equals 7 tens!"},
+ {"visual": "7 tens and 3 ones, with 73 under the problem", "narration": "7 tens and 3 ones. So 46 plus 27 equals 73. Great job!"},
+ {"visual": "46 + 27 = ___ with a question mark and answer buttons", "narration": "Your turn! What is 46 plus 27? Tap your answer."}
+], "check_question": "What is 46 plus 27?", "answer": "73"}

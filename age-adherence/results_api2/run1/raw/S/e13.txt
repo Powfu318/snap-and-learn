@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart a number into two smaller parts",
+  "scenes": [
+    {
+      "visual": "A domino with 4 dots on top and 3 dots on bottom",
+      "narration": "Look at this domino. It has 4 dots and 3 dots."
+    },
+    {
+      "visual": "The domino splits into two parts: one box showing 4, one box showing 3",
+      "narration": "We can break apart 7 into 4 and 3. That's a number bond!"
+    },
+    {
+      "visual": "A number bond tree with 7 at top, 4 and 3 in boxes below",
+      "narration": "See? 4 plus 3 equals 7. The number bond shows how numbers fit together."
+    },
+    {
+      "visual": "Eight black dots arranged in a group, with a dotted line showing 5 and 3",
+      "narration": "Let's count these dots. 1, 2, 3, 4, 5. That's 5! And 3 more."
+    },
+    {
+      "visual": "A number bond tree with 8 at top, empty boxes below waiting to be filled",
+      "narration": "Your turn! Count the dots. What two parts make 8?"
+    }
+  ],
+  "check_question": "If you have 8 dots split into 5 and 3, what number bond do you make?",
+  "answer": "5 and 3 make 8"
+}
+```

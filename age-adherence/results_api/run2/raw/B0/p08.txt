@@ -1,0 +1,30 @@
+# Tell Time - Grade 1 Lesson Explanation
+
+## Learning Objective
+Students will learn to tell and write time in **hours and half-hours** using both analog (traditional) and digital clocks.
+
+## Key Concepts Shown
+
+### Two Clock Examples:
+
+**Left Clock: "o'clock"**
+- Short hand (hour hand): points to **12**
+- Long hand (minute hand): points to **3**
+- Time: **3 o'clock**
+- This represents a full hour
+
+**Right Clock: "half past"**
+- Short hand (hour hand): between **9** and **10**
+- Long hand (minute hand): points to **6**
+- Time: **half past 9** (or 9:30)
+- This represents 30 minutes past the hour
+
+## Important Rule to Remember
+- **Short hand** = the hour (which number)
+- **Long hand** = the minutes (how many minutes past)
+
+## Practical Application
+This lesson teaches students to:
+✓ Identify the hour and half-hour on analog clocks
+✓ Understand that the minute hand pointing to 6 means 30 minutes
+✓ Read and write times in everyday situations

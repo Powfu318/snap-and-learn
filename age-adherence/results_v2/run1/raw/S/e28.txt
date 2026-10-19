@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Adding two numbers to find how many in all",
+  "scenes": [
+    {
+      "visual": "Grandma's birthday cake with candles on it",
+      "narration": "Look! Grandma has a birthday cake with candles."
+    },
+    {
+      "visual": "67 candles on the cake, then 26 candles in a box next to it",
+      "narration": "There are 67 candles on the cake. And 26 more candles in a box."
+    },
+    {
+      "visual": "A place value chart showing 6 tens and 7 ones, then 2 tens and 6 ones",
+      "narration": "Let's use a place value chart. We see the tens and ones."
+    },
+    {
+      "visual": "Combining: 8 tens and 13 ones, then regrouping to 9 tens and 3 ones",
+      "narration": "Add the ones: 7 plus 6 equals 13. That's 1 ten and 3 ones!"
+    },
+    {
+      "visual": "Final chart showing 9 tens and 3 ones, with 93 written below",
+      "narration": "Add the tens: 6 plus 2 plus 1 equals 9. So 67 plus 26 equals 93."
+    },
+    {
+      "visual": "A new problem: 38 crayons and 24 more crayons",
+      "narration": "Your turn! 38 plus 24. Use a place value chart. How many?"
+    }
+  ],
+  "check_question": "What is 38 plus 24?",
+  "answer": "62"
+}
+```

@@ -1,0 +1,8 @@
+{"concept": "Find a 10 first, then add the rest", "scenes": [
+{"visual": "Bill at a fruit store with 1 apple, 9 bananas, and 6 pears on a table", "narration": "Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears."},
+{"visual": "Circles drawn in rows: 1 under apple, 9 under banana, 6 under pears, each labeled", "narration": "Let's draw a circle for each fruit. 1 apple, 9 bananas, 6 pears."},
+{"visual": "A dashed loop circles the 1 apple and 9 bananas. The number 10 appears above them", "narration": "Look! 1 and 9 make a 10. Let's circle them together."},
+{"visual": "Number sentence 1 + 9 + 6 with 10 above the 1 and 9", "narration": "1 plus 9 equals 10. Now we have a 10 and 6 more."},
+{"visual": "10 + 6 = 16 appears, then the sentence 'Bill bought 16 pieces of fruit'", "narration": "10 plus 6 equals 16. Bill bought 16 pieces of fruit!"},
+{"visual": "Maria with 4 dolls, 7 balls, and 3 games. The 7 and 3 glow", "narration": "Your turn! Maria has 4 dolls, 7 balls, and 3 games. Find the 10. How many toys?"}
+], "check_question": "7 and 3 make 10. Now add 4 more. How many toys does Maria have?", "answer": "14"}

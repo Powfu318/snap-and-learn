@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Tens and ones make a number",
+  "scenes": [
+    {
+      "visual": "3 tall blue sticks appear on screen",
+      "narration": "Look at these tall sticks! Each stick is 1 ten."
+    },
+    {
+      "visual": "Count the 3 tall sticks: 10, 20, 30",
+      "narration": "Let's count by tens. 10, 20, 30. That's 3 tens!"
+    },
+    {
+      "visual": "4 small yellow squares appear below the sticks",
+      "narration": "Now look at these small squares. Each one is 1 one."
+    },
+    {
+      "visual": "Count the 4 yellow squares: 1, 2, 3, 4",
+      "narration": "Let's count them. 1, 2, 3, 4. That's 4 ones!"
+    },
+    {
+      "visual": "Show 3 tens and 4 ones together with the number 34 below",
+      "narration": "3 tens and 4 ones make 34. Say it with me: 34!"
+    },
+    {
+      "visual": "2 tens and 5 ones appear",
+      "narration": "Your turn! Here are 2 tens and 5 ones. What number?"
+    }
+  ],
+  "check_question": "What number is 2 tens and 5 ones?",
+  "answer": "25"
+}
+```

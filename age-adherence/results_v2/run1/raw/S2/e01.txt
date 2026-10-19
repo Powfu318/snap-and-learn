@@ -1,0 +1,16 @@
+{
+  "concept": "Count two lines, then say which has more",
+  "strategy": "count each line, match them up, then say '___ is more than ___'",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {"visual": "a row of 3 raspberries above a row of 5 strawberries, with two empty boxes at the right", "on_screen_text": "Which has more?", "narration": "Look at these two lines. Which line has more? Let's find out!"},
+    {"visual": "a bouncing dot touches each of the 3 raspberries in turn; the top box fills with 3", "on_screen_text": "1, 2, 3", "narration": "Let's count the raspberries. 1, 2, 3. There are 3 raspberries."},
+    {"visual": "a bouncing dot touches each of the 5 strawberries in turn; the bottom box fills with 5", "on_screen_text": "1, 2, 3, 4, 5", "narration": "Now count the strawberries. 1, 2, 3, 4, 5. There are 5 strawberries."},
+    {"visual": "each of the 3 raspberries is joined by a line to a strawberry; the last 2 strawberries glow with no partner", "on_screen_text": "5 is more than 3", "narration": "Match them up. 2 strawberries have no partner. So 5 is more than 3!"},
+    {"visual": "a row of 7 panda faces above a row of 8 cat faces, with two empty boxes at the right", "on_screen_text": "7 or 8?", "narration": "Your turn! Count the pandas. Count the cats. Which line has more?"}
+  ],
+  "check_question": "Count the panda faces and the cat faces. Which line has more?",
+  "answer": "8 is more than 7 (8 cat faces, 7 panda faces)",
+  "self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 8, "notes": "Matching strawberries to raspberries leaves 2 over (5 - 3 = 2). The your-turn answer is not said in the narration. Counts of 3, 5, 7 and 8 match the image."}
+}

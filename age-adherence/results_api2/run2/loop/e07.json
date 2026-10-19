@@ -1,0 +1,60 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart and putting together numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"6 green geckos on screen, 3 with spots and 3 without spots\",\n      \"narration\": \"Look! We have 6 geckos. Some have spots. Some have no spots.\"\n    },\n    {\n      \"visual\": \"Circle the 3 spotted geckos, then circle the 3 plain geckos\",\n      \"narration\": \"Here are 3 geckos with spots. And here are 3 without spots.\"\n    },\n    {\n      \"visual\": \"Show number sentence: 3 plus 3 equals 6\",\n      \"narration\": \"When we put them together, 3 plus 3 equals 6.\"\n    },\n    {\n      \"visual\": \"Show the same geckos, then the flipped equation: 6 equals 3 plus 3\",\n      \"narration\": \"We can write it a different way too. 6 equals 3 plus 3.\"\n    },\n    {\n      \"visual\": \"4 monkeys in tree, 2 monkeys napping; number sentence: 6 equals 4 plus 2\",\n      \"narration\": \"Here are 6 monkeys. 4 are swinging. 2 are napping. 6 equals 4 plus 2.\"\n    },\n    {\n      \"visual\": \"Show 5 bananas and 2 bananas separately\",\n      \"narration\": \"Your turn! We have 5 bananas here and 2 bananas there. How many altogether?\"\n    }\n  ],\n  \"check_question\": \"5 bananas plus 2 bananas equals how many?\",\n  \"answer\": \"7\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.7,
+      "reading_ease": 99.83,
+      "gunning_fog": 2.69,
+      "dale_chall": 5.12,
+      "spache": 1.88,
+      "pct_unfamiliar": 7.9,
+      "words": 76,
+      "sentences": 16,
+      "avg_sentence_len": 4.75,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 3.9,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "The closing prompt gives 5 bananas and 2 bananas, which is not on the page. 5 + 2 = 7, which goes beyond the page's sums to 6, so the problem could confuse a child.",
+        "The page's last task is for the child to make up their own story and tell a partner. The narration replaces this with a different problem and does not mention the partner.",
+        "The monkey part gives only 6 = 4 + 2 and skips the drawing task and the other form, 4 + 2 = 6."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart and putting together numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"6 green geckos on screen, 3 with spots and 3 without spots\",\n      \"narration\": \"Look! We have 6 geckos. Some have spots. Some have no spots.\"\n    },\n    {\n      \"visual\": \"Circle the 3 spotted geckos, then circle the 3 plain geckos\",\n      \"narration\": \"Here are 3 geckos with spots. And here are 3 without spots.\"\n    },\n    {\n      \"visual\": \"Show number sentence: 3 plus 3 equals 6\",\n      \"narration\": \"When we put them together, 3 plus 3 equals 6.\"\n    },\n    {\n      \"visual\": \"Show the flipped equation: 6 equals 3 plus 3\",\n      \"narration\": \"We can write it a different way too. 6 equals 3 plus 3.\"\n    },\n    {\n      \"visual\": \"6 monkeys: 4 swinging in tree, 2 taking a nap; show both equations: 6 = 4 + 2 and 4 + 2 = 6\",\n      \"narration\": \"Here are 6 monkeys. 4 are swinging. 2 are napping. We can write 6 equals 4 plus 2. Or 4 plus 2 equals 6.\"\n    },\n    {\n      \"visual\": \"Blank space for a child's story with empty boxes for a number sentence\",\n      \"narration\": \"Now you make up your own story. Tell your partner about it. What numbers will you use?\"\n    }\n  ],\n  \"check_question\": \"What story will you tell your partner?\",\n  \"answer\": \"Answers will vary. Children should make up their own story with numbers that add to 6 or less.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.19,
+      "gunning_fog": 2.2,
+      "dale_chall": 4.97,
+      "spache": 1.84,
+      "pct_unfamiliar": 6.8,
+      "words": 88,
+      "sentences": 17,
+      "avg_sentence_len": 5.18,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 2.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

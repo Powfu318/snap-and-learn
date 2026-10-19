@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart a group into two smaller groups",
+  "scenes": [
+    {
+      "visual": "5 cats sitting in grass, some sleeping with Z's, some awake",
+      "narration": "Look at all these cats! Let's count them. 1, 2, 3, 4, 5. There are 5 cats."
+    },
+    {
+      "visual": "Point to the 3 sleeping cats on the left with Z's above their heads",
+      "narration": "Some cats are sleeping. Zzz. Let's count: 1, 2, 3. There are 3 sleeping cats."
+    },
+    {
+      "visual": "Point to the 2 awake cats on the right with open eyes",
+      "narration": "Some cats are awake. Let's count: 1, 2. There are 2 awake cats."
+    },
+    {
+      "visual": "Show the three circles (one at top, two at bottom) with Zzz in the top circle",
+      "narration": "We can draw to show our groups. The 3 sleeping cats go in one circle. The 2 awake cats go in another circle."
+    },
+    {
+      "visual": "Point to both circles filled with the correct cats, then show: 3 plus 2 equals 5",
+      "narration": "We broke apart 5 into 2 groups. 3 plus 2 equals 5."
+    },
+    {
+      "visual": "Empty circles diagram with 5 cats above ready to sort",
+      "narration": "Your turn! You have 5 cats. Draw them in the circles to make 2 groups. Which group has 3? Which group has 2?"
+    }
+  ],
+  "check_question": "How many cats are in the sleeping group?",
+  "answer": "3 cats"
+}
+```

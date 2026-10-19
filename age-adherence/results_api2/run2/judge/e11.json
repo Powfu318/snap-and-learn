@@ -1,0 +1,204 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls a number bond a 'family tree for numbers', which is a loose and potentially confusing analogy",
+          "Says 'The boxes at the top' (plural) when there is one top box",
+          "Uses 'equals' for 'is the' in the box descriptions, which is confusing",
+          "The toys example ('I have 5 toys and you have 4') is a different context and drifts from the page's pictures",
+          "Adult-style headings and phrases like 'Why Learn This?' and 'beginning of learning addition and subtraction' do not suit a child listener"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Says 'Here are 5 shoes. And 2 more shoes.' without saying they are football shoes, though the count and split are correct"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "States the top box is 5 (the whole) for both pictures; the wholes are 9 and 7, and 5 is one part",
+          "Calls the shoes 'soccer cleats' while the page shows football shoes",
+          "Contradicts itself by saying the top box is 5 and then 5 plus 4 equals 9",
+          "Uses adult and teacher language such as 'NYS Common Core', 'part-whole relationships' and 'foundational skills'"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'We have 7 shoes' without counting them or showing the two groups, though the numbers are correct"
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "The closing prompt asks the child to split 6, which is not on the page (minor extra), but all numbers about the page are correct."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'shows that 5 is one part of 9', which is correct, but never states that the number bond has 9 as the whole and 4 as the other part."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "'Family tree for numbers' is a loose analogy that may confuse a child",
+          "Does not mention that the task is to show 5 as one part",
+          "Says 'the boxes at the top' (a single box)",
+          "Includes adult-style headings and a 'Why learn this' section"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the top box is 5 (the whole) for both pictures; the whole is 9 for footballs and 7 for shoes",
+          "Calls the shoes 'soccer cleats'; the key facts call them football shoes",
+          "Contradicts itself: top box 5, but 5 plus 4 equals 9",
+          "Uses teacher and adult language ('part-whole relationships', 'curriculum', 'visualize')"
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the top box is 5 (the whole) for both pictures; the wholes are 9 and 7.",
+          "Says the left part is 5 and the right part is 4 but gives 5 as the whole, which contradicts 5 + 4 = 9.",
+          "Calls the shoes 'soccer cleats'; the page shows football shoes.",
+          "Uses adult and teacher language such as 'NYS Common Core', 'part-whole relationships' and 'foundational skills', and reads like a written report rather than narration."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Says 'Here are 5 shoes. And 2 more shoes', which is fine, though 'Can you split 6 into two groups?' goes beyond the page, and the page's 'show 5 as one part' idea is not stated explicitly."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says '5 on top + 4 on bottom', which is roughly right but suggests a vertical layout; the page shows rows of 5 and 4.",
+          "Says 'The boxes at the top show' and 'Bottom two boxes equals', which is loose wording.",
+          "The 'family tree' comparison is a little muddled, and the page's key idea of 5 as one part is not emphasized.",
+          "Includes a section 'Why Learn This?' and adult words like 'addition and subtraction foundations'."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 3.33,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls a number bond a 'family tree for numbers', which is a loose and potentially confusing analogy",
+        "Says 'The boxes at the top' (plural) when there is one top box",
+        "Uses 'equals' for 'is the' in the box descriptions, which is confusing",
+        "The toys example ('I have 5 toys and you have 4') is a different context and drifts from the page's pictures",
+        "Adult-style headings and phrases like 'Why Learn This?' and 'beginning of learning addition and subtraction' do not suit a child listener"
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4.33,
+      "engagement": 5,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'Here are 5 shoes. And 2 more shoes.' without saying they are football shoes, though the count and split are correct"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "States the top box is 5 (the whole) for both pictures; the wholes are 9 and 7, and 5 is one part",
+        "Calls the shoes 'soccer cleats' while the page shows football shoes",
+        "Contradicts itself by saying the top box is 5 and then 5 plus 4 equals 9",
+        "Uses adult and teacher language such as 'NYS Common Core', 'part-whole relationships' and 'foundational skills'"
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 4.33,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Says 'We have 7 shoes' without counting them or showing the two groups, though the numbers are correct"
+      ]
+    }
+  }
+}

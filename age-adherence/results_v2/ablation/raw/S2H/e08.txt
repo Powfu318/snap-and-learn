@@ -1,0 +1,38 @@
+```json
+{
+  "concept": "Break apart numbers to 6",
+  "strategy": "use a number bond to show how a number breaks into two parts",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "4 tigers and 2 lions side by side",
+      "on_screen_text": "",
+      "narration": "Look! There are 4 tigers and 2 lions. How many animals in all?"
+    },
+    {
+      "visual": "4 tigers and 2 lions grouped together, then a circle showing 6 at top with circles showing 4 and 2 below",
+      "on_screen_text": "4 and 2 is 6",
+      "narration": "4 and 2 is 6. This is called a number bond."
+    },
+    {
+      "visual": "number bond with 6 at top, 4 and 2 at bottom; below it the equation 6 = 4 + 2",
+      "on_screen_text": "6 = 4 + 2",
+      "narration": "The number bond shows how 6 breaks apart. 6 equals 4 plus 2."
+    },
+    {
+      "visual": "3 monkeys and 3 elephants side by side",
+      "on_screen_text": "3 and 3",
+      "narration": "Your turn! There are 3 monkeys and 3 elephants. How many altogether?"
+    }
+  ],
+  "check_question": "3 monkeys and 3 elephants. What is the number bond and number sentence?",
+  "answer": "3 and 3 is 6; 6 = 3 + 3",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 1 fully taught with number bond and equation. Problem 2 shown as your-turn to apply the same strategy. Problem 3 is student creation (skipped in video). All math checked: 4+2=6 ✓, 3+3=6 ✓."
+  }
+}
+```

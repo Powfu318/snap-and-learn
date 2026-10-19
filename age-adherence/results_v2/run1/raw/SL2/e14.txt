@@ -1,0 +1,41 @@
+{
+  "concept": "The equal sign means the same amount",
+  "strategy": "write a plus sentence for each plate in the boxes, compare the totals, and put an equal sign in the circle when both plates have the same amount",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "Two plates side by side. Left plate has 3 apples and 4 plums. Right plate has 2 apples and 5 plums. An empty circle sits between the plates. Under each plate are two empty boxes with a plus sign between them.",
+      "on_screen_text": "☐ + ☐  ○  ☐ + ☐",
+      "narration": "Look at two plates of fruit. Do they have the same amount? Let's find out!"
+    },
+    {
+      "visual": "Left plate only. The 3 apples glow, then the 4 plums glow. The boxes below fill in with 3 and 4. Then 7 appears.",
+      "on_screen_text": "3 + 4 = 7",
+      "narration": "This plate has 3 apples and 4 plums. Write 3 in one box and 4 in the other. 3 plus 4 equals 7."
+    },
+    {
+      "visual": "Right plate only. The 2 apples glow, then the 5 plums glow. The boxes below fill in with 2 and 5. Then 7 appears.",
+      "on_screen_text": "2 + 5 = 7",
+      "narration": "The other plate has 2 apples and 5 plums. 2 plus 5 equals 7."
+    },
+    {
+      "visual": "Both plates return. A big 7 sits under each plate. An equal sign pops into the circle between them.",
+      "on_screen_text": "3 + 4 = 2 + 5",
+      "narration": "Both plates have 7. Same amount! Write an equal sign in the circle. It means the same as."
+    },
+    {
+      "visual": "Left plate with 4 plums and 3 lemons. Right plate with 6 plums and 1 lemon. Empty boxes under each plate with plus signs, and an empty circle between the plates.",
+      "on_screen_text": "☐ + ☐  ○  ☐ + ☐",
+      "narration": "Your turn! One plate has 4 plums and 3 lemons. The other has 6 plums and 1 lemon. Write a plus sentence for each plate. Are they the same amount?"
+    }
+  ],
+  "check_question": "One plate has 4 plums and 3 lemons. The other has 6 plums and 1 lemon. Do both plates have the same amount?",
+  "answer": "Yes. 4 + 3 = 7 and 6 + 1 = 7, so the equal sign goes in the circle: 4 + 3 = 6 + 1.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "Taught problem 1 (3 apples + 4 plums vs 2 apples + 5 plums) because its fruit is clearly apples and plums, which avoids calling the fruit 'dark fruit'. Narration now says to write the numbers in the boxes. Your turn is problem 2, and its answer is not given. The page reading was cut off after problem 3, so I used problem 2, which is complete."
+  }
+}

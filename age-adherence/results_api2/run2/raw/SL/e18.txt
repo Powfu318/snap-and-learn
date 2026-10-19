@@ -1,0 +1,37 @@
+```json
+{
+  "concept": "Putting three groups together to find how many in all",
+  "scenes": [
+    {
+      "visual": "Bill at the store with 1 apple, 9 bananas, and 6 pears",
+      "narration": "Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears."
+    },
+    {
+      "visual": "Circles showing 1 apple, 9 bananas, and 6 pears grouped separately",
+      "narration": "Bill bought 1 apple. He bought 9 bananas. He bought 6 pears."
+    },
+    {
+      "visual": "Circle around 1 apple and 9 bananas making 10, with 6 pears separate",
+      "narration": "Look! 1 plus 9 makes 10. That's a great way to start!"
+    },
+    {
+      "visual": "10 circles in one group, 6 circles in another, then all together",
+      "narration": "Now we have 10 plus 6. Let's put them all together. 10 plus 6 equals 16."
+    },
+    {
+      "visual": "All circles (16 total) with number sentence 1 + 9 + 6 = 16",
+      "narration": "Bill bought 16 pieces of fruit in all!"
+    },
+    {
+      "visual": "Maria with 4 dolls, 7 balls, and 3 games scattered around",
+      "narration": "Your turn! Maria gets 4 dolls, 7 balls, and 3 games for her birthday."
+    },
+    {
+      "visual": "Same toys grouped, waiting to be counted",
+      "narration": "How many toys did Maria receive in all?"
+    }
+  ],
+  "check_question": "Maria gets 4 dolls, 7 balls, and 3 games. How many toys altogether?",
+  "answer": "14 toys"
+}
+```

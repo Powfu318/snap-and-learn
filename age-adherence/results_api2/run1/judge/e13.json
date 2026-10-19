@@ -1,0 +1,215 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says to count all the dots and write the number in the boxes, but a number bond also needs the two parts, so the steps are confused",
+          "The example of 6 and 3 on a domino does not match any domino on the page",
+          "Says to circle 5 and then count the dots left, which is not quite right: the child counts the circled 5 and the rest to find the total",
+          "Uses adult/teacher language such as 'This teaches your child', and says 'minus' for the problem range, which is a formatting error",
+          "Says the bottom boxes 'equals' the two parts, which is confusing wording"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Example for Problem 9 says 6 and 7 make 13, but the domino shows 5 and 3 making 8",
+          "Says the number bond for Problem 9 is 6 and 7 make 13, which is impossible for a domino on this page",
+          "Uses teacher jargon such as 'decompose', 'embedded numbers', 'part-whole relationships' and 'Key Learning Objective'",
+          "Says 'minus' for the problem range"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says the domino has 4 and 3 making 7, but no domino on the page shows 4 and 3 (Problem 11 is 5 and 1, 6 total; Problem 9 is 5 and 3, 8 total)",
+          "Counts to 5 and says '3 more', then asks for 'two parts that make 8', which jumps from the 7 example without connecting them"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "The 9 dots example is fine, but 'How many are left?' is not spelled out as 4, which is a minor gap"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Describes the dominoes as 'Problems 9 minus 12' instead of 9 to 12, which could mislead a child into thinking it is subtraction",
+          "Example domino with 6 on top and 3 on bottom (9) does not match any domino on the page; the page's dominoes total 8, 6, 7 and 10",
+          "Says 'Count all the dots left' after circling 5, but the number bond also needs the total",
+          "Addressed to a parent ('your child'), not to the child"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the domino has 4 dots and 3 dots making 7, but no domino on the page is 4 and 3; they are 5 and 3, 1 and 5, 5 and 2, and 5 and 5",
+          "Counts 1 to 5 and then '3 more' without saying the total, and then asks 'what two parts make 8?' with no clear link to the example"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Problem 9 example is wrong: says 6 dots top and 7 dots bottom making 13, but the domino is 5 and 3 making 8",
+          "Says 'Problems 9 minus 12' and '13 minus 16'",
+          "Teacher and adult language ('Decompose', 'Analyze embedded numbers', 'part-whole relationships') is written for adults, not children",
+          "Domino numbers do not match the page, and no dominoes there total 13"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'Here are 8 dots' for the circle-5 section, which fits problem 13, but the page also has 6, 9 and 7 dots; this is a minor omission, not a wrong fact"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'Problems 9 minus 12' when it means 'Problems 9 to 12'",
+          "Example says 6 dots on top and 3 on bottom, which is not on this page and puts the 6 and 3 in the wrong order",
+          "Tells the child to 'count all the dots on the domino' and write the number, but the page asks for two parts and a whole",
+          "Says to count the dots left after circling 5 and then write 'how many' in the bond, which is vague",
+          "Uses adult language such as 'This teaches your child'"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the domino has 4 dots and 3 dots, but no domino on the page shows 4 and 3",
+          "Counts 1 to 5 and then says 3 more, which is not tied to a shown picture",
+          "Ends by asking what two parts make 8, which is unrelated to the 4 and 3 domino it just used"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says Problem 9 has 6 dots on top and 7 on the bottom, making 13; the real domino is 5 and 3 making 8",
+          "Says 'Problems 9 minus 12' when it means 'Problems 9 to 12'",
+          "Written in teacher language ('Students', 'Decompose', 'part-whole relationships') that is not suitable for a child",
+          "Says to count the 'remaining' dots after circling 5, which is vague"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Does not name which problem the 5 and 3 domino is, but 5 and 3 make 8 matches problem 9",
+          "Says 'Look at these 9 dots', but the page has no 9-dot problem besides problem 14; it matches the key facts only loosely"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 2.33,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says to count all the dots and write the number in the boxes, but a number bond also needs the two parts, so the steps are confused",
+        "The example of 6 and 3 on a domino does not match any domino on the page",
+        "Says to circle 5 and then count the dots left, which is not quite right: the child counts the circled 5 and the rest to find the total",
+        "Uses adult/teacher language such as 'This teaches your child', and says 'minus' for the problem range, which is a formatting error",
+        "Says the bottom boxes 'equals' the two parts, which is confusing wording"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Example for Problem 9 says 6 and 7 make 13, but the domino shows 5 and 3 making 8",
+        "Says the number bond for Problem 9 is 6 and 7 make 13, which is impossible for a domino on this page",
+        "Uses teacher jargon such as 'decompose', 'embedded numbers', 'part-whole relationships' and 'Key Learning Objective'",
+        "Says 'minus' for the problem range"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3.33,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the domino has 4 dots and 3 dots, but no domino on the page shows 4 and 3",
+        "Counts 1 to 5 and then says 3 more, which is not tied to a shown picture",
+        "Ends by asking what two parts make 8, which is unrelated to the 4 and 3 domino it just used"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Does not name which problem the 5 and 3 domino is, but 5 and 3 make 8 matches problem 9",
+        "Says 'Look at these 9 dots', but the page has no 9-dot problem besides problem 14; it matches the key facts only loosely"
+      ]
+    }
+  }
+}

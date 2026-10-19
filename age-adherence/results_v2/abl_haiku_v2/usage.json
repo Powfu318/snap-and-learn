@@ -1,0 +1,16 @@
+{
+  "generate_READ": {
+    "calls": 28,
+    "input_tokens": 56476,
+    "output_tokens": 26528,
+    "model": "claude-haiku-4-5",
+    "pages": 28
+  },
+  "generate_S2": {
+    "calls": 28,
+    "input_tokens": 104816,
+    "output_tokens": 19675,
+    "model": "claude-haiku-4-5",
+    "pages": 28
+  }
+}

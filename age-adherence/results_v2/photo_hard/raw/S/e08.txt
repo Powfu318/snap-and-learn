@@ -1,0 +1,8 @@
+{"concept": "A number bond shows a number broken into two parts", "scenes": [
+{"visual": "6 animals on screen: 4 orange tigers and 2 tan lions, all together", "narration": "Look! There are 6 animals. Let's see who they are."},
+{"visual": "The 4 tigers wiggle and glow, with the number 4 above them", "narration": "4 of the animals are tigers. Roar!"},
+{"visual": "The 2 lions glow, with the number 2 above them", "narration": "2 of the animals are lions. Roar!"},
+{"visual": "A number bond appears: big circle 6 on top, small circles 4 and 2 below, connected by lines", "narration": "This is a number bond. It shows 6 broken into two parts. The 6 goes in the big circle. The 4 and 2 go in the small circles."},
+{"visual": "Number sentence 4 + 2 = 6 appears under the animals, each number lighting up", "narration": "Now we can write it. 4 plus 2 equals 6. Great job!"},
+{"visual": "3 monkeys and 3 elephants walking toward a circus tent", "narration": "Your turn! 3 monkeys and 3 elephants go to the circus. How many animals in all?"}
+], "check_question": "3 monkeys and 3 elephants go to the circus. How many animals in all?", "answer": "6"}

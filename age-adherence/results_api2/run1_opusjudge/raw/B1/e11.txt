@@ -1,0 +1,41 @@
+# Let me explain this page in a simple way!
+
+## What is a Number Bond?
+
+A **number bond** is like a picture that shows how numbers break apart and come back together. Think of it like a family tree, but for numbers!
+
+---
+
+## Looking at Problem 1 (The Footballs):
+
+**Count the footballs:**
+- Top row: 5 footballs
+- Bottom row: 4 footballs
+- **Total: 9 footballs**
+
+The number bond shows:
+- The **big box** at top = **9** (all the footballs together)
+- The **left small box** = **5** (top row)
+- The **right small box** = **4** (bottom row)
+
+**So: 5 + 4 = 9** ✓
+
+---
+
+## Looking at Problem 2 (The Soccer Cleats):
+
+**Count the cleats:**
+- Top row: 5 cleats
+- Bottom row: 2 cleats
+- **Total: 7 cleats**
+
+The number bond shows:
+- The **big box** at top = **7** (all the cleats together)
+- The **left small box** = **5** (top row)
+- The **right small box** = **2** (bottom row)
+
+**So: 5 + 2 = 7** ✓
+
+---
+
+**The important part:** These show that **5 is one part** of a bigger number!

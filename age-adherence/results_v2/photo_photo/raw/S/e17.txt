@@ -1,0 +1,12 @@
+{
+  "concept": "The equal sign means the same amount on both sides",
+  "scenes": [
+    {"visual": "Two hearts side by side. One says 5 + 2, the other says 4 + 3.", "narration": "Look at these two hearts! One says 5 + 2. One says 4 + 3."},
+    {"visual": "5 dots and 2 dots slide together and are counted 1 to 7. The number 7 appears.", "narration": "Let's count 5 plus 2. 1, 2, 3, 4, 5, 6, 7. That makes 7."},
+    {"visual": "4 dots and 3 dots slide together and are counted 1 to 7. The number 7 appears.", "narration": "Now count 4 plus 3. 1, 2, 3, 4, 5, 6, 7. That makes 7 too!"},
+    {"visual": "A balance scale with 5 + 2 on one side and 4 + 3 on the other. It stays level. The number sentence 5 + 2 = 4 + 3 appears.", "narration": "Both hearts make 7. They match! 5 plus 2 equals 4 plus 3. The equal sign means the same amount."},
+    {"visual": "Heart with 7 + 3 shown as 10. Two choice hearts: 8 + 2 and 4 + 3.", "narration": "Your turn! 7 plus 3 makes 10. Which heart also makes 10?"}
+  ],
+  "check_question": "7 + 3 makes 10. Which heart is equal: 8 + 2 or 4 + 3?",
+  "answer": "8 + 2"
+}

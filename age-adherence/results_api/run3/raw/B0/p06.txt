@@ -1,0 +1,32 @@
+# Tens and Ones - Textbook Page Explanation
+
+## Overview
+This is a Grade 1 lesson teaching students about **place value** - understanding how two-digit numbers are made up of tens and ones.
+
+## Key Concepts
+
+**Learning Goal:** Students should understand that:
+- The first digit in a two-digit number represents **tens**
+- The second digit represents **ones**
+
+## Visual Example
+
+The page shows:
+- **3 tall sticks (blue)** = 3 tens = 30
+- **4 small cubes (yellow)** = 4 ones = 4
+
+### Answer
+**The number is 34**
+
+## How It Works
+- Each tall stick bundle = 1 ten (10 units)
+- Each small cube = 1 one (1 unit)
+- Total: 30 + 4 = **34**
+
+## Teaching Purpose
+This concrete visual representation helps first graders:
+- Understand place value fundamentally
+- See why 34 is "3 tens and 4 ones"
+- Build a foundation for addition, subtraction, and other math skills
+
+The use of physical/visual models makes abstract number concepts tangible and easier for young learners to grasp.

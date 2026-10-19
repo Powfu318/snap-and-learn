@@ -1,0 +1,41 @@
+```json
+{
+  "concept": "Tens and ones make bigger numbers",
+  "scenes": [
+    {
+      "visual": "Problem 1: Two bowls of strawberries and 8 loose strawberries with empty number bond",
+      "narration": "Look! Two bowls of strawberries. Each bowl has 10. That's 20 strawberries. Plus 8 more loose ones."
+    },
+    {
+      "visual": "Number bond completed: 28 at top, 20 and 8 in bottom boxes",
+      "narration": "20 plus 8 equals 28. We counted by tens first. Then we added the ones."
+    },
+    {
+      "visual": "Problem 2: Three boxes of crayons and 2 loose crayons with empty number bond",
+      "narration": "Here are 3 boxes of crayons. Each box has 10. That's 30 crayons. Plus 2 more loose ones."
+    },
+    {
+      "visual": "Number bond completed: 32 at top, 30 and 2 in bottom boxes",
+      "narration": "30 plus 2 equals 32. Tens help us count faster!"
+    },
+    {
+      "visual": "Problem 3: Four bundles of sticks with empty number bond",
+      "narration": "Here are 4 bundles. Each bundle has 10 sticks. That's 40 altogether."
+    },
+    {
+      "visual": "Number bond completed: 40 at top, 40 and 0 in bottom boxes",
+      "narration": "40 plus 0 equals 40. No extra loose sticks this time."
+    },
+    {
+      "visual": "Problem 4: Three sticks of 10 cubes and 6 single cubes with empty number bond",
+      "narration": "Your turn! Three sticks of 10 cubes and 6 single cubes. What number do you get?"
+    },
+    {
+      "visual": "Number bond completed: 36 at top, 30 and 6 in bottom boxes",
+      "narration": "30 plus 6 equals 36. Great counting!"
+    }
+  ],
+  "check_question": "What is 30 plus 6?",
+  "answer": "36"
+}
+```

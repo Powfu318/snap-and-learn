@@ -1,0 +1,198 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says 5 plus 6 makes 10; it makes 11.",
+          "Says 10 plus 4 equals 14 and that Chris bought 14 treats; the correct total is 15 (6 + 4 = 10, 10 + 5 = 15).",
+          "Does not use the make-ten strategy the page asks for, since 5 and 6 are not a ten pair."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says 5 plus 6 equals 10; it equals 11.",
+          "Says 10 plus 4 equals 14 and the answer for Chris is 14; the correct answer is 15.",
+          "Says to 'draw circles to show each thing (like the picture shows)'; the page has no picture.",
+          "Problem 2 is correct (5 + 5 = 10, 10 + 7 = 17), but the message is inconsistent with Problem 1's wrong make-ten pair."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says 'Grade 1 minus 2', a misreading of the lesson number 1\u20222.",
+          "The arithmetic is correct, but the narration is written for teachers and not for children."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Says 'Now we have 10 and 5 granola bars left' which is slightly confusing wording, since the 5 granola bars were not eaten or left over; minor wording issue."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 5 plus 6 equals 10; it equals 11.",
+          "Says 10 plus 4 equals 14 and that Chris bought 14 treats; the correct total is 15.",
+          "Says 'Draw circles to show each thing' which misstates the instruction to circle the 10 (the two numbers that make 10).",
+          "Uses adult/teacher language and formatting such as 'The trick' and 'Notice that'."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Describes the grade as 'Grade 1 minus 2', a misreading of the lesson number '1\u20222'.",
+          "Written for teachers, not children, with terms like 'addends', 'regroup' and 'Learning Objective'."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says 5 plus 6 makes 10; it makes 11.",
+          "Says 10 plus 4 equals 14 and that Chris bought 14 treats; the correct total is 15.",
+          "Does not use the make-ten pair 6 + 4 that the page is teaching."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says 5 + 6 + 4 is reorganized to 10 + __ without clearly stating 6 + 4 = 10 for problem 1 (it says 6 plus 4 equals 10, which is correct), but the written equation is confusing",
+          "Uses adult teacher language and meta-description such as 'Learning Objective' and 'Key Teaching Strategy'",
+          "Reads 'Grade 1 minus 2' from the lesson number, which is wrong"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "States 5 plus 6 makes 10, but it equals 11",
+          "States the total is 14, but the correct total is 15"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "States 5 plus 6 equals 10, but it equals 11",
+          "States Chris bought 14 treats, but the correct total is 15",
+          "Does not use the ten-making pair 6 + 4 on the page for problem 1"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 5 plus 6 makes 10; it makes 11.",
+        "Says 10 plus 4 equals 14 and that Chris bought 14 treats; the correct total is 15 (6 + 4 = 10, 10 + 5 = 15).",
+        "Does not use the make-ten strategy the page asks for, since 5 and 6 are not a ten pair."
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 2.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 5 plus 6 equals 10; it equals 11.",
+        "Says 10 plus 4 equals 14 and the answer for Chris is 14; the correct answer is 15.",
+        "Says to 'draw circles to show each thing (like the picture shows)'; the page has no picture.",
+        "Problem 2 is correct (5 + 5 = 10, 10 + 7 = 17), but the message is inconsistent with Problem 1's wrong make-ten pair."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4.33,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 5 + 6 + 4 is reorganized to 10 + __ without clearly stating 6 + 4 = 10 for problem 1 (it says 6 plus 4 equals 10, which is correct), but the written equation is confusing",
+        "Uses adult teacher language and meta-description such as 'Learning Objective' and 'Key Teaching Strategy'",
+        "Reads 'Grade 1 minus 2' from the lesson number, which is wrong"
+      ]
+    }
+  }
+}

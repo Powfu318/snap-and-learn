@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Number sentences that are equal",
+  "scenes": [
+    {
+      "visual": "Left basket with 3 oranges and 2 bananas, right basket empty",
+      "narration": "Look! The left basket has 3 oranges and 2 bananas. That is 5 fruits. The right basket is empty."
+    },
+    {
+      "visual": "Child draws 5 fruits in the right basket",
+      "narration": "You draw 5 fruits in the right basket. Now both baskets have 5 fruits!"
+    },
+    {
+      "visual": "Both baskets with 5 fruits each, equals sign between them",
+      "narration": "Both sides are the same. We write 5 equals 5. They match!"
+    },
+    {
+      "visual": "Three dominoes shown: first shows 4 plus 6, second shows 4 plus 4, third shows 2 plus 6",
+      "narration": "Now look at the dominoes. The first one has 4 plus 6. That equals 10."
+    },
+    {
+      "visual": "Second and third dominoes are shaded; both show 8 dots total",
+      "narration": "Shade the second domino. It has 4 plus 4. That equals 8. Now shade the third domino. It has 2 plus 6. That also equals 8!"
+    },
+    {
+      "visual": "Second and third dominoes highlighted side by side with equals sign",
+      "narration": "These two are equal! 4 plus 4 equals 2 plus 6. They both make 8."
+    }
+  ],
+  "check_question": "Which two dominoes are equal?",
+  "answer": "4 plus 4 and 2 plus 6"
+}
+```

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Adding two numbers to find how many in all",
+  "scenes": [
+    {
+      "visual": "Grandma's birthday cake with candles on it",
+      "narration": "Look! Grandma's birthday cake has candles on it."
+    },
+    {
+      "visual": "67 candles on the cake, then 26 candles in a box next to it",
+      "narration": "There are 67 candles on the cake. There are 26 candles in the box."
+    },
+    {
+      "visual": "A place value chart showing 6 tens and 7 ones, then 2 tens and 6 ones",
+      "narration": "Let's use a place value chart. We see the tens and ones."
+    },
+    {
+      "visual": "Combining: 8 tens and 13 ones, then regrouping to 9 tens and 3 ones",
+      "narration": "Add the ones: 7 plus 6 equals 13. That's 1 ten and 3 ones!"
+    },
+    {
+      "visual": "Final chart showing 9 tens and 3 ones, with 93 written below",
+      "narration": "Add the tens: 6 tens plus 2 tens plus 1 ten equals 9 tens. So 67 plus 26 equals 93."
+    },
+    {
+      "visual": "Frank's problem: $38 saved and $25 more to save",
+      "narration": "Your turn! Frank has 38 dollars saved. His mom gave him 25 more dollars. How much does he have now?"
+    }
+  ],
+  "check_question": "Frank had 38 dollars. He got 25 more. How much now?",
+  "answer": "63 dollars"
+}
+```

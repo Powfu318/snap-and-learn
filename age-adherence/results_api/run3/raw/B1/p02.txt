@@ -1,0 +1,25 @@
+# How Many Apples? - Explained Simply
+
+## What This Page Teaches
+
+This lesson helps you learn to **count objects in a line** and understand that the **last number you say equals how many there are altogether**.
+
+## How to Do It
+
+1. **Point to each apple** one at a time, starting from the left
+2. **Say a number for each apple**: 1, 2, 3, 4, 5, 6, 7
+3. **The last number you said (7)** tells you how many apples there are in total
+
+## For Your Child
+
+You can practice by:
+- Pointing at the first apple and saying "one"
+- Moving to the next apple and saying "two"
+- Keep going until you reach the last apple
+- That final number is your answer!
+
+**The answer is: There are **7** apples.**
+
+## Why This Matters
+
+This teaches **cardinality** — the idea that when you count, the last number tells you the total amount. It's a super important math skill! 🍎

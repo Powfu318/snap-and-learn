@@ -1,0 +1,11 @@
+This page is about counting stars and finding out which group has more.
+
+Look at Group A on the left. It has yellow stars. Let's count them: 1, 2, 3 on the top row, and 4, 5 on the bottom row. That's 5 yellow stars.
+
+Now look at Group B on the right. It has blue stars. Let's count them: 1, 2, 3, 4 on the top row, and 5, 6, 7, 8 on the bottom row. That's 8 blue stars.
+
+8 is bigger than 5, so Group B has more stars, and Group A has fewer.
+
+The page asks you to circle the group that has more stars. That's Group B, the blue stars. Then fill in the blanks: "Group B has more." and "Group A has fewer."
+
+Great counting!

@@ -1,0 +1,192 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says there are 26 more candles in a box; the page says 26 are left in the box (minor wording).",
+          "The 'your turn' problem is 38 plus 24, but the page's problem is $38 plus $25 (wrong numbers), so it doesn't match the page.",
+          "'6 plus 2 plus 1 equals 9' is correct, but it does not say these are tens, which could confuse a child."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the page focuses on 'two-digit addition/subtraction', but all three problems are addition.",
+          "Reads '2\u20224' as 'minus 4' (2 minus 4), which is wrong; it is the module/lesson label.",
+          "Adult-facing summary with headings, not a narration a child could follow."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "'36 extra ones' is misleading, since 36 is tens and ones, not just ones.",
+          "Never shows how to use the place value chart or gives any answers.",
+          "Calls the chart a 'special chart' and says it makes 'big addition easier', which is vague."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes the page as '2 minus 4' when it is Module 2, Lesson 4 numbering, which is confusing",
+          "Describes the problems as including subtraction, but all three are addition",
+          "Adult teacher language ('Key Learning Goal', 'Operation', 'Given', 'Task')"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says '26 more candles in a box' while the page says 26 left in the box (minor wording)",
+          "Practice problem 38 plus 24 differs from page's Frank problem (38 + 25), though it is a valid practice problem"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Never gives the final answers (85, 93, 63)",
+          "Says 'The tip at the bottom says to use a special chart', but the instruction is at the top of the page",
+          "Describes 36 as 'extra ones', which is imprecise"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says the page number is '2 minus 4'; it is lesson label 2\u20224, not a subtraction.",
+          "Describes problems as 'addition/subtraction' though all are addition."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says 'Melissa has 36 extra ones', which is misleading since 36 is tens and ones, not 36 ones in the place value sense.",
+          "Calls the place value chart a 'special chart' without teaching it; no answers given."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The practice problem says 38 plus 24, but the page has 38 plus 25 for Frank's money.",
+          "Says 26 'more' candles in a box, but the page says 26 left in the box (minor)."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2.33,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says there are 26 more candles in a box; the page says 26 are left in the box (minor wording).",
+        "The 'your turn' problem is 38 plus 24, but the page's problem is $38 plus $25 (wrong numbers), so it doesn't match the page.",
+        "'6 plus 2 plus 1 equals 9' is correct, but it does not say these are tens, which could confuse a child."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.67,
+      "focus": 2.33,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the page focuses on 'two-digit addition/subtraction', but all three problems are addition.",
+        "Reads '2\u20224' as 'minus 4' (2 minus 4), which is wrong; it is the module/lesson label.",
+        "Adult-facing summary with headings, not a narration a child could follow."
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 3.67,
+      "focus": 2.67,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "'36 extra ones' is misleading, since 36 is tens and ones, not just ones.",
+        "Never shows how to use the place value chart or gives any answers.",
+        "Calls the chart a 'special chart' and says it makes 'big addition easier', which is vague."
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Let me explain this math lesson in a simple way! 📚
+
+## **Problem 1: Matching Dominoes**
+
+Dominoes are like little game pieces with dots on them. We need to find dominoes that have the **same number of dots** and then write sentences about them.
+
+**For example:**
+- If one domino has 5 dots total and another domino also has 5 dots, they match! ✓
+- Then you write: **5 = 5** (This means they're the same)
+
+## **Problem 2: Finding Equal Expressions**
+
+Look at the hearts with math problems:
+- **5 + 2** = 7
+- **8 + 2** = 10
+- **4 + 3** = 7
+- **7 + 3** = 10
+
+**The trick:** Find which hearts have the **same answer!**
+
+- 5 + 2 and 4 + 3 both equal 7 ✓
+- 8 + 2 and 7 + 3 both equal 10 ✓
+
+So you'd write:
+- **5 + 2 = 4 + 3** (both make 7)
+- **8 + 2 = 7 + 3** (both make 10)
+
+---
+
+**The big idea:** Things that look different can still equal the same amount! 💕

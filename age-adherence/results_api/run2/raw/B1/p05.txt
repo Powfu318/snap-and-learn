@@ -1,0 +1,28 @@
+# Making a Ten to Add
+
+Here's how to explain this to your 6-year-old:
+
+## The Big Idea 🎯
+We're learning a trick to make adding easier! We want to make a group of **10** first, because 10 is a special, easy number to work with.
+
+## Let's Look at 8 + 5
+
+**Step 1: Start with what we have**
+- We have 8 yellow circles (that's the 8)
+- We have 5 red circles (that's the 5)
+
+**Step 2: Make a 10**
+- Our first ten-frame (the box on the left) almost has 10. It needs 2 more!
+- So we take 2 red circles from the 5 and move them over
+- Now the first box has 10! ✓
+
+**Step 3: Add what's left**
+- We moved 2, so we have 3 red circles left over
+- 10 + 3 = 13
+
+## The Answer
+**8 + 5 = 13** ✨
+
+---
+
+**Why does this work?** It's easier to count by making 10 first, then adding the rest. Your child can practice this with blocks, buttons, or any small objects!

@@ -1,0 +1,167 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2",
+      "cand_2": "B1",
+      "cand_3": "SL2",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "SL2",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL2",
+      "cand_3": "S2",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Reads the problem ranges '1-4' and '5-6' aloud as '1 minus 4' and '5 minus 6', which wrongly turns them into subtraction",
+          "Says Problem 1 is 'already done as an example', but only the circle is drawn; the number bond still needs the 3 and the 8 filled in"
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says 'You have 8 fingernails', which is misleading: a child has 10 fingernails, and the task is to color 8 of them"
+        ]
+      }
+    },
+    {
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'Problems 1 minus 4' and 'Problems 5 minus 6' when it means problems 1 to 4 and 5 to 6",
+          "Says Problem 1 is 'already done as an example', but only the circle is drawn; the number bond boxes for 8 and 3 are still empty"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Read aloud, 'Problems 1 minus 4' and 'Problems 5 minus 6' sound like subtraction. They should mean problems 1 to 4 and problems 5 to 6."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "It never gives the whole (8 soccer balls, 7 strawberries), so the number bonds are incomplete.",
+          "'You have 8 fingernails' is confusing because a child has 10. It should say to color 8 fingernails."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 3.33,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Reads the problem ranges '1-4' and '5-6' aloud as '1 minus 4' and '5 minus 6', which wrongly turns them into subtraction",
+        "Says Problem 1 is 'already done as an example', but only the circle is drawn; the number bond still needs the 3 and the 8 filled in"
+      ]
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4.33,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "It never gives the whole (8 soccer balls, 7 strawberries), so the number bonds are incomplete.",
+        "'You have 8 fingernails' is confusing because a child has 10. It should say to color 8 fingernails."
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "concept": "Break 6 into two parts",
+  "strategy": "number bond with whole 6 and two parts, then the matching number sentence 6 = part + part",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "A field with 6 cornstalk icons standing in a line",
+      "on_screen_text": "6",
+      "narration": "Look at this field! There are 6 cornstalks."
+    },
+    {
+      "visual": "5 cornstalks close together on the left glow. 1 cornstalk stands apart on the right and glows a different color.",
+      "on_screen_text": "5   1",
+      "narration": "5 cornstalks are together. 1 cornstalk stands by itself."
+    },
+    {
+      "visual": "A number bond. 6 in the top circle. The 5 cornstalks slide into the bottom left circle as the number 5. The 1 cornstalk slides into the bottom right circle as the number 1.",
+      "on_screen_text": "6 on top, 5 and 1 below",
+      "narration": "This is a number bond. It shows a whole and its two parts. The whole is 6. The parts are 5 and 1."
+    },
+    {
+      "visual": "The equation 6 = 5 + 1 appears one number at a time, beside the 6 cornstalks.",
+      "on_screen_text": "6 = 5 + 1",
+      "narration": "Now we write it as a number sentence. 6 equals 5 plus 1. 5 and 1 make 6!"
+    },
+    {
+      "visual": "6 cars in 2 rows of 3. 2 blue cars glow. 4 orange cars glow in another color. Next to them: an empty number bond with 6 on top and the empty sentence 6 = _ + _",
+      "on_screen_text": "6 = _ + _",
+      "narration": "Your turn! There are 6 cars on the road. 2 cars are big. 4 cars are small. Can you fill in the number bond?"
+    }
+  ],
+  "check_question": "6 cars. 2 are big and 4 are small. Fill in 6 = _ + _.",
+  "answer": "6 = 2 + 4",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 9,
+    "notes": "The cornstalk picture shows a group of 5 with 1 apart, not clear rows, so the narration says 'together' and 'by itself'. The 2 blue cars look bigger and the 4 orange cars look smaller."
+  }
+}

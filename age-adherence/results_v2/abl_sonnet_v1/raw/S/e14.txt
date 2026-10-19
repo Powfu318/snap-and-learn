@@ -1,0 +1,7 @@
+{"concept": "Same amount on both plates? Use the equal sign.", "scenes": [
+{"visual": "Two plates of fruit side by side. Left plate has 2 apples and 3 plums. Right plate has 1 apple and 4 plums.", "narration": "Look! Here are two plates of fruit. Let's see if they match."},
+{"visual": "Left plate: box 2, plus sign, box 3. Fruit are counted 1 to 5.", "narration": "This plate has 2 and 3. 2 plus 3 equals 5."},
+{"visual": "Right plate: box 1, plus sign, box 4. Fruit are counted 1 to 5.", "narration": "This plate has 1 and 4. 1 plus 4 equals 5."},
+{"visual": "Both plates glow with a big 5. An equal sign pops into the circle between them: 2 + 3 = 1 + 4.", "narration": "Both plates have 5. They have the same amount! So we write an equal sign between them."},
+{"visual": "The two plates again with a question mark in the circle between them.", "narration": "Your turn! One plate is 2 plus 3. One plate is 1 plus 4. Are they the same?"}
+], "check_question": "Is 2 + 3 the same amount as 1 + 4? Tap yes or no.", "answer": "Yes. Both equal 5, so we put an equal sign between them."}

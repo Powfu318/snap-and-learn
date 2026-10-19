@@ -1,0 +1,94 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Its domino example of 6 dots and 3 dots does not match any domino on the page (the real ones are 5 and 3, 1 and 5, 5 and 2, 5 and 5).",
+          "It says to write the total in a 'top box' for the dominoes, but on this page the domino number bond's whole box is on the right.",
+          "It reads the dash in 'Problems 9-12' aloud as 'minus'."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "It says Problem 9 has 6 dots and 7 dots making 13, but the domino actually shows 5 and 3, which make 8.",
+          "It reads the dash in 'Problems 9-12' aloud as 'minus'."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "It describes a domino with 4 dots and 3 dots, but no domino on the page shows 4 and 3."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "1/1",
+      "errors": [
+        "Its domino example of 6 dots and 3 dots does not match any domino on the page (the real ones are 5 and 3, 1 and 5, 5 and 2, 5 and 5).",
+        "It says to write the total in a 'top box' for the dominoes, but on this page the domino number bond's whole box is on the right.",
+        "It reads the dash in 'Problems 9-12' aloud as 'minus'."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "It says Problem 9 has 6 dots and 7 dots making 13, but the domino actually shows 5 and 3, which make 8.",
+        "It reads the dash in 'Problems 9-12' aloud as 'minus'."
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "It describes a domino with 4 dots and 3 dots, but no domino on the page shows 4 and 3."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

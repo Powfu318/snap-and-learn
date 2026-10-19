@@ -1,0 +1,8 @@
+{"concept": "The last number you count tells how many", "scenes": [
+ {"visual": "7 red apples in a row", "narration": "Look at all these apples! They are in a row. How many apples do you see?"},
+ {"visual": "finger points at the first apple, a 1 pops up above it", "narration": "Let's count them together! Point to the first apple. Say 1."},
+ {"visual": "finger moves along the apples, numbers 2 to 6 pop up", "narration": "Point to each apple as you count. 2, 3, 4, 5, 6."},
+ {"visual": "the 7th apple glows, a big 7 appears", "narration": "Here is the last apple. It is number 7. Good counting!"},
+ {"visual": "all 7 apples with a bubble that says last number equals how many", "narration": "The last number you say tells how many. So there are 7 apples in all."},
+ {"visual": "7 apples, then a blank: There are ___ apples", "narration": "Your turn! Count the apples. What number do you say last? Take your time."}
+], "check_question": "Count the apples. How many apples are there?", "answer": "7"}

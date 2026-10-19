@@ -1,0 +1,94 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many\",\n  \"scenes\": [\n    {\n      \"visual\": \"Mary holding 3 different types of stickers: puffy, smelly, and flat\",\n      \"narration\": \"Mary got stickers for good work at school. She got different kinds!\"\n    },\n    {\n      \"visual\": \"7 puffy stickers shown, then 6 smelly stickers, then 3 flat stickers\",\n      \"narration\": \"Mary has 7 puffy stickers, 6 smelly stickers, and 3 flat stickers.\"\n    },\n    {\n      \"visual\": \"All stickers together in one pile, counting them\",\n      \"narration\": \"Let's put them all together. 7 plus 6 plus 3. How many is that?\"\n    },\n    {\n      \"visual\": \"Number sentence: 7 + 6 + 3 = 16, then 10 + 6 = 16\",\n      \"narration\": \"7 plus 6 is 13. Then 13 plus 3 is 16. Mary got 16 stickers!\"\n    },\n    {\n      \"visual\": \"4 teachers and 9 children at a table with Jim sitting down\",\n      \"narration\": \"Your turn! Jim sits with 4 teachers and 9 children. How many people total?\"\n    }\n  ],\n  \"check_question\": \"4 teachers plus 9 children. How many people are at the table?\",\n  \"answer\": \"13 people\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.9,
+      "reading_ease": 99.12,
+      "gunning_fog": 2.44,
+      "dale_chall": 7.68,
+      "spache": 3.29,
+      "pct_unfamiliar": 23.9,
+      "words": 67,
+      "sentences": 12,
+      "avg_sentence_len": 5.58,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 3.0,
+      "answer_mentioned": true,
+      "passes": false
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "The page's main idea is to find a pair that makes ten (7 + 3 = 10) and then add the third number (10 + 6 = 16). The narration instead adds left to right (7 + 6 = 13, 13 + 3 = 16), so it never uses the make-ten strategy the worksheet shows (10 + ___).",
+        "The narration does not mention that Jim is also a person at the table. The answer is 1 + 4 + 9 = 14, but the prompt 'How many people total?' with 4 teachers and 9 children invites 13, which is wrong.",
+        "The narration does not give an answer for the Jim problem, so the child is left without the key fact (14)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Adding three groups to find how many\",\n  \"scenes\": [\n    {\n      \"visual\": \"Mary holding stickers: puffy, smelly, and flat\",\n      \"narration\": \"Mary got stickers for good work. She got many kinds!\"\n    },\n    {\n      \"visual\": \"7 puffy stickers shown\",\n      \"narration\": \"Mary has 7 puffy stickers.\"\n    },\n    {\n      \"visual\": \"6 smelly stickers shown, then 3 flat stickers shown\",\n      \"narration\": \"She has 6 smelly stickers. She has 3 flat stickers.\"\n    },\n    {\n      \"visual\": \"All stickers in one pile, number sentence: 7 + 6 + 3 = 16\",\n      \"narration\": \"Let's add them all. 7 plus 6 plus 3 equals 16 stickers!\"\n    },\n    {\n      \"visual\": \"4 teachers and 9 children sitting at a table\",\n      \"narration\": \"Your turn! 4 teachers and 9 children at a table. How many people?\"\n    }\n  ],\n  \"check_question\": \"4 teachers plus 9 children. How many people?\",\n  \"answer\": \"13 people\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.63,
+      "gunning_fog": 2.24,
+      "dale_chall": 7.36,
+      "spache": 3.07,
+      "pct_unfamiliar": 22.0,
+      "words": 50,
+      "sentences": 10,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": false
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Does not mention that Jim also sits at the table; the Jim problem is posed as 4 teachers and 9 children, which would give 13, but the correct answer is 14 people including Jim.",
+        "Does not show the page's key strategy of making ten (7 + 3 = 10, then 10 + 6 = 16); it only says 7 + 6 + 3 = 16."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Adding three groups together\",\n  \"scenes\": [\n    {\n      \"visual\": \"Mary smiling with three piles of stickers\",\n      \"narration\": \"Mary got stickers! She has 7 puffy ones.\"\n    },\n    {\n      \"visual\": \"Three sticker piles: 7 puffy, 6 smelly, 3 flat\",\n      \"narration\": \"She has 6 smelly stickers. She has 3 flat ones.\"\n    },\n    {\n      \"visual\": \"All stickers pushed together in one big pile\",\n      \"narration\": \"Now let's count them all. 7 plus 6 plus 3.\"\n    },\n    {\n      \"visual\": \"Number sentence appears: 7 + 6 + 3 = 16\",\n      \"narration\": \"That's 16 stickers. Mary got 16!\"\n    },\n    {\n      \"visual\": \"4 teachers and 9 children at a table\",\n      \"narration\": \"Your turn! 4 teachers and 9 kids sit down. How many people?\"\n    }\n  ],\n  \"check_question\": \"4 plus 9. How many?\",\n  \"answer\": \"13\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.9,
+      "reading_ease": 109.11,
+      "gunning_fog": 1.84,
+      "dale_chall": 6.93,
+      "spache": 2.77,
+      "pct_unfamiliar": 19.6,
+      "words": 46,
+      "sentences": 11,
+      "avg_sentence_len": 4.18,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": false
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Leaves out the Jim problem's key fact: Jim also sits at the table, so there are 14 people, not 13. The 'your turn' prompt says '4 teachers and 9 kids sit down' and omits Jim, which could lead a child to 13.",
+        "Does not show the page's main strategy of finding two numbers that make ten first (7 + 3 = 10, then 10 + 6 = 16). It just says '7 plus 6 plus 3.'",
+        "Does not cover problem 4 or the make-ten strategy for it (1 + 9 = 10, then 10 + 4 = 14)."
+      ]
+    },
+    "kept": false
+  }
+]

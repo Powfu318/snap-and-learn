@@ -1,0 +1,14 @@
+{"concept": "Two parts make a whole",
+"strategy": "number bond with drawings and the sentence '__ and __ make __'",
+"problem_taught": "1",
+"your_turn_problem": "2",
+"scenes": [
+{"visual": "Two fishbowls side by side. The first has 1 blue fish. The second has 2 orange fish.", "on_screen_text": "", "narration": "Look at these fishbowls! One has a blue fish. One has orange fish."},
+{"visual": "An empty number bond: 2 circles on top, 1 circle on the bottom, joined by lines. The 1 blue fish floats into the top left circle. The 2 orange fish float into the top right circle.", "on_screen_text": "1   2", "narration": "This is a number bond. It has two parts and a whole. The blue fish is one part. That is 1 fish. The orange fish are the other part. That is 2 fish."},
+{"visual": "All 3 fish (1 blue, 2 orange) float into the bottom circle. A bouncing dot counts them one by one.", "on_screen_text": "3", "narration": "Now put all the fish in the bottom circle. Let's count. 1, 2, 3 fish!"},
+{"visual": "Three boxes appear with the words 'and' and 'make': 1 in the first box, 2 in the second, 3 in the third. The number bond glows beside them.", "on_screen_text": "1 and 2 make 3", "narration": "1 and 2 make 3. The two parts make the whole."},
+{"visual": "One fishbowl with 3 orange fish and 2 spiny gray fish. An empty number bond is beside it.", "on_screen_text": "? and ? make ?", "narration": "Your turn! Look at this bowl. It has orange fish and spiny fish. Can you fill in the number bond?"}
+],
+"check_question": "How many orange fish? How many spiny fish? How many fish in all?",
+"answer": "3 and 2 make 5",
+"self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 12, "notes": "The blue fish looks very dark in the picture, but the page calls it blue, so the narration does too. The your-turn answer is not given in the narration."}}

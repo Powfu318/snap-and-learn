@@ -1,0 +1,56 @@
+# Explaining This Page to Your 6-Year-Old
+
+## What the page is about
+The directions say **"Solve using a place value chart."** A place value chart is like a two-room house for numbers:
+
+| Tens | Ones |
+|------|------|
+| bundles of 10 | single pieces |
+
+The big idea in this lesson is that **when you have 10 or more ones, you can trade them for 1 ten.** It's like trading 10 pennies for 1 dime.
+
+---
+
+## Problem 3: Crayons
+*Melissa has 36 more crayons than her brother. Her brother has 49. How many does Melissa have?*
+
+**Say to your child:** "Melissa has her brother's crayons *and* 36 more, so we add 49 + 36."
+
+| | Tens | Ones |
+|---|---|---|
+| 49 | 4 | 9 |
+| + 36 | 3 | 6 |
+
+- **Ones:** 9 + 6 = 15 ones. That's enough to trade 10 ones for **1 new ten**, leaving 5 ones.
+- **Tens:** 4 + 3 + the 1 new ten = 8 tens.
+- **Answer: 85 crayons** 🖍️
+
+---
+
+## Problem 4: Candles
+*There were 67 candles on the cake and 26 in the box. How many in all?*
+
+"*In all* means we put them together, so we add 67 + 26."
+
+- **Ones:** 7 + 6 = 13 ones. Trade 10 for 1 ten, leaving 3 ones.
+- **Tens:** 6 + 2 + 1 new ten = 9 tens.
+- **Answer: 93 candles** 🎂
+
+---
+
+## Problem 5: Frank's Money
+*Frank had $38 and his mom gave him $25 more. How much now?*
+
+"He's getting more money, so we add 38 + 25."
+
+- **Ones:** 8 + 5 = 13 ones. Trade 10 for 1 ten, leaving 3 ones.
+- **Tens:** 3 + 2 + 1 new ten = 6 tens.
+- **Answer: $63** 💵
+
+---
+
+## Tips for helping
+- Let your child **draw the chart** and use dots or small objects (beans, coins, LEGO bricks) for the ones and sticks or lines for the tens.
+- Ask: **"Do we have 10 or more ones? Can we make a ten?"** This is the key question in all three problems.
+- Have them **say the story in their own words** before adding.
+- Praise the trading step. It's the new skill!

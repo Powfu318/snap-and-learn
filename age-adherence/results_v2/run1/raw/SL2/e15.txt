@@ -1,0 +1,41 @@
+{
+  "concept": "A domino has two parts. Write them as a plus problem. Same total means equal.",
+  "strategy": "Read each domino as two parts (left dots and right dots), write part + part as an expression, then join two expressions with the same total using the equal sign",
+  "problem_taught": "5 example, then 5g (using dominoes 5c and 5e)",
+  "your_turn_problem": "5a",
+  "scenes": [
+    {
+      "visual": "One domino with a line in the middle. 2 dots in a row on the left half. A row of 5 dots on the right half.",
+      "on_screen_text": "",
+      "narration": "Look at this domino! Each side has dots."
+    },
+    {
+      "visual": "The 2 left dots glow and are counted 1, 2. The 5 right dots glow and are counted 1, 2, 3, 4, 5. Then the numbers 2 and 5 slide under the domino with a plus sign between them.",
+      "on_screen_text": "2 + 5",
+      "narration": "2 dots on the left. 5 dots on the right. 2 plus 5 is an expression. It shows the two parts."
+    },
+    {
+      "visual": "Two dominoes side by side. First domino: a row of 5 dots on the left half, a row of 5 dots on the right half, with 5 + 5 under it. Second domino: a row of 5 dots with 1 more dot below on the left half, a row of 4 dots on the right half, with 6 + 4 under it. A bouncing dot counts 10 dots on each domino.",
+      "on_screen_text": "5 + 5   6 + 4",
+      "narration": "Here are two more dominoes. 5 plus 5 makes 10 dots. 6 plus 4 makes 10 dots too."
+    },
+    {
+      "visual": "The two dominoes slide close together. An equal sign appears between the two expressions and glows.",
+      "on_screen_text": "5 + 5 = 6 + 4",
+      "narration": "Both have the same amount. So we join them with the equal sign. 5 plus 5 equals 6 plus 4."
+    },
+    {
+      "visual": "A new domino. A row of 4 dots on the left half. A row of 3 dots on the right half. Question marks below it.",
+      "on_screen_text": "? + ?",
+      "narration": "Your turn! Count the left dots. Count the right dots. What expression matches this domino?"
+    }
+  ],
+  "check_question": "Count the dots on the left and on the right. What expression matches this domino?",
+  "answer": "4 + 3",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 9,
+    "notes": "Worked example 2+5 shown as an expression only; the page asks for expressions, not totals. Part g shown with 5c (5+5) and 5e (6+4), both 10, so 5 + 5 = 6 + 4. Your-turn domino 5a (4 and 3) is not answered; the narration does not say its counts."
+  }
+}

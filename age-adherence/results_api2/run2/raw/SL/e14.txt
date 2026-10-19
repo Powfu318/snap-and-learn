@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Writing equal expressions with the same total",
+  "scenes": [
+    {
+      "visual": "Two plates with fruit. Left plate: 2 apples and 3 oranges. Right plate: 1 apple and 4 oranges. Below: 2 + 3 = 1 + 4",
+      "narration": "Look at these two plates. The left plate has 2 plus 3. The right plate has 1 plus 4. Both equal 5. We write: 2 plus 3 equals 1 plus 4."
+    },
+    {
+      "visual": "Problem 1: Left plate has 3 apples and 4 oranges. Right plate has 2 apples and 5 oranges. Blanks below each for the expressions.",
+      "narration": "Here's problem 1. The left plate has 3 apples plus 4 oranges. That's 7 total. The right plate has 2 apples plus 5 oranges. That's 7 total. Write: 3 plus 4 equals 2 plus 5."
+    },
+    {
+      "visual": "Problem 2: Left plate has 4 oranges and 4 lemons. Right plate has 6 oranges and 2 lemons. Blanks below each.",
+      "narration": "Problem 2. The left plate has 4 oranges plus 4 lemons. That's 8. The right plate has 6 oranges plus 2 lemons. That's 8. Write: 4 plus 4 equals 6 plus 2."
+    },
+    {
+      "visual": "Problem 3: Left plate has 5 round fruits. Right plate has 6 round fruits and 3 more. Blanks below each.",
+      "narration": "Problem 3. The left plate has 5 plus 4. That's 9. The right plate has 6 plus 3. That's 9. Write: 5 plus 4 equals 6 plus 3."
+    },
+    {
+      "visual": "Problem 4: Left plate has 6 oranges and 2 bananas. Right plate has 5 oranges and 3 bananas. Blanks below each.",
+      "narration": "Problem 4. The left plate has 6 oranges plus 2 bananas. That's 8. The right plate has 5 oranges plus 3 bananas. That's 8 too. Write: 6 plus 2 equals 5 plus 3."
+    },
+    {
+      "visual": "Four number sentences displayed: 3 + 4 = 2 + 5, 4 + 4 = 6 + 2, 5 + 4 = 6 + 3, 6 + 2 = 5 + 3",
+      "narration": "You found four equal expressions! When both sides equal the same number, we use the equals sign."
+    }
+  ],
+  "check_question": "Do 5 plus 4 and 6 plus 3 equal the same?",
+  "answer": "Yes, they both equal 9"
+}
+```

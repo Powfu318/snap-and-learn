@@ -1,0 +1,48 @@
+```json
+{
+  "concept": "Add two-digit numbers",
+  "strategy": "Break apart tens and ones, then add",
+  "problem_taught": "3",
+  "your_turn_problem": "4a",
+  "scenes": [
+    {
+      "visual": "47 blue buttons and 25 black buttons in two groups",
+      "on_screen_text": "47 + 25",
+      "narration": "Sean has 47 blue buttons and 25 black buttons. How many buttons in all?"
+    },
+    {
+      "visual": "4 ten-rods and 7 ones for 47; 2 ten-rods and 5 ones for 25",
+      "on_screen_text": "47 = 4 tens 7 ones",
+      "narration": "Let's break apart 47. That's 4 tens and 7 ones."
+    },
+    {
+      "visual": "2 ten-rods and 5 ones shown separately",
+      "on_screen_text": "25 = 2 tens 5 ones",
+      "narration": "And 25 is 2 tens and 5 ones."
+    },
+    {
+      "visual": "4 ten-rods and 2 ten-rods combine into 6 ten-rods; 7 ones and 5 ones combine into 12 ones, which becomes 1 ten-rod and 2 ones",
+      "on_screen_text": "4 tens + 2 tens = 6 tens; 7 ones + 5 ones = 12 ones = 1 ten 2 ones",
+      "narration": "Add the tens: 4 tens plus 2 tens is 6 tens. Add the ones: 7 plus 5 is 12 ones."
+    },
+    {
+      "visual": "7 ten-rods and 2 ones shown together",
+      "on_screen_text": "6 tens + 1 ten + 2 ones = 7 tens 2 ones = 72",
+      "narration": "12 ones is 1 ten and 2 ones. So 6 tens plus 1 ten is 7 tens. 7 tens and 2 ones makes 72."
+    },
+    {
+      "visual": "24 blue ribbons and 17 blue ribbons in two groups",
+      "on_screen_text": "24 + 17",
+      "narration": "Your turn! Leslie has 24 blue ribbons. She buys 17 more. How many blue ribbons now?"
+    }
+  ],
+  "check_question": "24 blue ribbons plus 17 more. How many?",
+  "answer": "41",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 3 is the clearest worked example on the page. It directly teaches two-digit addition with tens and ones. Scene 5 recaps the full regrouping: 7 + 5 = 12, which becomes 1 ten and 2 ones, composing with existing tens. Problem 4a is a parallel problem using the same strategy."
+  }
+}
+```

@@ -1,0 +1,31 @@
+# Understanding Lesson 17: Equal Expressions
+
+Here's how to explain this to your 6-year-old:
+
+## **Part 1: Matching Dominoes**
+
+"Look at these domino cards! We need to find which ones show the **same number of dots**."
+
+- Count all the dots on each domino
+- Find two dominoes that have the same total
+- Write a number sentence showing they're equal (like "4 = 4")
+
+**Example for part (a):**
+- Left domino: 6 dots + 3 dots = 9 dots total
+- Right domino: 5 dots + 4 dots = 9 dots total
+- They match! So you write: **6 + 3 = 5 + 4**
+
+## **Part 2: Heart Expressions**
+
+"These hearts have math problems inside. Find two hearts that equal the same number!"
+
+- **5 + 2 = 7**
+- **8 + 2 = 10**
+- **4 + 3 = 7**  ✓ matches with 5 + 2!
+- **7 + 3 = 10** ✓ matches with 8 + 2!
+
+Then write sentences like:
+- **"5 + 2 = 4 + 3"** (both equal 7)
+- **"8 + 2 = 7 + 3"** (both equal 10)
+
+**The big idea:** Different math problems can equal the same answer! 🎯

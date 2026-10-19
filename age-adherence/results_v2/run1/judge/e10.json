@@ -1,0 +1,156 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "SL2",
+      "cand_3": "S",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S2",
+      "cand_3": "S",
+      "cand_4": "SL2"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL2",
+      "cand_3": "S2",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'For each problem (7 minus 12)' when it means problems 7 to 12. Heard aloud, this sounds like a subtraction problem."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'problem 7 minus 12' instead of 'problems 7 to 12', which wrongly suggests subtraction"
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'problems 7 minus 12' when it means problems 7 to 12. Read aloud, this sounds like a subtraction."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'For each problem (7 minus 12)' when it means problems 7 to 12. Heard aloud, this sounds like a subtraction problem."
+      ]
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+# NYS Common Core Mathematics Curriculum - Lesson 1 Problem Set (K-4)
+
+## Overview
+This is a kindergarten-level math worksheet focused on **composition and decomposition of numbers** using visual representations.
+
+## Main Activity
+
+**The Setup:**
+- There are **5 cats** shown at the top of the page
+- Some cats are sleeping (indicated by closed eyes)
+- Some cats are awake (indicated by open eyes)
+
+**The Tasks:**
+
+1. **Counting Questions:**
+   - "How many [sleeping cats]?" → Students fill in the box
+   - "How many [awake cats]?" → Students fill in the box
+
+2. **Drawing Activity:**
+   - Students must draw to show how to separate the group of 5 cats into 2 groups:
+     - One group of sleeping cats
+     - One group of awake cats
+
+## The Diagram
+The three-circle diagram below shows:
+- **Top circle**: The whole group (5 cats total) labeled "OOOOO" (representing 5)
+- **Bottom left circle**: One part (sleeping cats)
+- **Bottom right circle**: The other part (awake cats)
+
+## Learning Objective
+This teaches students that:
+- 5 can be broken down into different combinations
+- Numbers can be decomposed (taken apart) and recomposed (put back together)
+- Visual sorting and classification skills
+
+This is foundational work for understanding **part-part-whole relationships** and **addition/subtraction**.

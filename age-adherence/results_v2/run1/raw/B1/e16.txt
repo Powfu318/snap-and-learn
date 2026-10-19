@@ -1,0 +1,40 @@
+# Explaining the page to your 6-year-old
+
+**The big idea:** The **=** sign means **"is the same as."** It's like a balanced seesaw, with the same amount on both sides.
+
+---
+
+## Problem 1: Make the baskets equal
+
+- The **left basket** has some fruit in it. The **right basket** is empty.
+- **Your child's job:** Count the fruit on the left. Then draw the same number of fruit in the empty basket.
+- Then write a number sentence on the lines, with the equal sign in the middle.
+
+**Try saying:** *"Let's count what's in this basket. Now let's draw that many in the other basket so they match!"*
+
+If there are 4 things in the first basket, the answer is **4 = 4**. Count carefully together, because the picture is a little small.
+
+---
+
+## Problem 2: Find the matching domino
+
+Each domino has two sides. We check whether the two sides have the same number of dots.
+
+| Domino | Left side | Right side | Same? |
+|---|---|---|---|
+| 1st | 4 dots | 6 dots | No |
+| 2nd | 4 dots | 4 dots | **Yes!** |
+| 3rd | 2 dots | 6 dots | No |
+
+- **Shade the middle domino**, because both sides are equal.
+- Write the number sentence: **4 = 4**
+
+**Try saying:** *"Count the dots on each side. If both sides are the same, color it in!"*
+
+---
+
+## Helpful tips
+- Let your child touch and count each dot or fruit out loud.
+- Ask, **"Is this side the same as that side?"** instead of "What's the answer?"
+- If they get stuck, use real objects like coins or snacks to build both sides.
+- Each number sentence here has the same number on both sides. That's what makes it a *true* number sentence.

@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\"concept\": \"Circle 5, then count the rest. A number bond shows the parts and the whole.\", \"strategy\": \"circle a group of 5, then make a number bond with 5 as one part\", \"problem_taught\": \"1\", \"your_turn_problem\": \"3\",\n\"scenes\": [\n{\"visual\": \"8 soccer balls: a row of 5 and a row of 3 below\", \"on_screen_text\": \"\", \"narration\": \"Look at all these soccer balls! Let's find out how many there are.\"},\n{\"visual\": \"An oval circles the row of 5 soccer balls. A bouncing dot counts them 1 to 5.\", \"on_screen_text\": \"5\", \"narration\": \"First, circle a group of 5. Count with me: 1, 2, 3, 4, 5.\"},\n{\"visual\": \"The 3 soccer balls below glow, and a bouncing dot counts them 1 to 3.\", \"on_screen_text\": \"3\", \"narration\": \"Now look at the ones left over. There are 3.\"},\n{\"visual\": \"A number bond appears. Top box is empty, bottom-left box has 5, bottom-right box has 3. The 5 balls and 3 balls slide into the bottom boxes.\", \"on_screen_text\": \"5  3\", \"narration\": \"This is a number bond. It has two small parts and one big whole. The parts are 5 and 3.\"},\n{\"visual\": \"The top box fills with 8. The equation 5 + 3 = 8 appears under the bond.\", \"on_screen_text\": \"5 + 3 = 8\", \"narration\": \"5 plus 3 equals 8. So there are 8 soccer balls!\"},\n{\"visual\": \"7 strawberries: a row of 5 and a row of 2 below, next to an empty number bond with 5 in the bottom-left box\", \"on_screen_text\": \"5 + ? = ?\", \"narration\": \"Your turn! Here are strawberries. Circle 5. How many are left? How many in all?\"}\n],\n\"check_question\": \"Circle 5 strawberries. How many are left, and how many strawberries are there in all?\", \"answer\": \"2 are left, and there are 7 strawberries in all (5 + 2 = 7)\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 14, \"notes\": \"One your-turn sentence ('Circle 5. How many are left? How many in all?') is split into short sentences; the longest is 'This is a number bond.' style lines of 10 words or fewer except the first scene's second sentence (8 words). Longest sentence is 'It has two small parts and one big whole.' (9 words). Problem 1's oval is already drawn on the page, so the video draws it as a step.\"}}",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.79,
+      "gunning_fog": 2.84,
+      "dale_chall": 1.02,
+      "spache": 1.68,
+      "pct_unfamiliar": 4.8,
+      "words": 83,
+      "sentences": 16,
+      "avg_sentence_len": 5.19,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

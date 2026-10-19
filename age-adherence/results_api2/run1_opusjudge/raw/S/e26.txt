@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Adding two-digit numbers by making a ten",
+  "scenes": [
+    {
+      "visual": "53 and 19 shown with place value chart and disks",
+      "narration": "Let's add 53 plus 19. We have 5 tens and 3 ones. We have 1 ten and 9 ones."
+    },
+    {
+      "visual": "The 9 ones moving toward the 3 ones",
+      "narration": "Look at the ones. We have 3 ones and 9 ones. Let's put them together."
+    },
+    {
+      "visual": "3 ones and 9 ones combining to show 12, then becoming 1 ten and 2 ones",
+      "narration": "3 plus 9 equals 12. That's 1 whole ten and 2 ones!"
+    },
+    {
+      "visual": "All tens grouped together (5 tens plus 1 ten plus 1 ten = 7 tens), with 2 ones left",
+      "narration": "Now we count all the tens. 5 plus 1 plus 1 equals 7 tens. And we have 2 ones."
+    },
+    {
+      "visual": "Final answer: 72 shown clearly with place value disks",
+      "narration": "7 tens and 2 ones equals 72. So 53 plus 19 equals 72!"
+    },
+    {
+      "visual": "44 plus 27 with place value chart ready",
+      "narration": "Your turn! Try 44 plus 27. Can you make a new ten?"
+    }
+  ],
+  "check_question": "What is 44 plus 27?",
+  "answer": "71"
+}
+```

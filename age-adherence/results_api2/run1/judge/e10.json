@@ -1,0 +1,178 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says 'Problems 7 minus 12' when it means 7 through 12, which would confuse a child.",
+          "Says problem 12 'appears to be another decomposition exercise' without giving 5 and 0 make 5.",
+          "Describes the page in adult curriculum terms instead of explaining it to a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the 5 dots and 1 dot are 'shown in boxes'. The dots are not in boxes; the boxes hold the numbers 5 and 1.",
+          "'Dots equals the numbers' is a confusing and loose use of 'equals'.",
+          "The cookie example ('give you 2 more') frames the bond as an adding story, which moves away from parts and a whole."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the range \"7-12\" as \"Problems 7 minus 12\", which wrongly suggests subtraction",
+          "Says #12 \"appears to be another decomposition exercise\" and never gives 5 and 0 make 5",
+          "Describes the dots as \"arranged in 5-groups\" for every problem, but problem 12 has only one group of 5"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "The phrases \"Dots equals the numbers\" and \"Boxes equals the parts and the whole number\" are confusing and misuse \"equals\""
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the top example shows 5 dots and 1 dot 'in boxes'; the dots are beside the boxes.",
+          "Says problem 7 shows 5 dots in a row and 1 dot by itself, but the problem 7 example includes the 5-group and a single dot, which is fine; however the statement 'Dots equals the numbers. Boxes equals the parts and the whole number' is confusing and uses 'equals' incorrectly.",
+          "Cookie example (5 cookies and 2 more is 7) is not on the page and mixes in an unrelated story; it also implies a 'give you' scenario rather than part-whole."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says '#12: Appears to be another decomposition exercise' but it is 5 and 0 make 5 (no second group of dots).",
+          "Describes the dots as arranged in 5-groups, but problem 9 has two groups of 5, which is fine; however the first example claim that problem 7 equals 6 is correct. Written for teachers, not for a child to hear.",
+          "Uses 'minus' in 'Problems 7 minus 12' to mean 'to', which is a wrong math word that could confuse a child."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'Problems 7 minus 12' when it means 7 through 12, which would confuse a child.",
+        "Says problem 12 'appears to be another decomposition exercise' without giving 5 and 0 make 5.",
+        "Describes the page in adult curriculum terms instead of explaining it to a child."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 4.67,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the 5 dots and 1 dot are 'shown in boxes'. The dots are not in boxes; the boxes hold the numbers 5 and 1.",
+        "'Dots equals the numbers' is a confusing and loose use of 'equals'.",
+        "The cookie example ('give you 2 more') frames the bond as an adding story, which moves away from parts and a whole."
+      ]
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 4.67,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Finding 5 as one part in a number bond",
+  "scenes": [
+    {
+      "visual": "9 footballs: a row of 5 and a row of 4",
+      "narration": "Look! Here are 9 footballs. See the 5-group? That's one part."
+    },
+    {
+      "visual": "Number bond diagram with 9 at top, 5 and 4 below",
+      "narration": "This is a number bond. 9 is the whole. 5 is one part. 4 is the other part."
+    },
+    {
+      "visual": "7 soccer shoes: a row of 5 and a row of 2",
+      "narration": "Now look at 7 shoes. Can you find the 5-group? There it is!"
+    },
+    {
+      "visual": "Number bond diagram with 7 at top, 5 and 2 below",
+      "narration": "This number bond shows 7. It has 5 as one part. The other part is 2."
+    },
+    {
+      "visual": "A pile of objects with a 5-group visible",
+      "narration": "When you see a 5-group, it helps you know the other part."
+    },
+    {
+      "visual": "6 objects with a 5-group and 1 more",
+      "narration": "Your turn! What number bond goes with these?"
+    }
+  ],
+  "check_question": "What is the whole number when you have a 5-group and 1 more?",
+  "answer": "6. The number bond is 6, with 5 and 1."
+}
+```

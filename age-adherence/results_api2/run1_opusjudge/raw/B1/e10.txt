@@ -1,0 +1,25 @@
+# Understanding Number Bonds with Dots
+
+Hi! Let me explain this fun math page in a simple way:
+
+## What's a Number Bond?
+
+At the top, you see **5 dots and 1 dot** shown in boxes. This teaches us that **5 + 1 = 6**. The boxes show how we can break numbers into smaller parts!
+
+## How to Read the Pictures
+
+Look at problem **7** as an example:
+- There are **5 dots in a row** (one group)
+- There is **1 dot by itself** (another group)
+- The boxes show: one part is 5, another part is 1, and together they make **6**
+
+## What You're Learning
+
+Each problem shows:
+- 🔵 **Dots** = the numbers
+- 📦 **Boxes** = the parts and the whole number
+
+**It's like this:** If you have 5 cookies and I give you 2 more, you have 7 cookies total! The boxes help you *see* how the parts fit together to make the bigger number.
+
+## Practice
+Try counting the dots in problem 8 or 9. Can you tell me how many dots are in each group? 😊

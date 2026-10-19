@@ -1,0 +1,62 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Counting and comparing which group has more\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 leaves shown in a row\",\n      \"narration\": \"Let's count the leaves. 1, 2, 3, 4, 5 leaves.\"\n    },\n    {\n      \"visual\": \"6 shells shown in a row below the leaves\",\n      \"narration\": \"Now count the shells. 1, 2, 3, 4, 5, 6 shells.\"\n    },\n    {\n      \"visual\": \"Both groups side by side, shells slightly highlighted\",\n      \"narration\": \"Which group has more? 5 leaves or 6 shells? 6 is more than 5!\"\n    },\n    {\n      \"visual\": \"7 crabs in a row\",\n      \"narration\": \"Look! Count these crabs. 1, 2, 3, 4, 5, 6, 7 crabs.\"\n    },\n    {\n      \"visual\": \"5 starfish in a row below crabs\",\n      \"narration\": \"Now count the starfish. 1, 2, 3, 4, 5 starfish.\"\n    },\n    {\n      \"visual\": \"5 turtles and 6 snails side by side\",\n      \"narration\": \"Your turn! Count the turtles and snails. Which group has more?\"\n    }\n  ],\n  \"check_question\": \"Do you see 5 turtles and 6 snails? Which has more?\",\n  \"answer\": \"The snails have more. 6 is more than 5.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.9,
+      "reading_ease": 116.96,
+      "gunning_fog": 2.08,
+      "dale_chall": 0.69,
+      "spache": 1.45,
+      "pct_unfamiliar": 2.9,
+      "words": 68,
+      "sentences": 15,
+      "avg_sentence_len": 4.53,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Calls the first row of 5 cone shells 'leaves'; the page shows shells, not leaves.",
+        "Calls the hermit crabs 'snails'; the page shows hermit crabs.",
+        "Never states the 7 vs 5 comparison for crabs and starfish (leaves the answer 'more' unstated).",
+        "Does not mention the 6 vs 5 comparison for turtles and hermit crabs; leaves it to the child without the answer.",
+        "Compares 'leaves' to 'shells', which does not match the page's first set (cone shells vs scallop shells)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Counting and comparing which group has more\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 cone shells shown in a row\",\n      \"narration\": \"Let's count the cone shells. 1, 2, 3, 4, 5 cone shells.\"\n    },\n    {\n      \"visual\": \"6 scallop shells shown in a row below\",\n      \"narration\": \"Now count the scallop shells. 1, 2, 3, 4, 5, 6 scallop shells.\"\n    },\n    {\n      \"visual\": \"Both groups side by side, scallop shells highlighted\",\n      \"narration\": \"Which has more? 5 cone shells or 6 scallop shells? 6 is more than 5!\"\n    },\n    {\n      \"visual\": \"7 crabs in a row\",\n      \"narration\": \"Look! Count these crabs. 1, 2, 3, 4, 5, 6, 7 crabs.\"\n    },\n    {\n      \"visual\": \"5 starfish in a row below crabs\",\n      \"narration\": \"Now count the starfish. 1, 2, 3, 4, 5 starfish. 7 is more than 5!\"\n    },\n    {\n      \"visual\": \"5 turtles and 6 hermit crabs side by side\",\n      \"narration\": \"Your turn! Count the turtles and hermit crabs. Which has more?\"\n    }\n  ],\n  \"check_question\": \"Do you see 5 turtles and 6 hermit crabs? Which has more?\",\n  \"answer\": \"The hermit crabs have more. 6 is more than 5.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 108.09,
+      "gunning_fog": 2.24,
+      "dale_chall": 5.09,
+      "spache": 1.88,
+      "pct_unfamiliar": 7.7,
+      "words": 78,
+      "sentences": 16,
+      "avg_sentence_len": 4.88,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

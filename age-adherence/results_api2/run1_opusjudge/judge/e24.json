@@ -1,0 +1,80 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 3,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says Problem 2 has 12 addition problems; the page shows 14 (rows a-g with two problems each)."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 5,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Says Problem 2 has 12 addition problems; the page shows 14 (rows a-g with two problems each)."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

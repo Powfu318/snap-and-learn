@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Matching dot patterns to number sentences",
+  "scenes": [
+    {
+      "visual": "A domino showing 4 dots on left, 3 dots on right",
+      "narration": "Look at this domino! It shows a pattern of dots split into two groups."
+    },
+    {
+      "visual": "Count the left side: 4 dots. Count the right side: 3 dots.",
+      "narration": "Let's count. The left side has 4 dots. The right side has 3 dots."
+    },
+    {
+      "visual": "Show the number sentence: 4 plus 3 written below the domino",
+      "narration": "We can write this as a number sentence: 4 plus 3."
+    },
+    {
+      "visual": "Another domino with 5 dots on left, 5 dots on right",
+      "narration": "This domino shows 5 dots and 5 dots. That's 5 plus 5."
+    },
+    {
+      "visual": "A domino with 2 dots on left, 5 dots on right (the example from top)",
+      "narration": "Your turn! Count the dots on each side. What number sentence matches?"
+    }
+  ],
+  "check_question": "How many dots are on the left? How many on the right?",
+  "answer": "2 dots on the left, 5 dots on the right. So 2 plus 5."
+}
+```

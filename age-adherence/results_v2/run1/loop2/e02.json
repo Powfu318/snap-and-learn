@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Count each row, then say which number is more\",\n  \"strategy\": \"count the objects in each line, write how many in the box, then say '___ is more than ___'\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"A top row of 5 cone shells and a bottom row of 6 scallop shells, each row in a line\",\n      \"on_screen_text\": \"\",\n      \"narration\": \"Look at all these shells! Which row has more?\"\n    },\n    {\n      \"visual\": \"A bouncing dot touches each of the 5 cone shells one at a time. A box at the end of the row shows 5.\",\n      \"on_screen_text\": \"5\",\n      \"narration\": \"Let's count the cone shells. 1, 2, 3, 4, 5. We write 5 in the box.\"\n    },\n    {\n      \"visual\": \"A bouncing dot touches each of the 6 scallop shells one at a time. A box at the end of the row shows 6.\",\n      \"on_screen_text\": \"6\",\n      \"narration\": \"Now count the scallop shells. 1, 2, 3, 4, 5, 6. We write 6 in the box.\"\n    },\n    {\n      \"visual\": \"Each of the 5 cone shells is joined by a line to a scallop shell. 1 scallop shell is left over and glows. Below the rows: 6 is more than 5.\",\n      \"on_screen_text\": \"6 is more than 5\",\n      \"narration\": \"Match each cone shell to a scallop shell. One scallop shell is left over! So 6 is more than 5.\"\n    },\n    {\n      \"visual\": \"A top row of 7 crabs close together and a bottom row of 5 starfish spaced far apart\",\n      \"on_screen_text\": \"___ is more than ___\",\n      \"narration\": \"Your turn! Count the crabs. Then count the starfish. Which number is more?\"\n    }\n  ],\n  \"check_question\": \"Count the crabs and the starfish. Which number is more than the other?\",\n  \"answer\": \"7 is more than 5 (7 crabs, 5 starfish)\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 12,\n    \"notes\": \"Image matches the page reading: problem 1 has 5 cone shells and 6 scallop shells. The your-turn problem 2 has 7 crabs and 5 starfish, and its answer is not given in the narration. Problem 2 is a good your-turn choice because the starfish row is spread out and looks longer, so the child has to count.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 4.73,
+      "spache": 1.7,
+      "pct_unfamiliar": 5.3,
+      "words": 75,
+      "sentences": 15,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

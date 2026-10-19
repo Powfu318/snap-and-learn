@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking 5 into two parts in different ways\",\n  \"scenes\": [\n    {\n      \"visual\": \"Ten-frame with 2 yellow circles and 3 red circles\",\n      \"narration\": \"Look at this ten-frame. We have 2 yellow and 3 red.\"\n    },\n    {\n      \"visual\": \"Point to each group and count\",\n      \"narration\": \"Let's count. 1, 2 yellow. 1, 2, 3 red. That's 5 total!\"\n    },\n    {\n      \"visual\": \"Show the number sentence: 5 = 2 + 3\",\n      \"narration\": \"We can write this: 5 equals 2 plus 3.\"\n    },\n    {\n      \"visual\": \"Diagram with 5 at top, 2 and ? at bottom branches\",\n      \"narration\": \"The number 5 breaks into 2 and how many more?\"\n    },\n    {\n      \"visual\": \"Show the answer: ? = 3, then write 5 = 2 + 3\",\n      \"narration\": \"2 plus 3 makes 5. That's one way!\"\n    },\n    {\n      \"visual\": \"Show a different split: 1 yellow and 4 red circles\",\n      \"narration\": \"But we can make 5 a different way! 1 plus 4 also equals 5.\"\n    }\n  ],\n  \"check_question\": \"If 5 equals 2 plus something, what is the something?\",\n  \"answer\": \"3\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 4.88,
+      "spache": 1.82,
+      "pct_unfamiliar": 6.2,
+      "words": 65,
+      "sentences": 12,
+      "avg_sentence_len": 5.42,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 1.5,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

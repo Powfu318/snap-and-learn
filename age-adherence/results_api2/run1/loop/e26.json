@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Adding two-digit numbers by making a ten\",\n  \"scenes\": [\n    {\n      \"visual\": \"53 and 19 shown with place value chart and disks\",\n      \"narration\": \"Let's add 53 plus 19. We have 5 tens and 3 ones. We have 1 ten and 9 ones.\"\n    },\n    {\n      \"visual\": \"The 9 ones moving toward the 3 ones\",\n      \"narration\": \"Look at the ones. We have 3 ones and 9 ones. Let's put them together.\"\n    },\n    {\n      \"visual\": \"3 ones and 9 ones combining to show 12, then becoming 1 ten and 2 ones\",\n      \"narration\": \"3 plus 9 equals 12. That's 1 whole ten and 2 ones!\"\n    },\n    {\n      \"visual\": \"All tens grouped together (5 tens plus 1 ten plus 1 ten = 7 tens), with 2 ones left\",\n      \"narration\": \"Now we count all the tens. 5 plus 1 plus 1 equals 7 tens. And we have 2 ones.\"\n    },\n    {\n      \"visual\": \"Final answer: 72 shown clearly with place value disks\",\n      \"narration\": \"7 tens and 2 ones equals 72. So 53 plus 19 equals 72!\"\n    },\n    {\n      \"visual\": \"44 plus 27 with place value chart ready\",\n      \"narration\": \"Your turn! Try 44 plus 27. Can you make a new ten?\"\n    }\n  ],\n  \"check_question\": \"What is 44 plus 27?\",\n  \"answer\": \"71\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.5,
+      "reading_ease": 116.15,
+      "gunning_fog": 2.4,
+      "dale_chall": 4.97,
+      "spache": 1.89,
+      "pct_unfamiliar": 6.7,
+      "words": 90,
+      "sentences": 16,
+      "avg_sentence_len": 5.62,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 1.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

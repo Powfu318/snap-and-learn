@@ -1,0 +1,32 @@
+# Lesson 1 Exit Ticket Explanation
+
+This is a **number bond worksheet** from the NYS Common Core Mathematics Curriculum designed to help students understand **part-whole relationships**.
+
+## What Students Need to Do
+
+Students must **create a number bond for each picture showing 5 as one part**.
+
+## Understanding the Pictures
+
+### Picture 1 (Footballs)
+- **Top box**: 5 (the whole)
+- **Bottom boxes**: Two parts
+  - Left part: 5 footballs
+  - Right part: 4 footballs
+- **Number Bond**: 5 + 4 = 9
+
+### Picture 2 (Soccer Cleats)
+- **Top box**: 5 (the whole)
+- **Bottom boxes**: Two parts
+  - Left part: 5 cleats
+  - Right part: 2 cleats
+- **Number Bond**: 5 + 2 = 7
+
+## Key Concept
+
+A **number bond** shows:
+- The **whole** (top)
+- The **parts** (bottom)
+- The relationship: part + part = whole
+
+This helps young learners visualize how numbers can be broken down and recombined, building foundational skills for addition and subtraction.

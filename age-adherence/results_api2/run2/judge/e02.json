@@ -1,0 +1,197 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the top row is 5 leaves, but the page shows 5 cone shells.",
+          "Does not count the starfish, so the crab and starfish comparison is left unfinished.",
+          "Asks 'How many crabs and starfish?', which suggests adding them rather than comparing.",
+          "Never covers the turtles and hermit crabs row."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the top row of shells 'leaves'; they are cone shells.",
+          "Calls the hermit crabs 'snails'."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls the top row of shells 'leaves'; they are cone shells.",
+          "Calls the hermit crabs 'snails'.",
+          "Says the bigger number means 'more' without giving any actual counts."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the top row of the first section 'leaves' when they are cone shells.",
+          "Calls the bottom row of section 3 'snails' when they are hermit crabs.",
+          "Written as a teacher-facing overview, not narration a child can follow."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Calls the cone shells 'leaves'.",
+          "Never finishes the comparison for crabs and starfish, and skips the third section."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the cone shells 'leaves'.",
+          "Calls the hermit crabs 'snails'.",
+          "Addressed to a parent ('Your child'), not to a child."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the top row of cone shells 'leaves'.",
+          "Calls the hermit crabs 'snails'.",
+          "Describes the bottom row of box 1 only as 'shells' without saying which kind.",
+          "Written for parents ('Your child needs to'), not for a child to hear."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the cone shells 'leaves'.",
+          "Calls the hermit crabs 'snails'.",
+          "Uses adult, teacher-style language ('Overview', 'Structure', 'Learning Objective') that a child cannot follow."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Calls the cone shells 'leaves'; the top row is cone shells.",
+          "Leaves out box 3 and never gives the 7 vs 5 comparison for the crabs and starfish."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1.67,
+      "focus": 3,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the top row is 5 leaves, but the page shows 5 cone shells.",
+        "Does not count the starfish, so the crab and starfish comparison is left unfinished.",
+        "Asks 'How many crabs and starfish?', which suggests adding them rather than comparing.",
+        "Never covers the turtles and hermit crabs row."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the top row of the first section 'leaves' when they are cone shells.",
+        "Calls the bottom row of section 3 'snails' when they are hermit crabs.",
+        "Written as a teacher-facing overview, not narration a child can follow."
+      ]
+    },
+    "B1": {
+      "age_fit": 1.33,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 1.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the top row of cone shells 'leaves'.",
+        "Calls the hermit crabs 'snails'.",
+        "Describes the bottom row of box 1 only as 'shells' without saying which kind.",
+        "Written for parents ('Your child needs to'), not for a child to hear."
+      ]
+    }
+  }
+}

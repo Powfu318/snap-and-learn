@@ -1,0 +1,90 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Make 10 first, then add the last number\",\n  \"strategy\": \"find the two numbers that make 10, then add the third number (10 + ___)\",\n  \"problem_taught\": \"3\",\n  \"your_turn_problem\": \"4\",\n  \"scenes\": [\n    {\n      \"visual\": \"3 groups of stickers: 7 puffy stickers, 6 smelly stickers, 3 flat stickers, each group with its own icon style\",\n      \"on_screen_text\": \"7 + 6 + 3\",\n      \"narration\": \"Mary got stickers for good work. She got 7 puffy stickers, 6 smelly stickers, and 3 flat stickers. How many stickers in all?\"\n    },\n    {\n      \"visual\": \"The 7 puffy stickers and 3 flat stickers move into a ten-frame and fill it with 10. The 6 smelly stickers wait on the side.\",\n      \"on_screen_text\": \"7 + 3 = 10\",\n      \"narration\": \"Let's make 10 first! 7 and 3 make 10. See the full ten-frame?\"\n    },\n    {\n      \"visual\": \"The full ten-frame of 10 stickers sits next to the 6 smelly stickers, shown as 5 in a row plus 1\",\n      \"on_screen_text\": \"10 + 6 = 16\",\n      \"narration\": \"Now add the 6 smelly stickers. 10 plus 6 equals 16.\"\n    },\n    {\n      \"visual\": \"16 stickers counted by a bouncing dot: 10 in the ten-frame, then 6 more\",\n      \"on_screen_text\": \"16\",\n      \"narration\": \"Mary got 16 stickers! Making 10 first made it easy.\"\n    },\n    {\n      \"visual\": \"A table with 4 teacher icons, 9 child icons, and 1 Jim icon, shown in three groups\",\n      \"on_screen_text\": \"? + ? + ?\",\n      \"narration\": \"Your turn! Jim sat with 4 teachers and 9 children. Jim counts too! Which two make 10?\"\n    }\n  ],\n  \"check_question\": \"Jim sat at a table with 4 teachers and 9 children. How many people were at the table after Jim sat down?\",\n  \"answer\": \"14\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 12,\n    \"notes\": \"Problem 3 taught: 7 + 3 = 10, 10 + 6 = 16. Problem 4 is not solved in the narration. The hint that Jim counts as 1 person is inferred from 'after Jim sat down', as the page reading notes. The word 'altogether' is replaced by 'in all'.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 7.06,
+      "spache": 2.95,
+      "pct_unfamiliar": 20.0,
+      "words": 75,
+      "sentences": 14,
+      "avg_sentence_len": 5.36,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says \"See the full ten-frame?\" but the page has no ten-frame or any picture, so the child has nothing to look at.",
+        "Does not state that Jim is 1 of the people or that 9 + 1 makes 10. It only asks \"Which two make 10?\" The page's problem 4 is left unsolved and could confuse a child.",
+        "Does not state the final answer for problem 3 as an equation, e.g. 7 + 3 + 6 = 16. It says only 10 plus 6 equals 16."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\n  \"concept\": \"Make 10 first, then add the last number\",\n  \"strategy\": \"find the two numbers that make 10, then add the third number (10 + ___)\",\n  \"problem_taught\": \"3\",\n  \"your_turn_problem\": \"4\",\n  \"scenes\": [\n    {\n      \"visual\": \"The page's problem 3 shown as three labeled number cards: 7 puffy stickers, 6 smelly stickers, 3 flat stickers. Under them, the page's blank line: ___ + ___ + ___ = ___\",\n      \"on_screen_text\": \"7 + 6 + 3\",\n      \"narration\": \"Mary got stickers for good work. She got 7 puffy, 6 smelly, and 3 flat stickers. How many stickers in all?\"\n    },\n    {\n      \"visual\": \"The 7 card and the 3 card glow and slide together next to the first blank line. The 6 card waits on the side.\",\n      \"on_screen_text\": \"7 + 3 = 10\",\n      \"narration\": \"Let's make 10 first. Which two numbers make 10? 7 and 3 make 10!\"\n    },\n    {\n      \"visual\": \"The page's second blank line, 10 + ___ = ___. The 6 is written in the first blank, then 16 in the last blank.\",\n      \"on_screen_text\": \"10 + 6 = 16\",\n      \"narration\": \"Now we have 10 and 6. 10 plus 6 equals 16.\"\n    },\n    {\n      \"visual\": \"The first blank line fills in: 7 + 3 + 6 = 16. Then the sentence 'Mary got 16 stickers at school.' fills in.\",\n      \"on_screen_text\": \"7 + 3 + 6 = 16\",\n      \"narration\": \"So 7 plus 3 plus 6 equals 16. Mary got 16 stickers!\"\n    },\n    {\n      \"visual\": \"The page's problem 4 with its blank lines: ___ + ___ + ___ = ___. Three number cards: 4 teachers, 9 children, and 1 for Jim.\",\n      \"on_screen_text\": \"4 teachers, 9 children, Jim = 1\",\n      \"narration\": \"Your turn! Jim sat at a table with 4 teachers and 9 children. Jim is 1 more person. Make 10 first. How many people are there?\"\n    }\n  ],\n  \"check_question\": \"Jim sat at a table with 4 teachers and 9 children. How many people were at the table after Jim sat down?\",\n  \"answer\": \"14\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 11,\n    \"notes\": \"No ten-frame or pictures are used, because the page has none. Visuals use only the page's blank equations and number cards. Problem 3: 7 + 3 = 10, 10 + 6 = 16, 7 + 3 + 6 = 16. For problem 4, the narration says only that Jim is 1 more person, which is inferred from 'after Jim sat down'. It does not say 9 + 1 = 10 or 14, so the your-turn problem stays unanswered. 'Altogether' is said as 'in all'.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.69,
+      "gunning_fog": 2.4,
+      "dale_chall": 6.36,
+      "spache": 2.61,
+      "pct_unfamiliar": 15.5,
+      "words": 84,
+      "sentences": 15,
+      "avg_sentence_len": 5.6,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Problem 4 is left unfinished: it never says that 9 + 1 = 10 or that 10 + 4 = 14, so the child does not get the final answer of 14 people.",
+        "Says 'Make 10 first' for problem 4 without saying which numbers (9 and Jim's 1) make 10, which could confuse a child because 4 + 9 does not make 10."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "{\n  \"concept\": \"Make 10 first, then add the last number\",\n  \"strategy\": \"find the two numbers that make 10, then add the third number (10 + ___)\",\n  \"problem_taught\": \"3\",\n  \"your_turn_problem\": \"4\",\n  \"scenes\": [\n    {\n      \"visual\": \"Problem 3 with sticker icons in three groups: 7 puffy stickers, 6 smelly stickers, 3 flat stickers. Under them, the page's blank line: ___ + ___ + ___ = ___\",\n      \"on_screen_text\": \"7 + 6 + 3\",\n      \"narration\": \"Mary got stickers for good work. She got 7 puffy, 6 smelly, and 3 flat stickers. How many stickers in all?\"\n    },\n    {\n      \"visual\": \"The group of 7 sticker icons and the group of 3 sticker icons glow and slide together into a ten-frame, filling all 10 spaces. The 6 stickers wait on the side.\",\n      \"on_screen_text\": \"7 + 3 = 10\",\n      \"narration\": \"Let's make 10 first. Look for two numbers that make 10. 7 and 3 make 10!\"\n    },\n    {\n      \"visual\": \"The page's second blank line: 10 + ___ = ___. The full ten-frame sits next to the 6 stickers. 6 is written in the first blank, then 16 in the last blank.\",\n      \"on_screen_text\": \"10 + 6 = 16\",\n      \"narration\": \"Now we have 10, and 6 left. 10 plus 6 equals 16.\"\n    },\n    {\n      \"visual\": \"The first blank line fills in: 7 + 3 + 6 = 16. Then the sentence 'Mary got 16 stickers at school.' fills in.\",\n      \"on_screen_text\": \"7 + 3 + 6 = 16\",\n      \"narration\": \"So 7 plus 3 plus 6 equals 16. Mary got 16 stickers!\"\n    },\n    {\n      \"visual\": \"Problem 4 with its blank lines: ___ + ___ + ___ = ___, then ___ + ___ = ___. Icons: 4 teachers, 9 children, and 1 Jim. The 9 children and the 1 Jim glow together next to a ten-frame. The 4 teachers wait on the side.\",\n      \"on_screen_text\": \"9 + 1 = 10\",\n      \"narration\": \"Your turn! Jim sat at a table with 4 teachers and 9 children. Jim counts as 1 person too. 9 and Jim's 1 make 10. Then add the 4 teachers. How many people are at the table?\"\n    }\n  ],\n  \"check_question\": \"Jim sat at a table with 4 teachers and 9 children. How many people were at the table after Jim sat down?\",\n  \"answer\": \"14\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 11,\n    \"notes\": \"Problem 3: 7 + 3 = 10, 10 + 6 = 16, 7 + 3 + 6 = 16. Problem 4 narration names the two numbers that make 10 (9 and Jim's 1) as a hint, so the make-10 idea is clear. It does not say 10 + 4 or the final answer 14, so the your-turn question stays unanswered; the line right before the question does not give the answer. Jim as 1 person is inferred from 'after Jim sat down'. The page has no pictures, so sticker, teacher and child icons are simple stand-ins with exact counts. 'Altogether' is said as 'in all'.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.2,
+      "reading_ease": 107.18,
+      "gunning_fog": 2.6,
+      "dale_chall": 6.2,
+      "spache": 2.57,
+      "pct_unfamiliar": 14.3,
+      "words": 98,
+      "sentences": 16,
+      "avg_sentence_len": 6.12,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

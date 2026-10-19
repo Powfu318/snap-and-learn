@@ -1,0 +1,104 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Students circle 5 objects and create number bonds to decompose numbers into a 5-group and remaining objects.",
+  "strategy": "5-group (or 5-groups) decomposition with number bonds",
+  "math_words": ["circle", "number bond", "5", "part", "whole"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "soccer ball",
+          "count": 8,
+          "arrangement": "5 circled on top, 3 below"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle 5 soccer balls. The 5 goes in the left box under the whole. The remaining 3 goes in the right box under the whole.",
+      "answer": "5 and 3"
+    },
+    {
+      "id": "2",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "butterfly",
+          "count": 6,
+          "arrangement": "5 on top, 1 below"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle 5 butterflies. The 5 goes in the left box under the whole. The remaining 1 goes in the right box under the whole.",
+      "answer": "5 and 1"
+    },
+    {
+      "id": "3",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "strawberry",
+          "count": 7,
+          "arrangement": "5 on top, 2 below"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle 5 strawberries. The 5 goes in the left box under the whole. The remaining 2 goes in the right box under the whole.",
+      "answer": "5 and 2"
+    },
+    {
+      "id": "4",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "pencil",
+          "count": 9,
+          "arrangement": "5 on top, 4 below"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle 5 pencils. The 5 goes in the left box under the whole. The remaining 4 goes in the right box under the whole.",
+      "answer": "5 and 4"
+    },
+    {
+      "id": "5",
+      "instruction": "Put nail polish on the number of fingernails shown from left to right. Then, fill in the parts. Make the number of fingernails on one hand a part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "two hands",
+          "count": 10,
+          "arrangement": "two hands showing all fingernails extended"
+        }
+      ],
+      "printed_numbers": ["8"],
+      "solution_steps": "The whole is 8. One hand has 5 fingernails, so 5 is a part. The other part is 8 - 5 = 3.",
+      "answer": "Parts are 5 and 3"
+    },
+    {
+      "id": "6",
+      "instruction": "Put nail polish on the number of fingernails shown from left to right. Then, fill in the parts. Make the number of fingernails on one hand a part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "two hands",
+          "count": 10,
+          "arrangement": "two hands showing all fingernails extended"
+        }
+      ],
+      "printed_numbers": ["6"],
+      "solution_steps": "The whole is 6. One hand has 5 fingernails, so 5 is a part. The other part is 6 - 5 = 1.",
+      "answer": "Parts are 5 and 1"
+    }
+  ],
+  "uncertain": []
+}
+```

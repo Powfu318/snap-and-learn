@@ -1,0 +1,15 @@
+This page is about a clever trick for adding: first fill up a ten, then add the rest.
+
+The problem is 8 + 5. The two boxes are called ten-frames. Each one holds 10 circles.
+
+Look at the left box. It already has 8 yellow circles. It has room for 2 more to make it full.
+
+The 5 is shown by the red circles. Take 2 red circles and put them in the empty spots of the left box. Now the left box is full, with 10 circles!
+
+That makes 8 + 2 = 10.
+
+Now the left box has 10, and there are 3 red circles left in the right box. 10 + 3 = 13.
+
+So 8 + 5 = 13!
+
+The trick: fill up to 10 first, then add what is left over.

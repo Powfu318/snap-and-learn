@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Comparing groups to find which has more",
+  "scenes": [
+    {
+      "visual": "Group A with 5 yellow stars arranged in two rows",
+      "narration": "Look at Group A. Let's count these yellow stars. 1, 2, 3, 4, 5."
+    },
+    {
+      "visual": "Group B with 8 blue stars arranged in two rows",
+      "narration": "Now look at Group B. Let's count these blue stars. 1, 2, 3, 4, 5, 6, 7, 8."
+    },
+    {
+      "visual": "Both groups side by side, stars lined up to compare",
+      "narration": "Group A has 5 stars. Group B has 8 stars. Which group has more?"
+    },
+    {
+      "visual": "Group B stars highlighted or circled",
+      "narration": "Group B has more stars! Group A has fewer stars."
+    },
+    {
+      "visual": "Two new groups: 4 apples and 6 apples",
+      "narration": "Your turn! Count these apples. Which group has more?"
+    }
+  ],
+  "check_question": "Which group has more apples?",
+  "answer": "The group with 6 apples has more."
+}
+```

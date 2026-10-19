@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart a number into two smaller parts",
+  "scenes": [
+    {
+      "visual": "9 footballs on screen",
+      "narration": "Look at all these footballs! Let's count them. 1, 2, 3, 4, 5, 6, 7, 8, 9."
+    },
+    {
+      "visual": "5 footballs move to the left, 4 stay on the right",
+      "narration": "Watch! We split them into two groups. 5 footballs here. 4 footballs there."
+    },
+    {
+      "visual": "Number bond showing 9 at top, 5 and 4 below connected by lines",
+      "narration": "This is a number bond. It shows 9 broke apart into 5 and 4."
+    },
+    {
+      "visual": "5 shoes in one group, 2 shoes in another group",
+      "narration": "Here are 5 shoes. And 2 more shoes. That's 7 shoes altogether!"
+    },
+    {
+      "visual": "Number bond showing 7 at top, 5 and 2 below connected by lines",
+      "narration": "Our number bond shows 7 split into 5 and 2. Nice work!"
+    },
+    {
+      "visual": "6 items shown, waiting to be split",
+      "narration": "Your turn! Can you split 6 into two groups?"
+    }
+  ],
+  "check_question": "If 6 breaks apart into 4 and 2, is that right?",
+  "answer": "Yes!"
+}
+```

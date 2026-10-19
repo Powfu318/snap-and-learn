@@ -1,0 +1,40 @@
+# Lesson 6 Homework: Addition with Two-Digit Numbers
+
+## Overview
+This NYS Common Core Mathematics worksheet focuses on **addition strategies using place value understanding**, specifically composing tens when needed.
+
+---
+
+## Section 1: Mental Math & Place Value Disks
+**Purpose:** Build foundational addition skills with numbers ending in 9 and 8
+
+**Part a.** Simple additions with 9:
+- 4 + 9 = **13**
+- 30 + 9 = **39**
+- 34 + 9 = **43**
+- 34 + 49 = **83**
+
+**Part b.** Simple additions with 8:
+- 6 + 8 = **14**
+- 20 + 8 = **28**
+- 26 + 8 = **34**
+- 26 + 58 = **84**
+
+---
+
+## Section 2: Two-Digit Addition (Using Place Value Strategies)
+Students solve problems by composing tens when necessary. Key examples:
+
+| Problem | Answer | Strategy |
+|---------|--------|----------|
+| 21 + 9 | **30** | Compose a ten |
+| 28 + 2 | **30** | Make a ten |
+| 32 + 16 | **48** | Add tens and ones separately |
+| 47 + 23 | **70** | Compose a ten |
+| 53 + 35 | **88** | Combine tens and ones |
+| 69 + 32 | **101** | Regroup to 100 + 1 |
+
+---
+
+## Key Learning Goal
+Students develop **flexible mental math strategies** for addition by understanding how place value helps them solve problems efficiently, using manipulatives like place value disks when needed.

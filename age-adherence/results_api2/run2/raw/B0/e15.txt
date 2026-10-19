@@ -1,0 +1,30 @@
+# Lesson 17 Problem Set Explanation
+
+This page focuses on **writing expressions to match domino representations and finding equivalent expressions**.
+
+## Section 5: Write an Expression to Match Each Domino
+
+Students count the dots on each side of dominoes and write mathematical expressions. For example:
+- **a.** Shows 4 dots on left, 3 on right → Expression: **4 + 3**
+- **c.** Shows 5 dots on left, 5 on right with the hint "2+5" → Expression: **2 + 5 + 5**
+
+Each domino has two parts separated by a line, and students write an addition expression representing the total dots.
+
+## Section 6: Find Equivalent Expressions
+
+Students examine six different domino representations (a-f) and identify which ones have the **same total value**, then connect them with an equals sign (=).
+
+For example:
+- If domino (a) has 10 dots total and domino (d) has 10 dots total
+- They would write: **(a) = (d)**
+
+This teaches that **different expressions can represent the same quantity** (the concept of equivalence).
+
+## Learning Objective
+
+According to the bottom of the page, this lesson helps students:
+- Understand the meaning of the equal sign
+- Pair equivalent expressions
+- Construct true number sentences
+
+This is foundational work for building fluency with addition and understanding mathematical equality.

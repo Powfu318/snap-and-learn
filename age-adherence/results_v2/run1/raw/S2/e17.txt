@@ -1,0 +1,10 @@
+{"concept": "The equal sign means the same as", "strategy": "match two expressions that make the same total, then write a true number sentence with the equal sign", "problem_taught": "1 (example)", "your_turn_problem": "2",
+"scenes": [
+{"visual": "Two dominoes side by side. The left one has 4 dots on top and 4 dots on the bottom. The right one has 5 dots on top and 3 dots on the bottom.", "on_screen_text": "", "narration": "Look at these two dominoes. Are they the same? Let's find out!"},
+{"visual": "The left domino glows. Its 4 top dots and 4 bottom dots move into a ten-frame, 8 dots in all.", "on_screen_text": "4 + 4 = 8", "narration": "The first one has 4 dots on top. It has 4 on the bottom. 4 plus 4 equals 8."},
+{"visual": "The right domino glows. Its 5 top dots and 3 bottom dots move into a ten-frame, 8 dots in all.", "on_screen_text": "5 + 3 = 8", "narration": "The next one has 5 on top. It has 3 on the bottom. 5 plus 3 equals 8."},
+{"visual": "The two ten-frames, each with 8 dots, sit side by side with an equal sign between them. Then the equation appears.", "on_screen_text": "4 + 4 = 5 + 3", "narration": "Both make 8! So they are equal. The equal sign means the same as. 4 plus 4 equals 5 plus 3."},
+{"visual": "4 hearts in a row with 5 + 2, 8 + 2, 4 + 3 and 7 + 3 written inside. The 8 + 2 heart glows.", "on_screen_text": "8 + 2 = ?", "narration": "Your turn! Look at the 4 hearts. Which heart is the same as 8 plus 2?"}
+],
+"check_question": "Which heart is the same as 8 + 2?", "answer": "7 + 3 (both make 10)",
+"self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 9, "notes": "The page reading for 1a to 1c was unclear or cut off, so I taught the worked example (4 + 4 = 5 + 3) and used problem 2 hearts for the your-turn. In the example, the dominoes are tiny, so I used the dot counts from the written sentence 4+4=5+3. Hearts: 5+2=4+3=7 and 8+2=7+3=10."}}

@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Finding number sentences that are equal\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two hearts side by side: one shows '5 plus 2', the other shows '4 plus 3'\",\n      \"narration\": \"Look at these two number sentences. Do they make the same answer?\"\n    },\n    {\n      \"visual\": \"First heart: count 5 plus 2 with dots or fingers, showing 7\",\n      \"narration\": \"Let's try 5 plus 2. Count with me: 1, 2, 3, 4, 5... plus 2 more... 6, 7.\"\n    },\n    {\n      \"visual\": \"Second heart: count 4 plus 3 with dots or fingers, showing 7\",\n      \"narration\": \"Now try 4 plus 3. Count: 1, 2, 3, 4... plus 3 more... 5, 6, 7.\"\n    },\n    {\n      \"visual\": \"Both hearts light up together with the number 7 showing between them\",\n      \"narration\": \"Both equal 7! So 5 plus 2 equals 4 plus 3. They are equal!\"\n    },\n    {\n      \"visual\": \"Two more hearts: '8 plus 2' and '7 plus 3'\",\n      \"narration\": \"Your turn! Do 8 plus 2 and 7 plus 3 equal the same number?\"\n    }\n  ],\n  \"check_question\": \"Do 8 plus 2 and 7 plus 3 equal the same?\",\n  \"answer\": \"Yes, both equal 10\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 5.59,
+      "spache": 2.14,
+      "pct_unfamiliar": 10.8,
+      "words": 74,
+      "sentences": 15,
+      "avg_sentence_len": 4.93,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 3,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

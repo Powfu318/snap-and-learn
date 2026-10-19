@@ -1,0 +1,30 @@
+# Lesson 17 Problem Set Explanation
+
+This worksheet teaches students to **understand the equal sign by creating equivalent expressions**.
+
+## Key Concept
+Students must:
+1. Count the fruit on each plate
+2. Write addition expressions for each plate
+3. Use an **equal sign (=)** if both plates have the same total, or a **circle** if they don't match
+
+## Example (shown at top)
+- **Left plate:** 2 + 3 (apples and oranges)
+- **Right plate:** 1 + 4 (apples and oranges)
+- **Answer:** 2 + 3 = 1 + 4 (both equal 5)
+
+## Problems 1-4
+Students follow this pattern for each row:
+
+| Problem | Left Plate | Right Plate | Task |
+|---------|-----------|------------|------|
+| 1 | Apples + Oranges | Apples + Oranges | Write expressions & compare |
+| 2 | Berries + Mangoes | Berries + Mangoes | Write expressions & compare |
+| 3 | Grapes (split into groups) | Grapes (split into groups) | Write expressions & compare |
+| 4 | Grapes + Bananas | Bananas + Grapes | Write expressions & compare |
+
+## Learning Goal
+This lesson helps students understand that:
+- The equal sign means "the same amount as"
+- Different combinations can equal the same total
+- Addition is about combining groups, regardless of order

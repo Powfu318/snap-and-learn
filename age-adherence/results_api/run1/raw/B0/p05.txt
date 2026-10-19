@@ -1,0 +1,30 @@
+# Make a Ten to Add - Explanation
+
+## What This Page Teaches
+
+This lesson teaches first-graders to **add numbers by "making a ten"** — a mental math strategy that makes adding easier.
+
+## How the Strategy Works
+
+**The Problem:** 8 + 5 = ?
+
+**Step 1: Make a Ten**
+- Start with 8 (shown as yellow circles)
+- You need 2 more to make 10
+- Take 2 from the 5 red circles and move them to the first ten-frame
+- Now you have: **8 + 2 = 10**
+
+**Step 2: Add the Remaining Ones**
+- After moving 2, you have 3 red circles left
+- Add these to your complete ten: **10 + 3 = 13**
+
+**Answer:** 8 + 5 = **13**
+
+## Why This Works
+
+Instead of counting all 13 items one-by-one, students:
+1. ✓ Decompose 5 into 2 + 3
+2. ✓ Use 2 to complete a ten (8 + 2 = 10)
+3. ✓ Add the remaining 3 (10 + 3 = 13)
+
+This is faster and builds number sense by showing that **10 is a helpful landmark** for adding.

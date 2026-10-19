@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"A ten-frame with 9 dots filled, and 1 dot empty\",\n      \"narration\": \"Look! We have 9 dots in our ten-frame. That's almost full!\"\n    },\n    {\n      \"visual\": \"1 more dot appears in the empty space, completing the ten-frame\",\n      \"narration\": \"We add 1 more. Now we have 10! We made a ten.\"\n    },\n    {\n      \"visual\": \"Show 4 plus 9 with place value disks: 4 ones and 9 ones\",\n      \"narration\": \"Let's try 4 plus 9. We have 4 ones and 9 ones.\"\n    },\n    {\n      \"visual\": \"Move 1 one from the 4 to the 9, showing 10 ones and 3 ones\",\n      \"narration\": \"Move 1 one to the 9. Now we have 10 and 3 more. That's 13!\"\n    },\n    {\n      \"visual\": \"Show 6 plus 8 with place value disks\",\n      \"narration\": \"Your turn! 6 plus 8. Can you make a ten?\"\n    }\n  ],\n  \"check_question\": \"6 plus 8. Do you make a ten? What's the answer?\",\n  \"answer\": \"Yes, 6 plus 8 equals 14\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.7,
+      "reading_ease": 116.65,
+      "gunning_fog": 2.2,
+      "dale_chall": 0.73,
+      "spache": 1.46,
+      "pct_unfamiliar": 3.3,
+      "words": 61,
+      "sentences": 14,
+      "avg_sentence_len": 4.36,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Mentions a ten-frame with 9 dots, but the page has no ten-frame or dots; it is a worksheet with equations and place value charts/disks.",
+        "Says 'Move 1 one to the 9. Now we have 10 and 3 more' which is fine, but it only covers 4 + 9 and does not address the two-digit addends or composing a ten with place value disks that the page is about."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making a ten with ones and tens\",\n  \"scenes\": [\n    {\n      \"visual\": \"Place value disks showing 4 ones and 9 ones separately\",\n      \"narration\": \"We have 4 ones and 9 ones. Let's put them together.\"\n    },\n    {\n      \"visual\": \"Move 1 one from the 4 to make 10 ones, leaving 3 ones\",\n      \"narration\": \"Take 1 from the 4. Now 9 plus 1 makes 10 ones!\"\n    },\n    {\n      \"visual\": \"Show 1 ten disk and 3 one disks together\",\n      \"narration\": \"We have 1 ten and 3 ones. That's 13. So 4 plus 9 equals 13.\"\n    },\n    {\n      \"visual\": \"Place value disks showing 34 (3 tens and 4 ones) and 49 (4 tens and 9 ones)\",\n      \"narration\": \"Now let's try 34 plus 49. We line up tens and ones.\"\n    },\n    {\n      \"visual\": \"Combine ones: 4 ones plus 9 ones make 10 ones (1 new ten). Combine tens: 3 plus 4 plus 1 equals 8 tens. Show 8 tens and 3 ones.\",\n      \"narration\": \"4 plus 9 ones makes 10 ones, or 1 new ten. Now add the tens: 3 plus 4 plus 1 equals 8 tens. That's 8 tens and 3 ones. That's 83!\"\n    },\n    {\n      \"visual\": \"Place value disks showing 26 (2 tens and 6 ones) and 58 (5 tens and 8 ones)\",\n      \"narration\": \"Your turn! Try 26 plus 58. Make a ten with the ones.\"\n    }\n  ],\n  \"check_question\": \"26 plus 58. What's the answer?\",\n  \"answer\": \"84\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.1,
+      "reading_ease": 114.93,
+      "gunning_fog": 2.88,
+      "dale_chall": 5.11,
+      "spache": 1.98,
+      "pct_unfamiliar": 7.5,
+      "words": 93,
+      "sentences": 16,
+      "avg_sentence_len": 5.81,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 1.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

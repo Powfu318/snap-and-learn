@@ -1,0 +1,30 @@
+# Which Group Has More? - Explanation
+
+## Overview
+This is a kindergarten math lesson teaching students to **compare quantities** by determining whether one group has more, fewer, or equal objects.
+
+## The Activity
+
+**Group A** contains:
+- 5 yellow stars (3 on top, 2 on bottom)
+
+**Group B** contains:
+- 8 blue stars (4 on top, 4 on bottom)
+
+## The Task
+Students must:
+1. **Count** the stars in each group
+2. **Circle** the group with more stars
+3. **Fill in the blanks** with the correct group letters
+
+## The Answer
+- **Group B has more** (8 stars vs. 5 stars)
+- **Group A has fewer** (5 stars vs. 8 stars)
+
+## Learning Goal
+This lesson helps kindergarteners develop:
+- **Counting skills** - counting multiple objects
+- **Comparison skills** - using "more," "fewer," and "equal"
+- **Number sense** - understanding relative quantities
+
+This foundational math concept prepares students for addition, subtraction, and other mathematical operations.

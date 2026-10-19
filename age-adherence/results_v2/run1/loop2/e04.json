@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Take a group of 5 apart into 2 smaller groups\",\n  \"strategy\": \"Take apart a group of 5 cats into sleeping and awake, and show it in a number bond\",\n  \"problem_taught\": \"2\",\n  \"your_turn_problem\": \"1a\",\n  \"scenes\": [\n    {\n      \"visual\": \"A row of 5 cat icons in grass: sleeping, sleeping, awake, awake, sleeping. A dot bounces over each cat as it is counted.\",\n      \"on_screen_text\": \"5\",\n      \"narration\": \"Look at these cats! Some are sleeping. Some are awake. Let's count all of them. 1, 2, 3, 4, 5. There are 5 cats!\"\n    },\n    {\n      \"visual\": \"A number bond appears: a top circle holding 5 dots, and two empty circles below, joined by lines.\",\n      \"on_screen_text\": \"5\",\n      \"narration\": \"This is a number bond. It shows a group split into two parts. The top circle holds all 5 cats.\"\n    },\n    {\n      \"visual\": \"The 3 sleeping cats glow, and a dot counts each one: 1, 2, 3. Then 3 dots slide into the bottom left circle.\",\n      \"on_screen_text\": \"3\",\n      \"narration\": \"Let's take the group apart. First, the sleeping cats. 1, 2, 3. 3 cats are sleeping. They go in this circle.\"\n    },\n    {\n      \"visual\": \"The 2 awake cats sitting up glow. An arrow points to the empty bottom right circle, which shows a question mark.\",\n      \"on_screen_text\": \"?\",\n      \"narration\": \"Now look at the cats sitting up. Those are the awake cats. They go in the other circle.\"\n    },\n    {\n      \"visual\": \"The number bond with 5 on top, 3 in the left circle, and a question mark in the right circle. The 5 cats are shown beside it, 3 sleeping and 2 awake.\",\n      \"on_screen_text\": \"5 = 3 + ?\",\n      \"narration\": \"Your turn! There are 5 cats in all. 3 are sleeping. How many cats are awake?\"\n    }\n  ],\n  \"check_question\": \"5 cats in all. 3 are sleeping. How many cats are awake?\",\n  \"answer\": \"2\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 9,\n    \"notes\": \"The visuals in the last scene show the 2 awake cats but the narration never says the answer. The bond circles are unlabeled on the page, so I put sleeping cats on the left by choice.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.8,
+      "reading_ease": 108.7,
+      "gunning_fog": 2.0,
+      "dale_chall": 0.55,
+      "spache": 1.4,
+      "pct_unfamiliar": 2.0,
+      "words": 99,
+      "sentences": 21,
+      "avg_sentence_len": 4.71,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

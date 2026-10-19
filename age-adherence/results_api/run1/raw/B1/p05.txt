@@ -1,0 +1,32 @@
+# Make a Ten to Add - Simple Explanation for Your Child
+
+## The Big Idea
+We're learning a trick to make adding easier! The trick is: **make a group of 10 first, then add what's left over.**
+
+---
+
+## Let's Look at 8 + 5 = ?
+
+**Step 1: Start with what you have**
+- You have 8 (the yellow circles)
+- You need to add 5 more (the red circles)
+
+**Step 2: Make a 10**
+- You have 8, so you need just **2 more** to make 10
+- Take 2 of those red circles and move them over
+- Now you have: **8 + 2 = 10** ✓
+
+**Step 3: Add the rest**
+- You moved 2 red circles, so you have **3 red circles left**
+- **10 + 3 = 13**
+
+**Answer: 8 + 5 = 13**
+
+---
+
+## Why This Works
+- Making a 10 is easy to picture
+- Then you just add the leftovers
+- It's like building with a full row first, then adding more blocks! 
+
+**You can use this trick anytime you need to add!** 🎉

@@ -1,0 +1,8 @@
+{"concept": "A number bond shows two parts and the whole", "scenes": [
+{"visual": "A domino with 5 dots on top and 3 dots on the bottom", "narration": "Look at this domino! It has two sides."},
+{"visual": "Top side glows, 5 dots counted one by one", "narration": "The top side has 5 dots. Let's count. 1, 2, 3, 4, 5."},
+{"visual": "Bottom side glows, 3 dots counted one by one", "narration": "The bottom side has 3 dots. 1, 2, 3."},
+{"visual": "A number bond appears. Two small boxes with 5 and 3 fill in. Arrows point to a big box.", "narration": "A number bond shows the two parts. The parts are 5 and 3."},
+{"visual": "All 8 dots counted, then 8 appears in the big box. 5 + 3 = 8 shown.", "narration": "Now count all the dots. There are 8. 5 plus 3 equals 8. The big box shows the whole."},
+{"visual": "A domino with 5 dots on top and 2 dots on the bottom, empty number bond beside it", "narration": "Your turn! This domino has 5 dots and 2 dots. How many in all?"}
+], "check_question": "A domino has 5 dots and 2 dots. How many dots in all?", "answer": "7"}

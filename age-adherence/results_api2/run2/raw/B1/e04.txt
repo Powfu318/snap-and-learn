@@ -1,0 +1,19 @@
+# Let me explain this page in a simple way!
+
+## What's at the top?
+There are **5 cats in the grass**. Some are sleeping (zzz) and some are awake.
+
+## The Questions:
+- **"How many cats are sleeping?"** - You need to count the ones with zzz above their heads and write the number.
+- **"How many cats are awake?"** - You need to count the ones without zzz and write the number.
+
+## The Activity:
+The page asks you to **draw a picture showing two groups**:
+1. One group of **sleeping cats** (on the left circle)
+2. One group of **awake cats** (on the right circle)
+
+The top circle shows all 5 cats together, and you separate them into two groups below.
+
+---
+
+**In simple terms:** Count how many cats are sleeping and how many are awake, then draw circles to show the two different groups! 🐱😴🐱🐱

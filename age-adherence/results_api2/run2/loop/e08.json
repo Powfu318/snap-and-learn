@@ -1,0 +1,62 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart and putting together groups of animals\",\n  \"scenes\": [\n    {\n      \"visual\": \"4 tigers and 2 lions shown separately\",\n      \"narration\": \"Look! There are 4 tigers and 2 lions. Let's count all the animals.\"\n    },\n    {\n      \"visual\": \"All 6 animals together, counting 1 to 6\",\n      \"narration\": \"1, 2, 3, 4, 5, 6. There are 6 animals altogether.\"\n    },\n    {\n      \"visual\": \"Number sentence boxes: 6 is 4 and 2, with number bond diagram\",\n      \"narration\": \"We can show this! 6 is 4 and 2. See how the groups break apart?\"\n    },\n    {\n      \"visual\": \"Addition sentence boxes: 4 plus 2 equals 6\",\n      \"narration\": \"We can also write it this way. 4 plus 2 equals 6.\"\n    },\n    {\n      \"visual\": \"3 monkeys and 3 elephants shown, then all 6 together\",\n      \"narration\": \"Your turn! There are 3 monkeys and 3 elephants. How many animals?\"\n    },\n    {\n      \"visual\": \"Empty boxes ready for child to fill in the number sentence\",\n      \"narration\": \"Fill in the boxes! 3 plus 3 equals how many?\"\n    }\n  ],\n  \"check_question\": \"3 plus 3 equals how many?\",\n  \"answer\": \"6\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.63,
+      "gunning_fog": 3.34,
+      "dale_chall": 0.89,
+      "spache": 1.58,
+      "pct_unfamiliar": 4.1,
+      "words": 73,
+      "sentences": 15,
+      "avg_sentence_len": 4.87,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 5.5,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says '4 plus 2 equals 6' as the other way to write it, but the page's second sentence is 6 = 4 + 2 (total first); the order is slightly different, though still mathematically correct.",
+        "Does not mention the number bond, which the page asks children to fill in."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart and putting together groups of animals\",\n  \"scenes\": [\n    {\n      \"visual\": \"4 tigers and 2 lions shown separately\",\n      \"narration\": \"Look! There are 4 tigers and 2 lions. Let's count all the animals.\"\n    },\n    {\n      \"visual\": \"All 6 animals together, counting 1 to 6\",\n      \"narration\": \"1, 2, 3, 4, 5, 6. There are 6 animals altogether.\"\n    },\n    {\n      \"visual\": \"Number sentence boxes: 6 is 4 and 2, with number bond diagram showing 6 at top, 4 and 2 below\",\n      \"narration\": \"We can show this! 6 is 4 and 2. The number bond shows how it breaks apart.\"\n    },\n    {\n      \"visual\": \"Equation boxes: 6 equals 4 plus 2\",\n      \"narration\": \"We can write it this way too. 6 equals 4 plus 2.\"\n    },\n    {\n      \"visual\": \"3 monkeys and 3 elephants shown separately\",\n      \"narration\": \"Now look at this! There are 3 monkeys and 3 elephants in the circus tent.\"\n    },\n    {\n      \"visual\": \"Empty number sentence and number bond boxes for 3 and 3\",\n      \"narration\": \"Can you fill in? How many animals altogether? Make the number sentence and bond!\"\n    }\n  ],\n  \"check_question\": \"3 monkeys and 3 elephants. How many animals?\",\n  \"answer\": \"6\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.9,
+      "reading_ease": 99.33,
+      "gunning_fog": 3.34,
+      "dale_chall": 4.87,
+      "spache": 1.82,
+      "pct_unfamiliar": 6.1,
+      "words": 82,
+      "sentences": 15,
+      "avg_sentence_len": 5.47,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 6.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says the monkeys and elephants are 'in the circus tent', but the page says they are going into the tent.",
+        "Does not state that 3 + 3 = 6 or that the monkeys and elephants make 6 animals, so the second problem is left unfinished."
+      ]
+    },
+    "kept": false
+  }
+]

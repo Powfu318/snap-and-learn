@@ -1,0 +1,25 @@
+# Add Tens and Ones - Lesson Explanation
+
+This Grade 2 lesson teaches students how to add two-digit numbers by separating them into **tens and ones**, then combining each place value.
+
+## The Problem: 46 + 27 = ?
+
+### Step 1: Break Down by Place Value
+The table shows:
+- **46** breaks into: 4 tens and 6 ones
+- **27** breaks into: 2 tens and 7 ones
+
+### Step 2: Add the Ones
+- 6 + 7 = 13
+- This equals **1 ten and 3 ones** (we "compose" a new ten)
+
+### Step 3: Add the Tens
+- 4 tens + 2 tens + 1 ten (from the ones) = **7 tens**
+
+### Step 4: Final Answer
+- 7 tens and 3 ones = **73**
+
+## Key Concept
+When the ones sum to 10 or more, students create a new ten and add it to the tens column. This strategy helps students understand **place value** and builds a foundation for multi-digit addition.
+
+**46 + 27 = 73**

@@ -1,0 +1,30 @@
+# Let's Learn About Adding! 📚
+
+Hi! This page is about **adding numbers** together. Let me explain it like you're 6:
+
+## Part 1️⃣ - Easy Mental Math
+These are problems you can figure out **in your head** without writing anything down!
+
+**Example:** 4 + 9 = ?
+- Start with 4, then count up 9 more: 5, 6, 7, 8, 9, 10, 11, 12, 13
+- **Answer: 13** ✓
+
+## Part 2️⃣ - Trickier Addition
+These numbers are bigger, so you might need to use **place value disks** (little circles) or draw pictures to help you.
+
+**Example:** 21 + 9 = ?
+- You have 21, and you add 9 more
+- **Answer: 30** ✓
+
+---
+
+## 💡 The Secret Trick
+When you add a number to 9, sometimes it's easier to:
+- Make it 10 first
+- Then add what's left over!
+
+**Like:** 21 + 9 = 21 + 10 - 1 = 30
+
+---
+
+**Your job:** Fill in the blanks with the correct answers! 🎯

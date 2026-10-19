@@ -1,0 +1,29 @@
+# Let me explain this page in a simple way!
+
+## What We're Doing
+
+We're looking at **two plates of fruit** and counting what's on each plate. Then we write a math sentence to show if they have the same amount!
+
+## How It Works
+
+**Step 1:** Count the fruit on the LEFT plate
+- Write that number in the first box
+
+**Step 2:** Put a **+** sign (means we're adding)
+
+**Step 3:** Count the fruit on the RIGHT plate
+- Write that number in the second box
+
+**Step 4:** Do both plates have the SAME amount?
+- If YES → write an **= sign** (they're equal!)
+- If NO → write a **≠ sign** (they're different)
+
+## Example from the top:
+
+- Left plate: 2 apples **+** 3 oranges = 5 fruit
+- Right plate: 1 apple **+** 4 oranges = 5 fruit
+- They're the same! So we write: **2 + 3 = 1 + 4** ✓
+
+---
+
+**It's like a game:** *"Do these plates match?"* 🍎🍊

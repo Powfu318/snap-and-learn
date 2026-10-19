@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking numbers into tens and ones",
+  "scenes": [
+    {
+      "visual": "Two bowls of strawberries with 10 in each bowl, plus 8 loose strawberries",
+      "narration": "Look! 2 bowls with 10 strawberries each. Plus 8 more strawberries."
+    },
+    {
+      "visual": "Number bond with 28 on top, 20 and 8 in the boxes below",
+      "narration": "28 breaks apart into 20 and 8. Ten plus ten equals 20!"
+    },
+    {
+      "visual": "3 boxes of 10 crayons and 2 more loose crayons",
+      "narration": "Now look at crayons. 3 boxes with 10 crayons each. Plus 2 more."
+    },
+    {
+      "visual": "Number bond with 32 on top, 30 and 2 in the boxes below",
+      "narration": "32 breaks apart into 30 and 2. That's 3 tens and 2 ones!"
+    },
+    {
+      "visual": "4 bundles of 10 cubes stacked, with empty number bond",
+      "narration": "Here are 4 bundles of 10 cubes. That's 40 cubes altogether."
+    },
+    {
+      "visual": "3 sticks of 10 cubes and 6 single cubes with empty number bond",
+      "narration": "Your turn! 3 tens and 6 ones. What number does it make?"
+    }
+  ],
+  "check_question": "3 tens and 6 ones make what number?",
+  "answer": "36"
+}
+```

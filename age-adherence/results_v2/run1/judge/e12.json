@@ -1,0 +1,187 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2",
+      "cand_2": "S",
+      "cand_3": "SL2",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "S2",
+      "cand_4": "SL2"
+    },
+    {
+      "cand_1": "S2",
+      "cand_2": "S",
+      "cand_3": "SL2",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the dogs 'squirrels'; the key facts identify the 9 animals as dogs"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Calls the dogs 'kittens'",
+          "Says 'We have 5 kittens right here' and then says 5 and 4 make 9 without showing the 4 leftover animals, which could confuse how many there are in all"
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the dogs 'squirrels'; the key facts identify the 9 animals as dogs"
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Calls the dogs 'squirrels'",
+          "Says the 4 extra animals in #1 are 'already circled as an example', but only the group of 5 is circled"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Calls the animals squirrels; the key facts say they are dogs",
+          "Says the 4 extra animals are 'already circled as an example', but only the row of 5 is circled on the page"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Calls the animals kittens; they are dogs",
+          "Says 'We have 5 kittens right here' without mentioning that there are 9 in all, which could confuse the count"
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the animals squirrels; the key facts say they are dogs"
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the animals squirrels; the key facts say they are dogs"
+        ]
+      }
+    },
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the animals in problem 1 squirrels; the key facts say they are dogs"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Calls the animals kittens; the key facts say they are dogs",
+          "Says 'We have 5 kittens right here' while pointing at the whole picture, but there are 9 animals; it never shows where the 4 come from"
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the animals in problem 1 squirrels; the key facts say they are dogs"
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls the animals in problem 1 squirrels; the key facts say they are dogs"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the dogs 'squirrels'; the key facts identify the 9 animals as dogs"
+      ]
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 2.67,
+      "focus": 4,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the dogs 'kittens'",
+        "Says 'We have 5 kittens right here' and then says 5 and 4 make 9 without showing the 4 leftover animals, which could confuse how many there are in all"
+      ]
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the dogs 'squirrels'; the key facts identify the 9 animals as dogs"
+      ]
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 1.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the dogs 'squirrels'",
+        "Says the 4 extra animals in #1 are 'already circled as an example', but only the group of 5 is circled"
+      ]
+    }
+  }
+}

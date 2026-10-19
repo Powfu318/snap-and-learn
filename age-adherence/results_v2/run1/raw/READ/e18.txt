@@ -1,0 +1,46 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade 1 Module 2, Lesson 1 Problem Set, page 21 (engageny)",
+  "lesson_objective": "Solve word problems with three addends, two of which make 10.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "In a word problem with three numbers to add, find the two numbers that make 10, add them first, then add the third number to 10.",
+  "strategy": "Make 10 first. Draw a simple math drawing with labels, circle the 10 (two addends that make 10), write 10 above them, then add 10 + the other addend.",
+  "math_words": ["addend", "circle 10", "solve", "math story", "drawing with labels", "in all", "equation", "plus", "equals"],
+  "problems": [
+    {
+      "id": "Directions",
+      "instruction": "Read the math story. Make a simple math drawing with labels. Circle 10 and solve.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["10"],
+      "solution_steps": "",
+      "answer": ""
+    },
+    {
+      "id": "1",
+      "instruction": "Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears. How many pieces of fruit did he buy in all?",
+      "is_worked_example": true,
+      "objects": [
+        {"name": "apple (empty circle)", "count": 1, "arrangement": "a single circle under the label 'apple'"},
+        {"name": "banana (empty circles)", "count": 9, "arrangement": "a row of 5 and a row of 4, under the label 'banana'"},
+        {"name": "pear (empty circles)", "count": 6, "arrangement": "a row of 5 and 1 circle below, under the label 'pears'"}
+      ],
+      "printed_numbers": ["1", "9", "6", "10", "10 +"],
+      "solution_steps": "The dashed loop circles the apple (1) and the bananas (9). 1 + 9 = 10. The 10 is written above. Then 10 + 6 = 16. The equation 1 + 9 + 6 = 16.",
+      "answer": "16 (Bill bought 16 pieces of fruit). The drawing, the circled 10, and the numbers 1, 9, 6 are filled in. The totals and the sentence blank are still empty."
+    },
+    {
+      "id": "2",
+      "instruction": "Maria gets some new toys for her birthday. She gets 4 dolls, 7 balls, and 3 games. How many toys did she receive?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["4", "7", "3", "10"],
+      "solution_steps": "The 7 balls and 3 games make 10: 7 + 3 = 10. Then 10 + 4 = 14. The equation 4 + 7 + 3 = 14, or 4 + 10 = 14. The child draws and labels the toys, circles the 10, and fills in the blanks '__ + __ + __ = __' and '10 + __ = __'.",
+      "answer": "14 (Maria received 14 toys)"
+    }
+  ],
+  "uncertain": [
+    "In problem 1, the numbers 1, 9, 6 and 10 look handwritten or typed over the blanks. The dashed loop around 1 + 9 sits over the first two blanks.",
+    "The sum blanks in problem 1 are left empty. The page does not show the answer 16."
+  ]
+}

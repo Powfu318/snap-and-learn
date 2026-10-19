@@ -1,0 +1,13 @@
+This page teaches Grade 1 students to tell time to the hour and the half hour, reading both analog clocks and written times.
+
+How to read the clocks:
+- The short hand (red here) shows the hour.
+- The long hand (black here) shows the minutes.
+- When the long hand points at 12, it is exactly on the hour, so you say the hour number followed by "o'clock."
+- When the long hand points at 6, it is half past the hour. The short hand then sits partway between two numbers, showing that the hour has started but is not finished yet.
+
+Filling in the blanks:
+- Left clock: the long hand is on 12 and the short hand is on 3, so the time is 3 o'clock.
+- Right clock: the long hand is on 6 and the short hand is halfway between 7 and 8, so the time is half past 7.
+
+A quick check: look at the long hand first. If it points at 12, it is an o'clock time. If it points at 6, it is a half-past time. Then use the short hand to pick the hour.

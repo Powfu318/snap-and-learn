@@ -1,0 +1,8 @@
+{"concept": "A number bond puts two parts together to make a whole", "scenes": [
+{"visual": "2 light butterflies and 3 dark butterflies flutter in. An empty number bond (3 circles) appears.", "narration": "Look! 2 light butterflies and 3 dark butterflies. Let's use a number bond."},
+{"visual": "2 light butterflies are drawn in the top left circle, with the number 2.", "narration": "Draw the 2 light butterflies in this circle. That is one part."},
+{"visual": "3 dark butterflies are drawn in the top right circle, with the number 3.", "narration": "Now draw the 3 dark butterflies here. That is the other part."},
+{"visual": "Lines from both circles glide to the bottom circle. All butterflies are counted 1 to 5. The number 5 appears.", "narration": "Put them together. Let's count. 1, 2, 3, 4, 5. The whole is 5."},
+{"visual": "2 + 3 = 5 shown under the number bond.", "narration": "2 plus 3 equals 5. A number bond shows two parts and the whole."},
+{"visual": "A new number bond with 1 light butterfly and 3 dark butterflies. The bottom circle is empty and glowing.", "narration": "Your turn! 1 light butterfly and 3 dark butterflies. How many in all?"}
+], "check_question": "1 light butterfly and 3 dark butterflies. How many butterflies in all?", "answer": "4"}

@@ -1,0 +1,93 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting groups together to make a bigger group\",\n  \"scenes\": [\n    {\n      \"visual\": \"A fishbowl with 1 blue fish and colorful plants\",\n      \"narration\": \"Look at this fishbowl! There is 1 blue fish.\"\n    },\n    {\n      \"visual\": \"A second fishbowl with 2 orange fish\",\n      \"narration\": \"This fishbowl has 2 orange fish inside.\"\n    },\n    {\n      \"visual\": \"Top circle with 1 blue fish drawn, next circle with 2 orange fish drawn\",\n      \"narration\": \"We drew the blue fish here. We drew the orange fish here.\"\n    },\n    {\n      \"visual\": \"Bottom circle now shows all fish together: 1 blue and 2 orange\",\n      \"narration\": \"When we put them together, we have 3 fish total!\"\n    },\n    {\n      \"visual\": \"Number sentence boxes: empty square, 'and', empty square, 'make', empty square\",\n      \"narration\": \"1 and 2 make 3. That's putting groups together!\"\n    },\n    {\n      \"visual\": \"A fishbowl with 3 goldfish and 2 spiny fish. Three empty circles with connecting lines\",\n      \"narration\": \"Your turn! Draw the goldfish and spiny fish. How many altogether?\"\n    }\n  ],\n  \"check_question\": \"3 goldfish and 2 spiny fish. How many fish?\",\n  \"answer\": \"5\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.43,
+      "gunning_fog": 3.01,
+      "dale_chall": 5.26,
+      "spache": 2.0,
+      "pct_unfamiliar": 8.6,
+      "words": 58,
+      "sentences": 11,
+      "avg_sentence_len": 5.27,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 5.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says the blue fish and the orange fish are in one fishbowl, but the page shows the blue fish in one bowl and the 2 orange fish in a separate bowl.",
+        "Does not give the numbers for the second bowl (3 goldfish and 2 spiny fish make 5), so the child gets no check on the final question.",
+        "The page's fish appear black in the picture, though the text calls it blue; the narration doesn't clarify this."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Putting groups together to make a bigger group\",\n  \"scenes\": [\n    {\n      \"visual\": \"First fishbowl with 1 blue fish and plants\",\n      \"narration\": \"Look! This bowl has 1 blue fish.\"\n    },\n    {\n      \"visual\": \"Second fishbowl with 2 orange fish\",\n      \"narration\": \"This other bowl has 2 orange fish.\"\n    },\n    {\n      \"visual\": \"Top circle with 1 blue fish drawn, next circle with 2 orange fish drawn\",\n      \"narration\": \"We drew 1 blue fish in this circle. We drew 2 orange fish here.\"\n    },\n    {\n      \"visual\": \"Bottom circle shows all 3 fish together: 1 blue and 2 orange\",\n      \"narration\": \"When we put them together, we have 3 fish!\"\n    },\n    {\n      \"visual\": \"Number sentence: 1 and 2 make 3\",\n      \"narration\": \"1 and 2 make 3. That's putting groups together!\"\n    },\n    {\n      \"visual\": \"Fishbowl with 3 goldfish and 2 spiny fish. Three empty circles below\",\n      \"narration\": \"Now look at this bowl. It has 3 goldfish and 2 spiny fish. How many fish altogether?\"\n    }\n  ],\n  \"check_question\": \"3 goldfish and 2 spiny fish. How many fish?\",\n  \"answer\": \"5\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.0,
+      "reading_ease": 98.92,
+      "gunning_fog": 3.15,
+      "dale_chall": 0.79,
+      "spache": 1.61,
+      "pct_unfamiliar": 3.2,
+      "words": 63,
+      "sentences": 11,
+      "avg_sentence_len": 5.73,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 4.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'This bowl has 1 blue fish' and 'This other bowl has 2 orange fish', but these are two separate bowls shown on the page, which is fine; the narration does not say the 3 and 2 make 5, leaving the second bowl's answer unstated, so it is incomplete but not wrong."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Putting groups together to make a bigger group\",\n  \"scenes\": [\n    {\n      \"visual\": \"First fishbowl with 1 blue fish and plants\",\n      \"narration\": \"Look! This bowl has 1 blue fish.\"\n    },\n    {\n      \"visual\": \"Second fishbowl with 2 orange fish\",\n      \"narration\": \"This other bowl has 2 orange fish.\"\n    },\n    {\n      \"visual\": \"Top circle with 1 blue fish drawn, next circle with 2 orange fish drawn\",\n      \"narration\": \"We drew 1 blue fish in this circle. We drew 2 orange fish here.\"\n    },\n    {\n      \"visual\": \"Bottom circle shows all 3 fish together: 1 blue and 2 orange\",\n      \"narration\": \"When we put them together, we have 3 fish!\"\n    },\n    {\n      \"visual\": \"Number sentence: 1 and 2 make 3\",\n      \"narration\": \"1 and 2 make 3. That's putting groups together!\"\n    },\n    {\n      \"visual\": \"Fishbowl with 3 goldfish and 2 spiny fish\",\n      \"narration\": \"Now look at this bowl. It has 3 goldfish and 2 spiny fish.\"\n    },\n    {\n      \"visual\": \"Three empty circles below the fishbowl\",\n      \"narration\": \"Your turn! Put the groups together. How many fish?\"\n    }\n  ],\n  \"check_question\": \"3 goldfish and 2 spiny fish. How many fish?\",\n  \"answer\": \"5\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.0,
+      "reading_ease": 99.02,
+      "gunning_fog": 2.48,
+      "dale_chall": 0.49,
+      "spache": 1.41,
+      "pct_unfamiliar": 1.5,
+      "words": 68,
+      "sentences": 13,
+      "avg_sentence_len": 5.23,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 4.4,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'We drew 1 blue fish in this circle', but on the page the child is the one who draws the fish, and the circles are empty at the start.",
+        "Says the first bowl has 1 blue fish and the other bowl has 2 orange fish; the facts are correct, but the blue fish looks black in the picture. This is a minor point.",
+        "Does not state that 3 and 2 make 5 for the second bowl and leaves it as a question. This is not an error, but the explanation is incomplete."
+      ]
+    },
+    "kept": false
+  }
+]

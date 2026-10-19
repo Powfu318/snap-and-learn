@@ -1,0 +1,80 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the lesson label '1\u20222' as '1 minus 2', which a child could hear as a subtraction fact that does not appear on the page."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 2,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Reads the lesson label '1\u20222' as '1 minus 2', which a child could hear as a subtraction fact that does not appear on the page."
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 2,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 5,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 5,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

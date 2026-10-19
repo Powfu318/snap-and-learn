@@ -1,0 +1,228 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says 2 baskets plus 8 loose strawberries make 10; the page shows 2 bowls of 10 plus 8 loose, which is 28.",
+          "Calls the crayon boxes 'smiling faces' and says 3 smiles plus 7 smiles make 10; the page shows 3 boxes of 10 crayons plus 2 more, which is 32.",
+          "Says 4 bundles plus 6 bundles make 10 bundles; the page shows 4 bundles of 10, which is 40.",
+          "Problem 4 is left vague and gives no numbers; it shows 3 tens and 6 ones, which is 36."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes the crayon boxes as 'smiling faces' or emoticons.",
+          "Says Problem 3 shows 4 bundles of sticks, with no mention that each bundle has 10, so 40 is never reached.",
+          "Gives no actual numbers or totals (28, 32, 40, 36).",
+          "Uses teacher and adult language such as 'exit ticket', 'decompose' and 'addends', and reads out the curriculum header and footer."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'Here are 4 bundles of 10 cubes' and 'your turn' for 3 tens and 6 ones, which is only slightly mismatched to the page layout. It leaves out that 36 is 30 and 6, which is acceptable as an invitation to try."
+        ]
+      },
+      "S": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Describes the page as baskets of popcorn; it shows bowls of strawberries.",
+          "Does not mention any of the numbers 28, 32, 40 or 36.",
+          "Says to break 4 bundles into 2 groups; the page shows 4 tens, which is 40.",
+          "Leaves out the crayons and the base-ten blocks."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'Ten plus ten equals 20' correctly, but 'Here are 4 bundles of 10 cubes' mislabels the bundles (they are sticks/bundles of 10), minor.",
+          "The final 'Your turn! 3 tens and 6 ones' skips the picture of 3 ten-sticks and 6 cubes and does not state that 36 is 30 and 6, leaving that problem unresolved.",
+          "Does not mention the number bond boxes or explicitly show the whole at the top."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Problem 2 is described as smiling faces/emoticons, but it shows boxes of crayons (3 boxes of 10 plus 2 loose crayons).",
+          "Uses adult/teacher language ('exit ticket', 'decompose', 'addends', 'manipulatives') unsuitable for children.",
+          "Does not give any actual numbers such as 28, 32, 40 or 36.",
+          "Describes problem 3 as only 'bundles' without saying each has 10 or that the total is 40.",
+          "Reads out page headers and footers."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says 2 baskets plus 8 loose strawberries make 10 total; the correct total is 28 (20 and 8).",
+          "Problem 2 is described as smiling faces with 3 smiles on top and 7 on bottom making 10; it is actually 3 boxes of 10 crayons and 2 loose crayons, total 32.",
+          "Problem 3 says 4 bundles plus 6 bundles makes 10 bundles; the page shows 4 bundles of 10 sticks, total 40.",
+          "Problem 4 is not given numbers; it should be 3 tens and 6 ones, 36 is 30 and 6.",
+          "Adds 2 baskets and 8 strawberries as if they were the same kind of unit."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Refers to popcorn and baskets; the page shows strawberries in bowls.",
+          "Gives no numbers (28, 20 and 8, etc.).",
+          "Ignores crayons and base-ten blocks.",
+          "Says 'Break them into 2 groups' for 4 bundles, but the bundles are 4 tens making 40, not two groups to be split."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Says 2 bowls plus 8 loose strawberries makes 10; the page shows 2 bowls of 10 plus 8 more, which is 28",
+          "Calls the crayon boxes 'smiling faces' and says 3 smiles plus 7 smiles makes 10; the page shows 3 boxes of 10 crayons and 2 more, which is 32",
+          "Says 4 bundles plus 6 bundles makes 10 bundles; the page shows 4 bundles of 10, which is 40",
+          "Calls the bowls 'baskets'",
+          "Problem 4 is vague and misses 3 tens and 6 ones, which is 36"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the baskets hold popcorn; the page shows strawberries in bowls",
+          "Never gives the numbers 28 or 20 and 8",
+          "Skips the crayons and the cubes",
+          "Says 4 bundles can be broken into 2 groups, but the page shows 4 bundles of 10, which is 40",
+          "Does not say how many are in each group"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Calls problem 2 'smiling faces' or emoticons; the page shows crayon boxes",
+          "Gives no counts or number bond answers such as 28, 32, 40 or 36",
+          "Says 4 bundles without saying each bundle has 10",
+          "Written in teacher language for adults, not for a child",
+          "The lesson objective about counting by ones and tens is not tied to the problems"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Skips problem 4 (3 tens and 6 ones, which is 36) as the main example and leaves it as the child's turn, but the numbers it states are correct"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 2.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 2 baskets plus 8 loose strawberries make 10 total; the correct total is 28 (20 and 8).",
+        "Problem 2 is described as smiling faces with 3 smiles on top and 7 on bottom making 10; it is actually 3 boxes of 10 crayons and 2 loose crayons, total 32.",
+        "Problem 3 says 4 bundles plus 6 bundles makes 10 bundles; the page shows 4 bundles of 10 sticks, total 40.",
+        "Problem 4 is not given numbers; it should be 3 tens and 6 ones, 36 is 30 and 6.",
+        "Adds 2 baskets and 8 strawberries as if they were the same kind of unit."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Problem 2 is described as smiling faces/emoticons, but it shows boxes of crayons (3 boxes of 10 plus 2 loose crayons).",
+        "Uses adult/teacher language ('exit ticket', 'decompose', 'addends', 'manipulatives') unsuitable for children.",
+        "Does not give any actual numbers such as 28, 32, 40 or 36.",
+        "Describes problem 3 as only 'bundles' without saying each has 10 or that the total is 40.",
+        "Reads out page headers and footers."
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 3.67,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'Ten plus ten equals 20' correctly, but 'Here are 4 bundles of 10 cubes' mislabels the bundles (they are sticks/bundles of 10), minor.",
+        "The final 'Your turn! 3 tens and 6 ones' skips the picture of 3 ten-sticks and 6 cubes and does not state that 36 is 30 and 6, leaving that problem unresolved.",
+        "Does not mention the number bond boxes or explicitly show the whole at the top."
+      ]
+    },
+    "S": {
+      "age_fit": 3.67,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the baskets hold popcorn; the page shows strawberries in bowls",
+        "Never gives the numbers 28 or 20 and 8",
+        "Skips the crayons and the cubes",
+        "Says 4 bundles can be broken into 2 groups, but the page shows 4 bundles of 10, which is 40",
+        "Does not say how many are in each group"
+      ]
+    }
+  }
+}

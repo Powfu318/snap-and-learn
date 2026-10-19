@@ -1,0 +1,8 @@
+{"concept": "10 ones make 1 ten", "scenes": [
+{"visual": "3 tens rods and 5 ones disks, labeled 35", "narration": "Look! Here is 35. It has 3 tens and 5 ones."},
+{"visual": "6 more ones disks slide in next to the 5 ones", "narration": "Let's add 6 more ones. 35 plus 6."},
+{"visual": "5 + 6 ones disks counted together, 11 ones", "narration": "Count the ones. 5 ones and 6 ones make 11 ones."},
+{"visual": "10 ones disks glow and swap for 1 tens rod; 1 one disk is left", "narration": "10 ones can become 1 ten! Let's trade them. 1 one is left."},
+{"visual": "4 tens rods and 1 ones disk, then 35 + 6 = 41", "narration": "Now count 4 tens and 1 one. 35 plus 6 equals 41!"},
+{"visual": "2 tens rods and 6 ones disks, 5 more ones coming", "narration": "Your turn! 26 plus 5. Trade 10 ones for a ten. How many?"}
+], "check_question": "What is 26 plus 5?", "answer": "31"}

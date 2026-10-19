@@ -1,0 +1,88 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting two groups together to find how many\",\n  \"scenes\": [\n    {\n      \"visual\": \"Sean's drawer with blue buttons and black buttons separated\",\n      \"narration\": \"Sean has buttons in his drawer. Let's count them together!\"\n    },\n    {\n      \"visual\": \"47 blue buttons shown in one group\",\n      \"narration\": \"He has 47 blue buttons. That's a lot!\"\n    },\n    {\n      \"visual\": \"25 black buttons shown in another group\",\n      \"narration\": \"He also has 25 black buttons. Now we put them together.\"\n    },\n    {\n      \"visual\": \"All buttons combined, number sentence 47 plus 25 appears\",\n      \"narration\": \"47 plus 25. Let's add them up. 47 plus 25 equals 72.\"\n    },\n    {\n      \"visual\": \"All 72 buttons together in the drawer\",\n      \"narration\": \"Sean has 72 buttons in all. That's the answer!\"\n    },\n    {\n      \"visual\": \"New drawer with 35 red buttons and 24 green buttons\",\n      \"narration\": \"Your turn! What if you have 35 red buttons and 24 green buttons?\"\n    }\n  ],\n  \"check_question\": \"35 red buttons plus 24 green buttons. How many altogether?\",\n  \"answer\": \"59 buttons\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.6,
+      "reading_ease": 99.94,
+      "gunning_fog": 2.12,
+      "dale_chall": 4.88,
+      "spache": 1.77,
+      "pct_unfamiliar": 6.3,
+      "words": 63,
+      "sentences": 13,
+      "avg_sentence_len": 4.85,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 3.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Narration covers only problem 3 and ignores the ribbon problems (4a-c), though the main page idea is regrouping/adding two-digit numbers, so this is partial coverage.",
+        "No explanation of how to add (making a ten / composing 10 ones), just states the answer 72."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Adding two groups of two-digit numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"Sean's drawer with 47 blue buttons and 25 black buttons separated\",\n      \"narration\": \"Sean has 47 blue buttons and 25 black buttons in his drawer.\"\n    },\n    {\n      \"visual\": \"Breaking 47 into 40 and 7, and 25 into 20 and 5 with visual tens and ones\",\n      \"narration\": \"Let's break them into tens and ones. 47 is 4 tens and 7 ones.\"\n    },\n    {\n      \"visual\": \"25 shown as 2 tens and 5 ones\",\n      \"narration\": \"25 is 2 tens and 5 ones. Now let's add the tens together.\"\n    },\n    {\n      \"visual\": \"4 tens plus 2 tens equals 6 tens, then 7 ones plus 5 ones equals 12 ones shown regrouping into 1 ten and 2 ones\",\n      \"narration\": \"4 tens plus 2 tens is 6 tens. 7 ones plus 5 ones is 12 ones. That makes 1 more ten and 2 ones.\"\n    },\n    {\n      \"visual\": \"6 tens plus 1 ten equals 7 tens, with 2 ones remaining, showing 72 total\",\n      \"narration\": \"So we have 7 tens and 2 ones. That is 72 buttons.\"\n    },\n    {\n      \"visual\": \"Leslie has 24 blue ribbons and 17 more blue ribbons\",\n      \"narration\": \"Leslie starts with 24 blue ribbons. She buys 17 more.\"\n    },\n    {\n      \"visual\": \"24 plus 17 with tens and ones breakdown showing regrouping to get 41\",\n      \"narration\": \"24 plus 17 equals 41 blue ribbons now.\"\n    },\n    {\n      \"visual\": \"Leslie has 24 pink ribbons and 13 more pink ribbons\",\n      \"narration\": \"Leslie has 24 pink ribbons. She buys 13 more.\"\n    },\n    {\n      \"visual\": \"24 plus 13 with tens and ones breakdown showing regrouping to get 37\",\n      \"narration\": \"24 plus 13 equals 37 pink ribbons now.\"\n    },\n    {\n      \"visual\": \"Jada compared to Leslie's 37 pink ribbons\",\n      \"narration\": \"Jada has 29 more pink ribbons than Leslie. How many does Jada have?\"\n    }\n  ],\n  \"check_question\": \"Leslie has 37 pink ribbons. Jada has 29 more. How many pink ribbons does Jada have?\",\n  \"answer\": \"66 pink ribbons\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.0,
+      "reading_ease": 106.87,
+      "gunning_fog": 2.72,
+      "dale_chall": 5.26,
+      "spache": 2.15,
+      "pct_unfamiliar": 8.1,
+      "words": 123,
+      "sentences": 18,
+      "avg_sentence_len": 6.83,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 2,
+      "errors": [
+        "Ends with an unanswered question: it never gives Jada's total of 66 pink ribbons (37 + 29), so the page's last problem is left incomplete."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Adding two groups of two-digit numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"Sean's drawer with 47 blue buttons and 25 black buttons separated\",\n      \"narration\": \"Sean has 47 blue buttons and 25 black buttons in his drawer.\"\n    },\n    {\n      \"visual\": \"47 broken into 4 tens and 7 ones, 25 broken into 2 tens and 5 ones\",\n      \"narration\": \"Let's break them into tens and ones. 47 is 4 tens and 7 ones. 25 is 2 tens and 5 ones.\"\n    },\n    {\n      \"visual\": \"4 tens plus 2 tens equals 6 tens, 7 ones plus 5 ones equals 12 ones\",\n      \"narration\": \"4 tens plus 2 tens is 6 tens. 7 ones plus 5 ones is 12 ones.\"\n    },\n    {\n      \"visual\": \"12 ones regrouped into 1 ten and 2 ones, then 6 tens plus 1 ten equals 7 tens\",\n      \"narration\": \"12 ones makes 1 ten and 2 ones. 6 tens plus 1 ten is 7 tens.\"\n    },\n    {\n      \"visual\": \"72 shown as the total buttons in Sean's drawer\",\n      \"narration\": \"So 47 plus 25 equals 72 buttons in his drawer.\"\n    },\n    {\n      \"visual\": \"Leslie's ribbons: 24 blue plus 17 more blue equals 41\",\n      \"narration\": \"Leslie has 24 blue ribbons. She buys 17 more. 24 plus 17 equals 41.\"\n    },\n    {\n      \"visual\": \"Leslie's ribbons: 24 pink plus 13 more pink equals 37\",\n      \"narration\": \"Leslie has 24 pink ribbons. She buys 13 more. 24 plus 13 equals 37.\"\n    },\n    {\n      \"visual\": \"Jada compared to Leslie's 37 pink ribbons, showing 37 plus 29\",\n      \"narration\": \"Jada has 29 more pink ribbons than Leslie.\"\n    },\n    {\n      \"visual\": \"37 plus 29 with tens and ones breakdown showing 66 total\",\n      \"narration\": \"37 plus 29 equals 66 pink ribbons. Jada has 66!\"\n    }\n  ],\n  \"check_question\": \"Leslie has 37 pink ribbons. Jada has 29 more. How many does Jada have?\",\n  \"answer\": \"66 pink ribbons\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.0,
+      "reading_ease": 106.97,
+      "gunning_fog": 2.68,
+      "dale_chall": 5.67,
+      "spache": 2.35,
+      "pct_unfamiliar": 10.7,
+      "words": 121,
+      "sentences": 18,
+      "avg_sentence_len": 6.72,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 5,
+      "focus": 3,
+      "engagement": 2,
+      "errors": []
+    },
+    "kept": true
+  }
+]

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart numbers into two parts",
+  "scenes": [
+    {
+      "visual": "5 black dots in a row, then 1 black dot below",
+      "narration": "Look at these dots. We have 5 dots here and 1 dot here."
+    },
+    {
+      "visual": "The 5 dots and 1 dot with boxes showing 5 and 1",
+      "narration": "We can break apart 6 into two parts. 5 is one part."
+    },
+    {
+      "visual": "The number bond diagram showing 6 at top, 5 and 1 as parts",
+      "narration": "And 1 is the other part. Together they make 6."
+    },
+    {
+      "visual": "Problem 7: 5 dots on top, 1 dot below, empty boxes",
+      "narration": "Here's problem 7. Count the dots. How many in the top part?"
+    },
+    {
+      "visual": "Problem 7 with boxes filled: 5 and 1",
+      "narration": "5 dots on top! And 1 dot on the bottom. What's the total?"
+    },
+    {
+      "visual": "Problem 8: 5 dots on top, 2 dots below, empty boxes",
+      "narration": "Now you try! Problem 8. How many dots on top? How many on bottom?"
+    }
+  ],
+  "check_question": "In problem 8, how many dots are on top and how many on bottom?",
+  "answer": "5 dots on top and 2 dots on bottom"
+}
+```

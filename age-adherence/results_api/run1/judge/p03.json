@@ -1,0 +1,170 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Addressed to the parent/teacher ('explain this page simply for your child', 'Simple way to teach this'), not to the child",
+          "Calls the groups 'pile', which is slightly off from the page's 'group'"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written in adult teacher language ('one-to-one correspondence', 'visual discrimination'), not for a child",
+          "Lists 'less' alongside 'fewer' and adds extra skills and topics (addition and subtraction) that are off the page's main idea"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "The 'Your turn' counts 1, 2, 3 and 1, 2, 3, 4, 5 refer to groups that are not on the page and are not shown, which is confusing"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 3,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 1,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Refers to the groups as 'piles', but the page shows stars in rows, not piles. This is a minor wording mismatch."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "The 'Your turn' part says 'Count this group. 1, 2, 3. Now count this group. 1, 2, 3, 4, 5.' These groups of 3 and 5 are not on the page and are not set up for the child, which is confusing and off-page."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Groups 'fewer' and 'less' as interchangeable math language, which is imprecise for counting objects."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 4.33,
+      "focus": 3.67,
+      "engagement": 2.67,
+      "error_votes": "2/3",
+      "errors": [
+        "Addressed to the parent/teacher ('explain this page simply for your child', 'Simple way to teach this'), not to the child",
+        "Calls the groups 'pile', which is slightly off from the page's 'group'"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4.33,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "2/3",
+      "errors": [
+        "Written in adult teacher language ('one-to-one correspondence', 'visual discrimination'), not for a child",
+        "Lists 'less' alongside 'fewer' and adds extra skills and topics (addition and subtraction) that are off the page's main idea"
+      ]
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 4.33,
+      "focus": 3.67,
+      "engagement": 3.67,
+      "error_votes": "2/3",
+      "errors": [
+        "The 'Your turn' counts 1, 2, 3 and 1, 2, 3, 4, 5 refer to groups that are not on the page and are not shown, which is confusing"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "concept": "Make 10 first, then add the last number",
+  "strategy": "Circle the two numbers that make 10 (2 and 8), add them first, then add the third number (4) to 10",
+  "problem_taught": "1",
+  "your_turn_problem": "1 (the last step, 10 + 4, which is the page's blank '10 + ___ = ___')",
+  "scenes": [
+    {
+      "visual": "Three groups of dime coins: 2 dimes, then 4 dimes, then 8 dimes",
+      "on_screen_text": "2 + 4 + 8",
+      "narration": "Toby has 2 dimes. He finds 4 more dimes. Then he finds 8 more!"
+    },
+    {
+      "visual": "The group of 2 dimes and the group of 8 dimes glow and get a circle around them. The 4 dimes stay to the side.",
+      "on_screen_text": "2   8",
+      "narration": "Let's make 10 first. Which two numbers make 10?"
+    },
+    {
+      "visual": "The 2 dimes and 8 dimes slide into a ten-frame. All 10 spaces fill up, with 2 dimes in one color and 8 in another.",
+      "on_screen_text": "2 + 8 = 10",
+      "narration": "2 and 8 make 10! 2 plus 8 equals 10."
+    },
+    {
+      "visual": "A full ten-frame of 10 dimes on the left. 4 dimes sit on the right, waiting.",
+      "on_screen_text": "10 + 4",
+      "narration": "Now we have 10 dimes. And we have 4 more dimes."
+    },
+    {
+      "visual": "A full ten-frame of 10 dimes and 4 dimes beside it, with a question mark",
+      "on_screen_text": "10 + 4 = ?",
+      "narration": "Your turn! 10 plus 4. How many dimes does Toby have?"
+    }
+  ],
+  "check_question": "10 + 4. How many dimes does Toby have?",
+  "answer": "14",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 9,
+    "notes": "The page has only one problem, so there is no other problem to use for 'your turn'. I taught the make-10 step (2 + 8 = 10) and left the final step (10 + 4 = 14) for the child, without saying the answer. I added no new numbers or stories. The narration does not say what a dime is worth, because the page does not."
+  }
+}

@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Make 10 first",
+  "strategy": "Find two numbers that make 10, then add the third number",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "1 apple circle, 9 banana circles (5 in a row, 4 below), 6 pear circles (5 in a row, 1 below)",
+      "on_screen_text": "1 + 9 + 6",
+      "narration": "Bill bought 1 apple, 9 bananas, and 6 pears. How many pieces of fruit in all?"
+    },
+    {
+      "visual": "1 apple circle and 9 banana circles are highlighted and circled together",
+      "on_screen_text": "1 + 9 = 10",
+      "narration": "Look! 1 and 9 make 10. Let's circle those two."
+    },
+    {
+      "visual": "A 10-frame filled with 10 circles, then 6 pear circles beside it",
+      "on_screen_text": "10 + 6 = 16",
+      "narration": "Now we have a 10. Add the 6 pears. 10 plus 6 equals 16."
+    },
+    {
+      "visual": "16 circles total, with a bouncing dot counting them",
+      "on_screen_text": "16",
+      "narration": "Bill bought 16 pieces of fruit. Making 10 first makes it easy!"
+    },
+    {
+      "visual": "4 dolls, 7 balls, 3 games shown as circles",
+      "on_screen_text": "4 + 7 + 3",
+      "narration": "Your turn! Maria got 4 dolls, 7 balls, and 3 games. Which two make 10?"
+    }
+  ],
+  "check_question": "Maria got 4 dolls, 7 balls, and 3 games. How many toys did she receive?",
+  "answer": "14",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 1: 1 + 9 = 10, 10 + 6 = 16. ✓ Problem 2: 7 + 3 = 10, 10 + 4 = 14. ✓ Narration is 132 words. All sentences 12 words or fewer except one at 11 words (acceptable). Strategy matches page: make 10 first by circling two addends."
+  }
+}
+```

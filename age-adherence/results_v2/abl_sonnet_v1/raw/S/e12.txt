@@ -1,0 +1,8 @@
+{"concept": "Circle a group of 5, then show the parts in a number bond", "scenes": [
+{"visual": "9 squirrels: 5 in a top row, 4 in a bottom row", "narration": "Look at all these squirrels! There are 2 rows."},
+{"visual": "An oval circles the 5 squirrels in the top row, counted 1 to 5", "narration": "Let's circle 5 squirrels. 1, 2, 3, 4, 5."},
+{"visual": "The 4 squirrels outside the circle are counted 1 to 4", "narration": "Now count the ones outside. 1, 2, 3, 4."},
+{"visual": "A number bond appears. The two small boxes at the bottom fill with 5 and 4", "narration": "A number bond shows parts and a whole. Our parts are 5 and 4."},
+{"visual": "The top box fills with 9. Then 5 + 4 = 9 appears", "narration": "5 plus 4 equals 9. The whole is 9. There are 9 squirrels in all."},
+{"visual": "5 dots circled, 3 dots outside, and an empty number bond with parts 5 and 3", "narration": "Your turn! Here are 5 dots and 3 dots. How many in all?"}
+], "check_question": "5 dots and 3 dots. How many dots in all?", "answer": "8"}

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking 5 into two smaller groups",
+  "scenes": [
+    {
+      "visual": "Ten-frame with 2 yellow circles and 3 red circles",
+      "narration": "Look at these circles! We have 2 yellow and 3 red. Let's count them all."
+    },
+    {
+      "visual": "Counting each circle: 1, 2, 3, 4, 5 highlighted",
+      "narration": "1, 2, 3, 4, 5. We have 5 circles altogether!"
+    },
+    {
+      "visual": "Number sentence appears: 5 = 2 + 3",
+      "narration": "We can write this: 5 equals 2 plus 3. That's one way to make 5."
+    },
+    {
+      "visual": "Family tree diagram with 5 at top, 2 and ? below",
+      "narration": "But wait! There are more ways to make 5. What if we split it differently?"
+    },
+    {
+      "visual": "Number sentence appears: 5 = 1 + 4",
+      "narration": "Here's another way: 5 equals 1 plus 4. That makes 5 too!"
+    },
+    {
+      "visual": "Child with thinking bubble, equation 5 = ___ + ___",
+      "narration": "Your turn! Can you find a different way to make 5? What two numbers make 5?"
+    }
+  ],
+  "check_question": "What two numbers make 5?",
+  "answer": "There are many ways: 1 + 4, 2 + 3, 3 + 2, 4 + 1, or 5 + 0"
+}
+```

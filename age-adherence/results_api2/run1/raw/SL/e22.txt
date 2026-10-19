@@ -1,0 +1,41 @@
+```json
+{
+  "concept": "Making ten to add three groups together",
+  "scenes": [
+    {
+      "visual": "Mary holding three types of stickers: puffy, smelly, and flat",
+      "narration": "Mary got stickers at school! She has 7 puffy, 6 smelly, and 3 flat."
+    },
+    {
+      "visual": "7 puffy stickers and 3 flat stickers highlighted together",
+      "narration": "Let's use a smart way. We can make 10! 7 plus 3 equals 10."
+    },
+    {
+      "visual": "10 stickers (7 puffy plus 3 flat) grouped, then 6 smelly stickers separate",
+      "narration": "Great! Now we have 10. And we still have 6 smelly stickers."
+    },
+    {
+      "visual": "Number sentence shown: 10 plus 6 equals 16",
+      "narration": "10 plus 6 equals 16. Mary got 16 stickers altogether!"
+    },
+    {
+      "visual": "Jim sitting at a table with 4 teachers and 9 children",
+      "narration": "Now let's try another one! Jim sat at a table with 4 teachers and 9 children."
+    },
+    {
+      "visual": "Jim (1) plus 9 children highlighted to make 10, then 4 teachers separate",
+      "narration": "Let's make 10! 1 Jim plus 9 children equals 10. Now add the 4 teachers."
+    },
+    {
+      "visual": "Number sentence shown: 10 plus 4 equals 14",
+      "narration": "10 plus 4 equals 14. There were 14 people at the table!"
+    },
+    {
+      "visual": "5 apples and 7 bananas on a table",
+      "narration": "Your turn! 5 apples and 7 bananas. Can you make 10 first?"
+    }
+  ],
+  "check_question": "5 apples plus 7 bananas. How many fruits?",
+  "answer": "12 fruits"
+}
+```

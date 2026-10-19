@@ -1,0 +1,41 @@
+{
+  "concept": "Break 6 into two smaller groups, then write it as a number sentence",
+  "strategy": "break a total of 6 into two parts and write it as addition number sentences, with the total on either side of the equals sign (3 + 3 = 6 and 6 = 3 + 3)",
+  "problem_taught": "1 (unnumbered)",
+  "your_turn_problem": "2 (unnumbered)",
+  "scenes": [
+    {
+      "visual": "6 gecko icons in 2 rows of 3, a bouncing dot counts them 1 to 6",
+      "on_screen_text": "6",
+      "narration": "Look at all these geckos! Let's count them. There are 6 geckos."
+    },
+    {
+      "visual": "The top row of 3 geckos gets black spots and a circle around it. The bottom row of 3 plain geckos gets its own circle.",
+      "on_screen_text": "3   3",
+      "narration": "3 geckos have black spots. 3 geckos have no spots."
+    },
+    {
+      "visual": "The two circled groups slide together. The equation 3 + 3 = 6 appears, with the 6 filling an empty box.",
+      "on_screen_text": "3 + 3 = 6",
+      "narration": "Put them together. 3 plus 3 equals 6. That is a number sentence!"
+    },
+    {
+      "visual": "The 6 geckos split back into 3 and 3. The equation 6 = 3 + 3 appears, with the 6 filling an empty box on the left.",
+      "on_screen_text": "6 = 3 + 3",
+      "narration": "Now break them apart. 6 equals 3 plus 3. Same geckos, new way to write it!"
+    },
+    {
+      "visual": "A tree with 4 monkey icons on it and 2 monkey icons napping beside it. Two rows of empty boxes: box = box + box, and box + box = box.",
+      "on_screen_text": "6 monkeys: 4 and 2",
+      "narration": "Your turn! There are 6 monkeys. 4 are swinging on the tree. 2 are taking a nap. Fill the boxes. Write a number sentence!"
+    }
+  ],
+  "check_question": "6 monkeys: 4 are swinging and 2 are napping. What number sentences can you write?",
+  "answer": "6 = 4 + 2 and 4 + 2 = 6 (2 + 4 = 6 and 6 = 2 + 4 also work)",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "The page does not clearly show which 3 geckos have spots, so the video shows the top row spotted and the bottom row plain. The narration does not name the rows. The your-turn answer is not given in the narration."
+  }
+}

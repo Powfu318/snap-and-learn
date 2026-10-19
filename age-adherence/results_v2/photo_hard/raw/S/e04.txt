@@ -1,0 +1,8 @@
+{"concept": "Break a group of 5 into 2 smaller groups", "scenes": [
+{"visual": "5 cats in tall grass. 3 sleeping with z's, 2 sitting awake.", "narration": "Look at the cats in the grass! Let's count them. 1, 2, 3, 4, 5. There are 5 cats."},
+{"visual": "The 3 sleeping cats glow. The number 3 appears in a box.", "narration": "Some cats are sleeping. Shh! How many are asleep? 3 cats are sleeping."},
+{"visual": "The 2 awake cats glow. The number 2 appears in a box.", "narration": "Some cats are awake. They sit up. How many are awake? 2 cats are awake."},
+{"visual": "A number bond: 5 circles on top, 3 circles bottom left, 2 circles bottom right.", "narration": "Let's break apart the 5 cats. Draw 3 sleeping cats in one circle. Draw 2 awake cats in the other."},
+{"visual": "Number bond shows 5 on top, 3 and 2 below, with 3 + 2 = 5.", "narration": "5 is the same as 3 and 2. 3 plus 2 equals 5. You broke the group apart!"},
+{"visual": "4 cats in a row. 1 is awake and 3 are sleeping.", "narration": "Your turn! 3 cats sleep. 1 cat is awake. How many cats in all?"}
+], "check_question": "3 cats are sleeping and 2 cats are awake. How many cats in all?", "answer": "5"}

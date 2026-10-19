@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"10 ones make 1 ten\",\n  \"strategy\": \"add the ones, trade 10 ones for 1 ten (compose a ten), then add the tens\",\n  \"problem_taught\": \"1a\",\n  \"your_turn_problem\": \"1b\",\n  \"scenes\": [\n    {\n      \"visual\": \"Place value chart with a tens column and a ones column. 36 shown as 3 tens rods and 6 ones cubes. Then 8 more ones cubes slide in next to the 6 cubes.\",\n      \"on_screen_text\": \"36 + 8\",\n      \"narration\": \"Let's add 36 plus 8. We will use tens and ones.\"\n    },\n    {\n      \"visual\": \"The 3 tens rods and 6 ones cubes glow. Then the 8 new cubes join the 6 cubes, making 14 ones cubes in a row.\",\n      \"on_screen_text\": \"6 + 8 = 14 ones\",\n      \"narration\": \"36 is 3 tens and 6 ones. Add 8 more ones. 6 plus 8 equals 14 ones.\"\n    },\n    {\n      \"visual\": \"10 of the 14 ones cubes squeeze together and turn into 1 tens rod. The rod moves to the tens column. 4 ones cubes stay in the ones column.\",\n      \"on_screen_text\": \"10 ones = 1 ten\",\n      \"narration\": \"10 ones make 1 ten. Let's trade 10 ones for 1 ten. Now 4 ones are left.\"\n    },\n    {\n      \"visual\": \"The tens column shows 3 rods plus 1 new rod, making 4 rods. The ones column shows 4 cubes. The equation fills in.\",\n      \"on_screen_text\": \"3 tens + 1 ten = 4 tens; 36 + 8 = 44\",\n      \"narration\": \"Now count the tens. 3 tens plus 1 ten is 4 tens. 4 tens and 4 ones make 44!\"\n    },\n    {\n      \"visual\": \"Place value chart with 2 tens rods and 5 ones cubes, then 7 more ones cubes beside it.\",\n      \"on_screen_text\": \"25 + 7\",\n      \"narration\": \"Your turn! Try 25 plus 7. Can you make a ten from the ones? What do you get?\"\n    }\n  ],\n  \"check_question\": \"25 + 7. How many do you get?\",\n  \"answer\": \"32\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 12,\n    \"notes\": \"The page has no pictures, so the rods and cubes stand in for the place value disks the page mentions. The taught problem is 36 + 8 from 1a. The your-turn problem is 25 + 7 from 1b, and its answer is not given in the narration.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -1.6,
+      "reading_ease": 116.25,
+      "gunning_fog": 2.36,
+      "dale_chall": 1.04,
+      "spache": 1.72,
+      "pct_unfamiliar": 4.9,
+      "words": 82,
+      "sentences": 15,
+      "avg_sentence_len": 5.47,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

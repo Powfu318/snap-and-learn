@@ -1,0 +1,27 @@
+# Let me explain this page about adding tens and ones!
+
+## What's happening:
+
+We're solving **46 + 27** by breaking the numbers into tens and ones.
+
+### Step 1: Split the numbers
+- **46** = 4 tens and 6 ones
+- **27** = 2 tens and 7 ones
+
+### Step 2: Add the ones first
+- 6 + 7 = 13
+- That's **1 new ten** and **3 leftover ones** ✨
+
+### Step 3: Add all the tens
+- We had 4 tens
+- Plus 2 tens  
+- Plus 1 new ten from the ones = **7 tens total**
+
+### Step 4: Put it together
+- 7 tens + 3 ones = **73** ✓
+
+---
+
+## **The answer is 46 + 27 = 73**
+
+Think of it like organizing toys into groups of 10 and leftover toys. When you have too many leftover toys (10 or more), you make a new group of 10! 🎁

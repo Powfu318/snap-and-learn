@@ -1,0 +1,92 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting groups of butterflies together\",\n  \"scenes\": [\n    {\n      \"visual\": \"2 light butterflies in the top left circle\",\n      \"narration\": \"Look! Here are 2 light butterflies in this circle.\"\n    },\n    {\n      \"visual\": \"4 dark butterflies in the top right circle\",\n      \"narration\": \"And here are 4 dark butterflies in this circle.\"\n    },\n    {\n      \"visual\": \"All 6 butterflies move into the center circle below\",\n      \"narration\": \"Let's put them together. Now they're all in one place.\"\n    },\n    {\n      \"visual\": \"Count all 6 butterflies in the center circle, 1 to 6\",\n      \"narration\": \"Let's count them. 1, 2, 3, 4, 5, 6. We have 6 butterflies!\"\n    },\n    {\n      \"visual\": \"Number sentence: 2 plus 4 equals 6 appears under the center circle\",\n      \"narration\": \"2 plus 4 equals 6. When we put the groups together, we get 6!\"\n    },\n    {\n      \"visual\": \"1 light butterfly and 4 dark butterflies in bottom circles\",\n      \"narration\": \"Your turn! 1 light butterfly and 4 dark butterflies. How many altogether?\"\n    }\n  ],\n  \"check_question\": \"1 light butterfly and 4 dark butterflies. How many are there?\",\n  \"answer\": \"5 butterflies\"\n}\n```",
+    "metrics": {
+      "fk_grade": 2.1,
+      "reading_ease": 90.66,
+      "gunning_fog": 3.63,
+      "dale_chall": 0.73,
+      "spache": 1.53,
+      "pct_unfamiliar": 3.0,
+      "words": 67,
+      "sentences": 13,
+      "avg_sentence_len": 5.15,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 11.9,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Says there are 4 dark butterflies in the top circle, but the page shows 3 dark butterflies.",
+        "Says 2 plus 4 equals 6, but the page's top bond is 2 + 3 = 5.",
+        "Counts to 6 and says there are 6 butterflies; the correct whole is 5.",
+        "The 'your turn' problem says 1 light and 4 dark butterflies, but the bottom bond has 1 light and 3 dark, making 4.",
+        "Does not name the parts and the whole, which is the page's main idea."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Parts and the whole make a number\",\n  \"scenes\": [\n    {\n      \"visual\": \"2 light butterflies in the top left circle\",\n      \"narration\": \"Look! Here are 2 light butterflies. These are one part.\"\n    },\n    {\n      \"visual\": \"3 dark butterflies in the top right circle\",\n      \"narration\": \"And here are 3 dark butterflies. These are the other part.\"\n    },\n    {\n      \"visual\": \"All 5 butterflies move into the center circle below\",\n      \"narration\": \"Now let's put both parts together in the middle circle.\"\n    },\n    {\n      \"visual\": \"Count all 5 butterflies in the center circle, 1 to 5\",\n      \"narration\": \"Let's count. 1, 2, 3, 4, 5. That's the whole group!\"\n    },\n    {\n      \"visual\": \"Number sentence: 2 plus 3 equals 5 appears under the center circle\",\n      \"narration\": \"2 plus 3 equals 5. The parts make the whole!\"\n    },\n    {\n      \"visual\": \"1 light butterfly in bottom left circle, 3 dark butterflies in bottom right circle\",\n      \"narration\": \"Your turn! What do you see in these two circles?\"\n    }\n  ],\n  \"check_question\": \"1 light butterfly and 3 dark butterflies. How many altogether?\",\n  \"answer\": \"4 butterflies\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.0,
+      "reading_ease": 99.02,
+      "gunning_fog": 3.13,
+      "dale_chall": 0.49,
+      "spache": 1.37,
+      "pct_unfamiliar": 1.6,
+      "words": 62,
+      "sentences": 13,
+      "avg_sentence_len": 4.77,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 4.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Covers only the top number bond (2 light + 3 dark = 5) and leaves out the bottom one (1 light + 3 dark = 4), so it does not match the whole page.",
+        "The closing question, 'What do you see in these two circles?', is vague and does not point to the bottom bond."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Parts and the whole make a number\",\n  \"scenes\": [\n    {\n      \"visual\": \"2 light butterflies in top left circle, 3 dark butterflies in top right circle\",\n      \"narration\": \"Look! Here are 2 light butterflies and 3 dark butterflies.\"\n    },\n    {\n      \"visual\": \"All butterflies move into the center circle, count to 5\",\n      \"narration\": \"When we put them together, we get 5 butterflies. 2 plus 3 equals 5.\"\n    },\n    {\n      \"visual\": \"1 light butterfly in bottom left circle, 3 dark butterflies in bottom right circle\",\n      \"narration\": \"Now look at the bottom circles. There is 1 light butterfly here.\"\n    },\n    {\n      \"visual\": \"All butterflies from bottom circles move into center circle, count to 4\",\n      \"narration\": \"And 3 dark butterflies here. Let's put them together.\"\n    },\n    {\n      \"visual\": \"All 4 butterflies in the bottom center circle\",\n      \"narration\": \"1 plus 3 equals 4. The parts make the whole again!\"\n    },\n    {\n      \"visual\": \"Empty circles with just the butterfly outlines shown\",\n      \"narration\": \"Parts go together to make a whole. Can you show the parts?\"\n    }\n  ],\n  \"check_question\": \"If you have 1 butterfly and 3 butterflies, how many in all?\",\n  \"answer\": \"4 butterflies\"\n}\n```",
+    "metrics": {
+      "fk_grade": 2.2,
+      "reading_ease": 90.56,
+      "gunning_fog": 3.07,
+      "dale_chall": 0.75,
+      "spache": 1.59,
+      "pct_unfamiliar": 2.9,
+      "words": 68,
+      "sentences": 12,
+      "avg_sentence_len": 5.67,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 11.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

@@ -1,0 +1,23 @@
+# Lesson 17 Exit Ticket - Explanation
+
+This is a mathematics worksheet from the NYS Common Core Mathematics Curriculum designed to help students understand **equality and equivalent expressions**.
+
+## Question 1: Picture Equality
+**Task:** Students use math drawings to make the pictures equal, then connect them with an equals sign (=) to create true number sentences.
+
+- **Left image:** A basket with bananas
+- **Right image:** An empty basket
+- **Goal:** Draw bananas in the right basket to match the left basket, then write a number sentence showing they're equal
+
+## Question 2: Domino Equality
+**Task:** Students shade dominoes that are equal in value and write a true number sentence.
+
+Three dominoes are shown:
+1. **First domino:** 4 dots + 6 dots = 10 total
+2. **Second domino:** 4 dots + 4 dots = 8 total
+3. **Third domino:** 2 dots + 5 dots = 7 total
+
+**The equal domino:** The first domino (4 + 6 = 10) should be shaded as it equals the second domino if we're looking for equivalency.
+
+## Learning Objective
+Students practice understanding the **equal sign (=)** by creating and identifying equivalent expressions, building foundational skills for algebraic thinking.

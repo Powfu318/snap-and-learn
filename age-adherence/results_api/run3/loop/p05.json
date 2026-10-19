@@ -1,0 +1,58 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add\",\n  \"scenes\": [\n    {\n      \"visual\": \"8 yellow circles and 5 red circles shown in two ten-frames\",\n      \"narration\": \"We need to add 8 plus 5. That's tricky! Let's use a smart way.\"\n    },\n    {\n      \"visual\": \"8 in one ten-frame (5 yellow top, 3 yellow bottom), 5 red circles separate\",\n      \"narration\": \"See 8 here? We have 3 more spots to make 10.\"\n    },\n    {\n      \"visual\": \"2 red circles moving from the 5 red to fill the ten-frame\",\n      \"narration\": \"Watch! We move 2 of the red ones over. Now we have 10!\"\n    },\n    {\n      \"visual\": \"First ten-frame full with 10 circles, second ten-frame with 3 red circles\",\n      \"narration\": \"8 plus 2 equals 10. We have 3 red ones left over.\"\n    },\n    {\n      \"visual\": \"Number sentences: 8 plus 2 equals 10, then 10 plus 3 equals 13\",\n      \"narration\": \"10 plus 3 equals 13. So 8 plus 5 equals 13!\"\n    },\n    {\n      \"visual\": \"9 yellow circles and 4 red circles, empty ten-frame waiting\",\n      \"narration\": \"Your turn! Try 9 plus 4. How many do you need to make 10?\"\n    }\n  ],\n  \"check_question\": \"You have 9. How many more do you need to make 10?\",\n  \"answer\": \"1\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.4,
+      "reading_ease": 115.84,
+      "gunning_fog": 2.52,
+      "dale_chall": 5.15,
+      "spache": 1.92,
+      "pct_unfamiliar": 8.0,
+      "words": 75,
+      "sentences": 15,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'We have 3 more spots to make 10', but 8 needs only 2 more to make 10. This contradicts the narration's own next step, 'move 2 of the red ones', and the page's '8 + 2 = 10'."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add\",\n  \"scenes\": [\n    {\n      \"visual\": \"8 yellow circles and 5 red circles shown in two ten-frames\",\n      \"narration\": \"We need to add 8 plus 5. That's tricky! Let's use a smart way.\"\n    },\n    {\n      \"visual\": \"8 in one ten-frame (5 yellow top, 3 yellow bottom), 5 red circles separate\",\n      \"narration\": \"See 8 here? We need 2 more to make 10.\"\n    },\n    {\n      \"visual\": \"2 red circles moving from the 5 red to fill the ten-frame\",\n      \"narration\": \"Watch! We move 2 of the red ones over. Now we have 10!\"\n    },\n    {\n      \"visual\": \"First ten-frame full with 10 circles, second ten-frame with 3 red circles\",\n      \"narration\": \"8 plus 2 equals 10. We have 3 red ones left over.\"\n    },\n    {\n      \"visual\": \"Number sentences: 8 plus 2 equals 10, then 10 plus 3 equals 13\",\n      \"narration\": \"10 plus 3 equals 13. So 8 plus 5 equals 13!\"\n    },\n    {\n      \"visual\": \"9 yellow circles and 4 red circles, empty ten-frame waiting\",\n      \"narration\": \"Your turn! Make a ten with 9 plus 4. What do you get?\"\n    }\n  ],\n  \"check_question\": \"What is 9 plus 4?\",\n  \"answer\": \"13\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.5,
+      "reading_ease": 116.04,
+      "gunning_fog": 2.44,
+      "dale_chall": 5.18,
+      "spache": 1.92,
+      "pct_unfamiliar": 8.2,
+      "words": 73,
+      "sentences": 15,
+      "avg_sentence_len": 4.87,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

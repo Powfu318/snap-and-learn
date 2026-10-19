@@ -1,0 +1,8 @@
+{"concept": "Counting two groups to see which has more", "scenes": [
+{"visual": "3 small raspberries in a row, 5 big strawberries in a row below", "narration": "Look at the berries! Which group has more? Let's find out."},
+{"visual": "Count each raspberry 1, 2, 3 and put a 3 in a box", "narration": "Count the small berries. 1, 2, 3. There are 3."},
+{"visual": "Count each strawberry 1 to 5 and put a 5 in a box", "narration": "Now count the big berries. 1, 2, 3, 4, 5. There are 5."},
+{"visual": "Lines match each raspberry to a strawberry; 2 strawberries glow with no match", "narration": "Let's match them up. Each small berry gets a big berry. 2 big berries have no match. So there are more big berries."},
+{"visual": "Sentence appears: 5 is more than 3, with the berries beside it", "narration": "We say, 5 is more than 3. The bigger number is the group with more."},
+{"visual": "7 pandas in a row, 8 cats in a row below, number boxes empty", "narration": "Your turn! Count 7 pandas and 8 cats. Which group has more?"}
+], "check_question": "There are 7 pandas and 8 cats. Which group has more?", "answer": "The cats (8 is more than 7)"}

@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Counting objects to find how many\",\n  \"scenes\": [\n    {\n      \"visual\": \"7 red apples in a line on screen\",\n      \"narration\": \"Look at all these apples! How many are there?\"\n    },\n    {\n      \"visual\": \"Finger points to first apple, number 1 appears\",\n      \"narration\": \"Let's count. Point to each apple. 1.\"\n    },\n    {\n      \"visual\": \"Finger moves along apples, numbers 2, 3, 4, 5, 6 appear one by one\",\n      \"narration\": \"2, 3, 4, 5, 6.\"\n    },\n    {\n      \"visual\": \"Finger points to last apple, number 7 appears and glows\",\n      \"narration\": \"7! The last number we say tells us how many.\"\n    },\n    {\n      \"visual\": \"All 7 apples shown with '7' written below clearly\",\n      \"narration\": \"There are 7 apples in all. The last number is the answer!\"\n    },\n    {\n      \"visual\": \"5 apples appear on screen, waiting to be counted\",\n      \"narration\": \"Your turn! Point and count these apples. How many?\"\n    }\n  ],\n  \"check_question\": \"How many apples do you count?\",\n  \"answer\": \"5\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.2,
+      "reading_ease": 107.18,
+      "gunning_fog": 2.6,
+      "dale_chall": 0.2,
+      "spache": 1.14,
+      "pct_unfamiliar": 0.0,
+      "words": 52,
+      "sentences": 13,
+      "avg_sentence_len": 4.0,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

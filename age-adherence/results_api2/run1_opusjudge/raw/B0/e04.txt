@@ -1,0 +1,31 @@
+# Lesson 1 Problem Set - K.4
+
+## Overview
+This is a **Kindergarten mathematics worksheet** focused on **composition and decomposition of numbers** using visual representations with cats.
+
+## What Students Need to Do:
+
+### Part 1: Count the Cats
+- **Top section**: Shows 5 cats in grass (3 sleeping, 2 awake)
+- Students answer:
+  - "How many 😺?" (sleeping cats)
+  - "How many 😺?" (awake cats)
+
+### Part 2: Draw a Diagram
+Students must create a visual representation showing how to separate the group of 5 cats into:
+- **One group**: sleeping cats
+- **Other group**: awake cats
+
+The diagram provided shows a "part-whole" model with:
+- **Top circle** (labeled "OOOOO"): represents the whole group of 5
+- **Bottom left circle**: one part (sleeping cats)
+- **Bottom right circle**: the other part (awake cats)
+
+## Learning Goal
+This lesson teaches students to:
+- **Decompose** numbers (break them apart into smaller groups)
+- **Compose** numbers (combine smaller groups into a whole)
+- Understand that 5 can be made up of different combinations (like 3 + 2)
+- Use visual models to represent mathematical thinking
+
+This is foundational for understanding addition and subtraction.

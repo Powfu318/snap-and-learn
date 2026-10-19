@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Solving take-away problems",
+  "scenes": [
+    {
+      "visual": "12 blue birds sitting on a fence",
+      "narration": "Look! There are 12 birds on a fence."
+    },
+    {
+      "visual": "5 birds flying away (shown as gray dotted circles)",
+      "narration": "Oh no! 5 birds fly away. Goodbye, birds!"
+    },
+    {
+      "visual": "7 blue birds remain on the fence",
+      "narration": "Now let's count the birds left. 1, 2, 3, 4, 5, 6, 7."
+    },
+    {
+      "visual": "Number sentence: 12 minus 5 equals 7",
+      "narration": "12 minus 5 equals 7. That's our number sentence!"
+    },
+    {
+      "visual": "A fence with 10 birds, then 3 fly away",
+      "narration": "Your turn! 10 birds on a fence. 3 fly away. How many left?"
+    }
+  ],
+  "check_question": "10 birds minus 3 birds. How many birds are left?",
+  "answer": "7"
+}
+```

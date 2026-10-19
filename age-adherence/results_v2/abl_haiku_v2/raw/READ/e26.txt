@@ -1,0 +1,41 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends.",
+  "page_type": "exit ticket",
+  "grade": "2",
+  "main_idea": "Students solve two-digit addition problems using place value charts and place value disks, composing a ten when needed.",
+  "strategy": "place value chart and place value disks; compose a ten if needed; count on mentally",
+  "math_words": ["place value chart", "place value disks", "compose a ten", "ones", "tens"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "53 + 19 = _______",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["53", "19"],
+      "solution_steps": "50 + 3 + 10 + 9 = 50 + 10 + 3 + 9 = 60 + 12 = 60 + 10 + 2 = 72",
+      "answer": "72"
+    },
+    {
+      "id": "2",
+      "instruction": "44 + 27 = _______",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["44", "27"],
+      "solution_steps": "40 + 4 + 20 + 7 = 40 + 20 + 4 + 7 = 60 + 11 = 60 + 10 + 1 = 71",
+      "answer": "71"
+    },
+    {
+      "id": "3",
+      "instruction": "64 + 28 = _______",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["64", "28"],
+      "solution_steps": "60 + 4 + 20 + 8 = 60 + 20 + 4 + 8 = 80 + 12 = 80 + 10 + 2 = 92",
+      "answer": "92"
+    }
+  ],
+  "uncertain": []
+}
+```

@@ -1,0 +1,8 @@
+{"concept": "Add two-digit numbers by adding tens, then ones", "scenes": [
+{"visual": "An open drawer with 47 blue buttons on one side and 25 black buttons on the other", "narration": "Look in this drawer! There are 47 blue buttons and 25 black buttons."},
+{"visual": "Blue and black buttons slide together into one pile, question mark above", "narration": "How many buttons are there in all? Let's put them together."},
+{"visual": "Number 47, then 2 tens (2 bars of 10) hop on. Number line jumps from 47 to 57 to 67", "narration": "Start with 47. Add the 2 tens. That is 20 more. 47 plus 20 equals 67."},
+{"visual": "From 67, 5 single buttons hop on one by one, counting up to 72", "narration": "Now add the 5 ones. 67 plus 5 equals 72."},
+{"visual": "Number sentence 47 + 25 = 72 glows over the full drawer", "narration": "So 47 plus 25 equals 72. There are 72 buttons in the drawer!"},
+{"visual": "47 buttons and 2 more tens of buttons appear, question mark", "narration": "Your turn! You have 47 buttons. Add 20 more. How many now?"}
+], "check_question": "47 buttons plus 20 more buttons. How many buttons?", "answer": "67"}

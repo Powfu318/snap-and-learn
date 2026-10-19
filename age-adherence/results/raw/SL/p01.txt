@@ -1,0 +1,7 @@
+{"concept": "10 can break apart into two parts", "scenes": [
+ {"visual": "Two hands held up, with 10 fingers", "narration": "Hi, friend! Hold up both hands. Let's count your fingers. That is 10!"},
+ {"visual": "A ten-frame: 2 rows of 5 boxes, with 4 yellow dots in the top row", "narration": "This is a ten-frame. It has 10 spaces for dots. Let's count the dots: 1, 2, 3, 4."},
+ {"visual": "10 = 8 + 2 written on screen, with the 8 and the 2 lighting up", "narration": "We can break 10 apart into 8 and 2. Say it with me: 10 equals 8 plus 2."},
+ {"visual": "The same ten-frame, 4 dots in the top row, the empty boxes glowing", "narration": "Now look at the ten-frame again. Some boxes have dots. Some boxes are still empty. Empty boxes are waiting for dots."},
+ {"visual": "Ten-frame with 4 dots and a question mark over the empty boxes", "narration": "Your turn! 4 dots are here. How many more make 10? Tap your answer."}
+], "check_question": "4 dots are here. How many more make 10?", "answer": "6"}

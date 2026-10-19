@@ -1,0 +1,19 @@
+This page is about telling time on a clock.
+
+A clock has two hands:
+- The short hand tells you the hour.
+- The long hand tells you the minutes.
+
+When the long hand points straight up at the 12, it is exactly on the hour. We say "___ o'clock."
+When the long hand points down at the 6, it is half past the hour, which means 30 minutes after.
+
+Now let's look at the two clocks:
+
+- Left clock: The long hand points up at 12, and the short hand points at 3. So it is 3 o'clock.
+- Right clock: The long hand points down at 6, and the short hand is halfway between the 7 and the 8. So it is half past 7.
+
+The blanks on the page are:
+- ___ o'clock: 3 (3 o'clock)
+- half past ___: 7 (half past 7)
+
+A tip for reading any clock: look at the short hand first to find the hour, then check the long hand. If the long hand is on the 12, write "o'clock." If it is on the 6, write "half past."

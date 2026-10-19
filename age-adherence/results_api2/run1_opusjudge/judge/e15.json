@@ -1,0 +1,102 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "5b is written as 5 plus 5 but the domino shows 0 and 9 (0+9)",
+          "5c is muddled with the example domino (2+5)",
+          "5d is written as 4 plus 5 but the domino shows 4 and 4 (4+4)",
+          "5e is garbled ('6 plus 1 equals and 4'); it should be 6+4",
+          "5f is written as 2 plus 2 but the domino shows 3 and 3 (3+3)",
+          "6c is written as 4 plus 1 but the domino shows 3 and 6 (3+6)",
+          "Refers to a 'Problem 7' that does not exist; the matching tasks are parts 5g and 6g",
+          "Does not name the page's equal pairs, 5+5 = 6+4 and 6+2 = 1+7"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Refers to a 'Problem 7' that does not exist; the matching tasks are parts 5g and 6g",
+          "Its example says dominoes 6a and 6d both have 10 dots, but 6d has 8 dots (6+2)",
+          "Never gives the real equal pairs, 5+5 = 6+4 and 6+2 = 1+7"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "5b is written as 5 plus 5 but the domino shows 0 and 9 (0+9)",
+        "5c is muddled with the example domino (2+5)",
+        "5d is written as 4 plus 5 but the domino shows 4 and 4 (4+4)",
+        "5e is garbled ('6 plus 1 equals and 4'); it should be 6+4",
+        "5f is written as 2 plus 2 but the domino shows 3 and 3 (3+3)",
+        "6c is written as 4 plus 1 but the domino shows 3 and 6 (3+6)",
+        "Refers to a 'Problem 7' that does not exist; the matching tasks are parts 5g and 6g",
+        "Does not name the page's equal pairs, 5+5 = 6+4 and 6+2 = 1+7"
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Refers to a 'Problem 7' that does not exist; the matching tasks are parts 5g and 6g",
+        "Its example says dominoes 6a and 6d both have 10 dots, but 6d has 8 dots (6+2)",
+        "Never gives the real equal pairs, 5+5 = 6+4 and 6+2 = 1+7"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

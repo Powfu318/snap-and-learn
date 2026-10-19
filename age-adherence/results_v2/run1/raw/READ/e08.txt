@@ -1,0 +1,50 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade K Module 4, Lesson 13 Homework, page 133, published by Great Minds / EngageNY",
+  "lesson_objective": "Represent decomposition and composition addition stories to 6 with drawings and equations with no unknown.",
+  "page_type": "homework",
+  "grade": "K",
+  "main_idea": "Children read a story about 6 animals made of two groups, then fill in the number sentences and a number bond to show the parts and the whole, and finally draw their own animals with a matching number bond.",
+  "strategy": "Number bond showing the whole (6) and two parts, with the number sentences 'is ... and ...' and '= ... + ...' (decomposition and composition addition stories).",
+  "math_words": ["number sentence", "number bond", "is", "and", "plus (+)", "equals (=)", "animals", "draw"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "There are 6 animals. 4 are tigers, and 2 are lions. Fill in the number sentences and the number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "tiger", "count": 4, "arrangement": "2 in an upper row and 2 in a lower row, in a loose group on the left"},
+        {"name": "lion", "count": 2, "arrangement": "a separate group to the right of the tigers, one higher and one lower"}
+      ],
+      "printed_numbers": ["6", "4", "2"],
+      "solution_steps": "Whole is 6 animals. Parts are 4 tigers and 2 lions. Number sentence 1: 6 is 4 and 2. Number sentence 2: 6 = 4 + 2. Number bond: 6 in the top circle (whole), 4 and 2 in the two lower circles (parts). Check: 4 + 2 = 6. The page also allows the parts in either order (6 is 2 and 4, 6 = 2 + 4).",
+      "answer": "6 is 4 and 2; 6 = 4 + 2; number bond with whole 6 and parts 4 and 2"
+    },
+    {
+      "id": "2",
+      "instruction": "There 3 are monkeys and 3 elephants. All 6 animals are going into the circus tent. Fill in the number sentences and the number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "monkey", "count": 3, "arrangement": "a row of 3 on top"},
+        {"name": "elephant", "count": 3, "arrangement": "a row of 3 underneath the monkeys"}
+      ],
+      "printed_numbers": ["3", "3", "6"],
+      "solution_steps": "Parts are 3 monkeys and 3 elephants. Whole is 6. Number sentence 1 (order printed: box, 'and', box, 'is', box): 3 and 3 is 6. Number sentence 2 (box + box = box): 3 + 3 = 6. Number bond: 6 goes in the bottom circle (whole), 3 and 3 in the two upper circles (parts). Check: 3 + 3 = 6.",
+      "answer": "3 and 3 is 6; 3 + 3 = 6; number bond with parts 3 and 3 and whole 6"
+    },
+    {
+      "id": "3",
+      "instruction": "On the back of your paper, draw some animals. Make a number bond to match your picture.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "Open task. The child draws some animals in two groups (for example 5 cats and 1 dog), then makes a number bond with the whole and two parts that match (5 and 1 make 6). Any matching picture and bond is correct.",
+      "answer": "Answers vary; the number bond must match the child's drawing"
+    }
+  ],
+  "uncertain": [
+    "In problem 1 the number sentences are laid out as '[box] is [box] and [box]' and '[box] = [box] + [box]', with the whole first. In problem 2 the layout is reversed: '[box] and [box] is [box]' and '[box] + [box] = [box]', with the whole last.",
+    "In problem 1 the number bond has the whole circle at the upper right and the two part circles at the left and lower right. In problem 2 the whole circle appears to be at the bottom, with the parts at the upper left and upper right. This placement is inferred from the layout of the lines.",
+    "The problem 2 text reads 'There 3 are monkeys' (a typo on the page; it should say 'There are 3 monkeys').",
+    "The child's name and date lines are blank."
+  ]
+}

@@ -1,0 +1,8 @@
+{"concept": "The equal sign means the same amount on both sides", "scenes": [
+{"visual": "Three dominoes in a row. The first has 4 and 6 dots, the second 4 and 4, the third 2 and 6.", "narration": "Look at these 3 dominoes. Two of them are equal. Let's find them!"},
+{"visual": "Domino with 4 dots and 4 dots. Dots are counted, then 4 + 4 = 8 appears below.", "narration": "This one has 4 dots and 4 dots. 4 plus 4 equals 8."},
+{"visual": "Domino with 2 dots and 6 dots. Dots are counted, then 2 + 6 = 8 appears below.", "narration": "This one has 2 dots and 6 dots. 2 plus 6 equals 8."},
+{"visual": "Both dominoes glow and get shaded. Number sentence 4 + 4 = 2 + 6 appears with a balance scale.", "narration": "Both make 8! Shade them. 4 plus 4 equals 2 plus 6. Equal means the same amount."},
+{"visual": "First domino with 4 dots and 6 dots. Total shows 10, with a tipped scale next to 8.", "narration": "This one has 4 dots and 6 dots. That makes 10. 10 is not the same as 8, so we skip it."},
+{"visual": "Domino 4 + 6 next to domino 4 + 4, with a question mark between them.", "narration": "Your turn! Is 4 plus 6 equal to 4 plus 4?"}
+], "check_question": "Is 4 plus 6 equal to 4 plus 4? Tap yes or no.", "answer": "No"}

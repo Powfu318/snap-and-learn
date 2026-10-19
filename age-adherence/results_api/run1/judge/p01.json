@@ -1,0 +1,194 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The ten-frame shows 4 dots, but the 'your turn' question says the frame has 6 filled; this is not on the page, though it is a valid new problem.",
+          "The 8 + 2 breakdown is stated without connecting it to the hands, so it is a loose fit, though it is not incorrect.",
+          "The ten-frame has 10 spots and the 5 + 5 hands fact is correct. The answer to the final question (4) is not given."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Claims 10 is 'the first number that needs two digits'; it is, but this is an unexplained concept that may confuse a child.",
+          "Says 'Learning all the ways to make 10 (like 8 plus 2)' - fine, but it ignores the ten-frame with 4 dots and the hands.",
+          "Section C is described as numbers up to 5 and adding and subtracting small numbers - fine, but it is a teacher-style summary of the page text, not the page's visuals.",
+          "Says first grade will 'add and subtract bigger numbers', whereas the page says within 10."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Written in adult or teacher language ('synthesize', 'capstone', 'competencies') that a child cannot follow.",
+          "Says 'teachers choose what students need', which does not match the child-directed page.",
+          "Adds an example, 5 = 3 + 2, that is not on the page, though it is correct.",
+          "Never uses the ten-frame's 4 dots or '6 more make 10'."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says one hand has 8 fingers and the other has 2 fingers; a hand has only 5 fingers, so the hands cannot show 8 and 2. This is wrong and could teach a child something false.",
+          "Does not say 6 more spots make 10 for the ten-frame with 4 dots."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says 10 is the first number that needs two digits, which is true but is a confusing idea for young children and is not on the page",
+          "Says students learn to add and subtract bigger numbers in first grade, but the page says within 10",
+          "Does not mention the ten-frame with 4 dots or the hands showing 10 fingers",
+          "Calls the unit a review of everything learned this year, which is adult framing"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Adds the example 5 equals 3 plus 2, which is not on the page",
+          "Uses adult and teacher terms such as synthesize, capstone, and decomposing without explaining them",
+          "Does not mention that 4 dots plus 6 more make 10",
+          "Does not say that two hands show 10 fingers"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says one hand has 8 fingers and the other has 2, which is impossible because each hand has 5 fingers and the picture shows 5 and 5",
+          "Does not say that 6 more make 10 with the 4 dots in the ten-frame"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 3,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says one hand has 8 fingers and the other has 2. The page shows two hands with 5 fingers each, 10 in all. The 8 + 2 equation is a separate fact on the page, not the hands.",
+          "Does not say that 6 more spots make 10 in the ten-frame, so the 4 + 6 fact is missed."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 4.33,
+      "focus": 4,
+      "engagement": 4.33,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 2.67,
+      "focus": 2.67,
+      "engagement": 3,
+      "error_votes": "2/3",
+      "errors": [
+        "Claims 10 is 'the first number that needs two digits'; it is, but this is an unexplained concept that may confuse a child.",
+        "Says 'Learning all the ways to make 10 (like 8 plus 2)' - fine, but it ignores the ten-frame with 4 dots and the hands.",
+        "Section C is described as numbers up to 5 and adding and subtracting small numbers - fine, but it is a teacher-style summary of the page text, not the page's visuals.",
+        "Says first grade will 'add and subtract bigger numbers', whereas the page says within 10."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.33,
+      "focus": 2.33,
+      "engagement": 1,
+      "error_votes": "2/3",
+      "errors": [
+        "Written in adult or teacher language ('synthesize', 'capstone', 'competencies') that a child cannot follow.",
+        "Says 'teachers choose what students need', which does not match the child-directed page.",
+        "Adds an example, 5 = 3 + 2, that is not on the page, though it is correct.",
+        "Never uses the ten-frame's 4 dots or '6 more make 10'."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3.67,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says one hand has 8 fingers and the other has 2 fingers; a hand has only 5 fingers, so the hands cannot show 8 and 2. This is wrong and could teach a child something false.",
+        "Does not say 6 more spots make 10 for the ten-frame with 4 dots."
+      ]
+    }
+  }
+}

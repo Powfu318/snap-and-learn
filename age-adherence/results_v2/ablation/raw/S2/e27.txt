@@ -1,0 +1,41 @@
+{
+  "concept": "Make a new ten when you have 10 ones",
+  "strategy": "place value chart and disks: add the ones, compose a ten from 10 ones, then count the tens",
+  "problem_taught": "1a",
+  "your_turn_problem": "1b",
+  "scenes": [
+    {
+      "visual": "A place value chart with a tens side and a ones side. 3 tens disks on the tens side and 4 ones disks on the ones side. Then 9 more ones disks slide in next to the 4.",
+      "on_screen_text": "34 + 9",
+      "narration": "Let's solve 34 plus 9! We use a place value chart. Disks show tens and ones."
+    },
+    {
+      "visual": "The 4 ones disks and the 9 ones disks glow. A bouncing dot counts them: 13 ones disks in total.",
+      "on_screen_text": "4 + 9 = 13",
+      "narration": "Add the ones first. 4 plus 9 equals 13."
+    },
+    {
+      "visual": "10 of the 13 ones disks are circled and trade into 1 new tens disk that moves to the tens side. 3 ones disks stay on the ones side.",
+      "on_screen_text": "10 ones = 1 ten",
+      "narration": "10 ones make 1 ten. Trade them for 1 ten disk. That is called composing a ten. 3 ones are left."
+    },
+    {
+      "visual": "The tens side now shows 4 tens disks (3 old, 1 new). The ones side shows 3 ones disks.",
+      "on_screen_text": "30 + 10 = 40, 40 + 3 = 43",
+      "narration": "Now count the tens. 3 tens plus 1 ten is 4 tens. 4 tens and 3 ones is 43!"
+    },
+    {
+      "visual": "A place value chart with 2 tens disks and 6 ones disks, plus 8 more ones disks waiting beside it.",
+      "on_screen_text": "26 + 8",
+      "narration": "Your turn! 26 plus 8. Add the ones. Can you make a ten?"
+    }
+  ],
+  "check_question": "26 + 8 = ?",
+  "answer": "34",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 8,
+    "notes": "The page has no pictures, so the disks and chart are drawn as simple circles in two columns. Taught problem 1a, using 34 + 9 from its chain. The your-turn problem 26 + 8 comes from 1b, and its answer is not given in the narration."
+  }
+}

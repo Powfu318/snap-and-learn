@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Bill holding 1 apple, 9 bananas, and 6 pears\",\n      \"narration\": \"Bill went to the store. He bought fruit. Let's count what he got.\"\n    },\n    {\n      \"visual\": \"Circles showing 1 apple, 9 bananas, and 6 pears grouped separately\",\n      \"narration\": \"He has 1 apple. He has 9 bananas. He has 6 pears.\"\n    },\n    {\n      \"visual\": \"Circle around 1 apple and 9 bananas making 10, with 6 pears separate\",\n      \"narration\": \"Look! 1 plus 9 makes 10. That's a handy way to start!\"\n    },\n    {\n      \"visual\": \"10 circles in one group, 6 circles in another, then all together\",\n      \"narration\": \"Now we have 10 plus 6. Let's put them all together. 10 plus 6 equals 16.\"\n    },\n    {\n      \"visual\": \"All circles (16 total) with number sentence 1 + 9 + 6 = 16\",\n      \"narration\": \"Bill bought 16 pieces of fruit in all!\"\n    },\n    {\n      \"visual\": \"7 toys (4 dollar bills, 7 balls, 3 games) scattered\",\n      \"narration\": \"Your turn! Maria gets 4 dollars, 7 balls, and 3 games. How many toys?\"\n    }\n  ],\n  \"check_question\": \"Maria gets 4 dollars, 7 balls, and 3 games. How many toys altogether?\",\n  \"answer\": \"14 toys\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 4.92,
+      "spache": 1.77,
+      "pct_unfamiliar": 6.7,
+      "words": 75,
+      "sentences": 16,
+      "avg_sentence_len": 4.69,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says Maria gets \"4 dollars\" instead of 4 dolls; dollars are money, not toys, and this contradicts the page.",
+        "Says 'He has' 6 pears etc. in present tense, minor; no mention that Bill bought them (minor)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Bill at the store with 1 apple, 9 bananas, and 6 pears\",\n      \"narration\": \"Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears.\"\n    },\n    {\n      \"visual\": \"Circles showing 1 apple, 9 bananas, and 6 pears grouped separately\",\n      \"narration\": \"Bill bought 1 apple. He bought 9 bananas. He bought 6 pears.\"\n    },\n    {\n      \"visual\": \"Circle around 1 apple and 9 bananas making 10, with 6 pears separate\",\n      \"narration\": \"Look! 1 plus 9 makes 10. That's a great way to start!\"\n    },\n    {\n      \"visual\": \"10 circles in one group, 6 circles in another, then all together\",\n      \"narration\": \"Now we have 10 plus 6. Let's put them all together. 10 plus 6 equals 16.\"\n    },\n    {\n      \"visual\": \"All circles (16 total) with number sentence 1 + 9 + 6 = 16\",\n      \"narration\": \"Bill bought 16 pieces of fruit in all!\"\n    },\n    {\n      \"visual\": \"Maria with 4 dolls, 7 balls, and 3 games scattered around\",\n      \"narration\": \"Your turn! Maria gets 4 dolls, 7 balls, and 3 games for her birthday.\"\n    },\n    {\n      \"visual\": \"Same toys grouped, waiting to be counted\",\n      \"narration\": \"How many toys did Maria receive in all?\"\n    }\n  ],\n  \"check_question\": \"Maria gets 4 dolls, 7 balls, and 3 games. How many toys altogether?\",\n  \"answer\": \"14 toys\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.2,
+      "reading_ease": 107.18,
+      "gunning_fog": 2.6,
+      "dale_chall": 4.85,
+      "spache": 1.82,
+      "pct_unfamiliar": 6.0,
+      "words": 84,
+      "sentences": 15,
+      "avg_sentence_len": 5.6,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

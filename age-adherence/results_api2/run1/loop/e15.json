@@ -1,0 +1,94 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Matching dot patterns to number sentences\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino showing 4 dots on left, 3 dots on right\",\n      \"narration\": \"Look at this domino! It shows a pattern of dots split into two groups.\"\n    },\n    {\n      \"visual\": \"Count the left side: 4 dots. Count the right side: 3 dots.\",\n      \"narration\": \"Let's count. The left side has 4 dots. The right side has 3 dots.\"\n    },\n    {\n      \"visual\": \"Show the number sentence: 4 plus 3 written below the domino\",\n      \"narration\": \"We can write this as a number sentence: 4 plus 3.\"\n    },\n    {\n      \"visual\": \"Another domino with 5 dots on left, 5 dots on right\",\n      \"narration\": \"This domino shows 5 dots and 5 dots. That's 5 plus 5.\"\n    },\n    {\n      \"visual\": \"A domino with 2 dots on left, 5 dots on right (the example from top)\",\n      \"narration\": \"Your turn! Count the dots on each side. What number sentence matches?\"\n    }\n  ],\n  \"check_question\": \"How many dots are on the left? How many on the right?\",\n  \"answer\": \"2 dots on the left, 5 dots on the right. So 2 plus 5.\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.1,
+      "reading_ease": 106.67,
+      "gunning_fog": 2.8,
+      "dale_chall": 5.42,
+      "spache": 2.13,
+      "pct_unfamiliar": 9.5,
+      "words": 63,
+      "sentences": 11,
+      "avg_sentence_len": 5.73,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "After describing the 4 + 3 domino, it says \"This domino shows 5 dots and 5 dots.\" That is a different domino (5c), but the wording makes it sound like the same one, so a child would be confused or taught a wrong fact.",
+        "The page's main idea is that different expressions can be equal (for example 5 + 5 = 6 + 4). The narration never mentions totals or the equal sign.",
+        "It never says the total for 4 + 3, which is 7. Only the two parts are named."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Different number sentences can make the same total\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino showing 5 dots on left, 5 dots on right\",\n      \"narration\": \"Look at this domino! It has 5 dots and 5 dots. That's 5 plus 5.\"\n    },\n    {\n      \"visual\": \"Count all the dots together: 10 total\",\n      \"narration\": \"Let's count all of them. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. The total is 10.\"\n    },\n    {\n      \"visual\": \"A different domino showing 6 dots on left, 4 dots on right\",\n      \"narration\": \"Now look at this domino. It has 6 dots and 4 dots. That's 6 plus 4.\"\n    },\n    {\n      \"visual\": \"Count all the dots together: 10 total. Show: 5 plus 5 equals 6 plus 4\",\n      \"narration\": \"Let's count all of them. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. The total is 10! 5 plus 5 equals 6 plus 4!\"\n    },\n    {\n      \"visual\": \"A domino with 6 dots on left, 2 dots on right\",\n      \"narration\": \"Your turn! This domino has 6 dots and 2 dots. What's the number sentence?\"\n    }\n  ],\n  \"check_question\": \"What number sentence does this domino show?\",\n  \"answer\": \"6 plus 2\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.69,
+      "gunning_fog": 2.4,
+      "dale_chall": 5.49,
+      "spache": 2.16,
+      "pct_unfamiliar": 10.0,
+      "words": 90,
+      "sentences": 16,
+      "avg_sentence_len": 5.62,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "The final question uses a 6 and 2 domino, but the page says to write an expression for each domino. The page shows this domino in problem 6, not as an example to answer.",
+        "It never explains what the page asks the child to do (write expressions for dominoes and find equal pairs), so it only covers one equal pair.",
+        "It does not say the dominoes are labeled 5c and 5e, so the child cannot match the narration to the page."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Finding different number sentences that equal the same amount\",\n  \"scenes\": [\n    {\n      \"visual\": \"Problem 5c domino: 5 dots on left, 5 dots on right. Label shows '2+5' example at top\",\n      \"narration\": \"We write number sentences for dominoes. Look at domino 5c. It shows 5 and 5. We write 5 plus 5.\"\n    },\n    {\n      \"visual\": \"Problem 5e domino: 6 dots on left, 4 dots on right\",\n      \"narration\": \"Now look at domino 5e. It shows 6 and 4. We write 6 plus 4.\"\n    },\n    {\n      \"visual\": \"Show both: 5 plus 5 from 5c, and 6 plus 4 from 5e. Count dots on each: both equal 10\",\n      \"narration\": \"Let's count domino 5c. It has 10 dots. Let's count domino 5e. It also has 10 dots! 5 plus 5 equals 6 plus 4.\"\n    },\n    {\n      \"visual\": \"Problem 6a domino: 10 dots on left, 0 dots on right\",\n      \"narration\": \"Here's domino 6a. It has 10 dots and 0 dots. That's 10 plus 0.\"\n    },\n    {\n      \"visual\": \"Problem 6f domino: 1 dot on left, empty space on right\",\n      \"narration\": \"Here's domino 6f. It has 1 dot and something on the right. What does it show?\"\n    }\n  ],\n  \"check_question\": \"How many dots does domino 6f have on the right side?\",\n  \"answer\": \"0 dots\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.8,
+      "reading_ease": 108.8,
+      "gunning_fog": 1.96,
+      "dale_chall": 7.08,
+      "spache": 2.92,
+      "pct_unfamiliar": 20.2,
+      "words": 89,
+      "sentences": 18,
+      "avg_sentence_len": 4.94,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says domino 6f has 'something on the right', but its right side is empty (0 dots), so the expression is 1 + 0.",
+        "Does not finish domino 6f, so a child is left with the wrong idea that there are dots on the right."
+      ]
+    },
+    "kept": true
+  }
+]

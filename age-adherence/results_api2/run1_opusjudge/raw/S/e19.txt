@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Adding three groups of things together",
+  "scenes": [
+    {
+      "visual": "Maddy at a pond with 8 bugs flying around",
+      "narration": "Maddy goes to the pond. She catches 8 bugs. Look at all those bugs!"
+    },
+    {
+      "visual": "3 frogs hopping near the bugs",
+      "narration": "Then she catches 3 frogs. Ribbit! Now she has bugs and frogs."
+    },
+    {
+      "visual": "2 tadpoles swimming, added to the group",
+      "narration": "She also catches 2 tadpoles. Now she has three groups!"
+    },
+    {
+      "visual": "Number sentence shown: 8 + 3 + 2 = 13, then 10 + 3 = 13",
+      "narration": "Let's add them. 8 plus 3 plus 2 equals 13. We can make a ten first! 10 plus 3 equals 13."
+    },
+    {
+      "visual": "All the animals together, 13 total",
+      "narration": "Maddy caught 13 animals altogether!"
+    },
+    {
+      "visual": "4 red balloons, 2 green balloons, 6 blue balloons",
+      "narration": "Your turn! Molly brings 4 red balloons. Kenny brings 2 green. Dara brings 6 blue. How many balloons altogether?"
+    }
+  ],
+  "check_question": "4 plus 2 plus 6. How many balloons total?",
+  "answer": "12 balloons"
+}
+```

@@ -1,0 +1,23 @@
+# Let me explain this in a simple way! 🐦
+
+## The Story:
+There are 12 birds sitting on a fence. Then 5 birds fly away. We need to figure out how many birds are **still sitting on the fence**.
+
+## How to solve it:
+
+**Look at the picture:**
+- The **blue circles** are the birds still on the fence = 7 birds
+- The **gray circles** are the birds that flew away = 5 birds
+
+**The math:**
+12 - 5 = **7**
+
+## The Answer:
+**There are 7 birds left on the fence.**
+
+---
+
+### Why we use the minus sign (-)
+The minus sign means we're taking away or removing something. When the 5 birds fly away, we take them away from the 12 birds we started with!
+
+That's it! It's like if you had 12 cookies and ate 5 of them—you'd have 7 cookies left. 🍪

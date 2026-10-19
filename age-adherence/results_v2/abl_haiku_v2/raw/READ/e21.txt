@@ -1,0 +1,47 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Solve addition word problems with three addends by making ten first, then adding the remaining addend.",
+  "strategy": "Make 10 first (also called \"make ten\" or \"compose ten\"); identify two addends that sum to 10, then add the third addend to get the total.",
+  "math_words": [
+    "addends",
+    "make ten",
+    "sum",
+    "equation"
+  ],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Chris bought some treats. He bought 5 granola bars, 6 boxes of raisins, and 4 cookies. How many treats did Chris buy?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [
+        "5",
+        "6",
+        "4"
+      ],
+      "solution_steps": "5 + 6 + 4 = (5 + 4) + 6 = 10 + 6 = 16. Or: 5 + 6 + 4 = 5 + (6 + 4) = 5 + 10 = 15. First interpretation: 5 + 4 = 9, not 10. Second interpretation: 6 + 4 = 10, 5 + 10 = 15.",
+      "answer": "15 treats"
+    },
+    {
+      "id": "2",
+      "instruction": "Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets does she have in all?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [
+        "5",
+        "7",
+        "5"
+      ],
+      "solution_steps": "5 + 7 + 5 = (5 + 5) + 7 = 10 + 7 = 17",
+      "answer": "17 pets"
+    }
+  ],
+  "uncertain": [
+    "The instruction says to 'Circle 10' but it is unclear whether this refers to circling the number 10 in the answer or circling which addends make 10. The page layout suggests students should fill in blanks for the equation format shown, but the exact expectation for 'simple math drawing with labels' is not fully specified."
+  ]
+}
+```

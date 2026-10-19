@@ -1,0 +1,16 @@
+A teacher checked your narration against the page and found these problems:
+- Tells the child to move 2 red circles into the left box as if it still has empty spots, but the page already shows it full; also never says the red circles are the 5 being added.
+
+Key facts on the page: 8 + 2 = 10; 10 + 3 = 13; 8 + 5 = 13
+
+Rewrite the narration so it matches exactly what the page shows (same objects, same numbers, same picture), fix every problem above, and make sure the "your turn" question is not answered in the line right before it. Keep all the writing rules. Return ONLY the JSON.
+
+Your previous JSON:
+{"concept": "Make a ten first, then add the rest", "scenes": [
+ {"visual": "8 yellow circles in a ten-frame box. 5 red circles wait beside it.", "narration": "Let's add 8 plus 5. Get ready to make a ten!"},
+ {"visual": "The ten-frame box lights up, showing its 10 empty spots.", "narration": "This box is a ten-frame. It has 10 spots for circles. Let's fill it up!"},
+ {"visual": "2 red circles slide into the 2 empty spots. The box is full.", "narration": "Take 2 red circles. Move them into the box. Now it is full!"},
+ {"visual": "Under the box: 8 + 2 = 10. 3 red circles are left outside.", "narration": "8 plus 2 equals 10. We made a ten! Now 3 red circles are left."},
+ {"visual": "Under the box: 10 + 3 = 13, then 8 + 5 = 13.", "narration": "10 plus 3 equals 13. So 8 plus 5 equals 13. You made a ten to help you add!"},
+ {"visual": "Question card: 8 + 5 = ? with three answer buttons: 10, 13, 15.", "narration": "Your turn! What is 8 plus 5? Tap your answer."}
+], "check_question": "What is 8 plus 5? Tap 10, 13, or 15.", "answer": "13"}

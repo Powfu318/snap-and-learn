@@ -1,0 +1,54 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), engageny, Grade K Module 4, Lesson 1 Problem Set (page 18)",
+  "lesson_objective": "Model composition and decomposition of numbers to 5 using actions, objects, and drawings.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "A group of 5 cats is sorted into 2 smaller groups (sleeping and awake), counted, and drawn in a number bond.",
+  "strategy": "Take apart (decompose) a group of 5 into 2 groups, and show it in a number bond with drawings. The whole is 5 and the parts are the sleeping cats and the awake cats.",
+  "math_words": ["how many", "group", "groups", "take apart", "sleeping", "awake", "number bond (circles with the whole on top and parts below)"],
+  "problems": [
+    {
+      "id": "Picture (no number)",
+      "instruction": "No instruction. A picture of cats in grass is shown at the top of the page, under the Name and Date lines.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "sleeping cat (lying down, eyes closed, with zzz)", "count": 3, "arrangement": "in a single row of 5 cats: positions 1, 2 and 5 are sleeping"},
+        {"name": "awake cat (sitting up)", "count": 2, "arrangement": "in the same row, positions 3 and 4, side by side in the middle"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Left to right: sleeping, sleeping, awake, awake, sleeping = 5 cats in all. Right to left gives the same: 3 sleeping and 2 awake. 3 + 2 = 5.",
+      "answer": "5 cats in all: 3 sleeping, 2 awake"
+    },
+    {
+      "id": "1a",
+      "instruction": "How many [picture of one awake sitting cat] ? (answer box)",
+      "is_worked_example": false,
+      "objects": [{"name": "awake sitting cat (picture used as the label)", "count": 1, "arrangement": "one small picture followed by a question mark and an empty box"}],
+      "printed_numbers": [],
+      "solution_steps": "Count the sitting-up cats in the grass picture: 1, 2.",
+      "answer": "2"
+    },
+    {
+      "id": "1b",
+      "instruction": "How many [picture of one sleeping cat with zzz] ? (answer box)",
+      "is_worked_example": false,
+      "objects": [{"name": "sleeping cat (picture used as the label)", "count": 1, "arrangement": "one small picture followed by a question mark and an empty box"}],
+      "printed_numbers": [],
+      "solution_steps": "Count the sleeping cats in the grass picture: 1, 2, 3.",
+      "answer": "3"
+    },
+    {
+      "id": "2",
+      "instruction": "Draw to show how to take apart the group of cats to show 2 groups, the ones sleeping and the ones awake.",
+      "is_worked_example": false,
+      "objects": [{"name": "circles drawn in the top circle of the number bond (printed 'OOOOO')", "count": 5, "arrangement": "a row of 5 small circles inside the top (whole) circle"}],
+      "printed_numbers": [],
+      "solution_steps": "The top circle (whole) already shows 5 circles for the 5 cats. Draw 3 in one bottom circle for the sleeping cats and 2 in the other bottom circle for the awake cats. 3 + 2 = 5.",
+      "answer": "Bottom circles: 3 (sleeping) and 2 (awake); either circle may hold either part. The whole is 5."
+    }
+  ],
+  "uncertain": [
+    "The number bond circles are not labeled, so which bottom circle is for sleeping and which is for awake is the child's choice.",
+    "The top circle contains the letters 'OOOOO' in italics. These look like 5 small circles standing for the 5 cats, not a word."
+  ]
+}

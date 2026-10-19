@@ -1,0 +1,74 @@
+```json
+{
+  "source": "NYS COMMON CORE MATHEMATICS CURRICULUM, Lesson 25 Homework",
+  "lesson_objective": "Match and count to compare a number of objects. State which quantity is more.",
+  "page_type": "homework",
+  "grade": "K",
+  "main_idea": "Count objects in each group and compare to determine which quantity is more.",
+  "strategy": "Compare with 'more than'",
+  "math_words": ["count", "more than"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "leaf shell",
+          "count": 5,
+          "arrangement": "a row of 5"
+        },
+        {
+          "name": "scallop shell",
+          "count": 6,
+          "arrangement": "a row of 6"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count 5 leaves, write 5 in first box. Count 6 scallop shells, write 6 in second box. 6 is more than 5.",
+      "answer": "6 is more than 5"
+    },
+    {
+      "id": "2",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "crab",
+          "count": 7,
+          "arrangement": "a row of 7"
+        },
+        {
+          "name": "starfish",
+          "count": 5,
+          "arrangement": "a row of 5"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count 7 crabs, write 7 in first box. Count 5 starfish, write 5 in second box. 7 is more than 5.",
+      "answer": "7 is more than 5"
+    },
+    {
+      "id": "3",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "turtle",
+          "count": 5,
+          "arrangement": "a row of 5"
+        },
+        {
+          "name": "snail",
+          "count": 6,
+          "arrangement": "a row of 6"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count 5 turtles, write 5 in first box. Count 6 snails, write 6 in second box. 6 is more than 5.",
+      "answer": "6 is more than 5"
+    }
+  ],
+  "uncertain": []
+}
+```

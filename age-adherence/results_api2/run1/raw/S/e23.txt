@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart numbers into two groups",
+  "scenes": [
+    {
+      "visual": "Two baskets of popcorn with loose popcorn pieces scattered between them",
+      "narration": "Look at these two baskets! Let's count all the popcorn together."
+    },
+    {
+      "visual": "Count the popcorn in the left basket, then the right basket, then the loose pieces",
+      "narration": "We can count one group, then the other group. Let's break it apart!"
+    },
+    {
+      "visual": "A number bond tree with top box and two boxes below, showing how to split a number",
+      "narration": "A number bond shows us two groups that make one total. The top is how many altogether."
+    },
+    {
+      "visual": "Fill in the number bond for popcorn: top box gets the total, two lower boxes get the two groups",
+      "narration": "One basket is one group. The loose popcorn is another group. Together they make the total!"
+    },
+    {
+      "visual": "Four bundles of corn stalks with empty number bond below",
+      "narration": "Your turn! Here are 4 bundles. Break them into 2 groups. How many in each?"
+    }
+  ],
+  "check_question": "Look at the 4 bundles. Can you split them into 2 equal groups?",
+  "answer": "2 bundles and 2 bundles"
+}
+```

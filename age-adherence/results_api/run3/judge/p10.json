@@ -1,0 +1,184 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the method \"skip counting\"; it is counting on by adding coin values, not skip counting.",
+          "Says \"1 cents\" instead of \"1 cent\" several times.",
+          "Mentions \"quarters\" (plural) when the page shows only one quarter."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says the penny is the smallest coin. A penny is not the smallest coin; a dime is smaller, and it is drawn smaller on the page.",
+          "Says \"1 cents\" instead of \"1 cent\".",
+          "Written for a parent (\"Your child...\"), not for a child."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says \"1 cents\" for the penny (should be 1 cent), which models incorrect grammar",
+          "Describes the quarter as the \"biggest coin\" and the nickel as \"medium-sized\" in a way that could mislead, since in real life a nickel is larger than a dime (the page shows the nickel larger than the dime, but a dime is the smallest real coin) and the penny is not the smallest real coin"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says the quarter is the biggest coin, which holds on the page but depends on the coins' sizes; it should be tied to the 25 cents value so the child doesn't confuse size with value"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says \"1 cents\" and \"+1 cents\" instead of 1 cent",
+          "Calls the counting method \"skip counting,\" which is not accurate, since the counts jump by different amounts",
+          "Says \"Start with the biggest coin first (quarters)\" and \"End with pennies,\" implying multiple quarters, when the page has one of each coin",
+          "Written for teachers, with terms like \"Key Components\" and \"Counting Strategy\""
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Says the quarter is the biggest coin without tying the order to value, so a child might confuse size with value"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says the penny is the smallest coin; on the page the dime is the smallest circle.",
+          "Grammar error repeated: '1 cents' instead of '1 cent'."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the penny is the smallest coin; on the page the dime is the smallest circle.",
+          "Calls the method 'skip counting', which is not accurate because the amounts jump by different values.",
+          "Grammar error repeated: '1 cents' instead of '1 cent'."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 4.67,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4.67,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says \"1 cents\" and \"+1 cents\" instead of 1 cent",
+        "Calls the counting method \"skip counting,\" which is not accurate, since the counts jump by different amounts",
+        "Says \"Start with the biggest coin first (quarters)\" and \"End with pennies,\" implying multiple quarters, when the page has one of each coin",
+        "Written for teachers, with terms like \"Key Components\" and \"Counting Strategy\""
+      ]
+    },
+    "B1": {
+      "age_fit": 1.33,
+      "accuracy": 2.33,
+      "focus": 3.33,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the penny is the smallest coin. A penny is not the smallest coin; a dime is smaller, and it is drawn smaller on the page.",
+        "Says \"1 cents\" instead of \"1 cent\".",
+        "Written for a parent (\"Your child...\"), not for a child."
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Module 3, engageNY",
+  "lesson_objective": "Match and count to compare a number of objects. State which quantity is more.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "Count the objects in each of two lines, write each count in its box, then use the words \"more than\" to say which number is greater.",
+  "strategy": "Count each line of objects and compare the two numbers using the words \"more than\" (the sentence frame \"___ is more than ___\").",
+  "math_words": ["more than", "count", "compare", "how many"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below. Use the words more than to compare the numbers.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "raspberry", "count": 3, "arrangement": "a top row of 3 spaced apart, with the top box beside it"},
+        {"name": "strawberry", "count": 5, "arrangement": "a bottom row of 5 spaced apart, with the bottom box beside it"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Raspberries: 1, 2, 3. Strawberries: 1, 2, 3, 4, 5. 5 is more than 3.",
+      "answer": "Top box 3, bottom box 5. Blank sentence: 5 is more than 3."
+    },
+    {
+      "id": "2",
+      "instruction": "(same instruction as above; the page prints it once at the top)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "panda face", "count": 7, "arrangement": "a top row of 7 in a line, with the top box beside it"},
+        {"name": "cat face", "count": 8, "arrangement": "a bottom row of 8, uneven and slightly staggered, with the bottom box beside it"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Pandas: 1, 2, 3, 4, 5, 6, 7. Cats: 1, 2, 3, 4, 5, 6, 7, 8. 8 is more than 7.",
+      "answer": "Top box 7, bottom box 8. Blank sentence: 8 is more than 7."
+    },
+    {
+      "id": "3",
+      "instruction": "(same instruction as above; the page prints it once at the top)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "blue whale", "count": 8, "arrangement": "a top row of 8 in different sizes and tilts, with the top box beside it"},
+        {"name": "gray seal", "count": 10, "arrangement": "a bottom row of 10 in different sizes, with the bottom box beside it"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Whales: 1, 2, 3, 4, 5, 6, 7, 8. Seals: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. 10 is more than 8.",
+      "answer": "Top box 8, bottom box 10. Blank sentence: 10 is more than 8."
+    }
+  ],
+  "uncertain": [
+    "The objects are different sizes and are spaced unevenly, so the counts of cats (8), whales (8) and seals (10) are less certain than the others. Each was counted twice with the same result.",
+    "The page does not say which box goes with which line. I assumed the top box is for the top row and the bottom box is for the bottom row.",
+    "Name and Date lines are blank, as expected for a student page.",
+    "Page number 252 is printed in the footer."
+  ]
+}

@@ -1,0 +1,26 @@
+# Let me explain this page to your child!
+
+## What are Tens and Ones?
+
+**Tens** are like bundles or sticks. Each tall blue stick = 10
+
+**Ones** are single small cubes. Each small yellow square = 1
+
+## Looking at the Picture:
+
+- **Blue sticks (tens):** There are 3 tall sticks = **3 tens** = 30
+- **Yellow squares (ones):** There are 4 small squares = **4 ones** = 4
+
+## How to Find the Number:
+
+Add them together:
+- 30 (the tens) + 4 (the ones) = **34**
+
+---
+
+**Think of it like this:** 
+Imagine 3 bundles of 10 crayons each, plus 4 extra crayons. How many crayons do you have altogether? **34 crayons!**
+
+---
+
+**So the answer is: 34**

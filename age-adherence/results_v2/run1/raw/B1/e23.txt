@@ -1,0 +1,39 @@
+# Number Bonds with Tens and Ones
+
+**What's this page about?**
+Your child is making **number bonds**. A number bond is a little upside-down "V" that shows how a big number (the **whole**) breaks into two smaller numbers (the **parts**).
+
+- **Top box:** the whole, or total
+- **Bottom two boxes:** the two parts
+
+The lesson idea is that **counting by tens is faster than counting one at a time.** Each picture has some full groups of 10 and some single "ones" left over.
+
+---
+
+## How to explain it to your 6-year-old
+
+> "Look for the **groups of 10** first. Count those by tens. Then count the **extras** by ones. Put the tens in one bottom box and the ones in the other. Then put the total on top!"
+
+---
+
+## The four problems (answers for you)
+
+| # | Picture | Tens part | Ones part | Whole |
+|---|---------|-----------|-----------|-------|
+| 1 | Bowls of strawberries + loose strawberries | 2 bowls = **20** | **8** loose | **28** |
+| 2 | Crayon boxes + loose crayons | 3 boxes = **30** | **2** loose | **32** |
+| 3 | Bundles of sticks | 4 bundles = **40** | **0** loose | **40** |
+| 4 | Ten-sticks and little cubes | 3 sticks = **30** | **6** cubes | **36** |
+
+*(Please check the counts against the page. Little pictures can be tricky to count!)*
+
+---
+
+## Tips for helping
+1. **Point and count by tens:** "10, 20, 30…" for the full bowls, boxes, or bundles.
+2. **Count the extras by ones:** "1, 2, 3…"
+3. **Ask:** "Does the whole equal the two parts put together?" For example, 20 + 8 = 28.
+4. **Problem 3 is a fun one.** There are no extras, so one part is 0. Ask, "What happens when we add zero?"
+5. **Problem 4 uses math blocks.** A long stick is 10 and a single cube is 1.
+
+Make it a game by using real objects like crayons, snacks, or LEGO bricks to build groups of 10!

@@ -1,0 +1,92 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many\",\n  \"scenes\": [\n    {\n      \"visual\": \"Mary holding three types of stickers: puffy, smelly, and flat\",\n      \"narration\": \"Mary got stickers at school! She has 3 different kinds.\"\n    },\n    {\n      \"visual\": \"7 puffy stickers shown separately\",\n      \"narration\": \"She got 7 puffy stickers.\"\n    },\n    {\n      \"visual\": \"6 smelly stickers shown separately\",\n      \"narration\": \"She got 6 smelly stickers.\"\n    },\n    {\n      \"visual\": \"3 flat stickers shown separately\",\n      \"narration\": \"She got 3 flat stickers.\"\n    },\n    {\n      \"visual\": \"All stickers grouped together, number sentence 7 plus 6 plus 3 equals 16\",\n      \"narration\": \"Now let's put them all together. 7 plus 6 plus 3 equals 16 stickers!\"\n    },\n    {\n      \"visual\": \"4 teachers and 9 children at a table with Jim sitting down\",\n      \"narration\": \"Your turn! 4 teachers and 9 children at a table. How many people altogether?\"\n    }\n  ],\n  \"check_question\": \"4 teachers plus 9 children. How many people?\",\n  \"answer\": \"13 people\"\n}\n```",
+    "metrics": {
+      "fk_grade": 2.1,
+      "reading_ease": 90.87,
+      "gunning_fog": 3.11,
+      "dale_chall": 7.18,
+      "spache": 3.0,
+      "pct_unfamiliar": 20.8,
+      "words": 53,
+      "sentences": 10,
+      "avg_sentence_len": 5.3,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 5.7,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Leaves out Jim, who also sat at the table in problem 4. The answer should be 14 people (1 + 9 = 10, 10 + 4 = 14), but the prompt 'How many people altogether?' with 4 teachers and 9 children suggests 13.",
+        "Does not teach the page's main strategy of making ten (7 + 3 = 10, then 10 + 6 = 16). It just says 7 + 6 + 3 = 16.",
+        "Does not mention the 10 + ___ = ___ step shown on the page."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making ten to add three groups together\",\n  \"scenes\": [\n    {\n      \"visual\": \"Mary holding three types of stickers: puffy, smelly, and flat\",\n      \"narration\": \"Mary got stickers at school! She has 7 puffy, 6 smelly, and 3 flat.\"\n    },\n    {\n      \"visual\": \"7 puffy stickers and 3 flat stickers highlighted together\",\n      \"narration\": \"Let's use a smart way. We can make 10! 7 plus 3 equals 10.\"\n    },\n    {\n      \"visual\": \"10 stickers (7 puffy plus 3 flat) grouped, then 6 smelly stickers separate\",\n      \"narration\": \"Great! Now we have 10. And we still have 6 smelly stickers.\"\n    },\n    {\n      \"visual\": \"Number sentence shown: 10 plus 6 equals 16\",\n      \"narration\": \"10 plus 6 equals 16. Mary got 16 stickers altogether!\"\n    },\n    {\n      \"visual\": \"Jim, 4 teachers, and 9 children at a table\",\n      \"narration\": \"Now it's your turn! Jim sat down. There were 4 teachers and 9 children.\"\n    },\n    {\n      \"visual\": \"1 Jim plus 9 children highlighted, with 4 teachers separate\",\n      \"narration\": \"Can you make 10 first? Then add the 4 teachers. How many people?\"\n    }\n  ],\n  \"check_question\": \"Jim plus 9 children plus 4 teachers. How many people?\",\n  \"answer\": \"14 people\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.7,
+      "reading_ease": 108.6,
+      "gunning_fog": 2.56,
+      "dale_chall": 6.34,
+      "spache": 2.52,
+      "pct_unfamiliar": 15.6,
+      "words": 77,
+      "sentences": 16,
+      "avg_sentence_len": 4.81,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "For the Jim problem, it says to 'make 10 first' but never says Jim counts as one of the people. Without Jim (1 + 9 = 10), the numbers 4 and 9 do not make 10, so a child could get 13 instead of 14.",
+        "It never gives the answer to the Jim problem (14 people), and the hint leaves out the 1 for Jim."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Making ten to add three groups together\",\n  \"scenes\": [\n    {\n      \"visual\": \"Mary holding three types of stickers: puffy, smelly, and flat\",\n      \"narration\": \"Mary got stickers at school! She has 7 puffy, 6 smelly, and 3 flat.\"\n    },\n    {\n      \"visual\": \"7 puffy stickers and 3 flat stickers highlighted together\",\n      \"narration\": \"Let's use a smart way. We can make 10! 7 plus 3 equals 10.\"\n    },\n    {\n      \"visual\": \"10 stickers (7 puffy plus 3 flat) grouped, then 6 smelly stickers separate\",\n      \"narration\": \"Great! Now we have 10. And we still have 6 smelly stickers.\"\n    },\n    {\n      \"visual\": \"Number sentence shown: 10 plus 6 equals 16\",\n      \"narration\": \"10 plus 6 equals 16. Mary got 16 stickers altogether!\"\n    },\n    {\n      \"visual\": \"Jim sitting at a table with 4 teachers and 9 children\",\n      \"narration\": \"Now let's try another one! Jim sat at a table with 4 teachers and 9 children.\"\n    },\n    {\n      \"visual\": \"Jim (1) plus 9 children highlighted to make 10, then 4 teachers separate\",\n      \"narration\": \"Let's make 10! 1 Jim plus 9 children equals 10. Now add the 4 teachers.\"\n    },\n    {\n      \"visual\": \"Number sentence shown: 10 plus 4 equals 14\",\n      \"narration\": \"10 plus 4 equals 14. There were 14 people at the table!\"\n    },\n    {\n      \"visual\": \"5 apples and 7 bananas on a table\",\n      \"narration\": \"Your turn! 5 apples and 7 bananas. Can you make 10 first?\"\n    }\n  ],\n  \"check_question\": \"5 apples plus 7 bananas. How many fruits?\",\n  \"answer\": \"12 fruits\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.43,
+      "gunning_fog": 2.7,
+      "dale_chall": 6.15,
+      "spache": 2.47,
+      "pct_unfamiliar": 14.3,
+      "words": 105,
+      "sentences": 20,
+      "avg_sentence_len": 5.25,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 1.9,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "All page numbers are correct. The closing practice prompt, '5 apples and 7 bananas. Can you make 10 first?', does not fit the page's strategy. There are only two addends and neither pair makes 10 (5 + 7 = 12), so the child cannot 'make 10 first' without splitting a number."
+      ]
+    },
+    "kept": true
+  }
+]

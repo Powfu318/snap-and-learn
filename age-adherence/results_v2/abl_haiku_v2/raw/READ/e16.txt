@@ -1,0 +1,61 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math, Lesson 17",
+  "lesson_objective": "Understand the meaning of the equal sign by pairing equivalent expressions and constructing true number sentences.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "Students use math drawings and shade dominoes to make pictures equal and write true number sentences with the equal sign.",
+  "strategy": "making equivalent expressions, pairing equal pictures, equal sign means both sides have the same value",
+  "math_words": ["equal", "true number sentences", "equal sign", "="],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Use math drawings to make the pictures equal. Connect them below with = to make true number sentences.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "basket with bananas",
+          "count": 3,
+          "arrangement": "three bananas in one basket"
+        },
+        {
+          "name": "empty basket",
+          "count": 0,
+          "arrangement": "one empty basket"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "The child must draw 3 bananas in the empty basket on the right to make both baskets have 3 bananas each. Then write: 3 = 3",
+      "answer": "3 = 3"
+    },
+    {
+      "id": "2",
+      "instruction": "Shade the equal dominoes. Write a true number sentence.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "domino set 1",
+          "count": 6,
+          "arrangement": "left side 4 dots, right side 6 dots (5 in top row, 1 in bottom row)"
+        },
+        {
+          "name": "domino set 2",
+          "count": 8,
+          "arrangement": "left side 4 dots, right side 4 dots"
+        },
+        {
+          "name": "domino set 3",
+          "count": 7,
+          "arrangement": "left side 2 dots, right side 5 dots"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Identify which two dominoes have equal totals. Domino set 1: 4 + 6 = 10. Domino set 2: 4 + 4 = 8. Domino set 3: 2 + 5 = 7. No two dominoes are equal. However, if the instruction is to shade dominoes that equal each other, the child should identify dominoes with matching totals or shade one domino and find/shade another with the same total.",
+      "answer": "The child should shade two dominoes with equal totals and write a number sentence like 4 + 4 = 8 or similar."
+    }
+  ],
+  "uncertain": [
+    "In problem 2, it is unclear which dominoes should be shaded as equal since none of the three shown dominoes have equal totals (10, 8, and 7). The instruction may be asking the child to shade one pair, but all three pairs shown have different sums. The task may require the child to identify which two are closest or there may be an expectation not fully clear from the image."
+  ]
+}
+```

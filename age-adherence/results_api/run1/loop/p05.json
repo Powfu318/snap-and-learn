@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two ten-frames shown: left frame has 8 yellow circles and 2 red circles; right frame is empty\",\n      \"narration\": \"We need to solve 8 plus 5. Look at our ten-frames!\"\n    },\n    {\n      \"visual\": \"Left ten-frame: 8 yellow on top, 2 red on bottom. Show arrows pointing 2 red circles moving right\",\n      \"narration\": \"We have 8 yellow and 5 red. We need 2 more to make a ten.\"\n    },\n    {\n      \"visual\": \"Right ten-frame now shows 2 red circles in the top row, completing a full ten on the left frame\",\n      \"narration\": \"Move 2 red circles over. Now the left frame has 10!\"\n    },\n    {\n      \"visual\": \"Show: 8 plus 2 equals 10 written below left frame. Right frame shows 3 red circles remaining.\",\n      \"narration\": \"8 plus 2 equals 10. We have 3 red circles left.\"\n    },\n    {\n      \"visual\": \"Show: 10 plus 3 equals 13 written below. Show all circles: 10 on left, 3 on right.\",\n      \"narration\": \"10 plus 3 equals 13. So 8 plus 5 equals 13!\"\n    },\n    {\n      \"visual\": \"New problem: 9 plus 4, with empty ten-frames\",\n      \"narration\": \"Your turn! 9 plus 4. How many do you need to make a ten?\"\n    }\n  ],\n  \"check_question\": \"We have 9. How many more do we need to make 10?\",\n  \"answer\": \"1\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.58,
+      "gunning_fog": 2.44,
+      "dale_chall": 5.2,
+      "spache": 2.01,
+      "pct_unfamiliar": 8.1,
+      "words": 74,
+      "sentences": 13,
+      "avg_sentence_len": 5.69,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

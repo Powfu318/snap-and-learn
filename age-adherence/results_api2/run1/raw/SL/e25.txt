@@ -1,0 +1,45 @@
+```json
+{
+  "concept": "Adding two groups of two-digit numbers",
+  "scenes": [
+    {
+      "visual": "Sean's drawer with 47 blue buttons and 25 black buttons separated",
+      "narration": "Sean has 47 blue buttons and 25 black buttons in his drawer."
+    },
+    {
+      "visual": "47 broken into 4 tens and 7 ones, 25 broken into 2 tens and 5 ones",
+      "narration": "Let's break them into tens and ones. 47 is 4 tens and 7 ones. 25 is 2 tens and 5 ones."
+    },
+    {
+      "visual": "4 tens plus 2 tens equals 6 tens, 7 ones plus 5 ones equals 12 ones",
+      "narration": "4 tens plus 2 tens is 6 tens. 7 ones plus 5 ones is 12 ones."
+    },
+    {
+      "visual": "12 ones regrouped into 1 ten and 2 ones, then 6 tens plus 1 ten equals 7 tens",
+      "narration": "12 ones makes 1 ten and 2 ones. 6 tens plus 1 ten is 7 tens."
+    },
+    {
+      "visual": "72 shown as the total buttons in Sean's drawer",
+      "narration": "So 47 plus 25 equals 72 buttons in his drawer."
+    },
+    {
+      "visual": "Leslie's ribbons: 24 blue plus 17 more blue equals 41",
+      "narration": "Leslie has 24 blue ribbons. She buys 17 more. 24 plus 17 equals 41."
+    },
+    {
+      "visual": "Leslie's ribbons: 24 pink plus 13 more pink equals 37",
+      "narration": "Leslie has 24 pink ribbons. She buys 13 more. 24 plus 13 equals 37."
+    },
+    {
+      "visual": "Jada compared to Leslie's 37 pink ribbons, showing 37 plus 29",
+      "narration": "Jada has 29 more pink ribbons than Leslie."
+    },
+    {
+      "visual": "37 plus 29 with tens and ones breakdown showing 66 total",
+      "narration": "37 plus 29 equals 66 pink ribbons. Jada has 66!"
+    }
+  ],
+  "check_question": "Leslie has 37 pink ribbons. Jada has 29 more. How many does Jada have?",
+  "answer": "66 pink ribbons"
+}
+```

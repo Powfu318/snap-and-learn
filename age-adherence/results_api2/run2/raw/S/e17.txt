@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Finding number sentences that are equal",
+  "scenes": [
+    {
+      "visual": "Two dominoes side by side with dots. Left domino shows 6 dots on top, 3 dots on bottom. Right domino shows 4 dots on top, 5 dots on bottom.",
+      "narration": "Look at these dominoes! They both show the same total number of dots. Let's count and find out."
+    },
+    {
+      "visual": "Count the dots on the left domino: 6 plus 3. Show the number sentence 6 + 3.",
+      "narration": "The first domino has 6 dots and 3 dots. That's 6 plus 3."
+    },
+    {
+      "visual": "Count the dots on the right domino: 4 plus 5. Show the number sentence 4 + 5.",
+      "narration": "The second domino has 4 dots and 5 dots. That's 4 plus 5."
+    },
+    {
+      "visual": "Both number sentences appear: 6 + 3 and 4 + 5. Arrows point to equals sign between them. Show 6 + 3 = 4 + 5.",
+      "narration": "Both make 9 dots! So 6 plus 3 equals 4 plus 5. They are equal!"
+    },
+    {
+      "visual": "Four hearts with number sentences: 5 + 2, 8 + 2, 4 + 3, 7 + 3. Two hearts glow.",
+      "narration": "Your turn! Look at these four number sentences. Which two make the same number?"
+    }
+  ],
+  "check_question": "Do 4 plus 3 and 7 plus 3 make the same number?",
+  "answer": "No. 4 plus 3 equals 7. 7 plus 3 equals 10. They are not equal."
+}
+```

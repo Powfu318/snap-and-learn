@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Counting objects and finding how many\",\n  \"scenes\": [\n    {\n      \"visual\": \"7 red apples in a row, drawn in a line\",\n      \"narration\": \"Look at all these apples! Let's count them together.\"\n    },\n    {\n      \"visual\": \"Point to the first apple, highlighting it\",\n      \"narration\": \"Start here. Say 1.\"\n    },\n    {\n      \"visual\": \"Point to each apple one by one as numbers appear: 1, 2, 3, 4, 5, 6, 7\",\n      \"narration\": \"1, 2, 3, 4, 5, 6, 7. Point to each apple as you count.\"\n    },\n    {\n      \"visual\": \"All 7 apples glowing, with the number 7 below them\",\n      \"narration\": \"The last number is 7. That means there are 7 apples in all.\"\n    },\n    {\n      \"visual\": \"5 new apples in a row on screen, waiting to be counted\",\n      \"narration\": \"Your turn! Here are more apples. Count them. Point to each one.\"\n    }\n  ],\n  \"check_question\": \"How many apples do you count?\",\n  \"answer\": \"5\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.2,
+      "reading_ease": 107.18,
+      "gunning_fog": 2.6,
+      "dale_chall": 0.21,
+      "spache": 1.18,
+      "pct_unfamiliar": 0.0,
+      "words": 52,
+      "sentences": 12,
+      "avg_sentence_len": 4.33,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 1.9,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

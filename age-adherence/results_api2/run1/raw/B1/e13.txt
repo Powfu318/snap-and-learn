@@ -1,0 +1,29 @@
+# Let me explain this math page in a simple way! 📚
+
+## **Top Part (Problems 9-12): Dominoes**
+
+These are domino tiles! Each domino has dots on two halves. You need to:
+1. **Count all the dots** on the domino
+2. **Write the number** in the boxes on the right
+
+For example, if a domino shows 6 dots on top and 3 dots on bottom, you'd write **9** in the top box and **6** and **3** in the bottom boxes to show: *6 and 3 make 9*.
+
+---
+
+## **Bottom Part (Problems 13-16): Counting with Circles**
+
+This is like a game! 
+1. **Circle 5 dots first** (to make it easier to count)
+2. **Count all the dots** left
+3. **Write down how many** in the number bond (the diagram with boxes)
+
+The number bond shows:
+- **Top box** = the total number
+- **Bottom boxes** = the two parts that make that number
+
+### Example:
+If you have 8 dots, you'd circle 5, see 3 left over, and write:
+- Top: **8**
+- Bottom: **5** and **3**
+
+This teaches your child that **5 + 3 = 8**! ✨

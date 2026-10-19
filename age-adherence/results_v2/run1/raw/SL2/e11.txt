@@ -1,0 +1,11 @@
+{"concept": "A number bond shows two parts and the whole", "strategy": "number bond with 5-groups: the full row of 5 is one part, the other row is the other part, and the whole is all of them together", "problem_taught": "1", "your_turn_problem": "2",
+"scenes": [
+{"visual": "9 football icons: a row of 5 on top and a row of 4 below", "on_screen_text": "", "narration": "Look at all these footballs! How many are there? Let's find out."},
+{"visual": "An empty number bond appears: 1 top box, 2 bottom boxes. The top row of 5 footballs glows as a 5-group. The number 5 moves into the bottom-left box.", "on_screen_text": "5", "narration": "This is a number bond. It has two parts and a whole. This row has 5 footballs. Write 5 in a bottom box. That is one part."},
+{"visual": "The bottom row of 4 footballs glows. The number 4 moves into the bottom-right box of the number bond.", "on_screen_text": "4", "narration": "This row has 4 footballs. Write 4 in the other bottom box. That is the other part."},
+{"visual": "Both rows slide together: 9 footballs in all. The number 9 appears in the top box. The equation shows below the number bond.", "on_screen_text": "5 + 4 = 9", "narration": "The whole is all the footballs together. 5 plus 4 equals 9. Write 9 in the top box!"},
+{"visual": "5 cleat icons in a top row and 2 cleat icons in a row below, next to an empty number bond with 1 top box and 2 bottom boxes", "on_screen_text": "?", "narration": "Your turn! Now look at the cleats. The top row has 5. Count the row below. Fill in the number bond. Put the whole on top and the parts on the bottom."}
+],
+"check_question": "Fill in the number bond for the cleats. What are the two parts, and what is the whole?",
+"answer": "Whole 7; parts 5 and 2",
+"self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 11, "notes": "The narration now tells the child to write the whole in the top box and the parts in the bottom boxes. The your-turn narration does not say the 2 or the 7, so it does not answer the question. The answer is only in the answer field. Cleats are named as in the page reading."}}

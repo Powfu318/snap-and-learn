@@ -1,0 +1,33 @@
+# Lesson 1 Homework Explanation (K-4)
+
+This is a **Kindergarten mathematics worksheet** focused on **composition and decomposition of numbers** using visual representations.
+
+## Activity 1: Fish Sorting and Addition
+
+**Instructions:**
+- Draw a **blue fish** in the top-left circle
+- Draw **orange fish** in the top-right circle
+- Draw **all fish** in the bottom circle (combining both types)
+
+**Purpose:** Students learn that when you combine two groups, you create a larger group. This introduces the concept of addition.
+
+**Mathematical Concept:** 1 blue fish + 2 orange fish = 3 total fish
+
+---
+
+## Activity 2: Counting with Squares and Addition
+
+**Instructions:**
+- Draw a **square for each fish** in the top circle
+- Draw a **square for each goldfish** in the bottom-left circle
+- Draw a **square for each spiny fish** in the bottom-right circle
+
+**Purpose:** Students use squares as concrete manipulatives to represent and count objects, then combine groups to practice addition facts.
+
+**Mathematical Concept:** This bridges from counting objects to using symbols (squares) to represent quantity.
+
+---
+
+## Learning Goal
+
+Students practice **breaking down (decomposing) numbers into parts** and **combining parts to make a whole (composing)** — fundamental pre-addition skills for young learners.

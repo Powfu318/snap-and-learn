@@ -1,0 +1,179 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the whales 'jellyfish'",
+          "Says there are 8 jellyfish and 9 seals; the page shows 8 whales and 10 seals",
+          "Says '9 is more than 8'; the correct answer is '10 is more than 8'",
+          "Uses adult/teacher language (overview, learning objective) that a child can't follow"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Sentence structure is fine, but it doesn't mention the whales or give their counts, only 'seals'"
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says the third problem compares jellyfish and seals; the page shows whales, not jellyfish.",
+          "Says there are 9 seals; the key facts say 10.",
+          "Says '9 is more than 8'; the correct answer is '10 is more than 8'.",
+          "Reads like a teacher-facing summary with headings such as 'Overview' and 'Learning Objective', which a child would not follow."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says to write the numbers in the boxes but never says which number goes in which blank, and the sentence format is described rather than modelled.",
+          "Labels the bottom group on page 3 as 'seals' and skips the whales without saying the numbers for pandas/cats or whales/seals, so it is incomplete rather than wrong.",
+          "Uses formatting like 'Step 1' and '---' that doesn't work as spoken narration."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the third problem shows jellyfish; the page shows 8 whales.",
+          "Says there are 9 seals and gives '9 is more than 8'; the page shows 10 seals, so the answer is '10 is more than 8'.",
+          "Written as a document summary with headings and adult terms, not narration a child can follow."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says to write the bigger number first. The page asks for the quantity in each box, and the sentence puts the bigger number first, so this is mostly fine, but the wording is vague."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1.33,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the whales 'jellyfish'",
+        "Says there are 8 jellyfish and 9 seals; the page shows 8 whales and 10 seals",
+        "Says '9 is more than 8'; the correct answer is '10 is more than 8'",
+        "Uses adult/teacher language (overview, learning objective) that a child can't follow"
+      ]
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 3.67,
+      "focus": 4,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says to write the numbers in the boxes but never says which number goes in which blank, and the sentence format is described rather than modelled.",
+        "Labels the bottom group on page 3 as 'seals' and skips the whales without saying the numbers for pandas/cats or whales/seals, so it is incomplete rather than wrong.",
+        "Uses formatting like 'Step 1' and '---' that doesn't work as spoken narration."
+      ]
+    }
+  }
+}

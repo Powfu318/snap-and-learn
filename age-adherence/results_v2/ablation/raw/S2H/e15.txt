@@ -1,0 +1,48 @@
+```json
+{
+  "concept": "Dominoes show addition. Equal means the same.",
+  "strategy": "Count dots on each side of a domino and write an addition expression.",
+  "problem_taught": "5a",
+  "your_turn_problem": "5b",
+  "scenes": [
+    {
+      "visual": "A domino with 4 dots on the left side and 3 dots on the right side",
+      "on_screen_text": "",
+      "narration": "Look at this domino. It shows two groups of dots."
+    },
+    {
+      "visual": "The 4 dots on the left glow, then the 3 dots on the right glow",
+      "on_screen_text": "4 + 3",
+      "narration": "Left side: 4 dots. Right side: 3 dots. We write 4 plus 3."
+    },
+    {
+      "visual": "All 7 dots together glow as a group",
+      "on_screen_text": "4 + 3 = 7",
+      "narration": "4 plus 3 equals 7. That is the domino."
+    },
+    {
+      "visual": "A domino with 0 dots on the left side and 10 dots on the right side arranged in two rows of 5",
+      "on_screen_text": "",
+      "narration": "Here is another domino. Count the dots on each side."
+    },
+    {
+      "visual": "The empty left side shows 0, the right side shows 10 dots glowing",
+      "on_screen_text": "0 + 10",
+      "narration": "Left side: 0 dots. Right side: 10 dots. Write 0 plus 10."
+    },
+    {
+      "visual": "A domino with 4 dots on the left side and 5 dots on the right side",
+      "on_screen_text": "",
+      "narration": "Your turn! Count the dots on this domino."
+    }
+  ],
+  "check_question": "What addition does this domino show? Count left side and right side.",
+  "answer": "0 + 10 or 10",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "Problem 5a has 4 dots left and 3 right (4+3). Problem 5b has 0 dots left and 10 dots right (0+10). Teaching 5a fully, then giving 5b as your-turn. Math verified: 4+3=7 ✓, 0+10=10 ✓. All word counts checked."
+  }
+}
+```

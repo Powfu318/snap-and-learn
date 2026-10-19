@@ -1,0 +1,194 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The closing prompt asks about breaking apart 6 things, but the page is about 5 cats, so it drifts off the page's number."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Never gives the counts of 3 sleeping and 2 awake.",
+          "Says to fill in the boxes at the top, but the page asks 'How many' for awake and sleeping cats there.",
+          "Calls the part-whole model a 'tree diagram', which could confuse a child.",
+          "Says the Z's mean the cats are 'sleeping and tired', which is a small addition.",
+          "Says the awake cats have 'eyes open', which is not clearly shown on the page.",
+          "Uses the word 'decomposition' and formatting such as headers and dashes, which are adult/teacher language and not suited to being heard aloud."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Describes the worksheet in teacher language instead of speaking to the child.",
+          "Lists the 'How many' questions as sleeping and awake without giving the counts of 3 and 2.",
+          "Mentions composing numbers and addition/subtraction, which is extra and off the page's focus."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the first 'How many' asks about sleeping cats and the second about awake cats; the page shows the awake cat first and the sleeping cat second.",
+          "Calls the bottom-left circle sleeping cats and the bottom-right circle awake cats; the page does not label them."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Never says how many cats are sleeping (3) or awake (2).",
+          "Says to 'fill in the boxes at the top' as if sleeping came first; the boxes are for awake and then sleeping.",
+          "Calls the diagram a 'tree diagram'; it is a part-whole model."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Asks the child to break apart 6 things, which goes beyond the page's 5 cats and is a different number from the page."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the first question box is for sleeping cats and the second for awake cats, but the page asks about the awake cat first and the sleeping cat second",
+          "Written as a teacher overview, not narration for a child",
+          "Never states that 5 is 2 and 3; only says 'like 3 plus 2'"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "The closing prompt about breaking 6 things into 2 groups goes beyond the page, which is about 5 cats"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the part-whole diagram a 'tree diagram'",
+          "Says to fill in the boxes with answers for each group, but never gives the counts of 3 sleeping and 2 awake",
+          "Describes sleeping cats as 'tired' and awake cats as having 'eyes open' without checking the page",
+          "Uses the word 'decomposition' and the phrase 'Does that help?', which suit adults more than 5-8 year olds"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 4,
+      "focus": 3.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "The closing prompt asks about breaking apart 6 things, but the page is about 5 cats, so it drifts off the page's number."
+      ]
+    },
+    "B1": {
+      "age_fit": 2.33,
+      "accuracy": 2.67,
+      "focus": 3,
+      "engagement": 2.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Never gives the counts of 3 sleeping and 2 awake.",
+        "Says to fill in the boxes at the top, but the page asks 'How many' for awake and sleeping cats there.",
+        "Calls the part-whole model a 'tree diagram', which could confuse a child.",
+        "Says the Z's mean the cats are 'sleeping and tired', which is a small addition.",
+        "Says the awake cats have 'eyes open', which is not clearly shown on the page.",
+        "Uses the word 'decomposition' and formatting such as headers and dashes, which are adult/teacher language and not suited to being heard aloud."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Describes the worksheet in teacher language instead of speaking to the child.",
+        "Lists the 'How many' questions as sleeping and awake without giving the counts of 3 and 2.",
+        "Mentions composing numbers and addition/subtraction, which is extra and off the page's focus."
+      ]
+    }
+  }
+}

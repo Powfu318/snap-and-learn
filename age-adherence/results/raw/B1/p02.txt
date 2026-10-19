@@ -1,0 +1,9 @@
+Hi there! This page is about counting apples.
+
+Look at the row of red apples. Each apple has a little green leaf and a brown stem. Let's count them together and point to each one as we go:
+
+1, 2, 3, 4, 5, 6, 7.
+
+Each apple gets one number. The last number you say tells you how many apples there are in all. So there are 7 apples!
+
+The sentence at the bottom says "There are ____ apples." That blank is where you write the number 7. There are 7 apples!

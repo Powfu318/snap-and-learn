@@ -1,0 +1,9 @@
+{
+  "judge": {
+    "calls": 84,
+    "input_tokens": 197151,
+    "output_tokens": 48616,
+    "model": "claude-opus-5-5",
+    "pages": 28
+  }
+}

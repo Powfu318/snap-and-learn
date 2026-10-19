@@ -1,0 +1,38 @@
+# Lesson 1 Homework Explanation
+
+This page is from the NYS Common Core Mathematics Curriculum and contains two word problems designed to help students practice **addition with three or more addends**.
+
+## Problem 3: Mary's Stickers
+
+**The Problem:** Mary received three types of stickers:
+- 7 puffy stickers
+- 6 smelly stickers
+- 3 flat stickers
+
+**What students must do:**
+1. Fill in the first equation: **7 + 6 + 3 = ___**
+2. Simplify by combining two numbers first: **10 + ___ = ___**
+3. Find the total number of stickers Mary got
+
+**Solution:** 7 + 6 + 3 = 16 stickers (noting that 7 + 3 = 10, then 10 + 6 = 16)
+
+---
+
+## Problem 4: Jim at the Table
+
+**The Problem:** At a table there were:
+- 4 teachers
+- 9 children
+- Jim (who sat down)
+
+**What students must do:**
+1. Fill in the equation showing all three addends
+2. Break it down into two steps using simpler addition
+3. Find the total number of people at the table
+
+**Solution:** 4 + 9 + 1 = 14 people (often solved as 4 + 9 = 13, then 13 + 1 = 14)
+
+---
+
+## Learning Goal
+These problems teach students to **make ten** as a strategy—combining numbers that equal 10 to make addition easier.

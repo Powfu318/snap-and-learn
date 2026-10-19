@@ -1,0 +1,8 @@
+{"concept": "A number bond shows two parts that make a whole. 5 is one part.", "scenes": [
+{"visual": "Two rows of footballs: 5 in the top row, 4 in the bottom row", "narration": "Look at the footballs! There is a row of 5 and a row of 4."},
+{"visual": "An empty number bond appears: one big top box, two small bottom boxes", "narration": "This is a number bond. It shows two parts and the whole."},
+{"visual": "Circle the row of 5 footballs; the number 5 slides into a small box", "narration": "This row has 5 footballs. That is one part. Put 5 in a small box."},
+{"visual": "Circle the row of 4 footballs; the number 4 slides into the other small box", "narration": "This row has 4 footballs. That is the other part. Put 4 in the other small box."},
+{"visual": "Both rows glow together; 9 appears in the top box; 5 + 4 = 9 shown", "narration": "Now put the parts together. 5 plus 4 equals 9. Put 9 in the top box!"},
+{"visual": "Two rows of cleats: 5 in the top row, 2 in the bottom row, with an empty number bond", "narration": "Your turn! Here are 5 cleats and 2 more cleats. How many cleats in all?"}
+], "check_question": "5 cleats and 2 more cleats. How many cleats in all?", "answer": "7"}

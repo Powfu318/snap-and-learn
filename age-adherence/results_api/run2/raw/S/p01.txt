@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart 10 into two smaller groups",
+  "scenes": [
+    {
+      "visual": "Two hands appear on screen, fingers wiggling",
+      "narration": "Look at your two hands! You have 10 fingers."
+    },
+    {
+      "visual": "Left hand shows 8 fingers up, right hand shows 2 fingers up",
+      "narration": "One hand has 8 fingers. The other hand has 2 fingers."
+    },
+    {
+      "visual": "Ten-frame with 4 yellow circles in top row, 1 empty box in corner",
+      "narration": "See this ten-frame? It shows 10 boxes. Some are filled, some are empty."
+    },
+    {
+      "visual": "Number sentence appears: 10 = 8 + 2",
+      "narration": "8 plus 2 equals 10. We broke 10 into 8 and 2."
+    },
+    {
+      "visual": "Two hands again: 5 fingers on left, 5 fingers on right",
+      "narration": "Your turn! Both hands up. How many on each hand?"
+    }
+  ],
+  "check_question": "If one hand has 5 fingers and the other has 5, how many fingers total?",
+  "answer": "10 fingers"
+}
+```

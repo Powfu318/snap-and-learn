@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Counting and comparing which group has more",
+  "scenes": [
+    {
+      "visual": "3 raspberries and 5 strawberries side by side",
+      "narration": "Let's count! Here are 3 raspberries up top."
+    },
+    {
+      "visual": "Point to each strawberry while counting",
+      "narration": "Now count the strawberries. 1, 2, 3, 4, 5. There are 5!"
+    },
+    {
+      "visual": "3 and 5 displayed with boxes, 5 box highlighted",
+      "narration": "5 is more than 3. The strawberries are the bigger group."
+    },
+    {
+      "visual": "7 panda heads and 8 cat faces side by side",
+      "narration": "Your turn! Count the pandas. 1, 2, 3, 4, 5, 6, 7."
+    },
+    {
+      "visual": "Point to each cat while counting to 8",
+      "narration": "Now count the cats. 1, 2, 3, 4, 5, 6, 7, 8."
+    },
+    {
+      "visual": "7 and 8 with comparison, 8 highlighted",
+      "narration": "Which is more? 8 is more than 7!"
+    }
+  ],
+  "check_question": "Which group has more: 7 pandas or 8 cats?",
+  "answer": "8 cats"
+}
+```

@@ -1,0 +1,8 @@
+{"concept": "Breaking 6 into two smaller groups", "scenes": [
+{"visual": "A field with 6 cornstalks: 5 in the first row, 1 in the second row", "narration": "Look at the field! There are 6 cornstalks."},
+{"visual": "The 5 cornstalks in the first row glow, then the 1 cornstalk in the second row glows", "narration": "5 cornstalks are in the first row. 1 cornstalk is in the second row."},
+{"visual": "A number bond: 6 on top, 5 and 1 appear in the two circles below", "narration": "This is a number bond. It shows how a big number breaks into two parts. 6 breaks into 5 and 1."},
+{"visual": "6 = 5 + 1 written under the number bond", "narration": "Now we write a number sentence. 6 equals 5 plus 1."},
+{"visual": "6 cars on a road: 2 big blue cars and 4 small orange cars", "narration": "Your turn! There are 6 cars on the road. 2 cars are big. 4 cars are small."},
+{"visual": "Empty number bond with 6 on top and two empty circles, the 2 big cars and 4 small cars highlighted", "narration": "6 is 2 and what? Tap the number that goes with 2."}
+], "check_question": "6 cars: 2 are big. How many are small?", "answer": "4"}

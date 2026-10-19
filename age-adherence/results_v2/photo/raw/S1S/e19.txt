@@ -1,0 +1,8 @@
+{"concept": "Find two numbers that make 10 first, then add the last number", "scenes": [
+{"visual": "Pond with 8 bugs, 3 frogs, and 2 tadpoles. Maddy stands at the edge.", "narration": "Maddy is at the pond. She catches 8 bugs, 3 frogs, and 2 tadpoles."},
+{"visual": "Question mark over all the animals, then the numbers 8, 3, 2 in a row.", "narration": "How many animals did she catch? Let's find a fun trick."},
+{"visual": "8 bugs and 2 tadpoles glow and slide together into a ten-frame that fills up. 8 + 2 = 10 appears.", "narration": "Look for two numbers that make 10. 8 and 2 make 10! 8 plus 2 equals 10."},
+{"visual": "The full ten-frame joins the 3 frogs. 10 + 3 = 13 appears.", "narration": "Now add the 3 frogs. 10 plus 3 equals 13."},
+{"visual": "Maddy holds up a bucket with 13 animals. Text: 8 + 2 + 3 = 13.", "narration": "Maddy caught 13 animals. The 10 trick made it easy!"},
+{"visual": "4 red balloons, 2 green balloons, 6 blue balloons.", "narration": "Your turn! 4 red, 2 green, and 6 blue balloons. Which two make 10? How many in all?"}
+], "check_question": "4 red balloons, 2 green balloons, and 6 blue balloons. How many balloons in all?", "answer": "12"}

@@ -1,0 +1,58 @@
+```json
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, engageNY), Grade 1 Module 1, Lesson 17 Homework",
+  "lesson_objective": "Understand the meaning of the equal sign by pairing equivalent expressions and constructing true number sentences.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Two expressions that make the same total can be joined with an equal sign to make a true number sentence, like 4 + 4 = 5 + 3.",
+  "strategy": "Pair equivalent expressions (dominoes, then heart expressions) and write true number sentences with the equal sign, with an expression on each side.",
+  "math_words": ["equal", "equal sign", "true number sentences", "expressions", "dominoes", "match"],
+  "problems": [
+    {
+      "id": "1 (example)",
+      "instruction": "Match the equal dominoes. Then, write true number sentences.",
+      "is_worked_example": true,
+      "objects": [
+        {"name": "two small dominoes (example picture, very small)", "count": 2, "arrangement": "side by side, joined by a blue line to the written sentence"}
+      ],
+      "printed_numbers": ["4+4=5+3 (handwritten in blue)"],
+      "solution_steps": "4 + 4 = 8, 5 + 3 = 8, so 4 + 4 = 5 + 3",
+      "answer": "4 + 4 = 5 + 3"
+    },
+    {
+      "id": "1a",
+      "instruction": "Match the equal dominoes. Then, write true number sentences. (two blanks to the right)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "left domino, top half dots", "count": 5, "arrangement": "a column of 4 dots with 1 extra dot to the right of the bottom dot"},
+        {"name": "left domino, bottom half dots", "count": 3, "arrangement": "a column of 3"},
+        {"name": "right domino, top half dots", "count": 5, "arrangement": "a column of 5"},
+        {"name": "right domino, bottom half dots", "count": 3, "arrangement": "a column of 3"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Left: 5 + 3 = 8. Right: 5 + 3 = 8 (as I read it). Sentence: 5 + 3 = 5 + 3, but see the doubts.",
+      "answer": "5 + 3 = 5 + 3 (uncertain reading; the page probably intends two different but equal expressions such as 4 + 4 = 5 + 3)"
+    },
+    {
+      "id": "1b",
+      "instruction": "Match the equal dominoes. Then, write true number sentences. (two blanks to the right)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "left domino, top half dots", "count": 4, "arrangement": "a column of 4"},
+        {"name": "left domino, bottom half dots", "count": 4, "arrangement": "a column of 4"},
+        {"name": "right domino, top half dots", "count": 5, "arrangement": "a column of 5 smaller dots"},
+        {"name": "right domino, bottom half dots", "count": 5, "arrangement": "a column of 5 smaller dots"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "As I counted: left 4 + 4 = 8, right 5 + 5 = 10. These are not equal, so a count is probably wrong.",
+      "answer": "unsure; the counts need checking against the page"
+    },
+    {
+      "id": "1c",
+      "instruction": "Match the equal dominoes. Then, write true number sentences. (two blanks to the right)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "left domino, top half dots", "count": 6, "arrangement": "a column of 5 with 1 extra dot to the right of the bottom dot"},
+        {"name": "left domino, bottom half dots", "count": 4, "arrangement": "a column of 4"},
+        {"name": "right domino, top half", "count": 0, "arrangement": "blank, no dots"},
+        {"name": "right domino, bottom half dots", "count": 

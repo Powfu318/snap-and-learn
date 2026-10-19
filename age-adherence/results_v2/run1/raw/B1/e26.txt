@@ -1,0 +1,33 @@
+# Explaining This Page to Your Child
+
+## What is this page?
+It's an **exit ticket**, a short quiz at the end of a math lesson. It shows what your child learned today. The lesson is about **adding bigger numbers by making a "bundle of ten."**
+
+## How to say it to a 6-year-old
+
+> "Every number has **tens** and **ones**. Ones are single little cubes. Tens are bundles of 10 cubes stuck together.
+>
+> When you add and get **10 or more ones**, you can trade them for **1 bundle of ten**. That's called **making a ten**!"
+
+## Try the first problem together: 53 + 19
+
+| | Tens | Ones |
+|---|---|---|
+| 53 | 5 | 3 |
+| 19 | 1 | 9 |
+
+1. **Add the ones:** 3 + 9 = 12 ones.
+2. **12 is more than 10!** Trade 10 ones for 1 ten. That leaves **2 ones**.
+3. **Add the tens:** 5 + 1 + the new 1 = **7 tens**.
+4. **Put it together:** 7 tens and 2 ones = **72**.
+
+## Answers for the page
+1. 53 + 19 = **72**
+2. 44 + 27 = **71** (4 + 7 = 11 ones → 1 ten and 1 one; 4 + 2 + 1 = 7 tens)
+3. 64 + 28 = **92** (4 + 8 = 12 ones → 1 ten and 2 ones; 6 + 2 + 1 = 9 tens)
+
+## Tips
+- **"Place value disks"** are round counters marked 1 or 10. If you don't have any, use coins: **pennies are ones and dimes are tens**. Ten pennies trade for one dime.
+- The page says, *"Think about which ones you can solve mentally."* Some problems are easy to do in your head. For 53 + 19, you can think "19 is almost 20. 53 + 20 = 73, then take away 1 → 72!"
+- Let your child do the trading with real objects first, then draw it on paper.
+- If your child gets stuck, ask: *"How many ones do we have? Can we make a ten?"*

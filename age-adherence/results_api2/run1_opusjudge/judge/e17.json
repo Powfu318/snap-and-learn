@@ -1,0 +1,90 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the example is '4 plus 1 equals 5 plus 3' and that it is marked incorrect; the page's example is 4 + 4 = 5 + 3, and it is a correct match",
+          "Says each part shows two dominoes to compare; actually the left dominoes (6+3, 4+4, 6+4) must be matched with the right dominoes (0+9, 5+3, 5+5) across rows"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says the right domino in part a is 5 + 4 = 9; it is actually 5 + 3 = 8",
+          "Matches 6 + 3 with that domino; 6 + 3 actually matches 0 + 9",
+          "Gives '4 equals 4' as an example of a number sentence comparing dominoes, which is misleading"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Says the example is '4 plus 1 equals 5 plus 3' and that it is marked incorrect; the page's example is 4 + 4 = 5 + 3, and it is a correct match",
+        "Says each part shows two dominoes to compare; actually the left dominoes (6+3, 4+4, 6+4) must be matched with the right dominoes (0+9, 5+3, 5+5) across rows"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "1/1",
+      "errors": [
+        "Says the right domino in part a is 5 + 4 = 9; it is actually 5 + 3 = 8",
+        "Matches 6 + 3 with that domino; 6 + 3 actually matches 0 + 9",
+        "Gives '4 equals 4' as an example of a number sentence comparing dominoes, which is misleading"
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# Let's Learn About Dominoes and Math! 🎲
+
+## What's a Domino?
+A domino is a rectangle split into two sides. Each side has dots (called pips) on it. We count the dots to make math expressions!
+
+## Problem 5: Writing Expressions
+
+Look at each domino picture and count the dots on each side:
+
+- **a.** Left side has 4 dots, right side has 3 dots → **4 + 3**
+- **b.** Left side has 0 dots, right side has 10 dots → **0 + 10**
+- **c.** Left side has 5 dots, right side has 10 dots → **5 + 10** (This one is shown as an example!)
+- **d.** Left side has 4 dots, right side has 5 dots → **4 + 5**
+- **e.** Left side has 6 dots, right side has 4 dots → **6 + 4**
+- **f.** Left side has 2 dots, right side has 2 dots → **2 + 2**
+
+## Problem 6 & 7: Find Matching Pairs ✨
+
+The fun part! You're looking for two different dominoes that have the **same total number of dots**. If they match, you connect them with an equals sign (=).
+
+**Example:** If one domino shows 4+3 and another shows 5+2, they both equal 7, so: **4 + 3 = 5 + 2**
+
+This teaches you that different groups of dots can make the same total!

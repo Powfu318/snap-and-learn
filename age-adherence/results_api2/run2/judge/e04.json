@@ -1,0 +1,195 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "The closing 'Your turn' uses 6 cats, but the page has 5 cats and the lesson is about numbers within 5. This shifts away from the page and could confuse a child."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Never says how many cats are sleeping (3) or awake (2), and never says that 5 is 2 and 3.",
+          "Uses a '---' separator and a formatted-text structure that doesn't work as narration, plus phrases like 'The Questions' and 'The Activity'.",
+          "Says to 'draw circles to show the groups', but the page asks the child to draw the cats, not circles."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says sleeping cats are shown by 'closed eyes' and awake cats by 'open eyes'. The page marks sleeping cats with Zzz and awake cats sit up.",
+          "Never gives the counts 3 sleeping and 2 awake, and never says 5 is 2 and 3.",
+          "Written for teachers, with curriculum names, 'K-4' and 'part-part-whole'. It would not work as narration for a child.",
+          "Mentions 'visual sorting and classification skills', which is off the page's main idea."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Never gives the counts of 3 sleeping and 2 awake cats",
+          "Says sleeping cats are shown by closed eyes and awake by open eyes; the page shows sleeping cats with Zzz symbols",
+          "Says the top circle is labeled 'OOOOO' representing 5 cats; it is five small circles showing the whole group",
+          "Written in adult, teacher-style language with headings and arrows, not suited to being heard by a child",
+          "Adds extra topics such as recomposing, classification, and addition/subtraction"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Never states the actual counts (3 sleeping, 2 awake) or that 5 is 2 and 3",
+          "Says the left circle is for sleeping cats and the right for awake cats; the page does not assign them",
+          "Includes written-text artifacts like '---' and a 'Let me explain' framing that read oddly aloud"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Ends by saying 'Here are 6 cats', which does not match the page, which has 5 cats, and could confuse a child",
+          "Shifts to a new 6-cat problem that is not on the page"
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says sleeping cats are indicated by closed eyes and awake by open eyes; the page marks sleeping cats with Zzz.",
+          "Never says how many cats are sleeping or awake (3 and 2), so it leaves out the key facts.",
+          "Says 'OOOOO' is labeled as 5 cats; it is five circles drawn as a counting aid.",
+          "Written as a teacher overview with adult terms like 'decomposed' and 'part-part-whole', not child-friendly narration."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The 'Your turn' task uses 6 cats, but the page is about 5 cats, which could confuse a child."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Never gives the counts (3 sleeping, 2 awake) or that 5 is 3 and 2.",
+          "Says the sleeping cats go in the left circle and the awake cats in the right circle; the page does not specify this."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 2.67,
+      "focus": 3.67,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Ends by saying 'Here are 6 cats', which does not match the page, which has 5 cats, and could confuse a child",
+        "Shifts to a new 6-cat problem that is not on the page"
+      ]
+    },
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 3.33,
+      "focus": 3.67,
+      "engagement": 2.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Never says how many cats are sleeping (3) or awake (2), and never says that 5 is 2 and 3.",
+        "Uses a '---' separator and a formatted-text structure that doesn't work as narration, plus phrases like 'The Questions' and 'The Activity'.",
+        "Says to 'draw circles to show the groups', but the page asks the child to draw the cats, not circles."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Never gives the counts of 3 sleeping and 2 awake cats",
+        "Says sleeping cats are shown by closed eyes and awake by open eyes; the page shows sleeping cats with Zzz symbols",
+        "Says the top circle is labeled 'OOOOO' representing 5 cats; it is five small circles showing the whole group",
+        "Written in adult, teacher-style language with headings and arrows, not suited to being heard by a child",
+        "Adds extra topics such as recomposing, classification, and addition/subtraction"
+      ]
+    }
+  }
+}

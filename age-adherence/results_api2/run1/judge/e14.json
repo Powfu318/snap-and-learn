@@ -1,0 +1,213 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says to write a \u2260 sign if plates differ; the page only says to write the equal sign when the amounts are the same",
+          "Describes the example as 2 apples + 3 oranges and 1 apple + 4 oranges; the example plates show different fruit and the page only gives 2 + 3 = 1 + 4",
+          "Includes a stray '---' and formatting-style headings like 'Step 1', which are not suited to narration",
+          "Instructs writing a + sign as a step, but the + is already printed on the page"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "'This plate has 2 plus 3' is slightly unclear: it does not say the 2 and 3 are two kinds of fruit on one plate"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says 2 apples plus 3 apples and 1 apple plus 4 apples; the example plates show different kinds of fruit, not all apples",
+          "'Your turn! Look at this new problem' is vague about which problem"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says 'Problems 1 minus 4' instead of 1 to 4",
+          "Says to write \u2260 if not equal; not on the page",
+          "The 'Example of Problem Structure' (3 apples + 2 apples vs 2 apples + 3 apples) does not match any problem on the page",
+          "Claims the lesson is about the commutative property; the lesson is about the meaning of the equal sign with equivalent expressions like 2 + 3 = 1 + 4",
+          "Written in teacher language, not suited for a child; uses 'Students must', 'Objective', 'equivalent expressions'"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the example is '2 apples + 3 oranges' and '1 apple + 4 oranges'; the page example shows 2 + 3 and 1 + 4 of mixed fruit, so the specific fruit breakdown is unsupported.",
+          "Introduces a \u2260 sign, which the page does not use. The page only asks for an equal sign when the amounts are the same.",
+          "Says to write the total in each box, but the boxes hold the parts (e.g., 2 and 3), not the total of the plate.",
+          "Step 1 says to write the number of fruit on the left plate in the first box, which misrepresents the task. Each plate needs two numbers, one per kind of fruit.",
+          "Contains formatting artifacts ('---', arrows, 'Step 1') that do not suit read-aloud narration."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'This plate has 2 plus 3' without naming the fruit types, which is vague but not wrong.",
+          "Tells the child to count the fruit on each plate but does not explain that each plate gets two numbers, one for each kind of fruit."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says the plates hold '2 apples plus 3 apples' and '1 apple plus 4 apples'. The example plates show apples plus a different fruit, so this is wrong and could confuse a child."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Uses teacher language ('Objective', 'Key Concept', 'commutative', 'equivalent expressions') that a 5-8 year old cannot follow.",
+          "The 'Example of Problem Structure' (3 apples + 2 apples = 2 apples + 3 apples) is invented and does not match any problem on the page.",
+          "Says 'Problems 1 minus 4' where it means 1 to 4.",
+          "Introduces the \u2260 sign, which is not on the page.",
+          "Claims the lesson teaches commutativity, but the problems pair different splits of the same total (e.g. 5 + 4 = 6 + 3), not swapped addends."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says 'Problems 1 minus 4' instead of problems 1 to 4",
+          "The made-up 'Example of Problem Structure' (3 apples + 2 apples = 2 apples + 3 apples) does not match any problem on the page",
+          "Introduces \u2260, which the page does not use",
+          "Says the goal is the commutative property, but the page is about the meaning of the equal sign with equivalent expressions (e.g., 2 + 3 = 1 + 4)",
+          "Uses adult and teacher language (Objective, Key Concept, equivalent expressions, commutative)"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Tells the child to count the whole left plate into the first box and the whole right plate into the second box. Each plate has two boxes, one for each kind of fruit, and the plates are compared with the circle.",
+          "Says to 'put a +' when the plus signs are already printed",
+          "Introduces \u2260, which is not on the page",
+          "Uses headings and step labels that read like a teacher's guide rather than speech to a child"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Calls all the fruit apples ('2 apples plus 3 apples', '1 apple plus 4 apples'). The plates hold apples and a different round fruit.",
+          "Does not explain the equal sign, only says 'same amount'"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 2.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the example is '2 apples + 3 oranges' and '1 apple + 4 oranges'; the page example shows 2 + 3 and 1 + 4 of mixed fruit, so the specific fruit breakdown is unsupported.",
+        "Introduces a \u2260 sign, which the page does not use. The page only asks for an equal sign when the amounts are the same.",
+        "Says to write the total in each box, but the boxes hold the parts (e.g., 2 and 3), not the total of the plate.",
+        "Step 1 says to write the number of fruit on the left plate in the first box, which misrepresents the task. Each plate needs two numbers, one per kind of fruit.",
+        "Contains formatting artifacts ('---', arrows, 'Step 1') that do not suit read-aloud narration."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 4.33,
+      "focus": 4.67,
+      "engagement": 3.67,
+      "error_votes": "2/3",
+      "errors": [
+        "Says 'This plate has 2 plus 3' without naming the fruit types, which is vague but not wrong.",
+        "Tells the child to count the fruit on each plate but does not explain that each plate gets two numbers, one for each kind of fruit."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 2 apples plus 3 apples and 1 apple plus 4 apples; the example plates show different kinds of fruit, not all apples",
+        "'Your turn! Look at this new problem' is vague about which problem"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'Problems 1 minus 4' instead of 1 to 4",
+        "Says to write \u2260 if not equal; not on the page",
+        "The 'Example of Problem Structure' (3 apples + 2 apples vs 2 apples + 3 apples) does not match any problem on the page",
+        "Claims the lesson is about the commutative property; the lesson is about the meaning of the equal sign with equivalent expressions like 2 + 3 = 1 + 4",
+        "Written in teacher language, not suited for a child; uses 'Students must', 'Objective', 'equivalent expressions'"
+      ]
+    }
+  }
+}

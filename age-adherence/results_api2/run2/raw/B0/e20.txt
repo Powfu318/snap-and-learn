@@ -1,0 +1,29 @@
+# Lesson 1 Exit Ticket Explanation
+
+This is a **first-grade math worksheet** focused on solving word problems with three addends (numbers being added together).
+
+## The Task
+
+**Story Problem:**
+"Toby has ice cream money. He has 2 dimes. He finds 4 more dimes in his jacket and 8 more on the table. How many dimes does Toby have?"
+
+## What Students Need to Do
+
+1. **Draw** - Create a simple picture with labels and circle 10 (to show making a ten)
+2. **Write the equation** - Fill in the blanks: `___ + ___ + ___ = ___`
+3. **Simplify** - Show `10 + ___ = ___`
+4. **Answer** - Complete the sentence: "Toby has ___ dimes."
+
+## The Solution
+
+- 2 + 4 + 8 = 14
+- (2 + 8 = 10) + 4 = 14
+- 10 + 4 = 14
+- **Toby has 14 dimes**
+
+## Key Learning Objective
+
+This worksheet teaches students to:
+- Solve addition problems with **three addends**
+- Recognize when **two numbers make ten** (2 + 8 = 10) to make calculation easier
+- Use this "make ten" strategy to simplify larger addition problems

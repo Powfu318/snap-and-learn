@@ -1,0 +1,41 @@
+{
+  "concept": "Take a group of 5 apart into 2 smaller groups",
+  "strategy": "Take apart a group of 5 cats into sleeping and awake, and show it in a number bond",
+  "problem_taught": "2",
+  "your_turn_problem": "1a",
+  "scenes": [
+    {
+      "visual": "A row of 5 cat icons in grass: sleeping, sleeping, awake, awake, sleeping. A dot bounces over each cat as it is counted.",
+      "on_screen_text": "5",
+      "narration": "Look at these cats! Some are sleeping. Some are awake. Let's count all of them. 1, 2, 3, 4, 5. There are 5 cats!"
+    },
+    {
+      "visual": "A number bond appears: a top circle holding 5 dots, and two empty circles below, joined by lines.",
+      "on_screen_text": "5",
+      "narration": "This is a number bond. It shows a group split into two parts. The top circle holds all 5 cats."
+    },
+    {
+      "visual": "The 3 sleeping cats glow, and a dot counts each one: 1, 2, 3. Then 3 dots slide into the bottom left circle.",
+      "on_screen_text": "3",
+      "narration": "Let's take the group apart. First, the sleeping cats. 1, 2, 3. 3 cats are sleeping. They go in this circle."
+    },
+    {
+      "visual": "The 2 awake cats sitting up glow. An arrow points to the empty bottom right circle, which shows a question mark.",
+      "on_screen_text": "?",
+      "narration": "Now look at the cats sitting up. Those are the awake cats. They go in the other circle."
+    },
+    {
+      "visual": "The number bond with 5 on top, 3 in the left circle, and a question mark in the right circle. The 5 cats are shown beside it, 3 sleeping and 2 awake.",
+      "on_screen_text": "5 = 3 + ?",
+      "narration": "Your turn! There are 5 cats in all. 3 are sleeping. How many cats are awake?"
+    }
+  ],
+  "check_question": "5 cats in all. 3 are sleeping. How many cats are awake?",
+  "answer": "2",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 9,
+    "notes": "The visuals in the last scene show the 2 awake cats but the narration never says the answer. The bond circles are unlabeled on the page, so I put sleeping cats on the left by choice."
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "S2",
+      "cand_3": "B1",
+      "cand_4": "SL2"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL2",
+      "cand_3": "S2",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "SL2",
+      "cand_2": "B1",
+      "cand_3": "S2",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 2,
+        "engagement": 2,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Claims that in each Problem 2 pair the first problem does not make a new ten and the second does. This is false for many pairs: 35 + 5, 26 + 4, 67 + 23, 45 + 26 and 58 + 23 all make a ten. 45 + 23 and 52 + 36 (the second problems in their pairs) do not."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 2,
+        "engagement": 2,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4.33,
+      "focus": 4.67,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 2.33,
+      "engagement": 2,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade 1 Module 2, Lesson 1 Homework, engageny, page 24",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Children read a story with three numbers to add, draw a simple labeled math drawing, circle two numbers that make 10, and then add the third number to 10.",
+  "strategy": "Circle the two addends that make 10, then add the third addend to 10 (make ten first). Use a simple math drawing with labels.",
+  "math_words": ["add", "addends", "make ten", "circle 10", "equation", "math drawing", "labels", "in all"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Read the math story. Make a simple math drawing with labels. Circle 10 and solve. Chris bought some treats. He bought 5 granola bars, 6 boxes of raisins, and 4 cookies. How many treats did Chris buy?",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "granola bars", "count": 5, "arrangement": "none pictured; the child draws them"},
+        {"name": "boxes of raisins", "count": 6, "arrangement": "none pictured; the child draws them"},
+        {"name": "cookies", "count": 4, "arrangement": "none pictured; the child draws them"}
+      ],
+      "printed_numbers": ["5", "6", "4", "10"],
+      "solution_steps": "Circle 6 and 4 because 6 + 4 = 10. Equation: 5 + 6 + 4 = 15. Then 10 + 5 = 15.",
+      "answer": "15 (Chris bought 15 treats.)"
+    },
+    {
+      "id": "2",
+      "instruction": "Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets does she have in all? (The directions at the top of the page also apply: make a simple math drawing with labels, circle 10, and solve.)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "cats", "count": 5, "arrangement": "none pictured; the child draws them"},
+        {"name": "goldfish", "count": 7, "arrangement": "none pictured; the child draws them"},
+        {"name": "dogs", "count": 5, "arrangement": "none pictured; the child draws them"}
+      ],
+      "printed_numbers": ["5", "7", "5", "10"],
+      "solution_steps": "Circle 5 cats and 5 dogs because 5 + 5 = 10. Equation: 5 + 7 + 5 = 17. Then 10 + 7 = 17.",
+      "answer": "17 (Cindy has 17 pets.)"
+    }
+  ],
+  "uncertain": [
+    "There are no pictures on the page. The drawing space is blank for the child to fill in.",
+    "The equation blanks follow the story order. In Problem 1 the two addends that make 10 are the 6 and the 4, so the order is 5 + 6 + 4. A child might write them in a different order.",
+    "In Problem 2 the two addends that make 10 are the two 5s (cats and dogs), which are not next to each other in the story, since the 7 is between them.",
+    "The word 'Circle' in the top directions has a hand-drawn circle around it (part of the printed page)."
+  ]
+}

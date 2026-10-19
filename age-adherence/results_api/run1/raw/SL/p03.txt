@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Comparing how many: more and fewer",
+  "scenes": [
+    {
+      "visual": "Group A with 5 yellow stars arranged in two rows",
+      "narration": "Look at Group A. Let's count the yellow stars. 1, 2, 3, 4, 5. There are 5 stars."
+    },
+    {
+      "visual": "Group B with 8 blue stars arranged in two rows of 4",
+      "narration": "Now look at Group B. Let's count the blue stars. 1, 2, 3, 4, 5, 6, 7, 8. There are 8 stars."
+    },
+    {
+      "visual": "Both groups shown side by side for comparison",
+      "narration": "Group A has 5 stars. Group B has 8 stars. Let's compare them."
+    },
+    {
+      "visual": "Both groups with Group B circled or highlighted",
+      "narration": "Group B has more stars. Group A has fewer stars. 8 is more than 5."
+    },
+    {
+      "visual": "Both groups shown side by side again",
+      "narration": "Your turn! Look at both groups. Which group has more stars?"
+    }
+  ],
+  "check_question": "Which group has more stars?",
+  "answer": "Group B has more stars."
+}
+```

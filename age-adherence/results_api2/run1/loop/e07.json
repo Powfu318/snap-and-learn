@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers into two parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"6 green geckos on screen, 3 with spots, 3 without spots\",\n      \"narration\": \"Look at these 6 geckos! 3 geckos have black spots. 3 geckos have no spots.\"\n    },\n    {\n      \"visual\": \"Point to the 3 spotted geckos, then the 3 plain geckos\",\n      \"narration\": \"We can break 6 into two groups. 3 plus 3 makes 6.\"\n    },\n    {\n      \"visual\": \"Show the number sentence: 3 + 3 = 6, with a box to fill\",\n      \"narration\": \"Let's write it as a number sentence. 3 plus 3 equals 6.\"\n    },\n    {\n      \"visual\": \"Show 6 monkeys: 4 swinging, 2 napping, with boxes for number sentence\",\n      \"narration\": \"Here are 6 monkeys. 4 are swinging. 2 are napping. That's 6 monkeys total.\"\n    },\n    {\n      \"visual\": \"Fill in boxes: 6 = 4 + 2, and 4 + 2 = 6\",\n      \"narration\": \"We can write this two ways. 6 equals 4 plus 2. Also, 4 plus 2 equals 6.\"\n    },\n    {\n      \"visual\": \"Empty number sentence with boxes, friendly child waiting\",\n      \"narration\": \"Your turn! Can you make a story with 6 things? Break 6 into two groups!\"\n    }\n  ],\n  \"check_question\": \"If you have 6 things and one group has 2, how many are in the other group?\",\n  \"answer\": \"4\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.6,
+      "reading_ease": 99.94,
+      "gunning_fog": 2.12,
+      "dale_chall": 5.37,
+      "spache": 2.04,
+      "pct_unfamiliar": 9.4,
+      "words": 85,
+      "sentences": 17,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Putting groups of butterflies together",
+  "scenes": [
+    {
+      "visual": "2 light butterflies in the top left circle",
+      "narration": "Look! Here are 2 light butterflies in this circle."
+    },
+    {
+      "visual": "4 dark butterflies in the top right circle",
+      "narration": "And here are 4 dark butterflies in this circle."
+    },
+    {
+      "visual": "All 6 butterflies move into the center circle below",
+      "narration": "Let's put them together. Now they're all in one place."
+    },
+    {
+      "visual": "Count all 6 butterflies in the center circle, 1 to 6",
+      "narration": "Let's count them. 1, 2, 3, 4, 5, 6. We have 6 butterflies!"
+    },
+    {
+      "visual": "Number sentence: 2 plus 4 equals 6 appears under the center circle",
+      "narration": "2 plus 4 equals 6. When we put the groups together, we get 6!"
+    },
+    {
+      "visual": "1 light butterfly and 4 dark butterflies in bottom circles",
+      "narration": "Your turn! 1 light butterfly and 4 dark butterflies. How many altogether?"
+    }
+  ],
+  "check_question": "1 light butterfly and 4 dark butterflies. How many are there?",
+  "answer": "5 butterflies"
+}
+```

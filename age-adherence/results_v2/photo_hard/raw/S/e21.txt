@@ -1,0 +1,7 @@
+{"concept": "Find a 10 first when adding three numbers", "scenes": [
+{"visual": "Chris with 5 granola bars, 6 boxes of raisins, and 4 cookies on a table", "narration": "Chris bought treats! He got 5 granola bars, 6 boxes of raisins, and 4 cookies."},
+{"visual": "A circle appears around the 6 raisin boxes and 4 cookies", "narration": "Let's look for a 10. 6 and 4 make 10. Let's circle them!"},
+{"visual": "Circled group labeled 10, with 5 granola bars off to the side", "narration": "Now we have a 10. And we have 5 granola bars left."},
+{"visual": "Number sentence 10 + 5 = 15 appears, then 15 treats are counted", "narration": "10 plus 5 equals 15. Chris bought 15 treats!"},
+{"visual": "4 stars, 6 hearts, 3 moons in a row", "narration": "Your turn! Here are 4 stars, 6 hearts, and 3 moons. Circle 10 first. How many shapes?"}
+], "check_question": "4 stars, 6 hearts, and 3 moons. How many shapes in all?", "answer": "13"}

@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Parts and the whole make a number",
+  "scenes": [
+    {
+      "visual": "2 light butterflies in top left circle, 3 dark butterflies in top right circle",
+      "narration": "Look! Here are 2 light butterflies and 3 dark butterflies."
+    },
+    {
+      "visual": "All butterflies move into the center circle, count to 5",
+      "narration": "When we put them together, we get 5 butterflies. 2 plus 3 equals 5."
+    },
+    {
+      "visual": "1 light butterfly in bottom left circle, 3 dark butterflies in bottom right circle",
+      "narration": "Now look at the bottom circles. There is 1 light butterfly here."
+    },
+    {
+      "visual": "All butterflies from bottom circles move into center circle, count to 4",
+      "narration": "And 3 dark butterflies here. Let's put them together."
+    },
+    {
+      "visual": "All 4 butterflies in the bottom center circle",
+      "narration": "1 plus 3 equals 4. The parts make the whole again!"
+    },
+    {
+      "visual": "Empty circles with just the butterfly outlines shown",
+      "narration": "Parts go together to make a whole. Can you show the parts?"
+    }
+  ],
+  "check_question": "If you have 1 butterfly and 3 butterflies, how many in all?",
+  "answer": "4 butterflies"
+}
+```

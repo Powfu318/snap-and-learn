@@ -1,0 +1,41 @@
+{
+  "concept": "Equal means the same amount on both sides",
+  "strategy": "Compare the two sides of each domino. Shade the one where both sides are the same, then write a true number sentence with =.",
+  "problem_taught": "2",
+  "your_turn_problem": "1",
+  "scenes": [
+    {
+      "visual": "3 dominoes in a row. Left domino: 4 dots on the left half, 6 dots on the right half. Middle domino: 4 dots and 4 dots. Right domino: 2 dots and 6 dots.",
+      "on_screen_text": "",
+      "narration": "Here are 3 dominoes. One of them has the same on both sides. Let's find it!"
+    },
+    {
+      "visual": "Left domino zooms in. A bouncing dot counts 4 dots on the left half, then 6 dots on the right half. A red X appears.",
+      "on_screen_text": "4  6",
+      "narration": "The first domino has 4 dots on one side. The other side has 6 dots. 4 and 6 are not the same."
+    },
+    {
+      "visual": "Middle domino zooms in. 4 dots on the left half and 4 dots on the right half are linked by matching lines. A green check appears. Then the right domino (2 dots and 6 dots) gets a red X.",
+      "on_screen_text": "4 = 4",
+      "narration": "The middle domino has 4 and 4. They are the same! The last one has 2 and 6. Not the same."
+    },
+    {
+      "visual": "The middle domino is shaded. Under it the equation 4 = 4 is written, with the equal sign glowing.",
+      "on_screen_text": "4 = 4",
+      "narration": "We shade the middle domino. This sign means equal, or the same as. 4 equals 4. That is a true number sentence!"
+    },
+    {
+      "visual": "Left basket with 3 round fruits and 1 banana. Right basket is empty, with a dotted outline where fruit can go.",
+      "on_screen_text": "= ?",
+      "narration": "Your turn! Look at the fruit in the first basket. Draw the same fruit in the empty basket. Then both baskets are equal!"
+    }
+  ],
+  "check_question": "Draw the same fruit in the empty basket. How many fruit are in each basket now?",
+  "answer": "The child draws a matching group in the right basket and writes a true sentence such as 4 = 4 (the count depends on how the left picture is read).",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "I taught problem 2 because the fruit picture in problem 1 is small and unclear: 3 round fruits plus a banana, with a possible second banana or leaf. The narration does not say a fruit count for problem 1, so that doubt does not affect it. The domino counts match the image: 4 and 6, 4 and 4, 2 and 6."
+  }
+}

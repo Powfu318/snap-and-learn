@@ -1,0 +1,21 @@
+# How Many Apples?
+
+Here's how to explain this to your 6-year-old:
+
+## What We're Learning
+"Today we're going to count and find out **how many apples** there are!"
+
+## How to Do It
+
+1. **Point to each apple** - Start with the first apple on the left
+2. **Count out loud** - Say: "1, 2, 3, 4, 5, 6, 7"
+3. **The last number is the answer** - When you point to the very last apple, that number tells you HOW MANY apples there are in total
+
+## Example
+"When we count all the apples - 1, 2, 3, 4, 5, 6, 7 - the last number we say is **7**. So there are **7 apples**!"
+
+Then they write "**7**" in the blank space where it says "There are ___ apples."
+
+---
+
+**The Magic Trick:** The last number you say when counting tells you the total amount. That's called *cardinality* - but you can just call it "the counting trick!" 🍎

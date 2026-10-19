@@ -1,0 +1,47 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Represent decomposition and composition addition stories to 6 with drawings and equations with no unknown",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "Students solve addition stories about decomposing and composing numbers to 6 using pictures and equations.",
+  "strategy": "decomposition and composition, number sentences, part-whole relationships",
+  "math_words": ["geckos", "spots", "decompose", "equation", "number sentence", "part", "whole"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "3 geckos have black spots, and 3 geckos have no spots. There are 6 geckos.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "gecko (green)",
+          "count": 6,
+          "arrangement": "6 geckos arranged in two rows of 3; top row has geckos with black spots, bottom row has geckos with no spots"
+        }
+      ],
+      "printed_numbers": ["3", "3", "6"],
+      "solution_steps": "Fill in the first equation: 3 + 3 = 6. Fill in the second equation: 6 = 3 + 3",
+      "answer": "6"
+    },
+    {
+      "id": "2",
+      "instruction": "There are 6 monkeys. 4 monkeys are swinging on the tree, and 2 monkeys are taking a nap. Draw a picture to go with the story.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["6", "4", "2"],
+      "solution_steps": "Students draw 6 monkeys (4 swinging, 2 napping). Fill in equations: 6 = 4 + 2 and 4 + 2 = 6",
+      "answer": "6 = 4 + 2 and 4 + 2 = 6"
+    },
+    {
+      "id": "3",
+      "instruction": "Create your own story, and tell your partner. Have your partner draw a picture of your story and create a number sentence to go with the picture.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "Student-created story with partner drawing and number sentence",
+      "answer": "varies"
+    }
+  ],
+  "uncertain": []
+}
+```

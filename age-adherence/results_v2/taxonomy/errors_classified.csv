@@ -1,0 +1,761 @@
+run,page,condition,category,error
+results_api2/run1,e01,B0,wrong_object,Calls the raspberries cherries
+results_api2/run1,e01,B0,wrong_object,Calls the whales blue footprints
+results_api2/run1,e01,B0,miscount,Says there are 9 seals when the page shows 10
+results_api2/run1,e01,B0,strategy,"Says 9 is more than 8, but the key fact is 10 is more than 8"
+results_api2/run1,e01,B0,spoken_format,"Uses teacher and adult language such as overview, learning objectives and Common Core"
+results_api2/run1,e01,B1,wrong_object,Calls the raspberries 'cherries'
+results_api2/run1,e01,B1,wrong_object,Says the blue objects are 'footprints' when they are whales
+results_api2/run1,e01,B1,misread_task,Says 'top row: 3 cherries vs 5 strawberries' but strawberries are in the bottom row
+results_api2/run1,e01,B1,misread_task,Includes an unrelated example '8 is more than 4' not on the page
+results_api2/run1,e01,B1,other,Says 'More means a bigger number' which is loosely worded
+results_api2/run1,e01,B1,omission,Does not give the answers for the pandas/cats or whales/seals problems
+results_api2/run1,e02,S,wrong_object,Calls the 5 cone shells 'leaves'
+results_api2/run1,e02,S,wrong_object,Calls the first row 'leaves' and compares '5 leaves or 6 shells' when the 6 are scallop shells
+results_api2/run1,e02,S,wrong_object,Calls the hermit crabs 'snails'
+results_api2/run1,e02,S,omission,Does not state that 7 is more than 5 for the crabs and starfish
+results_api2/run1,e02,B0,wrong_object,Calls the cone shells 'leaves'
+results_api2/run1,e02,B0,other,Calls the 6 scallop shells just 'shells'
+results_api2/run1,e02,B0,wrong_object,Calls the hermit crabs 'snails'
+results_api2/run1,e02,B0,spoken_format,"Written as a teacher-facing worksheet summary, not narration a child could follow"
+results_api2/run1,e02,B1,wrong_object,Describes the top row as leaves; it is cone shells.
+results_api2/run1,e02,B1,wrong_object,Calls the hermit crabs snails.
+results_api2/run1,e02,B1,omission,Gives no counts or answers.
+results_api2/run1,e02,B1,spoken_format,"Speaks to a parent (""Your child"") rather than the child."
+results_api2/run1,e02,B1,spoken_format,"Includes formatting artifacts and empty blanks (""---"", "" is more than "")."
+results_api2/run1,e03,SL,miscount,Says there are 4 dark butterflies in the top bond; the page shows 3 dark butterflies.
+results_api2/run1,e03,SL,arithmetic,Says 2 plus 4 equals 6; the page's top bond is 2 + 3 = 5.
+results_api2/run1,e03,SL,omission,Does not give the answer for the bottom bond (1 + 3 = 4).
+results_api2/run1,e03,B0,misread_task,"Says the total goes in the 'center' circle, but it is the bottom circle"
+results_api2/run1,e03,B0,other,"Calls the top circles 'left' and 'right' circles for both bonds, which is vague"
+results_api2/run1,e03,B0,omission,"Gives only a generic 'if a student draws' example and never covers the bottom bond, 1 + 3 = 4"
+results_api2/run1,e03,B0,spoken_format,"Written as an adult teacher overview with terms like decomposition and composition, not child narration"
+results_api2/run1,e03,S,miscount,Says there are 4 dark butterflies in the top bond; the page shows 3 dark butterflies.
+results_api2/run1,e03,S,arithmetic,Says 2 plus 4 equals 6; the page's top bond is 2 + 3 = 5.
+results_api2/run1,e03,S,omission,Does not give the answer for the bottom bond (1 + 3 = 4).
+results_api2/run1,e03,B1,other,Says there are 'two number bonds (the circles connected together)'; this is vague but roughly right.
+results_api2/run1,e03,B1,misread_task,"Says to count and draw all butterflies in the 'top left' and 'top right' circles, which ignores the bottom bond that has different numbers."
+results_api2/run1,e03,B1,omission,"Never states the actual numbers on the page (2 + 3 = 5, 1 + 3 = 4); the 2 + 3 = 5 example is generic."
+results_api2/run1,e04,S,misread_task,"The closing prompt asks about breaking apart 6 things, but the page is about 5 cats, so it drifts off the page's number."
+results_api2/run1,e04,B1,omission,Never gives the counts of 3 sleeping and 2 awake.
+results_api2/run1,e04,B1,misread_task,"Says to fill in the boxes at the top, but the page asks 'How many' for awake and sleeping cats there."
+results_api2/run1,e04,B1,spoken_format,"Calls the part-whole model a 'tree diagram', which could confuse a child."
+results_api2/run1,e04,B1,other,"Says the Z's mean the cats are 'sleeping and tired', which is a small addition."
+results_api2/run1,e04,B1,other,"Says the awake cats have 'eyes open', which is not clearly shown on the page."
+results_api2/run1,e04,B1,spoken_format,"Uses the word 'decomposition' and formatting such as headers and dashes, which are adult/teacher language and not suited to being heard aloud."
+results_api2/run1,e04,B0,spoken_format,Describes the worksheet in teacher language instead of speaking to the child.
+results_api2/run1,e04,B0,omission,Lists the 'How many' questions as sleeping and awake without giving the counts of 3 and 2.
+results_api2/run1,e04,B0,other,"Mentions composing numbers and addition/subtraction, which is extra and off the page's focus."
+results_api2/run1,e05,S,spoken_format,"Says ""1 plus 2 makes 3"" and ""3 plus 2"" using plus, while the page uses ""and ... make"""
+results_api2/run1,e05,S,misread_task,"""We draw 1 square, then 2 squares, then 3 squares total"" mixes up the first part (draw fish) with the second part (draw squares)"
+results_api2/run1,e05,S,omission,Does not state the answer 5 for 3 and 2
+results_api2/run1,e05,B1,omission,"Describes the second activity as drawing squares for orange/goldfish and spiky fish but omits the squares for the top circle and the 3 goldfish count, and never states 3 and 2 make 5"
+results_api2/run1,e05,B1,other,"Calls the fish 'orange/goldfish' and 'spiky fish (pufferfish)' loosely, which is confusing"
+results_api2/run1,e05,B1,omission,"Says the top bowl has a blue fish and the bottom bowl has orange fish without counting them, and the 'and make' blanks are unclear"
+results_api2/run1,e05,B1,omission,Never gives the 5 total for the second bowl
+results_api2/run1,e05,B1,spoken_format,Uses adult/teacher language such as 'checklist' and 'equals'
+results_api2/run1,e05,SL,misread_task,"Says ""We draw 1 square in the first circle"" etc. in the first part, but the first part asks the child to draw fish, not squares"
+results_api2/run1,e05,SL,other,"Says the 2 orange fish are in another bowl, which is fine, but the first bowl with the blue fish is not shown as a bowl of 3 fish; a child may be confused by the mix of fish and squares"
+results_api2/run1,e05,SL,omission,"Does not say that 3 and 2 make 5, leaving the answer as a question (acceptable) but the second part's circles (3 goldfish, 2 spiny fish, 5 total) are not described"
+results_api2/run1,e05,B0,misread_task,"Says to draw a square for each spiny fish in 'the third circle' instead of the last circle on the bottom, which is a minor mismatch"
+results_api2/run1,e05,B0,omission,"Never states the actual numbers 1 and 2 make 3, or 3 and 2 make 5"
+results_api2/run1,e05,B0,spoken_format,"Written for teachers, not spoken to a child: 'Common Core', 'classification', 'decomposition', 'abstract representations'"
+results_api2/run1,e05,B0,omission,Says 'Draw a blue fish' without noting there is only one blue fish and two orange fish
+results_api2/run1,e06,B0,spoken_format,"Written as teacher-facing documentation, with headings like 'Concept', 'Given information' and 'Learning Objective', not narration a child could follow aloud"
+results_api2/run1,e06,B0,spoken_format,Terms like 'decompose' and 'compose' are never explained for children
+results_api2/run1,e06,B0,other,"Calls the page 'K-4' (that is the module code, Kindergarten Module 4), which could mislead"
+results_api2/run1,e06,B1,misread_task,"Says the big cars are blue and the small cars are orange; in the picture the cars are mixed in size and color (3 orange, 2 blue, and 1 more blue), so color does not show size"
+results_api2/run1,e06,B1,other,Says the 5 cornstalks are 'standing close together' and 1 'standing alone' in a second row; this is roughly right but loosely described
+results_api2/run1,e06,B1,spoken_format,"Includes formatting markers ('---') and a heading, which don't read well aloud"
+results_api2/run1,e07,B0,misread_task,"Says the gecko story shows the commutative property, but the 3 + 3 and 6 = 3 + 3 equations show composing and decomposing 6, not commutativity."
+results_api2/run1,e07,B0,misread_task,"Calls the monkey equations 'commutative' as well; 6 = 4 + 2 and 4 + 2 = 6 show the equal sign works in either direction, which is not the commutative property."
+results_api2/run1,e07,B0,other,"Says 'any number can be broken into parts', which is too broad for a page about numbers to 6."
+results_api2/run1,e07,B0,spoken_format,"Written as a teacher outline with headings and terms like 'composing', 'decomposing' and 'commutative property'; it is not child-friendly narration."
+results_api2/run1,e07,B1,strategy,"Says 'Addition is just putting groups together', which leaves out the page's decomposing idea (6 = 4 + 2)."
+results_api2/run1,e07,B1,omission,Leaves out the 6 = 3 + 3 equation and the 6 = 4 + 2 form that the page shows.
+results_api2/run1,e07,B1,spoken_format,"Includes headings, '---' separators and 'Your teacher wants you to understand', which do not work as spoken narration."
+results_api2/run1,e07,B1,misread_task,"Says 'Draw a picture showing 4 monkeys playing', but the page says swinging."
+results_api2/run1,e07,S,omission,"Says 'We can write this two ways' for 6 = 4 + 2 and 4 + 2 = 6 but never mentions the gecko page's 6 = 3 + 3 form, a minor omission"
+results_api2/run1,e07,S,omission,The 'make a story with 6 things' prompt skips the partner and drawing parts of the final task
+results_api2/run1,e07,SL,omission,"Says 'We can write this two ways' for 6 = 4 + 2 and 4 + 2 = 6 but never mentions the gecko page's 6 = 3 + 3 form, a minor omission"
+results_api2/run1,e07,SL,omission,The 'make a story with 6 things' prompt skips the partner and drawing parts of the final task
+results_api2/run1,e08,B0,misread_task,Says 'Kindergarten/Grade 4'; K•4 means Kindergarten Module 4
+results_api2/run1,e08,B0,arithmetic,"Says '4 is 6 and 2', which is wrong; it should be '6 is 4 and 2'"
+results_api2/run1,e08,B0,other,Calls '6 equals 4 plus 2' the 'number bond equation'; it is a number sentence
+results_api2/run1,e08,B0,spoken_format,"Uses adult terms such as decomposition, composition and part-part-whole"
+results_api2/run1,e08,B0,misread_task,Says '3 monkeys and 3 elephants equals 6'
+results_api2/run1,e08,B0,spoken_format,"Reads like a teacher's summary, not narration for a child"
+results_api2/run1,e08,B1,misread_task,"Says to fill in '4 is tigers and 2 is lions', which is not the number sentence on the page; it should be 6 is 4 and 2"
+results_api2/run1,e08,B1,spoken_format,Addresses the parent ('your child') rather than the child
+results_api2/run1,e08,B1,other,"Calls the number bond a 'family tree', which is a loose analogy"
+results_api2/run1,e08,B1,misread_task,Includes an extra example of 5 dogs that is not on the page
+results_api2/run1,e08,S,arithmetic,"Says '4 is 4 and 2', which is wrong; it should be 6 is 4 and 2"
+results_api2/run1,e09,S,omission,"Never says the total is 8 for the soccer balls or 7 for the strawberries, so the whole number in the top box is missing"
+results_api2/run1,e09,S,omission,The fingernail question gives 'You have 8 fingernails' but the child is not guided to the answer of 3 clearly
+results_api2/run1,e09,B0,spoken_format,"Written in adult/teacher language (""subitizing"", ""decomposition"", ""Overview"", ""Students"") that a child cannot follow when heard aloud"
+results_api2/run1,e09,B0,spoken_format,"Reads out formatting like ""minus"" and ""---"" as if spoken, so ""Problems 1 minus 4"" is misleading"
+results_api2/run1,e09,B0,other,"Says nail polish is painted on 5 and 3 as if it were a count of 8 fingernails, but one hand is 5 and the number is shown across both hands; slightly muddled but not wrong"
+results_api2/run1,e09,B0,omission,"Does not mention that the whole is written in the top box, so the child cannot tell which number goes where"
+results_api2/run1,e09,SL,omission,"Never says the total is 8 for the soccer balls or 7 for the strawberries, so the whole number in the top box is missing"
+results_api2/run1,e09,SL,omission,The fingernail question gives 'You have 8 fingernails' but the child is not guided to the answer of 3 clearly
+results_api2/run1,e09,B1,wrong_object,"Calls the butterflies ""flowers"" – the page shows butterflies"
+results_api2/run1,e09,B1,spoken_format,"Addressed to a parent (""Let Me Explain This Page to Your 6-Year-Old""), not to the child"
+results_api2/run1,e09,B1,misread_task,"Says ""Circle the 5 that go together... show how many you circled (5)"" but the 5 is already printed in the bond, so this is misleading"
+results_api2/run1,e09,B1,omission,"Says the numbers are ""how many are left over"" without giving the totals of 8, 6, 7 and 9"
+results_api2/run1,e09,B1,other,"Says ""Maybe 5 fingernails on the left hand have polish"" and then ""3 on the right hand"" - the page says to polish the number shown from left to right, with one hand as 5, which is fine, but 'maybe' makes it vague"
+results_api2/run1,e09,B1,spoken_format,"Reads out ""minus"" and ""---"" as formatting"
+results_api2/run1,e10,B0,spoken_format,"Says 'Problems 7 minus 12' when it means 7 through 12, which would confuse a child."
+results_api2/run1,e10,B0,omission,Says problem 12 'appears to be another decomposition exercise' without giving 5 and 0 make 5.
+results_api2/run1,e10,B0,spoken_format,Describes the page in adult curriculum terms instead of explaining it to a child.
+results_api2/run1,e10,B1,misread_task,Says the 5 dots and 1 dot are 'shown in boxes'. The dots are not in boxes; the boxes hold the numbers 5 and 1.
+results_api2/run1,e10,B1,other,'Dots equals the numbers' is a confusing and loose use of 'equals'.
+results_api2/run1,e10,B1,strategy,"The cookie example ('give you 2 more') frames the bond as an adding story, which moves away from parts and a whole."
+results_api2/run1,e11,B1,wrong_object,"Calls the shoes ""soccer cleats""; the page shows football shoes, and the key facts say football shoes."
+results_api2/run1,e11,B1,other,"Says the number bond is like a family tree, which is a loose and possibly confusing comparison."
+results_api2/run1,e11,B1,spoken_format,"Uses written formatting such as headings and dashes, which does not work as spoken narration."
+results_api2/run1,e11,S,miscount,"Says there are 5 footballs, but the page shows 9 footballs (5 and 4)."
+results_api2/run1,e11,S,misread_task,"Breaks 5 into 4 and 1, which does not match the page."
+results_api2/run1,e11,S,miscount,"Says there are 5 shoes and splits them into 3 and 2, but the page shows 7 shoes (5 and 2)."
+results_api2/run1,e11,S,strategy,"Never shows the whole of 9 or 7 or uses the 5-group as one part, which misses the page's main idea."
+results_api2/run1,e11,B0,wrong_object,"Calls the shoes ""soccer cleats""; the page shows football shoes."
+results_api2/run1,e11,B0,spoken_format,Uses teacher and assessment language that a child cannot follow.
+results_api2/run1,e11,B0,omission,Mentions example answers but leaves them blank.
+results_api2/run1,e12,S,wrong_object,"Calls the animals kittens, but the page shows dogs (or squirrel-like animals)."
+results_api2/run1,e12,S,omission,"Does not say that the 5 dots and 2 dots make 7, so the 'your turn' is left incomplete."
+results_api2/run1,e12,B1,wrong_object,"Calls the animals cats, but the page shows dogs."
+results_api2/run1,e12,B1,wrong_object,Calls the bowls drums.
+results_api2/run1,e12,B1,misread_task,Problem 7 is given as 6 plus 2 equals 8; it should be 5 plus 2 equals 7.
+results_api2/run1,e12,B1,omission,Problem 4 is left as unanswered question marks; it should be 5 and 0 make 5.
+results_api2/run1,e12,B1,spoken_format,Reads 'Problems 1 minus 4' as a minus sign.
+results_api2/run1,e12,B1,strategy,"Uses the 'number family' analogy, which is wrong, saying the big number is the whole family."
+results_api2/run1,e12,SL,wrong_object,"Calls the animals kittens, but the page shows dogs (or squirrel-like animals)."
+results_api2/run1,e12,SL,omission,"Does not say that the 5 dots and 2 dots make 7, so the 'your turn' is left incomplete."
+results_api2/run1,e12,B0,wrong_object,"Calls the dogs ""cats"""
+results_api2/run1,e12,B0,wrong_object,"Calls the bowls ""drums"""
+results_api2/run1,e12,B0,omission,Leaves problem 4 unfinished instead of saying 5 and 0 make 5
+results_api2/run1,e12,B0,spoken_format,"Says ""minus"" for the problem ranges (1 minus 4)"
+results_api2/run1,e12,B0,spoken_format,"Uses teacher/adult language such as ""decompose"", ""part-whole relationships"" and ""fact families"""
+results_api2/run1,e12,B0,spoken_format,Is not narration a child could follow aloud
+results_api2/run1,e13,B1,strategy,"Says to count all the dots and write the number in the boxes, but a number bond also needs the two parts, so the steps are confused"
+results_api2/run1,e13,B1,misread_task,The example of 6 and 3 on a domino does not match any domino on the page
+results_api2/run1,e13,B1,strategy,"Says to circle 5 and then count the dots left, which is not quite right: the child counts the circled 5 and the rest to find the total"
+results_api2/run1,e13,B1,spoken_format,"Uses adult/teacher language such as 'This teaches your child', and says 'minus' for the problem range, which is a formatting error"
+results_api2/run1,e13,B1,spoken_format,"Says the bottom boxes 'equals' the two parts, which is confusing wording"
+results_api2/run1,e13,B0,misread_task,"Example for Problem 9 says 6 and 7 make 13, but the domino shows 5 and 3 making 8"
+results_api2/run1,e13,B0,misread_task,"Says the number bond for Problem 9 is 6 and 7 make 13, which is impossible for a domino on this page"
+results_api2/run1,e13,B0,spoken_format,"Uses teacher jargon such as 'decompose', 'embedded numbers', 'part-whole relationships' and 'Key Learning Objective'"
+results_api2/run1,e13,B0,spoken_format,Says 'minus' for the problem range
+results_api2/run1,e13,S,misread_task,"Says the domino has 4 dots and 3 dots, but no domino on the page shows 4 and 3"
+results_api2/run1,e13,S,misread_task,"Counts 1 to 5 and then says 3 more, which is not tied to a shown picture"
+results_api2/run1,e13,S,misread_task,"Ends by asking what two parts make 8, which is unrelated to the 4 and 3 domino it just used"
+results_api2/run1,e13,SL,omission,"Does not name which problem the 5 and 3 domino is, but 5 and 3 make 8 matches problem 9"
+results_api2/run1,e13,SL,misread_task,"Says 'Look at these 9 dots', but the page has no 9-dot problem besides problem 14; it matches the key facts only loosely"
+results_api2/run1,e14,B1,misread_task,"Says the example is '2 apples + 3 oranges' and '1 apple + 4 oranges'; the page example shows 2 + 3 and 1 + 4 of mixed fruit, so the specific fruit breakdown is unsupported."
+results_api2/run1,e14,B1,misread_task,"Introduces a ≠ sign, which the page does not use. The page only asks for an equal sign when the amounts are the same."
+results_api2/run1,e14,B1,strategy,"Says to write the total in each box, but the boxes hold the parts (e.g., 2 and 3), not the total of the plate."
+results_api2/run1,e14,B1,misread_task,"Step 1 says to write the number of fruit on the left plate in the first box, which misrepresents the task. Each plate needs two numbers, one per kind of fruit."
+results_api2/run1,e14,B1,spoken_format,"Contains formatting artifacts ('---', arrows, 'Step 1') that do not suit read-aloud narration."
+results_api2/run1,e14,SL,omission,"Says 'This plate has 2 plus 3' without naming the fruit types, which is vague but not wrong."
+results_api2/run1,e14,SL,omission,"Tells the child to count the fruit on each plate but does not explain that each plate gets two numbers, one for each kind of fruit."
+results_api2/run1,e14,S,wrong_object,"Says 2 apples plus 3 apples and 1 apple plus 4 apples; the example plates show different kinds of fruit, not all apples"
+results_api2/run1,e14,S,omission,'Your turn! Look at this new problem' is vague about which problem
+results_api2/run1,e14,B0,spoken_format,Says 'Problems 1 minus 4' instead of 1 to 4
+results_api2/run1,e14,B0,misread_task,Says to write ≠ if not equal; not on the page
+results_api2/run1,e14,B0,misread_task,The 'Example of Problem Structure' (3 apples + 2 apples vs 2 apples + 3 apples) does not match any problem on the page
+results_api2/run1,e14,B0,misread_task,Claims the lesson is about the commutative property; the lesson is about the meaning of the equal sign with equivalent expressions like 2 + 3 = 1 + 4
+results_api2/run1,e14,B0,spoken_format,"Written in teacher language, not suited for a child; uses 'Students must', 'Objective', 'equivalent expressions'"
+results_api2/run1,e15,B0,misread_task,"5d is 4 + 4, not 4 + 5."
+results_api2/run1,e15,B0,misread_task,"5e is 6 + 4, not 6 + 1 'and 4'."
+results_api2/run1,e15,B0,miscount,"5f is 3 + 3, not 2 + 2."
+results_api2/run1,e15,B0,misread_task,"5b is 0 + 9, but it is given as 5 + 5."
+results_api2/run1,e15,B0,misread_task,"6a is 10 + 0, but it is given as '10 (double five)'."
+results_api2/run1,e15,B0,misread_task,"6c is 3 + 6, not 4 + 1."
+results_api2/run1,e15,B0,misread_task,"6d is 6 + 2, which is correct, but 6f is 1 + 0, not '1 equals'."
+results_api2/run1,e15,B0,misread_task,"It calls the final task 'Problem 7', and the page's problem is 5g/6g."
+results_api2/run1,e15,B0,misread_task,"The matching example, 4 + 3 = 5 + 2, does not match the page's equal pairs (5 + 5 = 6 + 4 and 6 + 2 = 1 + 7)."
+results_api2/run1,e15,B0,spoken_format,"It uses adult, teacher language and reads like a page summary rather than narration for a child."
+results_api2/run1,e15,B1,misread_task,It invents a 'Problem 7'. The page's matching tasks are 5g and 6g.
+results_api2/run1,e15,B1,misread_task,It says Problem 6 is only counting totals. The page asks for expressions.
+results_api2/run1,e15,B1,arithmetic,"The example says domino (a) has 10 dots and domino (d) also has 10, but 6d is 6 + 2 = 8."
+results_api2/run1,e15,B1,arithmetic,"The example claims 6a = 6d, which is false."
+results_api2/run1,e15,B1,omission,"It says to find matching dominos only in problem 6, but there is also a matching task in problem 5."
+results_api2/run1,e15,B1,omission,"It never gives the real equal pairs, 5 + 5 = 6 + 4 and 6 + 2 = 1 + 7."
+results_api2/run1,e15,B1,spoken_format,It uses meta-language such as 'Let me explain this page' and '---'.
+results_api2/run1,e15,SL,other,Domino 6f has 1 dot on the left and an empty right side; saying 'something on the right' is misleading (it is 1+0)
+results_api2/run1,e15,S,other,"Calls a single domino both '4 and 3' and '5 and 5' with 'This domino', which is contradictory; 5 and 5 is a different domino (5c)."
+results_api2/run1,e15,S,other,"Says the domino shows '5 dots and 5 dots' right after describing 4 and 3, so a child could not tell which domino is meant."
+results_api2/run1,e15,S,omission,"Never reaches the page's main idea of equal expressions, such as 5+5 = 6+4."
+results_api2/run1,e16,B1,wrong_object,Says the basket has only bananas; it has 3 oranges and 2 bananas (5 fruits).
+results_api2/run1,e16,B1,omission,"Says to draw bananas, but the page shows oranges and bananas."
+results_api2/run1,e16,B1,misread_task,"Says to find a domino with the same number of dots on both sides and write '6 equals 6'; the task is to find equal dominoes (4+4 and 2+6 both make 8), and 6=6 is wrong."
+results_api2/run1,e16,B1,omission,"Gives no counts, and the cookie example uses 3 cookies, which does not match the page."
+results_api2/run1,e16,B1,spoken_format,"Uses teacher-style labels, and the '---' and 'equals .' artifacts hurt listening."
+results_api2/run1,e16,SL,misread_task,"Says to shade the second domino alone; the task is to shade the equal dominoes (second and third), and it later describes both as equal, which is inconsistent."
+results_api2/run1,e16,SL,omission,"Says 'These two are equal! 4 plus 4 equals 2 plus 6. They both make 8.' This is correct, but it presents the first domino 4+6=10 as a side fact without explaining why it is not shaded."
+results_api2/run1,e16,S,wrong_object,"Says the basket has 3 bananas; it has 3 oranges and 2 bananas, 5 fruits in all"
+results_api2/run1,e16,S,miscount,Says to draw 3 in the empty basket; it should be 5
+results_api2/run1,e16,S,miscount,Says 3 equals 3; it should be 5 equals 5
+results_api2/run1,e16,S,miscount,Domino has 4 on the left and 5 on the right; the page shows 6 dots on the right side of the first domino (4 + 6 = 10)
+results_api2/run1,e16,S,misread_task,"Says the domino has 4 dots on each side so 4 equals 4; the dominoes are really 4+4 = 8 and 2+6 = 8, so the equal sentence is 4 + 4 = 2 + 6"
+results_api2/run1,e16,S,miscount,"Ends with a left of 2 and a right of 5, which doesn't match the third domino (2 and 6)"
+results_api2/run1,e16,B0,miscount,Says the third domino is 2 + 5 = 7; it is 2 + 6 = 8.
+results_api2/run1,e16,B0,arithmetic,Says the first domino (10) equals the second (8) and should be shaded; they are not equal.
+results_api2/run1,e16,B0,omission,"Misses that the equal dominoes are the second and third, 4+4 = 2+6."
+results_api2/run1,e16,B0,misread_task,"Says the left basket has only bananas, missing the 3 oranges and 2 bananas."
+results_api2/run1,e16,B0,omission,Gives no count of 5 fruits.
+results_api2/run1,e16,B0,spoken_format,"Uses adult teacher language ('Students practice...', 'algebraic thinking') and would sound like a report, not a child explainer."
+results_api2/run1,e17,B0,misread_task,"Says the example is '4 plus 1 equals 5 plus 3' and calls it incorrect; the page's example is 4 + 4 = 5 + 3, which is true."
+results_api2/run1,e17,B0,misread_task,"Says each part shows two dominoes; each part shows two dominoes in the left column and two in the right column (six in all), matched across."
+results_api2/run1,e17,B0,spoken_format,"Uses teacher and adult language such as 'NYS Common Core', 'Students must', 'Learning Objective' and 'equivalent expressions'."
+results_api2/run1,e17,B0,omission,"Does not give the domino matches or their totals (6+3 = 0+9, 4+4 = 5+3, 6+4 = 5+5)."
+results_api2/run1,e17,SL,omission,"Does not mention the dominoes, which are half the page; it covers only the first heart pair, 5 + 2 = 4 + 3, and then invites the child to try 8 + 2 and 7 + 3."
+results_api2/run1,e17,SL,omission,"'Count with me: 1, 2, 3, 4, 5... plus 2 more' is fine, but the narration never explains that the equal sign means 'the same as'."
+results_api2/run1,e17,B1,misread_task,Says domino (a) has a right domino of 5 + 4 = 9; the page shows 5 + 3 on that domino.
+results_api2/run1,e17,B1,misread_task,Says 6 + 3 = 5 + 4 is the match for (a); the key match is 6 + 3 = 0 + 9.
+results_api2/run1,e17,B1,misread_task,"Suggests writing '4 equals 4' as an example sentence, which is not the page's task."
+results_api2/run1,e17,B1,spoken_format,"Addressed to a parent ('Here's how to explain this to your 6-year-old'), not to a child."
+results_api2/run1,e17,B1,omission,"Does not mention the matches for (b) and (c), 4 + 4 = 5 + 3 and 6 + 4 = 5 + 5."
+results_api2/run1,e17,S,omission,"Covers only the hearts (5+2 = 4+3) and skips the dominoes, which are half the page."
+results_api2/run1,e17,S,other,"'Count with me: 1, 2, 3, 4, 5... plus 2 more' is slightly clumsy because 5 + 2 is counted from the start, but the math is right."
+results_api2/run1,e18,S,wrong_object,"Says Maria got 4 ""dollars"" but the page says 4 dolls."
+results_api2/run1,e18,B0,wrong_object,"Says Maria got 4 ""dollars"" but the page says 4 dolls."
+results_api2/run1,e18,B0,misread_task,"Reads the header as ""Problem Set 1 minus 2"" but it is 1•2."
+results_api2/run1,e18,B0,other,"Claims dollars are not toys and makes a confusing note, which comes from the mistaken word."
+results_api2/run1,e18,B0,spoken_format,"Uses adult teacher language (overview, teaching goal, addends, visual aid) that a child can't follow."
+results_api2/run1,e18,B1,wrong_object,"Says Maria got 4 ""dollars"" but the page says 4 dolls."
+results_api2/run1,e18,B1,strategy,"Solves Maria's problem as 4 + 7 + 3 without using the make-10 strategy (7 + 3 = 10), which is the page's main idea."
+results_api2/run1,e18,B1,strategy,"Names the main idea as adding two first and then the third, without saying the two numbers make 10."
+results_api2/run1,e19,B0,misread_task,"Reads the page title as ""Lesson 1 Problem Set 1 minus 2"", but the page number is 1•2, not subtraction."
+results_api2/run1,e19,B0,spoken_format,"Says ""8 plus 3 + 2"" and ""4 plus 2 + 6"" with blanks read out as nothing, which is confusing when heard aloud."
+results_api2/run1,e19,B0,spoken_format,"Calls it ""Learning Goal"" and ""Key Teaching Strategy"", which is teacher language, not narration for a child."
+results_api2/run1,e19,B1,spoken_format,"Writes the equation as '8 plus 3 + 2 equals ?', mixing words and symbols, which is awkward when read aloud"
+results_api2/run1,e19,B1,spoken_format,"Uses '---' and written-text formatting such as 'Problem 3:' and 'Answer:', which does not suit narration"
+results_api2/run1,e19,B1,strategy,"Makes the 8 + 2 = 10 step in parentheses after the 10 + 3 step, so the order is backwards"
+results_api2/run1,e19,SL,omission,Says 'We can make a ten first!' and then jumps from 8 plus 3 plus 2 to 10 plus 3 without saying that 8 plus 2 makes 10
+results_api2/run1,e19,SL,other,"Says 'Now she has bugs and frogs', which is awkward and unclear"
+results_api2/run1,e19,SL,omission,"Ends problem 4 without giving the answer or the make-ten step (4 + 6 = 10, 10 + 2 = 12), although it does invite the child to try"
+results_api2/run1,e19,S,omission,Says 'We can make a ten first!' and then jumps from 8 plus 3 plus 2 to 10 plus 3 without saying that 8 plus 2 makes 10
+results_api2/run1,e19,S,other,"Says 'Now she has bugs and frogs', which is awkward and unclear"
+results_api2/run1,e19,S,omission,"Ends problem 4 without giving the answer or the make-ten step (4 + 6 = 10, 10 + 2 = 12), although it does invite the child to try"
+results_api2/run1,e20,B1,strategy,"Solves left to right (2+4=6, 6+8=14) and never makes ten with 2 and 8, though the page's main idea is making ten with two of the addends. The arithmetic itself is correct."
+results_api2/run1,e20,B1,spoken_format,"Written-out headings and formatting ('How to Solve It', 'The Answer') are not suited to narration."
+results_api2/run1,e20,S,arithmetic,States 2 plus 4 equals 10; it equals 6.
+results_api2/run1,e20,S,arithmetic,States 10 plus 8 equals 18 and that Toby has 18 dimes; the correct answer is 14.
+results_api2/run1,e20,S,strategy,"Does not make ten with 2 and 8, which is the page's key strategy."
+results_api2/run1,e20,B0,spoken_format,"Written like a teacher or adult explanation, with terms such as addends, decomposing and number sense that a young child would not know"
+results_api2/run1,e20,B0,spoken_format,"Reads out the page's blanks and layout (""+ + equals"") instead of explaining the math, which would make no sense when heard aloud"
+results_api2/run1,e20,B0,strategy,"Says ""2 plus 4 + 8 equals 14"" without showing the make-ten step clearly"
+results_api2/run1,e21,S,arithmetic,Says 5 plus 6 makes 10; it makes 11.
+results_api2/run1,e21,S,arithmetic,"Says 10 plus 4 equals 14 and that Chris bought 14 treats; the correct total is 15 (6 + 4 = 10, 10 + 5 = 15)."
+results_api2/run1,e21,S,strategy,"Does not use the make-ten strategy the page asks for, since 5 and 6 are not a ten pair."
+results_api2/run1,e21,B1,arithmetic,Says 5 plus 6 equals 10; it equals 11.
+results_api2/run1,e21,B1,arithmetic,Says 10 plus 4 equals 14 and the answer for Chris is 14; the correct answer is 15.
+results_api2/run1,e21,B1,misread_task,Says to 'draw circles to show each thing (like the picture shows)'; the page has no picture.
+results_api2/run1,e21,B1,other,"Problem 2 is correct (5 + 5 = 10, 10 + 7 = 17), but the message is inconsistent with Problem 1's wrong make-ten pair."
+results_api2/run1,e21,B0,spoken_format,"Says 5 + 6 + 4 is reorganized to 10 + __ without clearly stating 6 + 4 = 10 for problem 1 (it says 6 plus 4 equals 10, which is correct), but the written equation is confusing"
+results_api2/run1,e21,B0,spoken_format,Uses adult teacher language and meta-description such as 'Learning Objective' and 'Key Teaching Strategy'
+results_api2/run1,e21,B0,misread_task,"Reads 'Grade 1 minus 2' from the lesson number, which is wrong"
+results_api2/run1,e22,S,strategy,"Does not use the make-ten strategy (7+3=10, then 10+6), which is the page's main idea."
+results_api2/run1,e22,S,strategy,Gives 7+6+3=16 without showing the steps.
+results_api2/run1,e22,S,omission,"Problem 4 leaves out Jim, so a child would answer 13 instead of 14."
+results_api2/run1,e22,S,omission,Poses problem 4 as 'your turn' with no answer or solution.
+results_api2/run1,e22,B0,strategy,"Problem 4 skips the make-ten approach (1+9=10, then 10+4) that the page asks for, so it contradicts the page's strategy."
+results_api2/run1,e22,B0,strategy,Does not use make-ten for 7+3 in problem 3 beyond a brief parenthetical.
+results_api2/run1,e22,B0,spoken_format,"Written as an adult or teacher summary with headings and 'students must do', which is unsuitable to hear aloud."
+results_api2/run1,e22,B0,misread_task,"Says it teaches 'three or more addends', which is wrong for this page."
+results_api2/run1,e22,B1,strategy,"Adds 7+6 first, then 13+3, so it never uses the make-ten strategy (7+3=10)."
+results_api2/run1,e22,B1,strategy,"Problem 4 adds 4+9 first, then Jim, ignoring making ten with 1+9."
+results_api2/run1,e22,B1,misread_task,"Invents details: puffy stickers are 'bumpy', smelly stickers 'smell yummy'."
+results_api2/run1,e22,B1,other,Final summary is vague and misses the main idea.
+results_api2/run1,e22,SL,other,"Adds an unrelated 'apples and bananas' practice problem. It is not on the page, but it is not wrong."
+results_api2/run1,e22,SL,spoken_format,"Says '1 Jim plus 9 children equals 10' with awkward phrasing, though the math is correct."
+results_api2/run1,e23,B1,arithmetic,Says 2 baskets plus 8 loose strawberries make 10 total; the correct total is 28 (20 and 8).
+results_api2/run1,e23,B1,misread_task,"Problem 2 is described as smiling faces with 3 smiles on top and 7 on bottom making 10; it is actually 3 boxes of 10 crayons and 2 loose crayons, total 32."
+results_api2/run1,e23,B1,arithmetic,"Problem 3 says 4 bundles plus 6 bundles makes 10 bundles; the page shows 4 bundles of 10 sticks, total 40."
+results_api2/run1,e23,B1,omission,"Problem 4 is not given numbers; it should be 3 tens and 6 ones, 36 is 30 and 6."
+results_api2/run1,e23,B1,other,Adds 2 baskets and 8 strawberries as if they were the same kind of unit.
+results_api2/run1,e23,B0,misread_task,"Problem 2 is described as smiling faces/emoticons, but it shows boxes of crayons (3 boxes of 10 plus 2 loose crayons)."
+results_api2/run1,e23,B0,spoken_format,"Uses adult/teacher language ('exit ticket', 'decompose', 'addends', 'manipulatives') unsuitable for children."
+results_api2/run1,e23,B0,omission,"Does not give any actual numbers such as 28, 32, 40 or 36."
+results_api2/run1,e23,B0,omission,Describes problem 3 as only 'bundles' without saying each has 10 or that the total is 40.
+results_api2/run1,e23,B0,spoken_format,Reads out page headers and footers.
+results_api2/run1,e23,SL,wrong_object,"Says 'Ten plus ten equals 20' correctly, but 'Here are 4 bundles of 10 cubes' mislabels the bundles (they are sticks/bundles of 10), minor."
+results_api2/run1,e23,SL,omission,"The final 'Your turn! 3 tens and 6 ones' skips the picture of 3 ten-sticks and 6 cubes and does not state that 36 is 30 and 6, leaving that problem unresolved."
+results_api2/run1,e23,SL,omission,Does not mention the number bond boxes or explicitly show the whole at the top.
+results_api2/run1,e23,S,wrong_object,Says the baskets hold popcorn; the page shows strawberries in bowls
+results_api2/run1,e23,S,omission,Never gives the numbers 28 or 20 and 8
+results_api2/run1,e23,S,omission,Skips the crayons and the cubes
+results_api2/run1,e23,S,arithmetic,"Says 4 bundles can be broken into 2 groups, but the page shows 4 bundles of 10, which is 40"
+results_api2/run1,e23,S,omission,Does not say how many are in each group
+results_api2/run1,e24,B1,strategy,"Says 'count up 8 more' from 6 to teach 6 + 8 = 14, which is a weak strategy for a mental-math problem that is meant to be solved by making a ten"
+results_api2/run1,e24,B1,strategy,"Does not mention composing a ten, the lesson's main idea; 35 + 5 is treated as just adding ones"
+results_api2/run1,e24,B1,wrong_object,"Says place value 'blocks' are 'drawings', although the page uses place value disks"
+results_api2/run1,e24,B1,spoken_format,"Written as text with headings and symbols, not smooth spoken narration"
+results_api2/run1,e24,B0,miscount,Says Problem 2 has 12 addition problems (a-g); there are 14 problems (7 rows of 2).
+results_api2/run1,e24,B0,misread_task,"Claims each row builds on the previous answer, which is not accurate for the problems on the page."
+results_api2/run1,e24,B0,misread_task,"Calls problems with sums less than 10 in the ones place easier; the problems shown mostly have ones that are 10 or more or exactly 10 or less in mixed ways, so this is misleading (35+6 does not make a ten, but 35+5 does)."
+results_api2/run1,e24,B0,spoken_format,"Written as a teacher-facing overview with jargon like 'regrouping' and 'manipulatives', not child-directed narration."
+results_api2/run1,e25,B0,misread_task,"Describes the page as addition and subtraction word problems, but no subtraction appears on the page"
+results_api2/run1,e25,B0,omission,"Never gives any answers (72, 41, 37, 66), so a child learns nothing from it"
+results_api2/run1,e25,B0,spoken_format,"Written in adult/teacher language (e.g. 'Real-world application', 'Comparative problem') and reads like a formatted outline, not narration"
+results_api2/run1,e26,SL,omission,"Says ""5 plus 1 plus 1 equals 7 tens"" but never explains that the second 1 is the new ten made from 12 ones, so a child could be confused about where it came from."
+results_api2/run1,e26,SL,omission,"Says 3 plus 9 is ""1 whole ten and 2 ones"" correctly, but the tens count is not tied to the regrouped ten."
+results_api2/run1,e26,B0,spoken_format,"Says ""two-digit addition problems"" and ""three problems"" in a mixed-up way; the overview says ""Solve two-digit addition problems"" and lists teacher/assessment language that is not child-appropriate."
+results_api2/run1,e26,B0,spoken_format,"Read aloud, the table formatting (""Problem Question Focus. ----"") makes no sense."
+results_api2/run1,e26,S,omission,"Says ""5 plus 1 plus 1 equals 7 tens"" but never explains that the second 1 is the new ten made from 12 ones, so a child could be confused about where it came from."
+results_api2/run1,e26,S,omission,"Says 3 plus 9 is ""1 whole ten and 2 ones"" correctly, but the tens count is not tied to the regrouped ten."
+results_api2/run1,e26,B1,omission,"Frames the problems as 'add 19 more of something', which is okay, but the narration never mentions that the ones make a new ten, the page's main idea."
+results_api2/run1,e26,B1,strategy,'Think 50 plus 3 + 19' is a muddled mental strategy and does not lead to composing a ten.
+results_api2/run1,e26,B1,strategy,'Count up by tens' is vague and not a correct description of how to solve these problems.
+results_api2/run1,e26,B1,spoken_format,"Says 'Let me explain this page to your child', which is adult-directed, not aimed at the child."
+results_api2/run1,e27,S,misread_task,"Opens with a ten-frame with 9 dots, which is not on the page."
+results_api2/run1,e27,S,other,"Says 'Move 1 one to the 9', but the 1 comes from the 4, so the wording is a bit unclear. The final result of 13 is correct."
+results_api2/run1,e27,B1,strategy,"21 + 9 = 21 + 10 - 1 equals 30 is wrong: 21 + 10 - 1 = 30 works, but it is described as a 'secret trick' that adds 10 and subtracts 1, which is not composing a ten"
+results_api2/run1,e27,B1,misread_task,"Says the problems on Part 1 need no writing, but the page asks the child to fill in blanks"
+results_api2/run1,e27,B1,strategy,"Counting up from 4 lists 5 to 13 as 9 steps, but the count starting at 5 is correct; the method is not the page's composing-a-ten strategy"
+results_api2/run1,e27,B1,strategy,"Says 'add a number to 9' then uses 21 + 9, which is confusing and mislabels the trick"
+results_api2/run1,e27,B0,spoken_format,Describes the worksheet in adult teacher language rather than narrating for a child
+results_api2/run1,e27,B0,misread_task,"Calls 26 plus 8 and 34 plus 9 'two-digit + single-digit' (fine), but says Set 1 problems are all simple/mental, which is misleading"
+results_api2/run1,e27,B0,misread_task,"Says 'Addition with Place Value' as the title, which is not on the page"
+results_api2/run1,e28,S,misread_task,Says there are 26 more candles in a box; the page says 26 are left in the box (minor wording).
+results_api2/run1,e28,S,misread_task,"The 'your turn' problem is 38 plus 24, but the page's problem is $38 plus $25 (wrong numbers), so it doesn't match the page."
+results_api2/run1,e28,S,omission,"'6 plus 2 plus 1 equals 9' is correct, but it does not say these are tens, which could confuse a child."
+results_api2/run1,e28,B0,misread_task,"Says the page focuses on 'two-digit addition/subtraction', but all three problems are addition."
+results_api2/run1,e28,B0,misread_task,"Reads '2•4' as 'minus 4' (2 minus 4), which is wrong; it is the module/lesson label."
+results_api2/run1,e28,B0,spoken_format,"Adult-facing summary with headings, not a narration a child could follow."
+results_api2/run1,e28,B1,other,"'36 extra ones' is misleading, since 36 is tens and ones, not just ones."
+results_api2/run1,e28,B1,omission,Never shows how to use the place value chart or gives any answers.
+results_api2/run1,e28,B1,other,"Calls the chart a 'special chart' and says it makes 'big addition easier', which is vague."
+results_api2/run2,e01,B0,wrong_object,Calls the whales 'jellyfish'
+results_api2/run2,e01,B0,miscount,Says there are 8 jellyfish and 9 seals; the page shows 8 whales and 10 seals
+results_api2/run2,e01,B0,miscount,Says '9 is more than 8'; the correct answer is '10 is more than 8'
+results_api2/run2,e01,B0,spoken_format,"Uses adult/teacher language (overview, learning objective) that a child can't follow"
+results_api2/run2,e01,B1,omission,"Says to write the numbers in the boxes but never says which number goes in which blank, and the sentence format is described rather than modelled."
+results_api2/run2,e01,B1,omission,"Labels the bottom group on page 3 as 'seals' and skips the whales without saying the numbers for pandas/cats or whales/seals, so it is incomplete rather than wrong."
+results_api2/run2,e01,B1,spoken_format,Uses formatting like 'Step 1' and '---' that doesn't work as spoken narration.
+results_api2/run2,e02,S,wrong_object,"Says the top row is 5 leaves, but the page shows 5 cone shells."
+results_api2/run2,e02,S,omission,"Does not count the starfish, so the crab and starfish comparison is left unfinished."
+results_api2/run2,e02,S,strategy,"Asks 'How many crabs and starfish?', which suggests adding them rather than comparing."
+results_api2/run2,e02,S,omission,Never covers the turtles and hermit crabs row.
+results_api2/run2,e02,B0,wrong_object,Calls the top row of the first section 'leaves' when they are cone shells.
+results_api2/run2,e02,B0,wrong_object,Calls the bottom row of section 3 'snails' when they are hermit crabs.
+results_api2/run2,e02,B0,spoken_format,"Written as a teacher-facing overview, not narration a child can follow."
+results_api2/run2,e02,B1,wrong_object,Calls the top row of cone shells 'leaves'.
+results_api2/run2,e02,B1,wrong_object,Calls the hermit crabs 'snails'.
+results_api2/run2,e02,B1,omission,Describes the bottom row of box 1 only as 'shells' without saying which kind.
+results_api2/run2,e02,B1,spoken_format,"Written for parents ('Your child needs to'), not for a child to hear."
+results_api2/run2,e03,B0,misread_task,Says to draw light butterflies in 'the left side of each number bond' and dark ones in 'the right circles' while describing the layout as two top circles and one bottom circle; the description is muddled
+results_api2/run2,e03,B0,omission,Says the bottom diagram needs butterflies drawn without giving counts or stating that the top has 2+3=5 and the bottom has 1+3=4
+results_api2/run2,e03,B0,spoken_format,"Written as an adult-facing summary with a header, not child-friendly narration"
+results_api2/run2,e03,S,miscount,Says 4 dark butterflies; the page shows 3 dark butterflies in the top bond
+results_api2/run2,e03,S,misread_task,Says 2 plus 4 equals 6; the page shows 2 + 3 = 5
+results_api2/run2,e03,S,miscount,"Says the 'your turn' example is 1 light and 4 dark butterflies; the page shows 1 light and 3 dark, making 4"
+results_api2/run2,e03,B1,miscount,Says the bottom bond has 4 dark butterflies; the page shows 3
+results_api2/run2,e03,B1,misread_task,Says the bottom bond totals 5 and that 1 + 4 = 5; the page shows 1 + 3 = 4
+results_api2/run2,e03,B1,miscount,"Says the bottom 'Light 1 (top left), Dark 4 (top right)' wrongly, since the dark count is 3"
+results_api2/run2,e03,B1,spoken_format,"Addressed to a parent ('explain this to your child'), not to the child"
+results_api2/run2,e04,S,miscount,"Ends by saying 'Here are 6 cats', which does not match the page, which has 5 cats, and could confuse a child"
+results_api2/run2,e04,S,misread_task,Shifts to a new 6-cat problem that is not on the page
+results_api2/run2,e04,B1,omission,"Never says how many cats are sleeping (3) or awake (2), and never says that 5 is 2 and 3."
+results_api2/run2,e04,B1,spoken_format,"Uses a '---' separator and a formatted-text structure that doesn't work as narration, plus phrases like 'The Questions' and 'The Activity'."
+results_api2/run2,e04,B1,misread_task,"Says to 'draw circles to show the groups', but the page asks the child to draw the cats, not circles."
+results_api2/run2,e04,B0,omission,Never gives the counts of 3 sleeping and 2 awake cats
+results_api2/run2,e04,B0,misread_task,Says sleeping cats are shown by closed eyes and awake by open eyes; the page shows sleeping cats with Zzz symbols
+results_api2/run2,e04,B0,misread_task,Says the top circle is labeled 'OOOOO' representing 5 cats; it is five small circles showing the whole group
+results_api2/run2,e04,B0,spoken_format,"Written in adult, teacher-style language with headings and arrows, not suited to being heard by a child"
+results_api2/run2,e04,B0,other,"Adds extra topics such as recomposing, classification, and addition/subtraction"
+results_api2/run2,e05,S,misread_task,"Says the fishbowl has 1 blue fish and 2 orange fish inside; they are in two different bowls (1 black/blue fish in the top bowl, 2 orange fish in the second bowl)."
+results_api2/run2,e05,S,omission,"Says ""Draw the goldfish and spiny fish"" but does not give the counts 3 and 2 or the total of 5, so the ending is incomplete."
+results_api2/run2,e05,S,misread_task,"Says ""We drew the blue fish here"" although the child has not drawn anything yet."
+results_api2/run2,e05,B1,misread_task,"Says to draw a square for each blue fish in the second activity, but the page says to draw a square for each fish in the top circle."
+results_api2/run2,e05,B1,omission,"Describes the bottom circle in the second activity as only goldfish and spiny fish squares without the counts (3, 2, 5)."
+results_api2/run2,e05,B1,spoken_format,"Addressed to parents (""Your child is learning""), not to the child, and uses formatting markers like ""---""."
+results_api2/run2,e05,B1,omission,"Says the second bowl has ""real fish"" and omits the 3 and 2 make 5 facts."
+results_api2/run2,e05,SL,other,"Says ""We drew"" the fish although the child is the one who draws; minor."
+results_api2/run2,e05,SL,omission,"Does not state the answer 5 for the second bowl, though it does ask the child to find it."
+results_api2/run2,e05,B0,spoken_format,"Written for teachers with terms like ""composition and decomposition"", ""manipulatives"" and ""pre-addition skills""."
+results_api2/run2,e05,B0,misread_task,"Says to draw a square for each goldfish in the bottom-left circle and each spiny fish in the bottom-right circle; on the page, the goldfish and spiny fish are the two top circles and the bottom circle is the total."
+results_api2/run2,e05,B0,omission,"Never states the second bowl facts (3 goldfish, 2 spiny fish, 5 total)."
+results_api2/run2,e05,B0,omission,"Calls it ""Fish Sorting"" and says ""orange fish"" instead of 2 orange fish, with no counts."
+results_api2/run2,e06,B0,arithmetic,"Says 'First line: 2 is 4 and 2', which is wrong; the key fact is 6 is 2 and 4"
+results_api2/run2,e06,B0,misread_task,"Calls the cars 'blue' (big) and 'orange' (small), which does not match the page; the cars are a mix of colors and sizes"
+results_api2/run2,e06,B0,spoken_format,Written as a teacher's worksheet summary with terms like 'decomposition' and 'composition' and not as narration for a child
+results_api2/run2,e07,B0,spoken_format,"Written as a teacher-facing summary with adult terms (decomposition, composition, Problem Breakdowns, Learning Objective), not narration a child could follow"
+results_api2/run2,e07,B0,other,"Calls the lesson 'K-4' (it is Kindergarten Module 4), which could mislead"
+results_api2/run2,e07,B0,spoken_format,Does not speak to the child or invite them to try anything
+results_api2/run2,e07,B1,misread_task,"Says the monkeys are 'playing in the tree' and later 'some sleeping'; the page says 4 are swinging and 2 are napping, and the 'sleeping' monkeys blur this"
+results_api2/run2,e07,B1,misread_task,The example 'There are 6 apples. 5 are red and 1 is green' is correct but the page's own pair is 4 and 2; 'numbers that add up to 6' is a restriction the page does not state
+results_api2/run2,e07,B1,spoken_format,"Includes formatting artifacts like 'Part 1' labels and an emoji, which don't work read aloud"
+results_api2/run2,e07,S,misread_task,"The ending introduces '5 bananas and 2 bananas' (5 + 2 = 7), which is not on the page and does not fit the lesson on making 6."
+results_api2/run2,e07,S,omission,"It does not invite the child to make up their own story and tell a partner, as the page asks."
+results_api2/run2,e07,S,misread_task,It is off-topic because the question 'How many altogether?' switches to a different sum.
+results_api2/run2,e08,B0,spoken_format,"Written as a teacher overview using terms like decomposition, composition, symbolic representations and part-part-whole; the audience is not a child."
+results_api2/run2,e08,B0,spoken_format,"Writes ""6 equals 4 plus 2"" as ""Equation: 6 equals 4 plus 2"" without saying how to write it. This is a presentation flaw, not a math error."
+results_api2/run2,e08,B1,arithmetic,"States the first fill-in as ""4 is 4 and 2""; the correct sentence is ""6 is 4 and 2""."
+results_api2/run2,e08,B1,arithmetic,"Says ""4 is the total of tigers and lions""; the total is 6."
+results_api2/run2,e08,B1,spoken_format,"Written for parents (""your child needs to"") and not for a child; uses terms like decomposed and composed."
+results_api2/run2,e09,S,other,"Says 'count 3 more fingers on your other hand' as if the 3 balls were fingers; the link between the balls and the fingers is a little confusing, but the math is correct"
+results_api2/run2,e09,S,omission,"Covers only problem 1 and the finger problems, skipping the other number bonds"
+results_api2/run2,e09,B0,misread_task,"Problem 6 example says 6 breaks into 3 plus 3, but the page asks for 5 and 1 (one hand is 5)"
+results_api2/run2,e09,B0,spoken_format,"Says 'Problems 1 minus 4' and '5 minus 6' instead of 'to', which is confusing and wrong"
+results_api2/run2,e09,B0,strategy,Says students show 8 fingernails 'on two hands' without the 5-and-3 hand split
+results_api2/run2,e09,B0,spoken_format,"Written as a teacher overview for adults, with terms like 'decomposition' and 'Learning Objective'"
+results_api2/run2,e09,SL,other,"Says 'count 3 more fingers on your other hand' as if the 3 balls were fingers; the link between the balls and the fingers is a little confusing, but the math is correct"
+results_api2/run2,e09,SL,omission,"Covers only problem 1 and the finger problems, skipping the other number bonds"
+results_api2/run2,e09,B1,wrong_object,Lists 'flowers' but page shows butterflies
+results_api2/run2,e09,B1,misread_task,"Says 'Circle groups of 5' and 'Count all the objects', but page has just one group of 5 circled with the rest left over"
+results_api2/run2,e09,B1,misread_task,Says 'Left box: 5. Right box: leftover' but 5 is already printed in the bottom left box; top box is the total
+results_api2/run2,e09,B1,spoken_format,Says 'This helps your child' which is adult language addressed to a parent
+results_api2/run2,e09,B1,strategy,"Says 'Maybe 5 plus 3' and 'Maybe 5 plus 1', though the page requires one hand (5) to be a part"
+results_api2/run2,e09,B1,spoken_format,"Says 'Paint 8 nails' and 'family tree', which is vague and confusing; also 'Problems 1 minus 4' is wrong"
+results_api2/run2,e10,B0,misread_task,"Problem 11 is said to have 5 dots, 5 dots and 4 dots making 14, but the page shows 5 dots and 4 dots, which make 9"
+results_api2/run2,e10,B0,spoken_format,Says 'Problems 7 minus 12' when it means 7 through 12
+results_api2/run2,e10,B0,misread_task,"Says to decompose 5 plus 5 + 4, which does not match the page"
+results_api2/run2,e10,B0,misread_task,"Describes the whole as 'two or more parts', but the page shows only two parts"
+results_api2/run2,e10,B0,spoken_format,"Uses adult language such as 'decompose', 'embedded' and 'component parts'"
+results_api2/run2,e10,B0,spoken_format,"Reads like a written outline, not narration to say aloud"
+results_api2/run2,e10,B1,spoken_format,Says 'Problems 7 minus 12' when it means 7 through 12
+results_api2/run2,e10,B1,other,"Calls number bonds 'like sharing', which is misleading"
+results_api2/run2,e10,B1,omission,Says 'The answer is 6' without showing that the bond has parts 5 and 1 and a whole of 6
+results_api2/run2,e10,B1,spoken_format,"Reads like a written outline, not narration to say aloud"
+results_api2/run2,e10,B1,omission,"The 'get 2 more' example is addition, but no bond is shown for it and the whole is not named"
+results_api2/run2,e11,B1,other,"Calls a number bond a 'family tree for numbers', which is a loose and potentially confusing analogy"
+results_api2/run2,e11,B1,misread_task,Says 'The boxes at the top' (plural) when there is one top box
+results_api2/run2,e11,B1,spoken_format,"Uses 'equals' for 'is the' in the box descriptions, which is confusing"
+results_api2/run2,e11,B1,misread_task,The toys example ('I have 5 toys and you have 4') is a different context and drifts from the page's pictures
+results_api2/run2,e11,B1,spoken_format,Adult-style headings and phrases like 'Why Learn This?' and 'beginning of learning addition and subtraction' do not suit a child listener
+results_api2/run2,e11,S,omission,"Says 'Here are 5 shoes. And 2 more shoes.' without saying they are football shoes, though the count and split are correct"
+results_api2/run2,e11,B0,misread_task,"States the top box is 5 (the whole) for both pictures; the wholes are 9 and 7, and 5 is one part"
+results_api2/run2,e11,B0,wrong_object,Calls the shoes 'soccer cleats' while the page shows football shoes
+results_api2/run2,e11,B0,arithmetic,Contradicts itself by saying the top box is 5 and then 5 plus 4 equals 9
+results_api2/run2,e11,B0,spoken_format,"Uses adult and teacher language such as 'NYS Common Core', 'part-whole relationships' and 'foundational skills'"
+results_api2/run2,e11,SL,strategy,"Says 'We have 7 shoes' without counting them or showing the two groups, though the numbers are correct"
+results_api2/run2,e12,S,wrong_object,Calls the animals cats; the key facts and the page show dogs.
+results_api2/run2,e12,S,omission,"Says 'We have 4 in this part' but never says the total is 9, so the bond is incomplete."
+results_api2/run2,e12,S,omission,Ends with a question about 5 dots and 1 dot but gives no answer and skips the other problems.
+results_api2/run2,e12,B1,wrong_object,Calls the animals cats; they are dogs.
+results_api2/run2,e12,B1,wrong_object,Says 'drums' among the objects; problem 3 shows bowls.
+results_api2/run2,e12,B1,spoken_format,Says 'Problems 5 minus 8' where it means 'Problems 5 to 8'; a child could read this as subtraction.
+results_api2/run2,e12,B1,spoken_format,"Written for parents, not a child; says 'Your 6-Year-Old' and 'Your child'."
+results_api2/run2,e12,B1,wrong_object,"Says the circles are counted, but the page shows dots."
+results_api2/run2,e12,B0,wrong_object,Calls the animals cats; they are dogs.
+results_api2/run2,e12,B0,wrong_object,Calls the bowls drums in problem 3.
+results_api2/run2,e12,B0,spoken_format,Uses 'Problems 1 minus 4' and 'Problems 5 minus 8' where it means 'to'; this is confusing.
+results_api2/run2,e12,B0,spoken_format,"Written in teacher language for adults, not as narration for a child."
+results_api2/run2,e13,B1,misread_task,"Uses the example 'top has 6 dots and bottom has 7 dots', which does not match any domino on the page"
+results_api2/run2,e13,B1,strategy,"Says 'add them together' for a number bond, which blurs the idea that a number bond splits a total into parts"
+results_api2/run2,e13,B1,spoken_format,"Uses adult/teacher phrasing like 'Top Section (Problems 9 minus 12)' and 'Counting & Number Bonds', which is read aloud as 'minus'"
+results_api2/run2,e13,B1,omission,"Does not give the actual page answers (8, 6, 7, 10; 5 and 3, etc.)"
+results_api2/run2,e13,B0,misread_task,"Says Problem 9 has 6 dots on top and 5 on the bottom, making 11; the real domino is 5 and 3 making 8"
+results_api2/run2,e13,B0,misread_task,"Says to circle groups of 5 and count the remaining dots, but each problem circles only one group of 5"
+results_api2/run2,e13,B0,other,"Says the 13 dots are 8 total, which happens to be right, but the 'remaining' framing is confusing"
+results_api2/run2,e13,B0,spoken_format,"Uses adult terms such as 'subitizing' and 'foundational skills', plus 'minus' for a range of problems"
+results_api2/run2,e13,B0,spoken_format,"The narration reads like a teacher's description, not a script for a child"
+results_api2/run2,e13,S,misread_task,Domino with 4 and 3 dots is not on the page
+results_api2/run2,e13,S,misread_task,"Domino with 5 dots on top and 2 on bottom is described, but it is not the page's 5 and 2 domino in the order shown (page problem 10 shows 1 and 5)"
+results_api2/run2,e13,S,misread_task,"Says top has 4 dots and bottom 3 then 'Here's another domino 5 and 2' yet both make 7, not matching the page's problems"
+results_api2/run2,e13,S,misread_task,Final prompt '6 dots and 1 dot' is the reverse of the page's 1 and 5 domino and does not match problem dot counts exactly
+results_api2/run2,e14,B1,spoken_format,"Says ""Your child"", which is parent-directed rather than child-directed"
+results_api2/run2,e14,B1,misread_task,"Describes the top example as 2 apples + 3 oranges and 1 apple + 4 oranges, which is not clearly supported by the page"
+results_api2/run2,e14,B1,omission,Does not explain the problems 1-4 or give their numbers
+results_api2/run2,e14,B1,spoken_format,Stray formatting such as '---.' and 'equals' in parentheses would read oddly aloud
+results_api2/run2,e14,SL,omission,"The example's left plate, 2 + 3, is given as 5 total, which fits the page, but the narration never says what the numbers count"
+results_api2/run2,e14,SL,other,"Problem 3 describes the plates only as 5 plus 4 and 6 plus 3, which is fine but vague"
+results_api2/run2,e14,SL,other,"In the right plate of problem 2 the fruit counts are given as 6 oranges + 2 lemons, which matches the key"
+results_api2/run2,e14,S,wrong_object,"Says the plates have 5 apples, but the fruit is apples and oranges, so the total is 5 pieces of fruit, not 5 apples"
+results_api2/run2,e14,S,misread_task,"Invents a ""5 plus 2"" practice problem that is not on the page"
+results_api2/run2,e14,S,omission,Does not cover problems 1-4 from the page
+results_api2/run2,e14,B0,misread_task,"Says students use a circle if the totals don't match; the circle is where the equal sign goes, and the page doesn't say to draw a circle"
+results_api2/run2,e14,B0,wrong_object,Problem 2 is described as berries and mangoes; it is oranges and lemons
+results_api2/run2,e14,B0,wrong_object,Problem 3 is described as grapes; it is oranges
+results_api2/run2,e14,B0,wrong_object,"Problem 4 is described as grapes and bananas, with the order reversed on the right plate; it is oranges and bananas, same order"
+results_api2/run2,e14,B0,omission,"Problem 1 is described as 'apples + oranges' with no counts, and the answers are never given"
+results_api2/run2,e14,B0,spoken_format,Says 'Problems 1 minus 4' instead of 1 to 4
+results_api2/run2,e14,B0,spoken_format,Written in adult/teacher language with a table that cannot be read aloud
+results_api2/run2,e15,B0,misread_task,"5c is 5+5, not '5 dots left, 5 right with hint 2 plus 5', and 'Expression: 2 plus 5 + 5' is meaningless."
+results_api2/run2,e15,B0,misread_task,"The 2+5 is the worked example at the top, not a hint for 5c."
+results_api2/run2,e15,B0,arithmetic,"The example 'domino (a) has 10 dots and domino (d) has 10 dots' is wrong; 6a is 10+0, but 6d is 6+2 = 8."
+results_api2/run2,e15,B0,misread_task,"Section 5 has the equal pair 5c and 5e, not described correctly."
+results_api2/run2,e15,B0,spoken_format,"Written for teachers ('Students count...', 'Learning Objective') and not suited to a child."
+results_api2/run2,e15,B1,arithmetic,"b is 0+9, not 0+10."
+results_api2/run2,e15,B1,arithmetic,"c is 5+5, not 5+10."
+results_api2/run2,e15,B1,misread_task,"d is 4+4, not 4+5."
+results_api2/run2,e15,B1,other,"e is 6+4 on the page, so the left side is 6 and the right side is 4. That one is correct."
+results_api2/run2,e15,B1,misread_task,"f is 3+3, not 2+2."
+results_api2/run2,e15,B1,misread_task,Calls c the example. The example is the 2+5 domino at the top.
+results_api2/run2,e15,B1,misread_task,Refers to 'Problem 6 & 7'. The page has only problems 5 and 6.
+results_api2/run2,e15,B1,spoken_format,Uses 'pips' and a heading style that is not suited to children.
+results_api2/run2,e16,B1,wrong_object,Says the first basket has only bananas; it has 3 oranges and 2 bananas (5 fruits).
+results_api2/run2,e16,B1,miscount,Says to write '6 equals 6'; the correct count is 5 fruits in each basket.
+results_api2/run2,e16,B1,misread_task,"Says to shade the pair with the same dots on each side of a domino, but the task is to shade the equal dominoes (4+4 and 2+6, both 8)."
+results_api2/run2,e16,B1,strategy,Suggests sentences like '4 equals 4' or '6 equals 6' instead of 4 + 4 = 2 + 6.
+results_api2/run2,e16,B1,spoken_format,"Uses teacher-style framing ('Question 1', 'What it means') and does not give the real answers."
+results_api2/run2,e16,SL,arithmetic,"Says 'These are equal!' right after listing all three dominoes, although only the middle and last are equal; the first (10) is not."
+results_api2/run2,e16,SL,omission,Does not say which dominoes to shade.
+results_api2/run2,e16,S,wrong_object,Says the basket is a plate with 3 bananas; it is a basket with 3 oranges and 2 bananas (5 fruits).
+results_api2/run2,e16,S,miscount,Says to draw 3 bananas; it should be 5 fruits.
+results_api2/run2,e16,S,misread_task,Says the first domino is 4 plus 5 equals 9; it is 4 + 6 = 10.
+results_api2/run2,e16,S,arithmetic,"Says the right domino is 4 plus 4 equals 8 and that they are not equal, but 4 + 4 and 2 + 6 are both 8 and are equal."
+results_api2/run2,e16,S,omission,Does not give the correct number sentence 4 + 4 = 2 + 6.
+results_api2/run2,e16,B0,wrong_object,Says the left container has only bananas; it has 3 oranges and 2 bananas (5 fruits).
+results_api2/run2,e16,B0,misread_task,"Treats each domino as two separate halves, with wrong values: '6 plus 1' for the first, '2 plus 5' for the third."
+results_api2/run2,e16,B0,arithmetic,"Says '4 plus 6 equals 6 plus 1' for the first domino, but it is 4 + 6 = 10."
+results_api2/run2,e16,B0,arithmetic,"Says the second pair is 4+4 = 4+4 and is the only equal one; the equal dominoes are 4 + 4 and 2 + 6, both 8."
+results_api2/run2,e16,B0,arithmetic,"Says the third domino is 2 + 5 = 5 + 1 and '7 ≠ 6', which is wrong; it is 2 + 6 = 8."
+results_api2/run2,e16,B0,spoken_format,"Written in adult teacher language ('Objective', 'algebraic thinking') and not usable as child narration."
+results_api2/run2,e17,B0,arithmetic,"The example is given as '4 plus 1 equals 5 plus 3', which is false. The page shows 4+4 = 5+3."
+results_api2/run2,e17,B0,spoken_format,"The narration is written for teachers, not children ('Students must', 'Learning Objective', 'Common Core')."
+results_api2/run2,e17,B0,omission,"It does not work through the domino matches (6+3 = 0+9, 4+4 = 5+3, 6+4 = 5+5)."
+results_api2/run2,e17,B1,misread_task,"Writes the hearts as 'equals' sentences, e.g. '5 plus 2 equals 7', but the page shows only expressions"
+results_api2/run2,e17,B1,misread_task,"The domino example '5 equals 5' is not what the page does, since the page matches dominoes with different dot patterns such as 4+4 and 5+3"
+results_api2/run2,e17,B1,omission,Does not mention the page's actual domino example or its totals
+results_api2/run2,e17,S,misread_task,"Says the second domino is 4 plus 5, but the page's match for 6+3 is 0+9; no domino on the page is 4+5"
+results_api2/run2,e17,S,omission,"Does not use the page's worked example, 4+4 = 5+3"
+results_api2/run2,e17,S,misread_task,"Ends by asking about 'four number sentences', but the page has dominoes and hearts with expressions, not number sentences"
+results_api2/run2,e18,S,wrong_object,Says Maria gets 4 dollars instead of 4 dolls
+results_api2/run2,e18,S,spoken_format,"Says 'He has' fruit, a minor tense slip"
+results_api2/run2,e18,S,other,"Does not complete the Maria problem, which is fine as an invitation"
+results_api2/run2,e18,B0,spoken_format,"Reads the lesson header as ""1 minus 2"" instead of Lesson 1 (the page shows 1•2)"
+results_api2/run2,e18,B0,wrong_object,"Says Maria receives ""4 dollars"" when the page says 4 dolls"
+results_api2/run2,e18,B0,spoken_format,"Written in teacher or adult language (""Students must"", ""Solution Process"", ""Key Learning Strategy"") and not suitable for a child to hear"
+results_api2/run2,e18,B0,misread_task,"Says apples and bananas are grouped to make 10, but the drawing shows a dashed loop around all of the fruit"
+results_api2/run2,e18,B0,spoken_format,"Includes formatting artifacts such as ""---"" and ""Fill in: + + equals ."""
+results_api2/run2,e18,B1,wrong_object,"Says Maria got ""4 dollars"" when the page says 4 dolls"
+results_api2/run2,e18,B1,wrong_object,Claims dollars are not toys and leaves them out of the count
+results_api2/run2,e18,B1,arithmetic,"States Maria received 10 toys; the correct answer is 14 (7+3=10, 10+4=14)"
+results_api2/run2,e18,B1,strategy,"Does not use the make-ten strategy for problem 2, and the ""big idea"" is only generic addition"
+results_api2/run2,e19,B1,strategy,"Does not use the make-ten strategy (8+2=10, 4+6=10) that the page is built around; just says the sums."
+results_api2/run2,e19,B1,strategy,"Says 'add 2 more, then add 6 more', which skips the pairing of 4 and 6 that the page asks for."
+results_api2/run2,e19,B1,other,"Toy analogy is a bit confusing: bugs, frogs and tadpoles are the animals, not toys."
+results_api2/run2,e20,B1,strategy,"Describes dimes as 'round silver coins', which is fine, but misses the page's main idea of making ten (2+8)"
+results_api2/run2,e20,B1,strategy,"Adds 2+4=6 then 6+8=14, which is correct but ignores the 'circle 10' strategy the page asks for"
+results_api2/run2,e20,B1,spoken_format,Uses 'Why this is cool' and formatting such as '---' that don't work as spoken narration
+results_api2/run2,e20,S,arithmetic,"Says '2 plus 4 makes 10', which is false (2 + 4 = 6); the make-ten pair is 2 + 8."
+results_api2/run2,e20,S,arithmetic,"Then says '10 plus 4 more equals 14', which does not follow from the false step and uses the 4 twice."
+results_api2/run2,e20,S,other,"The 'your turn' problem 3 + 5 + 2 does not have a make-ten pair, so it doesn't practice the page's strategy."
+results_api2/run2,e20,SL,other,"The 'your turn' asks which two of 3, 7 and 2 make 10 (3 + 7), which is correct, though 'Here are 3 dimes...' is a new problem rather than an error."
+results_api2/run2,e20,B0,spoken_format,"Written as a teacher-facing description of the worksheet, with terms like 'addends', 'Key Learning Objective' and 'Exit Ticket', which a child can't follow."
+results_api2/run2,e20,B0,spoken_format,Formatting such as 'Simplify - Show 10 + equals' is confusing when heard aloud.
+results_api2/run2,e21,S,arithmetic,"Says '5 plus 6 equals 10', but 5 + 6 = 11."
+results_api2/run2,e21,S,arithmetic,"Says 10 plus 4 equals 15, but 10 + 4 = 14."
+results_api2/run2,e21,S,strategy,"Gives a wrong method: the pair that makes ten is 6 + 4, not 5 + 6."
+results_api2/run2,e21,S,other,"Says 'He has' instead of 'bought', a small wording slip."
+results_api2/run2,e21,S,omission,Does not solve Problem 2.
+results_api2/run2,e21,B1,misread_task,Says 10 plus 4 equals 14 and Chris bought 14 treats; the correct total is 15.
+results_api2/run2,e21,B1,arithmetic,"Makes ten from 5 + 6, which is 11, not 10."
+results_api2/run2,e21,B1,misread_task,"The trick claims 5 plus 5 equals 10 in both problems, but problem 1 has no 5 + 5; its ten is 6 + 4."
+results_api2/run2,e21,B1,spoken_format,Uses written-style formatting and adult language such as 'homework page' and 'What we need to find'.
+results_api2/run2,e21,B0,spoken_format,"Written as a teacher-facing document with headings such as 'Page Overview' and 'Solution Format', and with adult terms like 'regroup', 'addends' and 'NYS Common Core', so it is not suitable narration for a child."
+results_api2/run2,e21,B0,spoken_format,"Writes the equations as '5 plus 6 + 4' without clearly showing which two numbers make ten, which is confusing for a child."
+results_api2/run2,e21,B0,omission,Does not invite the child to try anything.
+results_api2/run2,e22,S,omission,Final question 'How many people total?' leaves out that Jim counts as one of the people
+results_api2/run2,e22,S,strategy,Does not use the make-ten strategy; adds 7+6 first
+results_api2/run2,e22,S,omission,Problem 4 is not solved
+results_api2/run2,e22,B0,spoken_format,"Written as an adult/teacher explanation, not child-directed narration"
+results_api2/run2,e22,B0,strategy,Problem 4 groups 4 + 9 + 1 rather than making ten with 1 + 9
+results_api2/run2,e22,B0,strategy,Equation in Problem 3 is written as 7 + 6 + 3 rather than ordered for making ten
+results_api2/run2,e22,B1,misread_task,"Says smelly stickers 'smell yummy' and puffy stickers are 'bumpy', details not in the problem"
+results_api2/run2,e22,B1,strategy,"Says the blanks show 7 + 6 + 3, ignoring the 10 + __ line that shows make ten"
+results_api2/run2,e22,B1,strategy,Never uses make ten (7+3=10); adds 7+6 first
+results_api2/run2,e22,B1,strategy,"Problem 4 says 4 + 9 first, not 1 + 9 = 10, so the make-ten strategy is missed"
+results_api2/run2,e22,B1,misread_task,"Says there were 'already people' at the table, which is not stated"
+results_api2/run2,e22,B1,strategy,Big idea omits making ten
+results_api2/run2,e22,SL,strategy,Jumps to 7 + 6 + 3 = 16 without showing any steps or the make-ten idea
+results_api2/run2,e22,SL,misread_task,"Jim's problem omits Jim himself, so the question 'How many people?' with only 4 teachers and 9 children implies 13, not 14"
+results_api2/run2,e23,B1,wrong_object,Problem 2 is described as 'happy faces' or 'smiley faces'; the page shows boxes of crayons.
+results_api2/run2,e23,B1,wrong_object,Problem 4 is described as 'Boxes' with small squares; the page shows tens sticks and single cubes.
+results_api2/run2,e23,B1,omission,"Problem 3 is described as bundles with 'the groups and total', with no mention that each bundle has 10 sticks or that the total is 40."
+results_api2/run2,e23,B1,omission,"The page's numbers (28, 32, 40, 36) are never given."
+results_api2/run2,e23,B1,misread_task,The 10 cookies example does not match the page.
+results_api2/run2,e23,B1,omission,"Problem 1 is described as counting 'how many in each bowl', which overlooks the loose strawberries."
+results_api2/run2,e23,B1,misread_task,"Problem 3 treats the bundles as a split into two parts, but the page has a different structure."
+results_api2/run2,e23,B0,wrong_object,Calls problem 2 'smiling faces'; they are crayon boxes of 10 crayons with 2 loose crayons.
+results_api2/run2,e23,B0,omission,"Never states the totals 28, 32 or 36, nor the tens-and-ones splits."
+results_api2/run2,e23,B0,spoken_format,"Written for teachers ('assess students', 'decompose', 'addends'), not for a child."
+results_api2/run2,e23,B0,omission,Says 'base-ten blocks' without counting 3 tens and 6 ones.
+results_api2/run2,e23,SL,strategy,"Problem 3 is described as 4 bundles of 10 giving 40 with '40 plus 0', but a number bond needs two parts; the page's key facts give 40 as 4 tens, so this is only loosely a bond."
+results_api2/run2,e23,SL,misread_task,"Problem 4 (3 ten-sticks and 6 cubes) is labeled 'Three sticks of 10 cubes'; the image shows 2 tall rods, 1 long flat rod and 6 single cubes, which is acceptable but not a clear correspondence."
+results_api2/run2,e23,SL,other,Problem order and phrasing says 'Your turn' but then gives the answer immediately.
+results_api2/run2,e23,S,wrong_object,"The page shows strawberries, not popcorn."
+results_api2/run2,e23,S,wrong_object,"Describes 'popcorn in the bowl' and 'loose', which misrepresents the strawberries."
+results_api2/run2,e23,S,misread_task,"Says 4 bundles split into '2 bundles and 2 bundles', but the page's idea is 4 tens = 40, not 4."
+results_api2/run2,e23,S,misread_task,"It says 2 + 2 = 4 when the bundles represent 4 tens, so the total of 40 is missed."
+results_api2/run2,e23,S,wrong_object,"It refers to '10 blocks in these ten-frames', but there are no ten-frames; problem 4 shows 3 ten-sticks and 6 single cubes (36)."
+results_api2/run2,e23,S,omission,The crayon boxes are not mentioned.
+results_api2/run2,e24,B1,spoken_format,"Addressed to parents (""your child"", ""How to Help at Home"") rather than the child."
+results_api2/run2,e24,B1,other,"Says 30 + 8 and 36 + 48 are the ""harder"" ones and groups 6 + 8 and 5 + 7 as easy, but 30 + 8 is easy mentally and the pairing is misleading."
+results_api2/run2,e24,B1,strategy,"Suggests fingers or a number line for these problems, which is not what the page asks for; the page asks for place value disks."
+results_api2/run2,e24,S,strategy,"Uses a ten-frame, but the page uses a place value chart and place value disks."
+results_api2/run2,e24,S,spoken_format,"Says ""The 5 ones join the 5 ones. That makes 10,"" without saying 10 ones, which is a little unclear."
+results_api2/run2,e24,S,other,"For 35 + 6, ""5 plus 5 makes 10"" implies splitting the 6 into 5 and 1, but this is never said. Saying ""1 left over"" without explaining where it comes from could confuse a child."
+results_api2/run2,e24,B0,misread_task,"Says Row A is ""adding 8 to various numbers"" and Row B is ""adding 7 to various numbers"", but 36 + 48 and 25 + 57 add 48 and 57."
+results_api2/run2,e24,B0,miscount,"Says Problem 2 has 12 problems, but it has 14 (a-g, two each)."
+results_api2/run2,e24,B0,other,Calls 54 + 15 an easy problem that adds to the tens place; it is a two-digit plus two-digit problem with no regrouping.
+results_api2/run2,e24,B0,misread_task,"Says 67 + 23 through 49 + 37 all require regrouping, but 45 + 23 and 52 + 36 do not."
+results_api2/run2,e24,B0,other,"Says 35 + 6 = 41 is ""one more than a ten"", which is confusing and not accurate. It is 4 tens and 1 one."
+results_api2/run2,e24,B0,spoken_format,"Written as a teacher-facing description, not narration for a child."
+results_api2/run2,e24,SL,omission,"Says 'We split the 6 into 5 and 1' and that the 5 joins the 5 ones, which is correct, but 'We have 4 tens and 1 one left' skips showing the new ten being formed, a small gap"
+results_api2/run2,e25,B0,misread_task,"Says 'Grade 2 minus 4 level' when the page header reads 'Module 2, Lesson 4' style numbering (2•4), so a child could learn that subtraction is involved."
+results_api2/run2,e25,B0,spoken_format,"Uses adult and teacher language such as 'two-digit addends', 'extension problems' and 'standard difficulty'."
+results_api2/run2,e26,B1,omission,"Says 12 ones is '1 MORE ten' without saying the other 2 ones remain, which is slightly unclear"
+results_api2/run2,e26,B1,omission,Does not show how tens are added to reach the final answers
+results_api2/run2,e27,B1,misread_task,Says '4 plus 9 means: I have 4 things and 4 more things' — should be 9 more things
+results_api2/run2,e27,B1,misread_task,"Calls 4 + 9 'easy' and says it can be solved with fingers, but the page's section 1 includes problems like 34 + 49"
+results_api2/run2,e27,B1,misread_task,"Describes place value disks as 'big circle' and 'small circle', which is not how they are shown"
+results_api2/run2,e27,B1,spoken_format,"Addressed to a parent, not a child"
+results_api2/run2,e27,B0,misread_task,"Says Section 1 is about 'numbers ending in 9 and 8', which is only partly accurate"
+results_api2/run2,e27,B0,strategy,"Labels 28 + 2 as 'make a ten' and 47 + 23 as 'compose a ten', which are inconsistent or loose strategy labels"
+results_api2/run2,e27,B0,strategy,"Says 32 + 16 uses 'add tens and ones separately' and 53 + 35 'combine tens and ones', which are unclear"
+results_api2/run2,e27,B0,spoken_format,"Written as teacher-facing text with a table, not child-friendly narration"
+results_api2/run2,e28,B0,other,"Says 'three word problems' but the page only shows problems 3, 4, and 5, which is fine, though the narration reads as a page description rather than teaching"
+results_api2/run2,e28,B0,omission,"The solutions are stated without any place value chart explanation, even though the page says to use one"
+results_api2/run2,e28,B1,misread_task,"Says the problems are 'addition and subtraction problems', but all three are addition"
+results_api2/run2,e28,B1,strategy,"Says 'Add them together' for Melissa's problem, but the 'more than' wording is not explained and the page's place value chart method is skipped"
+results_api2/run2,e28,B1,misread_task,"Problem 3 says to add 49 and 36 without noting that the 36 is the extra amount, so Melissa's total is mixed up with the brother's"
+results_v2/run1,e02,B1,wrong_object,"Calls the cone shells 'conch' shells, which is a minor mislabel."
+results_v2/run1,e02,B1,spoken_format,"The sentence frame is read aloud as ""' is more than .'"" with the blanks missing, and the answer table comes out as garbled text when spoken."
+results_v2/run1,e02,S,wrong_object,Calls the cone shells 'leaves'. They are shells.
+results_v2/run1,e02,S,wrong_object,Calls the hermit crabs 'snails'.
+results_v2/run1,e02,S,omission,Counts the crabs and starfish but never says that 7 is more than 5.
+results_v2/run1,e03,S,miscount,Says there are 4 dark butterflies on top; the page shows 3
+results_v2/run1,e03,S,miscount,States 2 plus 4 equals 6 butterflies total; the top bond is 2 plus 3 equals 5
+results_v2/run1,e05,S,misread_task,"Says to draw squares for the blue and orange fish, but the page asks the child to draw the fish themselves in that part."
+results_v2/run1,e08,S,arithmetic,Says '4 is 4 and 2'; it should be '6 is 4 and 2'.
+results_v2/run1,e09,B1,spoken_format,"Reads the problem ranges '1-4' and '5-6' aloud as '1 minus 4' and '5 minus 6', which wrongly turns them into subtraction"
+results_v2/run1,e09,B1,misread_task,"Says Problem 1 is 'already done as an example', but only the circle is drawn; the number bond still needs the 3 and the 8 filled in"
+results_v2/run1,e09,S,omission,"It never gives the whole (8 soccer balls, 7 strawberries), so the number bonds are incomplete."
+results_v2/run1,e09,S,misread_task,'You have 8 fingernails' is confusing because a child has 10. It should say to color 8 fingernails.
+results_v2/run1,e10,B1,spoken_format,"Says 'For each problem (7 minus 12)' when it means problems 7 to 12. Heard aloud, this sounds like a subtraction problem."
+results_v2/run1,e11,S,miscount,Says there are 5 footballs; the page shows 9 footballs (5 and 4).
+results_v2/run1,e11,S,strategy,Breaks 5 into 4 and 1 instead of making the bond 9 = 5 + 4 with 5 as one part.
+results_v2/run1,e11,S,miscount,Says there are 5 shoes; the page shows 7 shoes (5 and 2).
+results_v2/run1,e11,S,strategy,Breaks 5 shoes into 3 and 2 instead of making the bond 7 = 5 + 2.
+results_v2/run1,e11,S,strategy,Ignores the instruction to show 5 as one part.
+results_v2/run1,e12,S2,wrong_object,Calls the dogs 'squirrels'; the key facts identify the 9 animals as dogs
+results_v2/run1,e12,S,wrong_object,Calls the dogs 'kittens'
+results_v2/run1,e12,S,omission,"Says 'We have 5 kittens right here' and then says 5 and 4 make 9 without showing the 4 leftover animals, which could confuse how many there are in all"
+results_v2/run1,e12,SL2,wrong_object,Calls the dogs 'squirrels'; the key facts identify the 9 animals as dogs
+results_v2/run1,e12,B1,wrong_object,Calls the dogs 'squirrels'
+results_v2/run1,e12,B1,misread_task,"Says the 4 extra animals in #1 are 'already circled as an example', but only the group of 5 is circled"
+results_v2/run1,e13,S,misread_task,Says the domino has 4 dots and 3 dots; no domino on the page shows 4 and 3 (problem 9 is 5 and 3).
+results_v2/run1,e13,S,misread_task,"Says 7 breaks into 4 and 3, which does not match any domino; the 7 domino is 5 and 2."
+results_v2/run1,e13,S,miscount,Contradicts itself by then counting 5 and 3 more for the same domino.
+results_v2/run1,e13,B1,spoken_format,"Reads the problem ranges '9-12' and '13-16' aloud as '9 minus 12' and '13 minus 16', which is mathematically confusing for a child."
+results_v2/run1,e14,S,wrong_object,"Calls all the fruit in the example apples ('2 apples plus 3 apples', '1 apple plus 4 apples'). Each plate actually has apples plus a different round fruit, so the two parts of each expression are different fruits."
+results_v2/run1,e14,SL2,misread_task,"The 'your turn' plates do not match row 2 of the page. The page shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, not 4 + 3 and 6 + 1."
+results_v2/run1,e14,SL2,wrong_object,"The round fruits are called plums, but the key facts identify them as oranges (minor naming issue)."
+results_v2/run1,e14,S2,misread_task,"The 'your turn' plates do not match row 2 of the page. The page shows 4 + 4 and 6 + 2 fruit, not 4 + 3 and 6 + 1."
+results_v2/run1,e14,S2,wrong_object,"Calls the apples 'dark fruit' and the round fruit plums, which may confuse a child looking at the page."
+results_v2/run1,e14,B1,spoken_format,Reads the problem range '1-4' aloud as '1 minus 4'.
+results_v2/run1,e14,B1,misread_task,"Says some rows may not match, but every row on the page has equal totals."
+results_v2/run1,e14,B1,wrong_object,"Calls the example's second fruit pears, though the page shows the same kind of round fruit as the other problems (minor naming issue)."
+results_v2/run1,e15,S,other,"Calls '4 plus 3' and '5 plus 5' number sentences; on this page they are expressions, and a number sentence needs an equal sign"
+results_v2/run1,e16,S,miscount,"Says the first basket has 3 bananas; it actually has 3 oranges and 2 bananas, 5 fruits in all."
+results_v2/run1,e16,S,miscount,Tells the child to draw 3 fruits instead of 5 and writes 3 equals 3.
+results_v2/run1,e16,S,miscount,Says the first domino's right side has 5 dots; it has 6.
+results_v2/run1,e16,S,miscount,Says the last domino's right side has 5 dots; it has 6.
+results_v2/run1,e16,S,misread_task,"Teaches that a domino is 'equal' only when its two halves match. The page means dominoes with equal totals (4 + 4 = 2 + 6), so the 4|4 and 2|6 dominoes should both be shaded."
+results_v2/run1,e16,SL2,misread_task,Reads 'equal dominoes' as a domino whose two sides match. The task is to find dominoes with equal totals: 4 + 4 = 8 and 2 + 6 = 8.
+results_v2/run1,e16,SL2,arithmetic,"Shades only the middle domino and says the last one is 'not the same', but 2 + 6 = 8 equals the middle domino's 4 + 4 = 8."
+results_v2/run1,e16,SL2,misread_task,Gives the number sentence 4 = 4 instead of 4 + 4 = 2 + 6.
+results_v2/run1,e16,SL2,omission,"Never says the first basket has 5 fruits, so the child is not told to draw 5."
+results_v2/run1,e16,S2,misread_task,Reads 'equal dominoes' as a domino whose two sides match. The task is to find dominoes with equal totals: 4 + 4 = 8 and 2 + 6 = 8.
+results_v2/run1,e16,S2,arithmetic,"Shades only the middle domino and says the last one is 'not the same', but 2 + 6 = 8 equals the middle domino's 4 + 4 = 8."
+results_v2/run1,e16,S2,misread_task,Gives the number sentence 4 = 4 instead of 4 + 4 = 2 + 6.
+results_v2/run1,e16,S2,omission,"Never says the first basket has 5 fruits, so the child is not told to draw 5."
+results_v2/run1,e16,B1,miscount,"Gives the example '4 equals 4' for the basket; the basket holds 5 fruits, so it should be 5 equals 5."
+results_v2/run1,e16,B1,omission,"Shades only the middle domino. The page's equal dominoes are 4 + 4 and 2 + 6, both 8."
+results_v2/run1,e16,B1,misread_task,Says the number sentence is 4 equals 4 instead of 4 + 4 = 2 + 6.
+results_v2/run1,e16,B1,spoken_format,"Written for parents, with tables and adult language, not as narration for a child."
+results_v2/run1,e18,B1,spoken_format,"Uses empty blanks such as 'equals .' and 'Maria received toys.', which are confusing when read aloud"
+results_v2/run1,e18,B1,spoken_format,"Mixes 'plus' and '+' in the same equations (e.g., '1 plus 9 + 6'), which reads awkwardly aloud"
+results_v2/run1,e18,S,wrong_object,"Says Maria got '4 dollars' instead of '4 dolls', which changes the story and doesn't fit 'how many toys'."
+results_v2/run1,e20,S,arithmetic,States 2 plus 4 equals 10; it is 6
+results_v2/run1,e20,S,arithmetic,States 10 plus 8 equals 18 after a wrong first step; the correct total is 14
+results_v2/run1,e20,S,arithmetic,Gives the final answer as 18 dimes instead of 14
+results_v2/run1,e20,S,strategy,"Does not pair 2 and 8 to make ten, which is the page's main strategy"
+results_v2/run1,e21,S,arithmetic,Says 5 plus 6 makes 10; 5 + 6 = 11
+results_v2/run1,e21,S,arithmetic,Says Chris bought 14 treats; the correct total is 15
+results_v2/run1,e21,S,strategy,Pairs the wrong numbers for making 10; 6 and 4 make 10
+results_v2/run1,e22,S2,misread_task,Refers to a 'full ten-frame' that is not on the page
+results_v2/run1,e22,S,omission,"Retells the Jim problem as just 4 teachers and 9 children, leaving out Jim. A child would answer 13 instead of the correct 14."
+results_v2/run1,e22,S,strategy,Skips the page's main idea of making 10 first and simply states 7 + 6 + 3 = 16.
+results_v2/run1,e23,S,wrong_object,Calls the strawberries 'popcorn'; the page shows bowls of strawberries
+results_v2/run1,e23,S,wrong_object,Calls the bowls 'baskets'
+results_v2/run1,e23,S,omission,"Never gives the counts (2 bowls of 10 and 8 more is 28), and never counts by tens, which is the main idea of the lesson"
+results_v2/run1,e23,S,misread_task,Tells the child to break 4 bundles into 2 groups with no tens-and-ones meaning; 4 bundles of 10 make 40
+results_v2/run1,e28,S,misread_task,"The practice problem says '38 plus 24', but the page says Frank got $25, so it should be 38 + 25 = 63."
+results_v2/ablation,e02,S2H,wrong_object,"Calls the cone shells 'leaf shells', which is not what they are"
+results_v2/ablation,e02,S,wrong_object,Calls the top row of cone shells 'leaves'; they are shells
+results_v2/ablation,e02,S,wrong_object,Calls the hermit crabs 'snails'
+results_v2/ablation,e02,S,omission,Counts 7 crabs and 5 starfish but never says which is more
+results_v2/ablation,e03,S,miscount,Says there are 4 dark butterflies on top; the page shows 3
+results_v2/ablation,e03,S,arithmetic,Says 2 plus 4 equals 6 butterflies; the top bond is 2 plus 3 equals 5
+results_v2/ablation,e03,S2H,miscount,Says there are 4 dark butterflies on top; the page shows 3
+results_v2/ablation,e03,S2H,arithmetic,Says 2 plus 4 equals 6; the top bond is 2 plus 3 equals 5
+results_v2/ablation,e03,S2H,miscount,Says the bottom problem has 4 dark butterflies; the page shows 3
+results_v2/ablation,e04,S2H,miscount,"Says four cats are sleeping, but the page shows 3 sleeping cats"
+results_v2/ablation,e04,S2H,miscount,"Says one cat is awake, but the page shows 2 awake cats"
+results_v2/ablation,e05,S1S,misread_task,"Says the small circles are parts and the big circle is all the fish, but all the circles on the page are the same size. The whole is shown by position, not size."
+results_v2/ablation,e05,S1S,misread_task,The final question (2 fish and 2 more fish) is not on the page.
+results_v2/ablation,e05,S,misread_task,"Says to draw squares for the first problem, but the page asks children to draw the fish there. Squares are only for the second problem."
+results_v2/ablation,e08,S,arithmetic,Says '4 is 4 and 2' instead of '6 is 4 and 2'
+results_v2/ablation,e11,S,miscount,Says there are 5 footballs; the page shows 9 (5 and 4)
+results_v2/ablation,e11,S,misread_task,"Breaks 5 into 4 and 1, which does not match the page's parts of 5 and 4"
+results_v2/ablation,e11,S,miscount,Says there are 5 shoes; the page shows 7 (5 and 2)
+results_v2/ablation,e11,S,misread_task,Breaks 5 into 3 and 2 instead of showing 5 as one part
+results_v2/ablation,e11,S,omission,Misses the task of showing 5 as one part
+results_v2/ablation,e12,S2H,wrong_object,"Calls the animals 'cats', but the page shows dogs."
+results_v2/ablation,e12,S1S,wrong_object,"Calls the animals 'squirrels', but the page shows dogs."
+results_v2/ablation,e12,S2,wrong_object,"Calls the animals 'squirrels', but the page shows dogs."
+results_v2/ablation,e12,S,wrong_object,"Calls the animals 'kittens', but the page shows dogs."
+results_v2/ablation,e12,S,omission,"Says 'we have 5 kittens', which suggests there are only 5. The page shows 9 dogs, and it never explains where the 4 come from."
+results_v2/ablation,e13,S,misread_task,Says the domino has 4 dots and 3 dots; no domino on the page shows 4 and 3.
+results_v2/ablation,e13,S,misread_task,"Makes a number bond of 7 as 4 and 3, which does not match the page (7 is 5 and 2)."
+results_v2/ablation,e13,S,arithmetic,"Contradicts itself by then counting 5 dots and 3 more, which is 8, not 7."
+results_v2/ablation,e13,S2H,misread_task,Says the bottom part has 6 dots. No domino on the page has 6 dots on one side.
+results_v2/ablation,e13,S2H,misread_task,"Says the whole is 11. The page only works with numbers to 10, and no domino totals 11."
+results_v2/ablation,e14,S2,misread_task,"The 'your turn' plates (4 plums + 3 lemons vs 6 plums + 1 lemon) do not match the page. Problem 2 shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, so a child counting the page would get different numbers."
+results_v2/ablation,e14,S2,wrong_object,"It calls the round fruit 'plums', but the problems show oranges."
+results_v2/ablation,e14,S2H,wrong_object,"Calls the plates 'plates of apples', but they hold mixed fruit."
+results_v2/ablation,e14,S2H,misread_task,The 'your turn' describes the left plate as '3 apples and 2 more'. This matches neither the example (2 + 3) nor problem 1 (3 apples + 4 oranges).
+results_v2/ablation,e14,S2H,omission,The 'your turn' only asks for a total. It drops the page's idea of comparing two plates and using the equal sign.
+results_v2/ablation,e14,S,wrong_object,"Each example plate holds two different kinds of fruit, but it calls them all apples."
+results_v2/ablation,e15,S,other,"Calls '4 plus 3' a number sentence. It is an expression; the page says a true number sentence comes from joining two equal expressions with '=', like 5 + 5 = 6 + 4."
+results_v2/ablation,e15,S2H,misread_task,"States a domino with 0 dots on the left and 10 dots on the right (0 plus 10). No domino on the page shows this. Domino 5b is 0 + 9, with 9 dots, and domino 6a is 10 + 0, with 10 dots on the left and 0 on the right."
+results_v2/ablation,e16,S2,misread_task,It treats the task as finding one domino with the same number on both sides. The page asks for dominoes with equal totals.
+results_v2/ablation,e16,S2,omission,"It says to shade only the middle domino. Both 4+4 and 2+6 equal 8, so both should be shaded."
+results_v2/ablation,e16,S2,arithmetic,"It rejects the 2 and 6 domino as 'not the same', but its total, 8, equals the 4+4 domino."
+results_v2/ablation,e16,S2,omission,It never gives the true number sentence 4 + 4 = 2 + 6.
+results_v2/ablation,e16,S2H,miscount,"It says the first basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits."
+results_v2/ablation,e16,S2H,misread_task,It says to draw 3 bananas. You need 5 fruits to make the baskets equal.
+results_v2/ablation,e16,S2H,arithmetic,It says '3 equals 3'. It should be 5 equals 5.
+results_v2/ablation,e16,S,miscount,"It says the first basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits."
+results_v2/ablation,e16,S,misread_task,It says to draw 3 bananas. You need 5 fruits.
+results_v2/ablation,e16,S,miscount,It says the first domino has 4 and 5 dots. It actually has 4 and 6.
+results_v2/ablation,e16,S,miscount,It says the last domino has 2 and 5 dots. It actually has 2 and 6.
+results_v2/ablation,e16,S,misread_task,It treats 'equal' as the two sides of one domino matching. The page asks for dominoes with equal totals (4+4 = 2+6).
+results_v2/ablation,e17,S,other,Calls 5 + 2 and 4 + 3 'number sentences'. They are expressions; the number sentence is 5 + 2 = 4 + 3.
+results_v2/ablation,e17,S2H,misread_task,Says both dominoes show 4 dots on top and 3 on bottom; no such domino pair appears on the page (the example is 4+4 and 5+3).
+results_v2/ablation,e17,S2H,misread_task,"Writes '4 plus 3 equals 4 plus 3', which is not on the page and misses the idea of matching different expressions that are equal."
+results_v2/ablation,e17,S2H,other,"Repeats the same counting lines word for word, which adds no new information."
+results_v2/ablation,e18,S,spoken_format,"Says Maria got '4 dollars' instead of '4 dolls', which makes 'How many toys?' confusing."
+results_v2/ablation,e18,S,strategy,"Never names the make-10 strategy or circling the 10, which is the page's main idea."
+results_v2/ablation,e20,S,arithmetic,States 2 plus 4 equals 10 (it equals 6)
+results_v2/ablation,e20,S,strategy,Makes 10 from the wrong pair: the page pairs 2 and 8 to make 10
+results_v2/ablation,e20,S,arithmetic,Says 10 plus 8 equals 18 and that Toby has 18 dimes; the correct total is 14
+results_v2/ablation,e20,S,other,Adds an unrelated practice problem (3 plus 5 plus 2) instead of staying on Toby's dimes
+results_v2/ablation,e21,S,arithmetic,"Says 5 plus 6 makes 10, but 5 + 6 = 11"
+results_v2/ablation,e21,S,arithmetic,"Says Chris bought 14 treats, but the correct total is 5 + 6 + 4 = 15"
+results_v2/ablation,e21,S,strategy,"Does not find the real pair that makes 10 (6 and 4), which is the main idea of the page"
+results_v2/ablation,e22,S,misread_task,"The 'your turn' problem leaves out Jim (4 teachers and 9 children only), which leads to 13 instead of the correct 14 people."
+results_v2/ablation,e22,S,strategy,It never teaches the page's main idea of making 10 first (7 + 3).
+results_v2/ablation,e22,S2,misread_task,"It refers to a 'full ten-frame', but there is no ten-frame on the page. The term is also not explained."
+results_v2/ablation,e23,S,wrong_object,Calls the strawberries popcorn and the bowls baskets
+results_v2/ablation,e23,S,omission,Gives no numbers and never teaches counting by tens (should be 20 and 8 make 28)
+results_v2/ablation,e23,S,misread_task,Your-turn task asks to split 4 bundles into 2 groups instead of finding 4 tens make 40
+results_v2/ablation,e23,S2H,wrong_object,Calls the strawberries popcorn and kernels
+results_v2/ablation,e23,S2H,strategy,Treats 2 bowls as the part 2 instead of 20 (2 tens)
+results_v2/ablation,e23,S2H,arithmetic,Says the whole is 10; the correct whole is 28 (20 and 8)
+results_v2/ablation,e23,S2H,wrong_object,"Describes the crayon boxes and crayons as smiles and socks; should be 3 boxes of 10 crayons and 2 more, making 32"
+results_v2/ablation,e28,S,misread_task,"The 'your turn' problem says 38 plus 24, but the page's problem is $38 + $25. The child would solve a problem that is not on the page, and its answer (62) does not match the page's answer of $63."

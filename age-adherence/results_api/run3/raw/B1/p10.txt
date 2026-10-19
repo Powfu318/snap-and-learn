@@ -1,0 +1,32 @@
+# Count the Coins - Explanation for Your Child
+
+## What This Lesson Is About
+Your child is learning to **count money** using different coins and write the amount using the **¢ symbol** (which means cents).
+
+## The Four Coins
+
+Let me explain each one:
+
+1. **Quarter** = 25¢ (the biggest coin worth the most)
+2. **Dime** = 10¢ (smaller than a quarter)
+3. **Nickel** = 5¢ (medium-sized)
+4. **Penny** = 1¢ (the smallest coin)
+
+## The Activity
+
+The lesson shows your child how to **count up** from the biggest coin to the smallest:
+
+**25¢ → 35¢ → 40¢ → 41¢**
+
+This means:
+- Start with 1 quarter = 25¢
+- Add 1 dime = 10¢ more (now 35¢)
+- Add 1 nickel = 5¢ more (now 40¢)
+- Add 1 penny = 1¢ more (now 41¢)
+
+## The Answer
+**How much money is there in all? 41¢**
+
+---
+
+**Tip:** Help your child practice by counting real coins together!

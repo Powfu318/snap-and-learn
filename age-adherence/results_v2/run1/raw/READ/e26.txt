@@ -1,0 +1,42 @@
+{
+  "source": "Eureka Math (EngageNY), NYS Common Core Mathematics Curriculum, Grade 2 Module 4, Lesson 6 Exit Ticket (page 83)",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends.",
+  "page_type": "exit ticket",
+  "grade": "2",
+  "main_idea": "Add two two-digit numbers by using a place value chart and place value disks, and when there are 10 or more ones, compose (bundle) 10 ones as 1 ten.",
+  "strategy": "Use a place value chart and place value disks (tens and ones). Compose a ten, if needed (10 ones make 1 ten). Also think about which problems can be solved mentally.",
+  "math_words": ["place value chart", "place value disks", "compose a ten", "ones", "tens", "mentally", "addends"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Solve using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["53", "19"],
+      "solution_steps": "Ones: 3 + 9 = 12 ones, which is 1 ten and 2 ones. Tens: 5 tens + 1 ten + 1 new ten = 7 tens. 70 + 2 = 72. Check: 53 + 19 = 72.",
+      "answer": "72"
+    },
+    {
+      "id": "2",
+      "instruction": "Solve using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["44", "27"],
+      "solution_steps": "Ones: 4 + 7 = 11 ones, which is 1 ten and 1 one. Tens: 4 tens + 2 tens + 1 new ten = 7 tens. 70 + 1 = 71. Check: 44 + 27 = 71.",
+      "answer": "71"
+    },
+    {
+      "id": "3",
+      "instruction": "Solve using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["64", "28"],
+      "solution_steps": "Ones: 4 + 8 = 12 ones, which is 1 ten and 2 ones. Tens: 6 tens + 2 tens + 1 new ten = 9 tens. 90 + 2 = 92. Check: 64 + 28 = 92.",
+      "answer": "92"
+    }
+  ],
+  "uncertain": [
+    "The page has no pictures. The place value chart and disks are tools the child is told to use, but they are not printed on the page.",
+    "The Name and Date lines are blank, as expected."
+  ]
+}

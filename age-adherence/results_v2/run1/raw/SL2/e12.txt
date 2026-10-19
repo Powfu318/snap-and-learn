@@ -1,0 +1,41 @@
+{
+  "concept": "Find a group of 5, then count the rest",
+  "strategy": "circle the 5-group, count the rest, and write a number bond with 2 parts and a whole",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "9 gray squirrel icons: a top row of 5 and a bottom row of 4",
+      "on_screen_text": "9",
+      "narration": "Look at all these squirrels! Let's find out how many. We can use a group of 5."
+    },
+    {
+      "visual": "An oval circles the top row of 5 squirrels. A bouncing dot counts them 1, 2, 3, 4, 5.",
+      "on_screen_text": "5",
+      "narration": "This row has 5 squirrels. Let's circle them. Count with me: 1, 2, 3, 4, 5."
+    },
+    {
+      "visual": "The bottom row of 4 squirrels glows. A dot bounces on each one, counting 1, 2, 3, 4.",
+      "on_screen_text": "4",
+      "narration": "Now look at the squirrels left over. 1, 2, 3, 4. There are 4 more."
+    },
+    {
+      "visual": "A number bond appears: a whole box on top and two part boxes below. 5 flies into the left part box, 4 into the right part box, then 9 into the whole box.",
+      "on_screen_text": "5 + 4 = 9",
+      "narration": "This is a number bond. It shows two parts and one whole. The parts are 5 and 4. 5 plus 4 equals 9. The whole is 9 squirrels!"
+    },
+    {
+      "visual": "7 bone icons: a row of 5 and a separate group of 2. An empty number bond with 5 in the left part box.",
+      "on_screen_text": "5 + ? = ?",
+      "narration": "Your turn! Here are some bones. Circle the 5. How many bones are left? How many bones in all?"
+    }
+  ],
+  "check_question": "Circle the row of 5 bones. How many bones are left, and how many bones in all?",
+  "answer": "2 bones are left; 7 bones in all (parts 5 and 2, whole 7)",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 9,
+    "notes": "Image matches the page reading: 9 squirrels (5 circled + 4), 7 bones (5 + 2). The animals are called squirrels as in the page reading. The page's bond layout has the whole on top with two part boxes below, and I followed that."
+  }
+}

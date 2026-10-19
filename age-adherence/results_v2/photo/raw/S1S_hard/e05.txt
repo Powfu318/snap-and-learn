@@ -1,0 +1,8 @@
+{"concept": "Two groups make a bigger group", "scenes": [
+{"visual": "A fish bowl with 1 blue fish, and another bowl with 2 orange fish", "narration": "Look at these fish! One bowl has a blue fish. The other bowl has orange fish."},
+{"visual": "Count the blue fish: 1. A blue fish drawn in the first top circle of a number bond", "narration": "Let's count the blue fish. 1. We draw 1 blue fish in the first circle."},
+{"visual": "Count the orange fish: 1, 2. 2 orange fish drawn in the second top circle", "narration": "Now the orange fish. 1, 2. We draw 2 orange fish in the next circle."},
+{"visual": "All fish slide down into the bottom circle and are counted 1, 2, 3", "narration": "Now put all the fish together in the bottom circle. Count them. 1, 2, 3."},
+{"visual": "Boxes fill in: 1 and 2 make 3, with a happy fish splash", "narration": "1 and 2 make 3! Small groups put together make a bigger group."},
+{"visual": "A bowl with 3 orange goldfish and 2 spiny fish, and an empty number bond", "narration": "Your turn! This bowl has 3 goldfish and 2 spiny fish. How many fish in all?"}
+], "check_question": "3 goldfish and 2 spiny fish. How many fish in all?", "answer": "5"}

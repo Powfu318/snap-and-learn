@@ -1,0 +1,41 @@
+{
+  "concept": "Make 10 first, then add the last number",
+  "strategy": "find the two numbers that make 10, then add the third number (10 + ___)",
+  "problem_taught": "3",
+  "your_turn_problem": "4",
+  "scenes": [
+    {
+      "visual": "Problem 3 with sticker icons in three groups: 7 puffy stickers, 6 smelly stickers, 3 flat stickers. Under them, the page's blank line: ___ + ___ + ___ = ___",
+      "on_screen_text": "7 + 6 + 3",
+      "narration": "Mary got stickers for good work. She got 7 puffy, 6 smelly, and 3 flat stickers. How many stickers in all?"
+    },
+    {
+      "visual": "The group of 7 sticker icons and the group of 3 sticker icons glow and slide together into a ten-frame, filling all 10 spaces. The 6 stickers wait on the side.",
+      "on_screen_text": "7 + 3 = 10",
+      "narration": "Let's make 10 first. Look for two numbers that make 10. 7 and 3 make 10!"
+    },
+    {
+      "visual": "The page's second blank line: 10 + ___ = ___. The full ten-frame sits next to the 6 stickers. 6 is written in the first blank, then 16 in the last blank.",
+      "on_screen_text": "10 + 6 = 16",
+      "narration": "Now we have 10, and 6 left. 10 plus 6 equals 16."
+    },
+    {
+      "visual": "The first blank line fills in: 7 + 3 + 6 = 16. Then the sentence 'Mary got 16 stickers at school.' fills in.",
+      "on_screen_text": "7 + 3 + 6 = 16",
+      "narration": "So 7 plus 3 plus 6 equals 16. Mary got 16 stickers!"
+    },
+    {
+      "visual": "Problem 4 with its blank lines: ___ + ___ + ___ = ___, then ___ + ___ = ___. Icons: 4 teachers, 9 children, and 1 Jim. The 9 children and the 1 Jim glow together next to a ten-frame. The 4 teachers wait on the side.",
+      "on_screen_text": "9 + 1 = 10",
+      "narration": "Your turn! Jim sat at a table with 4 teachers and 9 children. Jim counts as 1 person too. 9 and Jim's 1 make 10. Then add the 4 teachers. How many people are at the table?"
+    }
+  ],
+  "check_question": "Jim sat at a table with 4 teachers and 9 children. How many people were at the table after Jim sat down?",
+  "answer": "14",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 3: 7 + 3 = 10, 10 + 6 = 16, 7 + 3 + 6 = 16. Problem 4 narration names the two numbers that make 10 (9 and Jim's 1) as a hint, so the make-10 idea is clear. It does not say 10 + 4 or the final answer 14, so the your-turn question stays unanswered; the line right before the question does not give the answer. Jim as 1 person is inferred from 'after Jim sat down'. The page has no pictures, so sticker, teacher and child icons are simple stand-ins with exact counts. 'Altogether' is said as 'in all'."
+  }
+}

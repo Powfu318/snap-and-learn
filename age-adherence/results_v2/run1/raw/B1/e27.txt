@@ -1,0 +1,38 @@
+# Explaining This Page to a 6-Year-Old
+
+This is a second-grade page about **adding bigger numbers**. It may be a stretch for a 6-year-old, so go slowly and use real objects.
+
+## The Big Idea: "Make a Ten"
+Ten ones can be traded for **1 ten**, like trading 10 pennies for 1 dime.
+
+**What you could say:**
+> "Numbers have ones (little cubes) and tens (long sticks). When we have 10 little cubes, we can swap them for 1 stick!"
+
+## Part 1: Same Problem, Getting Bigger
+Each row starts easy and builds up:
+
+**4 + 9 → 30 + 9 → 34 + 9 → 34 + 49**
+
+The first ones are easy, and they help with the harder ones. Your child can use what they already know.
+
+## Part 2: Practice Problems
+These are the same kind of problem. The directions say to *compose a ten if needed*, which means "trade 10 ones for 1 ten."
+
+## Try One Together: 28 + 4
+1. Show 28 as **2 tens and 8 ones** (use coins, LEGO, or draw sticks and dots).
+2. Add **4 more ones**. Now there are 12 ones.
+3. Trade 10 ones for **1 ten**. Now there are 3 tens and 2 ones.
+4. The answer is **32**.
+
+## Tips
+- **Easy ones first:** Problems like 28 + 2 and 21 + 9 are quick, because the ones make a ten right away.
+- **Use objects:** Pennies and dimes, or LEGO bricks, work in place of place value disks.
+- **Draw it:** Sticks for tens and dots for ones.
+- **Keep it playful:** A few problems is plenty for one sitting.
+
+## Answer Key (for you)
+**1a:** 13, 39, 43, 83  **1b:** 14, 28, 34, 84
+
+**2a:** 30, 31  **2b:** 30, 32  **2c:** 48, 51  **2d:** 70, 72  **2e:** 88, 93  **2f:** 100, 103  **2g:** 101, 98  **2h:** 90, 93  **2i:** 93, 89
+
+I can also make a simple place value chart to print, or turn a few of these into a game.

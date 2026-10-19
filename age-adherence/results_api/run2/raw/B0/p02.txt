@@ -1,0 +1,22 @@
+# How Many Apples? - Lesson Explanation
+
+This is a **Kindergarten counting lesson** designed to teach cardinality (understanding that the last number you count represents the total quantity).
+
+## What Students Do:
+
+1. **Count the apples** in the image from left to right
+2. **Point to each apple** as they count: 1, 2, 3, 4, 5, 6, 7
+3. **Write the number** in the blank: "There are **7** apples."
+
+## Learning Objective:
+
+Students learn that:
+- Counting objects in order helps determine how many there are
+- **The last number said = the total amount**
+- This is called **cardinality**
+
+## Visual Setup:
+
+There are **7 red apples in a row**, each with a green leaf, making it easy for young learners to count and identify each individual object.
+
+This is a foundational math skill that helps kindergarteners understand quantity and number recognition.

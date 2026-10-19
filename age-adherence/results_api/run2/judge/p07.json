@@ -1,0 +1,190 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "The 'Equation' section is empty, so the narration never actually gives the equation 12 - 5 = 7 until the teaching strategy section.",
+          "It uses teacher language such as 'concrete-to-abstract approach', 'pictorial', 'abstract', and 'quantity', which is not suitable for a child.",
+          "It reads like a lesson summary for adults, not a narration to a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "It counts 'the birds left' as 1 to 7, which fits the 7 blue circles on the page. But the page shows 12 circles (7 blue, 5 gray) and the narration never points out the 5 gray ones that flew away. This is a minor gap, not an error.",
+          "The practice problem (10 birds, 3 fly away) is extra but correct and does not conflict with the page."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "It counts 'the birds left' as 1 to 7, which fits the 7 blue circles on the page. But the page shows 12 circles (7 blue, 5 gray) and the narration never points out the 5 gray ones that flew away. This is a minor gap, not an error.",
+          "The practice problem (10 birds, 3 fly away) is extra but correct and does not conflict with the page."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 3,
+        "errors": []
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says 'blue circles ... equals 7 birds' and 'gray circles equals 5 birds', which uses 'equals' loosely and could confuse a child about the equals sign",
+          "The page shows 7 blue and 5 gray circles, so the counts are correct, but the wording is misleading"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Written for teachers, not children; uses terms like 'concrete-to-abstract' and 'pictorial'",
+          "'7 blue circles equals birds remaining' misuses 'equals'",
+          "The Equation section is left empty"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "The narration uses teacher language (concrete-to-abstract approach, pictorial, abstract) that a child cannot follow.",
+          "Wrongly says the equation includes 'symbols for unknown numbers' without explaining; the equation section is left empty, ('The Equation.' followed by nothing)."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "The narration says to count the birds left as '1 to 7', but the page shows 12 birds, 5 of which fly away, and does not show how the 7 left are counted; the counting is fine, but the new practice problem (10 birds, 3 fly away) is not on the page and adds an extra problem without giving the answer."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "The narration adds a practice problem (10 birds, 3 fly away) that is not on the page and gives no answer."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "It says the blue circles are the birds still on the fence (7) and the gray are the birds that flew away (5); this matches the page, so this part is correct.",
+          "It reads out formatting such as 'The Story:' and '---', which is awkward when heard aloud.",
+          "The extra cookie example drifts slightly from the page's main idea."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.67,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "The 'Equation' section is empty, so the narration never actually gives the equation 12 - 5 = 7 until the teaching strategy section.",
+        "It uses teacher language such as 'concrete-to-abstract approach', 'pictorial', 'abstract', and 'quantity', which is not suitable for a child.",
+        "It reads like a lesson summary for adults, not a narration to a child."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4.33,
+      "focus": 4,
+      "engagement": 5,
+      "error_votes": "2/3",
+      "errors": [
+        "It counts 'the birds left' as 1 to 7, which fits the 7 blue circles on the page. But the page shows 12 circles (7 blue, 5 gray) and the narration never points out the 5 gray ones that flew away. This is a minor gap, not an error.",
+        "The practice problem (10 birds, 3 fly away) is extra but correct and does not conflict with the page."
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4.33,
+      "focus": 4,
+      "engagement": 5,
+      "error_votes": "2/3",
+      "errors": [
+        "It counts 'the birds left' as 1 to 7, which fits the 7 blue circles on the page. But the page shows 12 circles (7 blue, 5 gray) and the narration never points out the 5 gray ones that flew away. This is a minor gap, not an error.",
+        "The practice problem (10 birds, 3 fly away) is extra but correct and does not conflict with the page."
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 3.33,
+      "focus": 3.67,
+      "engagement": 3.33,
+      "error_votes": "2/3",
+      "errors": [
+        "It says the blue circles are the birds still on the fence (7) and the gray are the birds that flew away (5); this matches the page, so this part is correct.",
+        "It reads out formatting such as 'The Story:' and '---', which is awkward when heard aloud.",
+        "The extra cookie example drifts slightly from the page's main idea."
+      ]
+    }
+  }
+}

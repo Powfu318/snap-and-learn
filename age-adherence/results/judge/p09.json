@@ -1,0 +1,30 @@
+{
+  "key": {
+    "cand_1": "S",
+    "cand_2": "B1",
+    "cand_3": "B0"
+  },
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 5,
+      "focus": 3,
+      "engagement": 1,
+      "errors": []
+    }
+  }
+}

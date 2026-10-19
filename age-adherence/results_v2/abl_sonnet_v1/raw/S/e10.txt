@@ -1,0 +1,8 @@
+{"concept": "A number bond shows two parts that make a whole, and 5 can be one part", "scenes": [
+{"visual": "5 black dots in a row on top, 1 dot below", "narration": "Look at these dots. There are 5 dots on top and 1 dot below."},
+{"visual": "Number bond appears: two small boxes joined to one big box", "narration": "This is a number bond. It has two small boxes and one big box."},
+{"visual": "5 goes in the top small box, 1 in the bottom small box, dots glow to match", "narration": "The small boxes are the parts. Put 5 in one part. Put 1 in the other part."},
+{"visual": "Parts 5 and 1 slide together, 6 appears in the big box, dots counted 1 to 6", "narration": "Now put the parts together. Count them all. 1, 2, 3, 4, 5, 6. The whole is 6."},
+{"visual": "5 plus 1 equals 6 under the number bond", "narration": "5 plus 1 equals 6. The big box shows all the dots."},
+{"visual": "5 dots on top, 2 dots below, empty number bond", "narration": "Your turn! 5 dots and 2 dots. How many in all?"}
+], "check_question": "5 dots and 2 dots. How many dots in all?", "answer": "7"}

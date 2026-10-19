@@ -1,0 +1,67 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, engageNY), Grade 1 Module 1, Lesson 17 Problem Set (page 219)",
+  "lesson_objective": "Understand the meaning of the equal sign by pairing equivalent expressions and constructing true number sentences.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Children write an addition expression for the fruit on each plate (a box + a box), then compare the two plates and write an equal sign in the circle only if both plates have the same amount of fruit.",
+  "strategy": "Write an addition expression for each plate (one part + the other part), compare the totals, and put the equal sign between the expressions when the plates have the same amount of fruit. This builds true number sentences such as 2 + 3 = 1 + 4.",
+  "math_words": ["expression", "equal sign", "same amount", "plus (+)", "matches"],
+  "problems": [
+    {
+      "id": "Example (box at top right)",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": true,
+      "objects": [
+        {"name": "left plate: dark apples or pears", "count": 2, "arrangement": "2 dark fruit with 3 round fruit on one plate"},
+        {"name": "left plate: round fruit (plums)", "count": 3, "arrangement": "grouped next to the dark fruit"},
+        {"name": "right plate: dark apples or pears", "count": 1, "arrangement": "1 dark fruit with 4 round fruit"},
+        {"name": "right plate: round fruit (plums)", "count": 4, "arrangement": "grouped next to the dark fruit"}
+      ],
+      "printed_numbers": ["2", "3", "1", "4"],
+      "solution_steps": "Left plate 2 + 3 = 5. Right plate 1 + 4 = 5. Both plates have 5, so write = in between: 2 + 3 = 1 + 4.",
+      "answer": "2 + 3 = 1 + 4 (the equal sign is written in the middle)"
+    },
+    {
+      "id": "1",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions. (Boxes: ☐ + ☐ ○ ☐ + ☐)",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "apples (left plate)", "count": 3, "arrangement": "a group of apples next to a group of plums"},
+        {"name": "plums (left plate)", "count": 4, "arrangement": "a group beside the apples"},
+        {"name": "apples (right plate)", "count": 2, "arrangement": "a group of apples next to a group of plums"},
+        {"name": "plums (right plate)", "count": 5, "arrangement": "a group beside the apples"}
+      ],
+      "printed_numbers": ["+", "+"],
+      "solution_steps": "3 + 4 = 7 and 2 + 5 = 7. Both plates have 7, so the equal sign goes in the circle.",
+      "answer": "3 + 4 = 2 + 5"
+    },
+    {
+      "id": "2",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "plums (left plate)", "count": 4, "arrangement": "a group of plums next to lemons"},
+        {"name": "lemons (left plate)", "count": 3, "arrangement": "a group beside the plums"},
+        {"name": "plums (right plate)", "count": 6, "arrangement": "a group of plums next to 1 lemon"},
+        {"name": "lemon (right plate)", "count": 1, "arrangement": "on the right end"}
+      ],
+      "printed_numbers": ["+", "+"],
+      "solution_steps": "4 + 3 = 7 and 6 + 1 = 7. Both plates have 7, so the equal sign goes in the circle.",
+      "answer": "4 + 3 = 6 + 1"
+    },
+    {
+      "id": "3",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "plums (left plate)", "count": 9, "arrangement": "two groups on one plate: 5 on the left and 4 on the right"},
+        {"name": "plums (right plate)", "count": 9, "arrangement": "two groups on one plate: about 6 on the left and 3 on the right (I am not sure of this split)"}
+      ],
+      "printed_numbers": ["+", "+"],
+      "solution_steps": "5 + 4 = 9 and 6 + 3 = 9. If the right plate really has 9 plums, the equal sign goes in the circle.",
+      "answer": "5 + 4 = 6 + 3 (the right-plate count is uncertain)"
+    },
+    {
+      "id": "4",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_

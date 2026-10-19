@@ -1,0 +1,204 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says the example is '4 plus 1 equals 5 plus 3' and calls it incorrect; the page's example is 4 + 4 = 5 + 3, which is true.",
+          "Says each part shows two dominoes; each part shows two dominoes in the left column and two in the right column (six in all), matched across.",
+          "Uses teacher and adult language such as 'NYS Common Core', 'Students must', 'Learning Objective' and 'equivalent expressions'.",
+          "Does not give the domino matches or their totals (6+3 = 0+9, 4+4 = 5+3, 6+4 = 5+5)."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Does not mention the dominoes, which are half the page; it covers only the first heart pair, 5 + 2 = 4 + 3, and then invites the child to try 8 + 2 and 7 + 3.",
+          "'Count with me: 1, 2, 3, 4, 5... plus 2 more' is fine, but the narration never explains that the equal sign means 'the same as'."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says domino (a) has a right domino of 5 + 4 = 9; the page shows 5 + 3 on that domino.",
+          "Says 6 + 3 = 5 + 4 is the match for (a); the key match is 6 + 3 = 0 + 9.",
+          "Suggests writing '4 equals 4' as an example sentence, which is not the page's task.",
+          "Addressed to a parent ('Here's how to explain this to your 6-year-old'), not to a child.",
+          "Does not mention the matches for (b) and (c), 4 + 4 = 5 + 3 and 6 + 4 = 5 + 5."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Does not mention the dominoes, which are half the page; it covers only the first heart pair, 5 + 2 = 4 + 3, and then invites the child to try 8 + 2 and 7 + 3."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says the left domino in (a) is 6+3 and the right is 5+4 (9 total). The page's right domino is 5+3 (8) and the match for 6+3 is 0+9, so 6 plus 3 equals 5 plus 4 is wrong.",
+          "Says to find two dominoes with the same total and write a sentence like '4 equals 4'. The page asks for a sentence like 4+4=5+3, so this is misleading.",
+          "Uses adult framing ('Here's how to explain this to your 6-year-old') and describes the task as finding 'two hearts' that match."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the example '4 plus 1 equals 5 plus 3' is marked as incorrect. The page's example is 4 + 4 = 5 + 3, and it is a correct example.",
+          "Says each part shows two dominoes to compare. Each part actually has a left and a right domino to match across, so the pairing is described wrongly.",
+          "Written for teachers, with curriculum jargon, and not suitable for a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says the example is '4 plus 1 equals 5 plus 3' and calls it incorrect; the page's example is 4 + 4 = 5 + 3, which is true.",
+          "Says the example shows students should only match dominoes with truly equal values, which misreads the example.",
+          "Written as a teacher-style summary with headings and 'Students must', not narration a child could follow.",
+          "Does not give the domino matches: 6+3 = 0+9, 4+4 = 5+3, 6+4 = 5+5."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Covers only the hearts (5+2 = 4+3) and skips the dominoes, which are half the page.",
+          "'Count with me: 1, 2, 3, 4, 5... plus 2 more' is slightly clumsy because 5 + 2 is counted from the start, but the math is right."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says part (a) matches 6+3 with 5+4; the page's right domino is 5+3 and the real match is 6+3 = 0+9.",
+          "Says to write a number sentence like '4 equals 4', which misleads about what the page asks.",
+          "Includes teacher-directed text such as 'Here's how to explain this to your 6-year-old', which is not child narration."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Covers only the hearts (5+2 = 4+3) and skips the dominoes, which are half the page.",
+          "'Count with me: 1, 2, 3, 4, 5... plus 2 more' is slightly clumsy because 5 + 2 is counted from the start, but the math is right."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1.67,
+      "focus": 2.33,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the example is '4 plus 1 equals 5 plus 3' and calls it incorrect; the page's example is 4 + 4 = 5 + 3, which is true.",
+        "Says each part shows two dominoes; each part shows two dominoes in the left column and two in the right column (six in all), matched across.",
+        "Uses teacher and adult language such as 'NYS Common Core', 'Students must', 'Learning Objective' and 'equivalent expressions'.",
+        "Does not give the domino matches or their totals (6+3 = 0+9, 4+4 = 5+3, 6+4 = 5+5)."
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4.33,
+      "focus": 3.33,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Does not mention the dominoes, which are half the page; it covers only the first heart pair, 5 + 2 = 4 + 3, and then invites the child to try 8 + 2 and 7 + 3.",
+        "'Count with me: 1, 2, 3, 4, 5... plus 2 more' is fine, but the narration never explains that the equal sign means 'the same as'."
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 1.67,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says domino (a) has a right domino of 5 + 4 = 9; the page shows 5 + 3 on that domino.",
+        "Says 6 + 3 = 5 + 4 is the match for (a); the key match is 6 + 3 = 0 + 9.",
+        "Suggests writing '4 equals 4' as an example sentence, which is not the page's task.",
+        "Addressed to a parent ('Here's how to explain this to your 6-year-old'), not to a child.",
+        "Does not mention the matches for (b) and (c), 4 + 4 = 5 + 3 and 6 + 4 = 5 + 5."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 4.33,
+      "focus": 3.33,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Covers only the hearts (5+2 = 4+3) and skips the dominoes, which are half the page.",
+        "'Count with me: 1, 2, 3, 4, 5... plus 2 more' is slightly clumsy because 5 + 2 is counted from the start, but the math is right."
+      ]
+    }
+  }
+}

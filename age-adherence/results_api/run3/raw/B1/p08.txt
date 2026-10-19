@@ -1,0 +1,23 @@
+# Let's Learn About Telling Time! ⏰
+
+## Here's what this lesson teaches:
+
+**The two clocks show different times:**
+
+### Clock 1 (Left): **12 o'clock**
+- The short hand points to **12**
+- The long hand points to **12**
+- This is the top of the hour - straight up!
+
+### Clock 2 (Right): **Half Past (or 6:30)**
+- The short hand points between **6** and **7**
+- The long hand points to **6**
+- This means 30 minutes have gone by - halfway through the hour!
+
+## The Important Rule:
+- 🤏 **Short hand** = tells you the **hour** (1, 2, 3...)
+- 📏 **Long hand** = tells you the **minutes**
+
+---
+
+**Think of it like this:** When the long hand points straight up to 12, it's o'clock. When it points down to 6, it's half past! 🎯

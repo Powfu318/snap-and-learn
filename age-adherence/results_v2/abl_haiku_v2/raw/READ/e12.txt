@@ -1,0 +1,134 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Lesson 1 Homework",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Students circle groups of 5 and create number bonds to decompose numbers into a 5-group and remaining parts.",
+  "strategy": "5-group and number bond decomposition",
+  "math_words": ["circle", "number bond", "part", "whole", "5-group", "embedded numbers"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "cat",
+          "count": 9,
+          "arrangement": "5 cats in top row (circled), 4 cats in bottom row"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle the 5 cats in the top row. The number bond shows 5 as one part and an empty box for the other part (4) and an empty box for the whole (9).",
+      "answer": "5 and 4 make 9"
+    },
+    {
+      "id": "2",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "bone",
+          "count": 7,
+          "arrangement": "5 bones in top row, 2 bones in bottom row"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle the 5 bones in the top row. The number bond shows 5 as one part and an empty box for the other part (2) and an empty box for the whole (7).",
+      "answer": "5 and 2 make 7"
+    },
+    {
+      "id": "3",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "drum",
+          "count": 10,
+          "arrangement": "5 drums in top row, 5 drums in bottom row"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle the 5 drums in the top row. The number bond shows 5 as one part and an empty box for the other part (5) and an empty box for the whole (10).",
+      "answer": "5 and 5 make 10"
+    },
+    {
+      "id": "4",
+      "instruction": "Circle 5, and then make a number bond.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "paw print",
+          "count": 5,
+          "arrangement": "5 paw prints in a row"
+        }
+      ],
+      "printed_numbers": ["5"],
+      "solution_steps": "Circle the 5 paw prints. The number bond shows 5 as one part and empty boxes for the other part (0) and the whole (5).",
+      "answer": "5 and 0 make 5"
+    },
+    {
+      "id": "5",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 8,
+          "arrangement": "5 circles in top row, 3 circles in bottom row"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top left box = 5, bottom left box = 3, whole box (right) = 8",
+      "answer": "5 and 3 make 8"
+    },
+    {
+      "id": "6",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 6,
+          "arrangement": "5 circles in top row, 1 circle in bottom row"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top left box = 5, bottom left box = 1, whole box (right) = 6",
+      "answer": "5 and 1 make 6"
+    },
+    {
+      "id": "7",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 7,
+          "arrangement": "5 circles in top row, 2 circles in bottom row"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top left box = 5, bottom left box = 2, whole box (right) = 7",
+      "answer": "5 and 2 make 7"
+    },
+    {
+      "id": "8",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 10,
+          "arrangement": "5 circles in top row, 5 circles in bottom row"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top left box = 5, bottom left box = 5, whole box (right) = 10",
+      "answer": "5 and 5 make 10"
+    }
+  ],
+  "uncertain": []
+}
+```

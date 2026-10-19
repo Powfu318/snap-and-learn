@@ -1,0 +1,11 @@
+{"concept": "Make 10 first", "strategy": "find the two numbers that make 10, add them first, then add the last number (10 + __ = __)", "problem_taught": "3", "your_turn_problem": "4",
+"scenes": [
+{"visual": "A simple pond. 8 bug icons, 3 frog icons and 2 tadpole icons appear in three separate groups", "on_screen_text": "8 bugs, 3 frogs, 2 tadpoles", "narration": "Maddy goes to the pond. She catches 8 bugs, 3 frogs, and 2 tadpoles."},
+{"visual": "The three groups stay on screen. A question mark appears over them", "on_screen_text": "8 + 3 + 2 = ?", "narration": "How many animals did she catch altogether? Let's make 10 first!"},
+{"visual": "The 8 bugs and the 2 tadpoles glow and slide together into two rows of 5 icons. A counting dot touches each one up to 10. The 3 frogs wait to the side", "on_screen_text": "8 + 2 = 10", "narration": "8 bugs and 2 tadpoles make 10. 8 plus 2 equals 10."},
+{"visual": "The 10 icons shrink into the number 10. The 3 frog icons slide in beside it. A bouncing dot counts 11, 12, 13", "on_screen_text": "10 + 3 = 13", "narration": "Now add the 3 frogs. 10 plus 3 equals 13."},
+{"visual": "13 animal icons in a row with the number 13 beneath", "on_screen_text": "Maddy caught 13 animals.", "narration": "Maddy caught 13 animals. Making 10 first helps!"},
+{"visual": "A party scene with 3 separate groups of balloon icons: 4 red, 2 green and 6 blue", "on_screen_text": "4 + 2 + 6 = ?", "narration": "Your turn! Molly has 4 red balloons. Kenny has 2 green. Dara has 6 blue. Which two make 10 first?"}
+],
+"check_question": "4 + 2 + 6. How many balloons altogether?", "answer": "12",
+"self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 8, "notes": "Removed the ten-frame, which is not on the page. Now uses only the page's objects (bugs, frogs, tadpoles, balloons) as icons, grouped in 5s, and the page's own 10 + __ = __ line. Kept the word 'animals' because the page uses it. The your-turn answer (12) is deliberately not said in the narration, and no hint glow shows which two make 10; the answer appears only in the answer field."}}

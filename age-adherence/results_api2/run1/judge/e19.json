@@ -1,0 +1,205 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the page title as \"Lesson 1 Problem Set 1 minus 2\", but the page number is 1\u20222, not subtraction.",
+          "Says \"8 plus 3 + 2\" and \"4 plus 2 + 6\" with blanks read out as nothing, which is confusing when heard aloud.",
+          "Calls it \"Learning Goal\" and \"Key Teaching Strategy\", which is teacher language, not narration for a child."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says \"10 plus 3 equals 13. (8 plus 2 equals 10, then add the 3)\", which gives the steps in a confusing order.",
+          "Includes formatting text and dashes that read badly when spoken aloud."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says \"We can make a ten first!\" but never says that 8 plus 2 makes 10, so the jump to \"10 plus 3\" is unexplained.",
+          "Does not solve problem 4 and leaves it as \"your turn\", so it only half covers the page."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says \"We can make a ten first!\" but never says that 8 plus 2 makes 10, so the jump to \"10 plus 3\" is unexplained.",
+          "Does not solve problem 4 and leaves it as \"your turn\", so it only half covers the page."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Writes 'first you write: 8 plus 3 + 2' and breaks it into '10 plus 3' without clearly showing that 8 + 2 comes first, which can confuse a child.",
+          "Mixed 'plus' and '+' and '---' markers are awkward when read aloud."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says 'We can make a ten first! 10 plus 3 equals 13' but never says that 8 + 2 makes the 10, so the make-ten step is unexplained and the jump to 10 is confusing.",
+          "Problem 4 is left unsolved, so the page is only half covered."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says 'We can make a ten first! 10 plus 3 equals 13' but never says that 8 + 2 makes the 10, so the make-ten step is unexplained and the jump to 10 is confusing.",
+          "Problem 4 is left unsolved, so the page is only half covered."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the header 'Lesson 1 Problem Set 1 minus 2' when the page says 1\u20222, which is a misreading.",
+          "Uses teacher language ('addends', 'fluency', 'number sense', 'Learning Goal'), which is not suitable for a child audience."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads out page header and formatting like 'Lesson 1 Problem Set 1 minus 2', and the lesson number '1\u20222' is misread as 'minus'",
+          "Uses adult and teacher language such as 'addends', 'fluency', 'number sense', 'Learning Goal', and 'Students'",
+          "Includes formatting artifacts such as '---' and 'Explanation.'"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says 'We can make a ten first!' and then jumps from 8 plus 3 plus 2 to 10 plus 3 without saying that 8 plus 2 makes 10",
+          "Says 'Now she has bugs and frogs', which is awkward and unclear",
+          "Ends problem 4 without giving the answer or the make-ten step (4 + 6 = 10, 10 + 2 = 12), although it does invite the child to try"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says 'We can make a ten first!' and then jumps from 8 plus 3 plus 2 to 10 plus 3 without saying that 8 plus 2 makes 10",
+          "Says 'Now she has bugs and frogs', which is awkward and unclear",
+          "Ends problem 4 without giving the answer or the make-ten step (4 + 6 = 10, 10 + 2 = 12), although it does invite the child to try"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Writes the equation as '8 plus 3 + 2 equals ?', mixing words and symbols, which is awkward when read aloud",
+          "Uses '---' and written-text formatting such as 'Problem 3:' and 'Answer:', which does not suit narration",
+          "Makes the 8 + 2 = 10 step in parentheses after the 10 + 3 step, so the order is backwards"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3.33,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Reads the page title as \"Lesson 1 Problem Set 1 minus 2\", but the page number is 1\u20222, not subtraction.",
+        "Says \"8 plus 3 + 2\" and \"4 plus 2 + 6\" with blanks read out as nothing, which is confusing when heard aloud.",
+        "Calls it \"Learning Goal\" and \"Key Teaching Strategy\", which is teacher language, not narration for a child."
+      ]
+    },
+    "B1": {
+      "age_fit": 2.33,
+      "accuracy": 3.67,
+      "focus": 4,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Writes the equation as '8 plus 3 + 2 equals ?', mixing words and symbols, which is awkward when read aloud",
+        "Uses '---' and written-text formatting such as 'Problem 3:' and 'Answer:', which does not suit narration",
+        "Makes the 8 + 2 = 10 step in parentheses after the 10 + 3 step, so the order is backwards"
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'We can make a ten first!' and then jumps from 8 plus 3 plus 2 to 10 plus 3 without saying that 8 plus 2 makes 10",
+        "Says 'Now she has bugs and frogs', which is awkward and unclear",
+        "Ends problem 4 without giving the answer or the make-ten step (4 + 6 = 10, 10 + 2 = 12), although it does invite the child to try"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'We can make a ten first!' and then jumps from 8 plus 3 plus 2 to 10 plus 3 without saying that 8 plus 2 makes 10",
+        "Says 'Now she has bugs and frogs', which is awkward and unclear",
+        "Ends problem 4 without giving the answer or the make-ten step (4 + 6 = 10, 10 + 2 = 12), although it does invite the child to try"
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{"concept": "A number bond shows how parts make a whole", "scenes": [
+{"visual": "A row of 9 black dots on the screen", "narration": "Look at all these dots! Let's count them. There are 9."},
+{"visual": "The first 5 dots get a circle around them, the other 4 stay outside", "narration": "Let's circle 5 dots. Then 4 dots are left over."},
+{"visual": "An empty number bond appears: one big box on top, two small boxes below with arrows", "narration": "This is a number bond. It shows parts and a whole."},
+{"visual": "9 goes in the big box. 5 and 4 go in the small boxes. The dots fly into place", "narration": "The whole is 9. It goes in the big box. The parts are 5 and 4. They go in the small boxes."},
+{"visual": "5 + 4 = 9 appears under the number bond", "narration": "5 plus 4 equals 9. The parts make the whole!"},
+{"visual": "A row of 9 dots with 5 circled, and an empty number bond with 9 on top", "narration": "Your turn! The whole is 9. One part is 5. What is the other part?"}
+], "check_question": "The whole is 9. One part is 5. What is the other part?", "answer": "4"}

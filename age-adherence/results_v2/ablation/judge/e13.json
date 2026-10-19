@@ -1,0 +1,175 @@
+{
+  "keys": [
+    {
+      "cand_1": "S1S",
+      "cand_2": "S",
+      "cand_3": "S2H",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2H",
+      "cand_3": "S",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2H",
+      "cand_3": "S",
+      "cand_4": "S2"
+    }
+  ],
+  "runs": [
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says a domino has 4 dots and 3 dots making 7. No domino on the page shows 4 and 3; the dominoes are 5 and 3, 1 and 5, 5 and 2, and 5 and 5.",
+          "Mixes two examples: it talks about 4 and 3, then counts 5 and 3 for 8 without linking them, which is confusing and inconsistent."
+        ]
+      },
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the bottom part has 6 dots. No domino on the page has 6 dots on one side.",
+          "Says the whole is 11. The page only works with numbers to 10, and no domino totals 11."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the bottom part of the domino has 6 dots; no domino on the page has 6 dots on one side.",
+          "Says 5 and 6 make a whole of 11; no domino on the page shows 11 (the dominoes are 8, 6, 7 and 10)."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the domino has 4 dots and 3 dots; no domino on the page shows 4 and 3.",
+          "Makes a number bond of 7 as 4 and 3, which does not match the page (7 is 5 and 2).",
+          "Contradicts itself by then counting 5 dots and 3 more, which is 8, not 7."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the bottom part has 6 dots. No domino on the page has 6 on one side; the bottoms show 3, 5, 2 and 5.",
+          "Says the whole is 11. No domino on the page makes 11; the wholes are 8, 6, 7 and 10."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the domino has 4 dots and 3 dots. No domino on the page has 4 and 3.",
+          "Uses 4 and 3 make 7, which is not on the page. The page's 7 is 5 and 2.",
+          "Switches to counting 5 and 3 partway through, so the example the child hears is inconsistent."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1.33,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the domino has 4 dots and 3 dots; no domino on the page shows 4 and 3.",
+        "Makes a number bond of 7 as 4 and 3, which does not match the page (7 is 5 and 2).",
+        "Contradicts itself by then counting 5 dots and 3 more, which is 8, not 7."
+      ]
+    },
+    "S2H": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the bottom part has 6 dots. No domino on the page has 6 dots on one side.",
+        "Says the whole is 11. The page only works with numbers to 10, and no domino totals 11."
+      ]
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

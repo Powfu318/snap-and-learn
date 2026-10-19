@@ -1,0 +1,7 @@
+{"concept": "A number bond: a row of 5 is one part, the extra dots are the other part", "scenes": [
+ {"visual": "A row of 5 black dots, with 1 dot below it", "narration": "Look at these dots! There is a row of 5. There is 1 more dot below."},
+ {"visual": "Circle the row of 5 dots. A box with 5 appears", "narration": "Let's circle the row of 5. This is one part. We write 5 in a box."},
+ {"visual": "Circle the 1 dot below. A box with 1 appears", "narration": "Now look at the extra dot. There is 1. This is the other part."},
+ {"visual": "Number bond: 5 and 1 join into the big box, which shows 6", "narration": "Put the parts together. 5 and 1 make 6. This picture is a number bond."},
+ {"visual": "A row of 5 dots with 2 dots below it, empty number bond boxes", "narration": "Your turn! Here is a row of 5 and 2 more dots. How many dots in all?"}
+], "check_question": "A row of 5 dots and 2 more dots. How many dots in all?", "answer": "7"}

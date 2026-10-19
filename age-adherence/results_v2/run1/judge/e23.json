@@ -1,0 +1,166 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL2",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "SL2",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S2",
+      "cand_3": "B1",
+      "cand_4": "SL2"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Calls the strawberries 'popcorn'; the page shows bowls of strawberries",
+          "Calls the bowls 'baskets'",
+          "Never gives the counts (2 bowls of 10 and 8 more is 28), and never counts by tens, which is the main idea of the lesson",
+          "Tells the child to break 4 bundles into 2 groups with no tens-and-ones meaning; 4 bundles of 10 make 40"
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Calls the strawberries 'popcorn' and the bowls 'baskets'; the page shows bowls of strawberries.",
+          "Gives no numbers and never counts by tens, so the page's main idea (tens and ones, such as 28 = 20 and 8) is missing.",
+          "Asks the child to break the 4 bundles into 2 groups without saying how many are in each. The page shows 4 bundles of 10, which makes 40."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Calls the strawberries in bowls 'popcorn' in 'baskets'. The page shows bowls of strawberries.",
+          "Gives no numbers and never says each group is 10, so the tens-and-ones idea (28 is 20 and 8) is missing.",
+          "Asks the child to break 4 bundles into 2 groups with no guidance. This blurs the page's idea that 4 bundles of 10 make 40."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the strawberries 'popcorn'; the page shows bowls of strawberries",
+        "Calls the bowls 'baskets'",
+        "Never gives the counts (2 bowls of 10 and 8 more is 28), and never counts by tens, which is the main idea of the lesson",
+        "Tells the child to break 4 bundles into 2 groups with no tens-and-ones meaning; 4 bundles of 10 make 40"
+      ]
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 5,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

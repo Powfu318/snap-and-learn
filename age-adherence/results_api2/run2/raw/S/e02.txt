@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Counting and comparing how many",
+  "scenes": [
+    {
+      "visual": "5 leaves at the top",
+      "narration": "Let's count the leaves. 1, 2, 3, 4, 5 leaves."
+    },
+    {
+      "visual": "6 shells below the leaves",
+      "narration": "Now count the shells. 1, 2, 3, 4, 5, 6 shells."
+    },
+    {
+      "visual": "5 leaves and 6 shells side by side",
+      "narration": "5 leaves and 6 shells. Which group has more?"
+    },
+    {
+      "visual": "6 shells highlighted, with text '6 is more than 5'",
+      "narration": "6 is more than 5. The shells are more!"
+    },
+    {
+      "visual": "7 crabs at top, 5 starfish at bottom",
+      "narration": "Your turn! Count the crabs. 1, 2, 3, 4, 5, 6, 7 crabs."
+    },
+    {
+      "visual": "7 crabs and 5 starfish with empty boxes",
+      "narration": "Count the starfish. How many crabs and starfish?"
+    }
+  ],
+  "check_question": "Is 7 more than 5?",
+  "answer": "Yes!"
+}
+```

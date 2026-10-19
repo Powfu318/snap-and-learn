@@ -1,0 +1,44 @@
+# NYS Common Core Mathematics Curriculum - Lesson 1 Problem Set
+
+This page contains two word problems designed to teach students how to **solve addition problems with three addends** (numbers being added together), particularly focusing on problems where two addends make 10.
+
+## Problem 3: Maddy's Pond Catch
+
+**The Problem:**
+Maddy catches 8 bugs, 3 frogs, and 2 tadpoles. Students must find the total number of animals.
+
+**The Strategy:**
+- Students fill in the blanks: `___ + ___ + ___ = ___`
+- Then they solve: `10 + ___ = ___`
+
+**The Key Concept:**
+Students recognize that 8 + 2 = 10, so they can regroup: (8 + 2) + 3 = 10 + 3 = 13
+
+**Answer:** Maddy caught **13** animals.
+
+---
+
+## Problem 4: Party Balloons
+
+**The Problem:**
+Three friends bring balloons:
+- Molly: 4 red balloons
+- Kenny: 2 green balloons  
+- Dara: 6 blue balloons
+
+Students find the total balloons brought.
+
+**The Strategy:**
+- Same format: `___ + ___ + ___ = ___`
+- Then: `10 + ___ = ___`
+
+**The Key Concept:**
+Students recognize that 4 + 6 = 10, so: (4 + 6) + 2 = 10 + 2 = 12
+
+**Answer:** There are **12** balloons.
+
+---
+
+## Teaching Objective
+
+These problems teach students to **make 10 as a strategy** for adding three numbers, which builds foundational math fluency and mental math skills.

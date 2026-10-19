@@ -1,0 +1,36 @@
+# Explaining This Page to a 6-Year-Old
+
+This is a kindergarten math page about **putting numbers together**. Here is how you might walk through it with your child.
+
+## What the page is about
+The page uses butterflies to show that **small groups can join to make a bigger group**. For example, 2 butterflies and 3 butterflies can come together to make 5 butterflies.
+
+## The Number Bond
+Each picture of three circles is called a **number bond**. You can tell your child:
+
+> "Two circles at the top are the *parts*. The circle at the bottom is the *whole*, which is everything together."
+
+## Top Number Bond
+- **Light butterflies:** 2 (above the left circle)
+- **Dark butterflies:** 3 (above the right circle)
+- **Together:** 2 + 3 = **5**
+
+## Bottom Number Bond
+- **Light butterflies:** 1 (above the left circle)
+- **Dark butterflies:** 3 (above the right circle)
+- **Together:** 1 + 3 = **4**
+
+## What your child does
+1. **Draw the light butterflies** in the left circle. They can use dots, circles, or little butterflies.
+2. **Draw the dark butterflies** in the right circle.
+3. **Show them put together** in the bottom circle by drawing all the butterflies there, or writing the total number.
+
+## Tips for helping
+- Ask your child to **count the butterflies out loud**, touching each one.
+- Ask, **"How many light ones? How many dark ones? How many in all?"**
+- Drawing simple dots is fine. The point is the math, not perfect butterflies.
+- If it's tricky, use real objects like toys, coins, or snacks to act it out first.
+- Try saying it as a story: *"2 butterflies were flying. 3 more flew over. Now there are 5!"*
+
+## The big idea
+Numbers can be **broken into parts** and **put back together**. This is the beginning of addition!

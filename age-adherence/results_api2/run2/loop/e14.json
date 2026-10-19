@@ -1,0 +1,92 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making equal groups with addition\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two plates with fruit. Left plate: 2 apples plus 3 more apples. Right plate: 1 apple plus 4 more apples.\",\n      \"narration\": \"Look at these two plates of fruit. One plate has 2 plus 3. The other plate has 1 plus 4. Do they have the same amount?\"\n    },\n    {\n      \"visual\": \"Count the fruit on the left plate: 2 plus 3 equals 5 apples total.\",\n      \"narration\": \"Let's count the left plate. 2 plus 3 equals 5 apples.\"\n    },\n    {\n      \"visual\": \"Count the fruit on the right plate: 1 plus 4 equals 5 apples total.\",\n      \"narration\": \"Now count the right plate. 1 plus 4 equals 5 apples.\"\n    },\n    {\n      \"visual\": \"Both expressions with equals sign between them: 2 + 3 = 1 + 4\",\n      \"narration\": \"Both plates have 5 apples! So 2 plus 3 equals 1 plus 4.\"\n    },\n    {\n      \"visual\": \"Two new plates. Left: 5 grapes plus 2 grapes. Right plate empty with blanks to fill.\",\n      \"narration\": \"Your turn! This plate has 5 plus 2. What numbers make the same total? Fill in the blanks.\"\n    }\n  ],\n  \"check_question\": \"5 plus 2 equals how many?\",\n  \"answer\": \"7\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.58,
+      "gunning_fog": 2.44,
+      "dale_chall": 5.52,
+      "spache": 2.17,
+      "pct_unfamiliar": 10.1,
+      "words": 79,
+      "sentences": 14,
+      "avg_sentence_len": 5.64,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says the plates have 5 apples; the example plates show a mix of apples and other fruit (2 + 3 is two kinds of fruit, not all apples).",
+        "Says 'This plate has 5 plus 2' for the child's turn; no problem on the page has 5 + 2. The page problems have totals of 7, 8, 9 and 8.",
+        "Does not mention the equal sign in the context of the 1-4 problems or that the child should write expressions and an equal sign when totals match.",
+        "Implies one plate is 2 plus 3 and the other is 1 plus 4 but does not say that the numbers refer to the two fruit types on each plate."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Writing equal expressions with the same total\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two plates with fruit. Left plate: 2 apples and 3 oranges. Right plate: 1 apple and 4 oranges.\",\n      \"narration\": \"Look at these two plates. The left plate has 2 apples plus 3 oranges. The right plate has 1 apple plus 4 oranges.\"\n    },\n    {\n      \"visual\": \"Count all fruit on left plate: 2 plus 3 equals 5 total.\",\n      \"narration\": \"Let's count the left plate. 2 plus 3 equals 5 pieces of fruit.\"\n    },\n    {\n      \"visual\": \"Count all fruit on right plate: 1 plus 4 equals 5 total.\",\n      \"narration\": \"Now count the right plate. 1 plus 4 equals 5 pieces of fruit.\"\n    },\n    {\n      \"visual\": \"The two expressions written with an equal sign: 2 + 3 = 1 + 4\",\n      \"narration\": \"Both plates have 5! So we write: 2 plus 3 equals 1 plus 4.\"\n    },\n    {\n      \"visual\": \"Problem 1: Left plate has 3 apples and 4 oranges. Right plate has 2 apples and 5 oranges. Blanks below each.\",\n      \"narration\": \"Your turn! The left plate has 3 apples plus 4 oranges. The right plate has 2 apples plus 5 oranges. Write both expressions. Do they match?\"\n    }\n  ],\n  \"check_question\": \"Do 3 plus 4 and 2 plus 5 equal the same?\",\n  \"answer\": \"Yes, they both equal 7\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.0,
+      "reading_ease": 106.87,
+      "gunning_fog": 3.17,
+      "dale_chall": 5.55,
+      "spache": 2.26,
+      "pct_unfamiliar": 10.1,
+      "words": 89,
+      "sentences": 14,
+      "avg_sentence_len": 6.36,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 1.1,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "The example plates show 2 + 3 = 1 + 4, but the narration says 'apples plus oranges' when the picture is a mix of fruit (e.g., apples and plums/oranges); the example's fruit types are loosely described and not clearly matched to the page.",
+        "Does not state that problem 1 totals (7 on each plate) are equal, so the child is never told that the equal sign belongs there; it ends with a question instead of the answer.",
+        "Only covers example and problem 1, omitting problems 2-4 (the page has four problems), so the narration does not fully reflect the page."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Writing equal expressions with the same total\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two plates with fruit. Left plate: 2 apples and 3 oranges. Right plate: 1 apple and 4 oranges. Below: 2 + 3 = 1 + 4\",\n      \"narration\": \"Look at these two plates. The left plate has 2 plus 3. The right plate has 1 plus 4. Both equal 5. We write: 2 plus 3 equals 1 plus 4.\"\n    },\n    {\n      \"visual\": \"Problem 1: Left plate has 3 apples and 4 oranges. Right plate has 2 apples and 5 oranges. Blanks below each for the expressions.\",\n      \"narration\": \"Here's problem 1. The left plate has 3 apples plus 4 oranges. That's 7 total. The right plate has 2 apples plus 5 oranges. That's 7 total. Write: 3 plus 4 equals 2 plus 5.\"\n    },\n    {\n      \"visual\": \"Problem 2: Left plate has 4 oranges and 4 lemons. Right plate has 6 oranges and 2 lemons. Blanks below each.\",\n      \"narration\": \"Problem 2. The left plate has 4 oranges plus 4 lemons. That's 8. The right plate has 6 oranges plus 2 lemons. That's 8. Write: 4 plus 4 equals 6 plus 2.\"\n    },\n    {\n      \"visual\": \"Problem 3: Left plate has 5 round fruits. Right plate has 6 round fruits and 3 more. Blanks below each.\",\n      \"narration\": \"Problem 3. The left plate has 5 plus 4. That's 9. The right plate has 6 plus 3. That's 9. Write: 5 plus 4 equals 6 plus 3.\"\n    },\n    {\n      \"visual\": \"Problem 4: Left plate has 6 oranges and 2 bananas. Right plate has 5 oranges and 3 bananas. Blanks below each.\",\n      \"narration\": \"Problem 4. The left plate has 6 oranges plus 2 bananas. That's 8. The right plate has 5 oranges plus 3 bananas. That's 8 too. Write: 6 plus 2 equals 5 plus 3.\"\n    },\n    {\n      \"visual\": \"Four number sentences displayed: 3 + 4 = 2 + 5, 4 + 4 = 6 + 2, 5 + 4 = 6 + 3, 6 + 2 = 5 + 3\",\n      \"narration\": \"You found four equal expressions! When both sides equal the same number, we use the equals sign.\"\n    }\n  ],\n  \"check_question\": \"Do 5 plus 4 and 6 plus 3 equal the same?\",\n  \"answer\": \"Yes, they both equal 9\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.4,
+      "reading_ease": 105.96,
+      "gunning_fog": 3.31,
+      "dale_chall": 6.34,
+      "spache": 2.6,
+      "pct_unfamiliar": 15.3,
+      "words": 176,
+      "sentences": 31,
+      "avg_sentence_len": 5.68,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.6,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 2,
+      "errors": []
+    },
+    "kept": true
+  }
+]

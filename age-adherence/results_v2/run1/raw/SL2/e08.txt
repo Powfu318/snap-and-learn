@@ -1,0 +1,41 @@
+{
+  "concept": "A whole can be broken into two parts",
+  "strategy": "Show the whole (6) and its two parts in a number bond, then say it with 'is ... and ...' and '= ... + ...'",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "4 tiger icons (2 in an upper row, 2 in a lower row) on the left. 2 lion icons (one higher, one lower) on the right.",
+      "on_screen_text": "",
+      "narration": "Look! There are 6 animals. 4 are tigers, and 2 are lions."
+    },
+    {
+      "visual": "The 4 tigers glow and a '4' appears under them. Then the 2 lions glow and a '2' appears under them.",
+      "on_screen_text": "4   2",
+      "narration": "Let's break them apart. The tigers are one part. The lions are the other part."
+    },
+    {
+      "visual": "A number bond with 3 circles. The whole circle is on the left and the 2 part circles are on the right, one above the other. '6' appears in the whole circle. '4' appears in one part circle and '2' in the other.",
+      "on_screen_text": "6, 4, 2",
+      "narration": "This is a number bond. The whole is all 6 animals. The parts are 4 tigers and 2 lions."
+    },
+    {
+      "visual": "Two number sentences appear one after the other. The 4 tigers and 2 lions stay below.",
+      "on_screen_text": "6 is 4 and 2\n6 = 4 + 2",
+      "narration": "Now say it with numbers! 6 is 4 and 2. 6 equals 4 plus 2."
+    },
+    {
+      "visual": "A row of 3 monkey icons, with a row of 3 elephant icons underneath. Next to them, an empty number bond with 3 circles: 2 part circles on top and the whole circle at the bottom.",
+      "on_screen_text": "3 and 3",
+      "narration": "Your turn! 3 monkeys and 3 elephants. Can you fill in this number bond? Which numbers go in the circles?"
+    }
+  ],
+  "check_question": "3 monkeys and 3 elephants. Which numbers go in the number bond circles?",
+  "answer": "The parts are 3 and 3, and the whole is 6. 3 + 3 = 6.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 8,
+    "notes": "Removed 'circus' from problem 1, since only problem 2 mentions the circus tent. In the image for problem 1, the left circle connects to both other circles, so it is the whole and the two right circles are the parts. The page reading placed the whole at the upper right, but I followed the image. In problem 2 the bottom circle connects to both upper circles, so the bottom circle is the whole. The narration right before the your-turn question does not say the answer 6."
+  }
+}

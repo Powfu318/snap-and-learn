@@ -1,0 +1,46 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), EngageNY, Grade K Module 4, Lesson 13 Problem Set",
+  "lesson_objective": "Represent decomposition and composition addition stories to 6 with drawings and equations with no unknown.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "A story about 6 things made of two smaller groups is shown with a picture and written as addition equations, and the child then does the same with a monkey story and with their own story.",
+  "strategy": "Break a total of 6 into two parts (decomposition and composition) and write it as addition number sentences, with the total written on either side of the equal sign (3 + 3 = 6 and 6 = 3 + 3).",
+  "math_words": ["plus (+)", "equals (=)", "number sentence", "story", "picture", "6", "3", "4", "2"],
+  "problems": [
+    {
+      "id": "1 (unnumbered)",
+      "instruction": "3 geckos have black spots, and 3 geckos have no spots. There are 6 geckos.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "gecko with black spots (darker, speckled green)", "count": 3, "arrangement": "top row of 3 geckos and bottom row of 3 geckos; the page does not clearly show which row is the spotted group, so the split is probably 3 in the top row and 3 in the bottom row"},
+        {"name": "gecko (all)", "count": 6, "arrangement": "2 rows of 3"}
+      ],
+      "printed_numbers": ["3", "3", "3", "3", "6"],
+      "solution_steps": "First equation: 3 + 3 = 6, so the empty box gets 6. Second equation: 6 = 3 + 3, so the empty box gets 6.",
+      "answer": "3 + 3 = 6 and 6 = 3 + 3 (both boxes are 6)"
+    },
+    {
+      "id": "2 (unnumbered)",
+      "instruction": "There are 6 monkeys. 4 monkeys are swinging on the tree, and 2 monkeys are taking a nap. Draw a picture to go with the story.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["6", "4", "2"],
+      "solution_steps": "Child draws 4 monkeys swinging on a tree and 2 monkeys napping, 6 monkeys in all. Equation 1: 6 = 4 + 2 (6 = 4 + 2 is true). Equation 2: 4 + 2 = 6 (true). The page has empty boxes in the pattern box = box + box, and box + box = box. The page does not say which parts go in which boxes, so 2 + 4 = 6 and 6 = 2 + 4 would also be true.",
+      "answer": "Drawing of 4 monkeys and 2 monkeys; 6 = 4 + 2 and 4 + 2 = 6"
+    },
+    {
+      "id": "3 (unnumbered)",
+      "instruction": "Create your own story, and tell your partner. Have your partner draw a picture of your story and create a number sentence to go with the picture.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "Open-ended. The child makes up a story, the partner draws it and writes a number sentence. There is an empty space on the page for this work.",
+      "answer": "Answers vary"
+    }
+  ],
+  "uncertain": [
+    "In the gecko picture, some geckos look darker and speckled and others look plain green. I could not tell for sure which 3 are the 'no spots' geckos, so the picture may not show the 3 and 3 split by row.",
+    "The gecko picture is small, so the spots are hard to see.",
+    "The monkey problem has empty boxes only, with no numbers printed in them. The page does not say which boxes get 4, 2 and 6."
+  ]
+}

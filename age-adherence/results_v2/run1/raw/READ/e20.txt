@@ -1,0 +1,29 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), EngageNY, Grade 1 Module 2, Lesson 1 Exit Ticket (page 23)",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "Read a story with three numbers to add (2, 4, 8), find the two that make 10 (2 and 8), add them first, then add the remaining number.",
+  "strategy": "Make 10 first: circle the two addends that make 10 (2 and 8), then add the third (4) to 10. Also make a simple math drawing with labels.",
+  "math_words": ["add", "addends", "make ten", "circle 10", "simple math drawing", "labels", "dimes", "more", "equals"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Read the math story. Make a simple math drawing with labels. Circle 10 and solve.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "dimes (in the story only, no picture printed)", "count": 2, "arrangement": "He has 2 dimes"},
+        {"name": "dimes found in jacket (story only)", "count": 4, "arrangement": "4 more dimes in his jacket"},
+        {"name": "dimes on the table (story only)", "count": 8, "arrangement": "8 more on the table"}
+      ],
+      "printed_numbers": ["2", "4", "8", "10"],
+      "solution_steps": "Story: Toby has 2 dimes, finds 4 more, and 8 more. 2 + 4 + 8 = ? Circle 2 and 8 because 2 + 8 = 10. Then 10 + 4 = 14. Fill in: 2 + 4 + 8 = 14 and 10 + 4 = 14. Toby has 14 dimes.",
+      "answer": "14"
+    }
+  ],
+  "uncertain": [
+    "The page has no printed pictures; the child makes the drawing in the blank space.",
+    "Printed blanks: '___ + ___ + ___ = ___', '10 + ___ = ___', and 'Toby has ____ dimes.' The order of the addends in the first equation is not specified; 2 + 4 + 8 (story order) is likely, and 2 + 8 + 4 is also acceptable.",
+    "The word 'Circle' in the instruction is itself circled on the page; it is decoration/emphasis, not a problem."
+  ]
+}

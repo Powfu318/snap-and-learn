@@ -1,0 +1,194 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B1",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Opens with a ten-frame with 9 dots, which is not on the page.",
+          "Says 'Move 1 one to the 9', but the 1 comes from the 4, so the wording is a bit unclear. The final result of 13 is correct."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says 21 + 9 = 21 + 10 - 1 = 30. This is wrong: 21 + 10 - 1 = 30 is true, but the surrounding explanation of 'make it 10 first, then add what's left over' does not match it, and the subtraction step is confusing for young children.",
+          "Calls the 4 + 9 problem 'Part 1' easy mental math and counts up 9 by ones, which does not teach composing a ten, the page's main idea.",
+          "Refers to the page as 'like you're 6' and uses formatting such as emoji and dashes that do not work as narration."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes problems like 32 + 16 as requiring composing a ten, but they do not.",
+          "Calls 26 + 8 'two-digit + single-digit' correctly but lumps 4 + 9 with problems that do not need regrouping, and the framing is misleading."
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Refers to a ten-frame with 9 dots, but the page shows no ten-frame or dots",
+          "The opening dot example is unrelated to the page, which has equations only"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes the worksheet in adult teacher language rather than narrating for a child",
+          "Calls 26 plus 8 and 34 plus 9 'two-digit + single-digit' (fine), but says Set 1 problems are all simple/mental, which is misleading",
+          "Says 'Addition with Place Value' as the title, which is not on the page"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "21 + 9 = 21 + 10 - 1 equals 30 is wrong: 21 + 10 - 1 = 30 works, but it is described as a 'secret trick' that adds 10 and subtracts 1, which is not composing a ten",
+          "Says the problems on Part 1 need no writing, but the page asks the child to fill in blanks",
+          "Counting up from 4 lists 5 to 13 as 9 steps, but the count starting at 5 is correct; the method is not the page's composing-a-ten strategy",
+          "Says 'add a number to 9' then uses 21 + 9, which is confusing and mislabels the trick"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says 'Take 1 from the 4' and then '9 plus 1 makes 10 ones' which is fine, but 'We have 1 ten and 3 ones' is correct. Minor: '4 plus 9 ones makes 10 ones' is wrong, since 4 + 9 = 13 ones (3 left over), so it should say 13 ones, or 1 ten and 3 ones."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Introduces a ten-frame that is not on the page (minor mismatch)."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "'21 plus 9 equals 21 plus 10 minus 1 equals 30' is wrong: 21 + 10 - 1 = 30 is correct numerically, but the 'make a ten first, add what's left' explanation does not match the trick described.",
+          "Calls the 'Secret Trick' add-to-9 making 10 then 'add what's left over', which is confusing and inconsistent with the example.",
+          "Says the page's mental math items are 'without writing anything down' and describes Part 2 as 'trickier' in a way that misrepresents the page, which has mental math and place value disks across both problems.",
+          "Counting up from 4 by nine one at a time is not the page's strategy of composing a ten."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher-facing description, not narration a child could follow.",
+          "Labels 26 plus 8 as 'two-digit + single-digit' correctly, but groups 4 plus 9 and 30 plus 9 only loosely; no numeric errors, but the categorization of 'Part A and B' is imprecise."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 3.33,
+      "focus": 3.67,
+      "engagement": 4.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Opens with a ten-frame with 9 dots, which is not on the page.",
+        "Says 'Move 1 one to the 9', but the 1 comes from the 4, so the wording is a bit unclear. The final result of 13 is correct."
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4.67,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2,
+      "focus": 2.33,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "21 + 9 = 21 + 10 - 1 equals 30 is wrong: 21 + 10 - 1 = 30 works, but it is described as a 'secret trick' that adds 10 and subtracts 1, which is not composing a ten",
+        "Says the problems on Part 1 need no writing, but the page asks the child to fill in blanks",
+        "Counting up from 4 lists 5 to 13 as 9 steps, but the count starting at 5 is correct; the method is not the page's composing-a-ten strategy",
+        "Says 'add a number to 9' then uses 21 + 9, which is confusing and mislabels the trick"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 2.33,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Describes the worksheet in adult teacher language rather than narrating for a child",
+        "Calls 26 plus 8 and 34 plus 9 'two-digit + single-digit' (fine), but says Set 1 problems are all simple/mental, which is misleading",
+        "Says 'Addition with Place Value' as the title, which is not on the page"
+      ]
+    }
+  }
+}

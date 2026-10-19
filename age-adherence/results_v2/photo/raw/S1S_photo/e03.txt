@@ -1,0 +1,8 @@
+{"concept": "Putting two groups together in a number bond", "scenes": [
+{"visual": "2 light butterflies fly in beside an empty circle", "narration": "Look! 2 light butterflies are here. Let's put them in a circle."},
+{"visual": "The 2 light butterflies move into the left circle of a number bond", "narration": "This is a number bond. Two small circles join one big circle."},
+{"visual": "3 dark butterflies fly into the right circle", "narration": "Here come 3 dark butterflies. They go in the other circle."},
+{"visual": "All 5 butterflies move down into the big bottom circle, counted 1 to 5", "narration": "Now put them together. Let's count. 1, 2, 3, 4, 5."},
+{"visual": "Number bond shows 2 and 3 joining to make 5, with 2 + 3 = 5 below", "narration": "2 plus 3 equals 5. The big circle shows all 5 butterflies."},
+{"visual": "1 light butterfly and 4 dark butterflies beside a new empty number bond", "narration": "Your turn! 1 light butterfly and 4 dark butterflies. How many in all?"}
+], "check_question": "1 light butterfly and 4 dark butterflies. How many butterflies in all?", "answer": "5"}

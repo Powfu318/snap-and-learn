@@ -1,0 +1,156 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2",
+      "cand_2": "S",
+      "cand_3": "SL2",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "S2",
+      "cand_4": "SL2"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL2",
+      "cand_3": "S",
+      "cand_4": "S2"
+    }
+  ],
+  "runs": [
+    {
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says to draw squares for the blue and orange fish, but the page asks the child to draw the fish themselves in that part."
+        ]
+      },
+      "SL2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says to draw squares for the first problem, but the page asks the child to draw the fish there (squares are only for the second problem)"
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says to draw squares for the first problem, but the page asks the child to draw the fish there (squares are only for the second problem)"
+        ]
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S2": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says to draw squares for the blue and orange fish, but the page asks the child to draw the fish themselves in that part."
+      ]
+    },
+    "SL2": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 5,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

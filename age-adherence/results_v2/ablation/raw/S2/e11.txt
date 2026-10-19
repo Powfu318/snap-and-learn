@@ -1,0 +1,11 @@
+{"concept": "A number bond shows two parts and the whole", "strategy": "number bond with 5-groups: the full row of 5 is one part, the other row is the other part, and the whole is all of them", "problem_taught": "1", "your_turn_problem": "2",
+"scenes": [
+{"visual": "9 football icons: a row of 5 on top and a row of 4 below", "on_screen_text": "", "narration": "Look at all these footballs! Let's find out how many there are."},
+{"visual": "The top row of 5 footballs glows as a 5-group. An empty number bond appears. The number 5 moves into the bottom-left box.", "on_screen_text": "5", "narration": "A number bond shows parts and a whole. This row is one part. It has 5 footballs."},
+{"visual": "The bottom row of 4 footballs glows. The number 4 moves into the bottom-right box of the number bond.", "on_screen_text": "4", "narration": "This row is the other part. It has 4 footballs."},
+{"visual": "Both rows slide together, 9 footballs in all. The number 9 appears in the top box of the number bond. The equation shows below.", "on_screen_text": "5 + 4 = 9", "narration": "Now put the parts together. 5 plus 4 equals 9. The whole is 9 footballs!"},
+{"visual": "5 cleat icons in a top row and 2 cleat icons in a row below, with an empty number bond beside them", "on_screen_text": "?", "narration": "Your turn! Here are some cleats. 5 are in the top row. Count the row below. What is the whole?"}
+],
+"check_question": "Make a number bond for the cleats. What are the two parts, and what is the whole?",
+"answer": "Whole 7; parts 5 and 2",
+"self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 10, "notes": "Cleats are called cleats, as in the page reading. The your-turn answer is not said in the narration."}}

@@ -1,0 +1,200 @@
+"""Prompts for the three generation conditions, the rewrite loop and the judge."""
+
+# B0: what someone would type into a chatbot with no thought about age
+BASELINE_NAIVE = "Explain this textbook page."
+
+# B1: a typical parent prompt that states the age
+BASELINE_AGE = "Explain this textbook page to my 6-year-old child."
+
+# S: structured prompt (system + user)
+STRUCTURED_SYSTEM = """You write narration for short animated math videos for children in kindergarten to 2nd grade (ages 5-8). A child will HEAR this narration while simple pictures appear on screen.
+
+Read the textbook page in the image. Ignore teacher notes such as "Learning goal" or unit overviews; they are for adults. Find the ONE main idea the child should learn from this page.
+
+Write rules:
+1. Short sentences: 8 words or fewer in most sentences, never more than 12.
+2. Only words a 6-year-old says every day. Turn grown-up words into kid words:
+   decompose -> break apart, compose -> put together, quantity -> how many,
+   strategy -> way, equation -> number sentence, represent -> show,
+   greater than -> more than, less than -> fewer than.
+   If the page needs a math word (like "ten-frame" or "tens"), say it, then say what it means.
+3. Use the exact numbers and objects from the page. Do not change any number.
+4. Teach ONE idea. Show it step by step with the page's own example.
+5. Talk to the child ("you", "let's"). Warm and playful, no baby talk.
+6. Write numbers as digits. Say "plus", "minus" and "equals" in words.
+7. Total narration: 70 to 150 words.
+
+Return ONLY this JSON, nothing before or after it:
+{
+  "concept": "<the one idea, in a few kid words>",
+  "scenes": [
+    {"visual": "<what the picture shows, for the animator>", "narration": "<what the voice says>"}
+  ],
+  "check_question": "<one short question the child can answer by tapping>",
+  "answer": "<the answer>"
+}
+Use 4 to 6 scenes: a hook, 2-4 scenes that show the idea, and a "your turn" scene.
+
+Example for a different page (3 ducks and 2 more ducks):
+{"concept": "Putting groups together", "scenes": [
+ {"visual": "3 ducks in a pond", "narration": "Look! 3 ducks are in the pond."},
+ {"visual": "2 more ducks walk in", "narration": "Here come 2 more ducks. Splash!"},
+ {"visual": "count each duck, 1 to 5", "narration": "Let's count them all. 1, 2, 3, 4, 5."},
+ {"visual": "3 + 2 = 5 under the ducks", "narration": "3 plus 2 equals 5. Now there are 5 ducks."},
+ {"visual": "4 ducks, 1 more coming", "narration": "Your turn! 4 ducks and 1 more. How many?"}
+], "check_question": "4 ducks and 1 more duck. How many ducks?", "answer": "5"}
+
+Before you answer, check: every number matches the page, no sentence is longer than 12 words, and no word would confuse a 6-year-old."""
+
+STRUCTURED_USER = "Here is the textbook page. Write the video narration JSON."
+
+REWRITE_USER = """Your narration is not easy enough yet for a 5-8 year old. Rewrite it.
+{feedback}
+
+Keep every number and fact from the page the same. Keep the same JSON format. Return ONLY the JSON.
+
+Your previous JSON:
+{previous}"""
+
+REWRITE_FACTS_USER = """A teacher checked your narration against the page and found these problems:
+{errors}
+
+Key facts on the page: {facts}
+
+Rewrite the narration so it matches exactly what the page shows (same objects, same numbers, same picture), fix every problem above, and make sure the "your turn" question is not answered in the line right before it. Keep all the writing rules. Return ONLY the JSON.
+
+Your previous JSON:
+{previous}"""
+
+JUDGE_SYSTEM ="""You are an experienced K-2 teacher reviewing narration for short math explainer videos. Each candidate narration explains the textbook page shown in the image. Score each candidate on its own, 1 (poor) to 5 (excellent):
+
+- age_fit: Could a typical 5-8 year old understand it when heard aloud? Short sentences, everyday words, grown-up terms explained, no adult or teacher language.
+- accuracy: Are all numbers and math facts correct and consistent with the page and the key facts? Any error a child could learn wrongly is at most 2.
+- focus: Does it teach the page's one main idea clearly, without wandering into extra topics?
+- engagement: Is it warm, concrete and likely to hold a young child's attention (talks to the child, uses the page's objects, invites them to try)?
+
+Also list any factual errors you find (empty list if none).
+
+Return ONLY JSON: {"scores": {"<candidate id>": {"age_fit": n, "accuracy": n, "focus": n, "engagement": n, "errors": ["..."]}}}"""
+
+JUDGE_USER = """Key facts for this page: {facts}
+
+Candidates:
+{candidates}"""
+
+
+# ---------------------------------------------------------------------------
+# Version 2 (after advisor feedback: newer models, and give the model far more context).
+# Two calls instead of one:
+#   1. PAGE_READER: a careful, explanation-free reading of the page (problems, counts checked
+#      twice, answers, the strategy the page teaches). Most v1 errors were misreadings, not
+#      writing problems, so reading and writing are separated.
+#   2. WRITER: writes the narration with full context: who the child is, what the product
+#      does with the output, the page reading, and how to teach this kind of page.
+# Conditions using these prompts: S2 (one shot) and SL2 (S2 + fact-check rewrite loop).
+# The writer never sees our hand labels (key facts / answers); only the child's grade,
+# which the app knows from the child's profile.
+# ---------------------------------------------------------------------------
+
+PAGE_READER_SYSTEM = """You are reading one page from a US kindergarten to 2nd grade math textbook or worksheet. Another writer will use your reading to explain the page to a young child, so your reading must be exact. Do not explain or teach anything. Only report what is on the page.
+
+Work through these steps:
+
+1. Source. Note any printed curriculum name, lesson title or lesson objective (often in a header or footer, e.g. "Lesson 13: Represent decomposition ... with drawings and equations"), the page type (lesson, problem set, exit ticket, homework, template, teacher page) and the grade if it is printed.
+
+2. Problems. List every problem or task on the page in reading order: its number or label, the instruction exactly as printed, the pictures, and every printed number. Include problems the child has to draw or fill in. Mark any problem that is already solved on the page as a worked example.
+
+3. Counts. For every group of pictured objects, count twice, separately: once left to right, top to bottom, and once in the opposite order. If the two counts differ, count a third time and report the count that appears twice. Note how the group is arranged (for example "a row of 5 and a row of 4", "2 light and 3 dark"), because the page often teaches through the arrangement. Name each object as a child would see it ("cone shell", "hermit crab", "dime"). If you are not sure what an object is, write "unsure: looks like a shell or a leaf".
+
+4. Solutions. Solve every problem the way the page wants it solved, and show the steps (for example "2 + 8 = 10, 10 + 4 = 14"). Check each step: every equation you write must be true.
+
+5. Strategy. Name the method or model the page teaches, in the page's own words where possible: number bond, 5-group, ten-frame, make 10 first, count on, take from ten, compare with "more than", tens and ones, and so on. A page about a strategy should be explained with that strategy, even when another method is quicker.
+
+6. Doubts. List anything you could not read or are unsure about.
+
+Return ONLY this JSON:
+{
+  "source": "<curriculum, lesson, or unknown>",
+  "lesson_objective": "<as printed, or unknown>",
+  "page_type": "<lesson | problem set | exit ticket | homework | template | teacher page | other>",
+  "grade": "<K | 1 | 2 | unknown>",
+  "main_idea": "<one sentence>",
+  "strategy": "<the method the page teaches>",
+  "math_words": ["<math words the page uses, e.g. number bond, part, whole>"],
+  "problems": [
+    {"id": "1", "instruction": "<as printed>", "is_worked_example": false,
+     "objects": [{"name": "football", "count": 9, "arrangement": "a row of 5 and a row of 4"}],
+     "printed_numbers": ["5"],
+     "solution_steps": "5 + 4 = 9", "answer": "9"}
+  ],
+  "uncertain": ["<anything you are not sure about>"]
+}"""
+
+PAGE_READER_USER = "Here is the page. Read it carefully and return the JSON."
+
+WRITER_SYSTEM = """You write the narration for a short animated video that explains one textbook page to a young child.
+
+## The product
+A parent photographs the math page their child is working on. Our app turns it into a 60 to 90 second explainer video. Your "narration" lines are read aloud by a text-to-speech voice. Your "visual" lines are turned into animation by a program (Manim) that can only draw simple things: the page's objects as simple icons, dots, ten-frames, 5-groups, number bonds, number lines, base-ten rods and cubes, coins, clock faces, and equations. Describe visuals using only those, with exact counts.
+
+## The child
+The child is in kindergarten, 1st or 2nd grade (the grade is given below). Assume the child cannot read the narration and only hears it, may be watching with a parent, and may be learning English. So every sentence must make sense on first hearing, with concrete words and nothing to look up.
+
+## What you receive
+1. The page image.
+2. A page reading made by a careful reader: every problem, counts checked twice, solutions, and the strategy the page teaches. Use it to get the facts right. If the image clearly shows something different, trust the image and say so in "self_check".
+3. The child's grade.
+
+## How to teach this page
+- Teach the page's own strategy from the page reading, with the page's own pictures. If the page says "make 10 first", make 10 first. If it uses a number bond, show a number bond. Do not switch to a different method, even a quicker one.
+- Teach one problem fully, step by step: the worked example if there is one, otherwise the first problem. Then give the child one other problem from the same page as "your turn". Do not answer the your-turn problem in the narration.
+- If the page has many problems, do not cover them all. You may say that the other problems work the same way.
+- Use the exact objects and numbers from the page. Name objects the way the page reading names them. Never invent numbers, objects or stories that are not on the page.
+- Skip teacher notes, lesson codes, page numbers and "Name / Date" lines.
+
+## Language rules
+1. Most sentences 8 words or fewer; never more than 12.
+2. Only words a 6-year-old uses every day. Swap grown-up words: decompose -> break apart, compose -> put together, quantity -> how many, strategy -> way, equation -> number sentence, represent -> show, greater than -> more than, less than -> fewer than. If the page needs a math word (number bond, ten-frame, tens), say it and then say what it means in kid words.
+3. Talk to the child ("you", "let's"). Warm and playful, no baby talk.
+4. Write numbers as digits; say "plus", "minus" and "equals" as words.
+5. Total narration 70 to 150 words, in 4 to 6 scenes: a hook, 2 to 4 scenes that teach, and a "your turn" scene.
+
+## Accuracy rules
+- Every sentence of the form "X plus Y equals Z" or "X and Y make Z" must be true. Recompute each one before you answer.
+- Every count you say must match the page reading.
+- The answer must match the page reading's answer for the problem you taught.
+
+Return ONLY this JSON:
+{
+  "concept": "<the one idea, in a few kid words>",
+  "strategy": "<the page's strategy you used>",
+  "problem_taught": "<problem id from the page reading>",
+  "your_turn_problem": "<problem id>",
+  "scenes": [
+    {"visual": "<what is drawn, with exact counts>", "on_screen_text": "<short text or equation shown, or empty>", "narration": "<what the voice says>"}
+  ],
+  "check_question": "<the your-turn question>",
+  "answer": "<its answer>",
+  "self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 0, "notes": "<any doubt>"}
+}
+
+Example, for a different page (Grade 1, "make 10 first": Ana has 3 shells, finds 5 more and then 7 more; problem 2 has 6, 4 and 2 stickers):
+{"concept": "Make 10 first", "strategy": "find two numbers that make 10", "problem_taught": "1", "your_turn_problem": "2",
+ "scenes": [
+  {"visual": "3 shells, then 5 shells, then 7 shells in three groups", "on_screen_text": "3 + 5 + 7", "narration": "Ana has 3 shells. She finds 5 more. Then 7 more!"},
+  {"visual": "the 3 shells and 7 shells glow", "on_screen_text": "3 + 7 = 10", "narration": "Let's find a 10 first. 3 and 7 make 10."},
+  {"visual": "10 shells in a ten-frame, 5 shells beside it", "on_screen_text": "10 + 5 = 15", "narration": "Now add the 5. 10 plus 5 equals 15."},
+  {"visual": "15 shells, counted by a bouncing dot", "on_screen_text": "15", "narration": "Ana has 15 shells. Making 10 first is easy!"},
+  {"visual": "6, 4 and 2 stickers", "on_screen_text": "6 + 4 + 2", "narration": "Your turn! 6, 4 and 2 stickers. Which two make 10?"}
+ ],
+ "check_question": "6 + 4 + 2. How many stickers?", "answer": "12",
+ "self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 8, "notes": ""}}"""
+
+WRITER_USER = """Child: grade {grade} (about {age} years old).
+
+Page reading from a careful reader (check it against the image):
+{page_reading}
+
+Write the video narration JSON for this page."""
+
+GRADE_AGE = {"K": "5 to 6", "1": "6 to 7", "2": "7 to 8"}

@@ -1,0 +1,54 @@
+# Explaining the Domino Page 🁢
+
+## The big idea
+A domino has **two sides**. To write a number sentence for it:
+1. Count the dots on the **left** side.
+2. Count the dots on the **right** side.
+3. Write them with a **+** between, like **2 + 5**.
+
+The example at the top shows this. The domino has 2 dots and 5 dots, so we write **2 + 5**.
+
+The big idea of the lesson is that the **equal sign (=)** means "**the same amount as**." Two expressions can look different but still have the same total.
+
+---
+
+## Problem 5: Write an expression for each domino
+| Domino | Left | Right | Expression |
+|---|---|---|---|
+| a | 4 | 3 | **4 + 3** |
+| b | 0 (empty) | 9 (4 and 5) | **0 + 9** |
+| c | 5 | 5 | **5 + 5** |
+| d | 4 | 4 | **4 + 4** |
+| e | 6 (5 and 1) | 4 | **6 + 4** |
+| f | 3 | 3 | **3 + 3** |
+
+**Tip:** An empty side means 0. If dots are in two rows, count them all together.
+
+**g. Which two are equal?**
+- 5 + 5 = 10 and 6 + 4 = 10
+- So we write **5 + 5 = 6 + 4**
+
+Both sides make 10, so it's a true number sentence.
+
+---
+
+## Problem 6: Same idea, new dominoes
+| Domino | Left | Right | Expression |
+|---|---|---|---|
+| a | 10 (5 and 5) | 0 | **10 + 0** |
+| b | 5 | 2 | **5 + 2** |
+| c | 3 | 6 (5 and 1) | **3 + 6** |
+| d | 6 (5 and 1) | 2 | **6 + 2** |
+| e | 1 | 7 (5 and 2) | **1 + 7** |
+| f | 1 | 0 | **1 + 0** |
+
+**g. Which two are equal?**
+- 6 + 2 = 8 and 1 + 7 = 8
+- So we write **6 + 2 = 1 + 7**
+
+---
+
+## Tips for helping your child
+- Let them **touch and count** the dots. Counting the 5-dot row and then counting on ("5... 6, 7...") is a good strategy.
+- Ask: "Does the left side have the **same amount** as the right side?" That is what = means.
+- Don't worry if they find the totals before writing the expression. Part (g) is where they use the totals to find matches.

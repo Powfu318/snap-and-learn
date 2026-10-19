@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Making a number bond with 5 as one part",
+  "scenes": [
+    {
+      "visual": "5 kittens circled together, with 4 kittens below",
+      "narration": "Look at this! We have 5 kittens right here."
+    },
+    {
+      "visual": "Arrow pointing from the 5 kittens to a number bond diagram, showing 5 as one part",
+      "narration": "We put 5 in one box. That is one part."
+    },
+    {
+      "visual": "The 4 kittens below, with an arrow pointing to the second box in the number bond",
+      "narration": "We put 4 in the other box. That is the other part."
+    },
+    {
+      "visual": "Complete number bond: top box shows 9, bottom boxes show 5 and 4",
+      "narration": "5 and 4 make 9 all together. That is a number bond!"
+    },
+    {
+      "visual": "5 black dots on top, 2 black dots on bottom, with empty number bond boxes",
+      "narration": "Your turn! You have 5 dots and 2 dots. Make a number bond with 5 as one part."
+    }
+  ],
+  "check_question": "When 5 is one part, what number goes in the other box?",
+  "answer": "2"
+}
+```

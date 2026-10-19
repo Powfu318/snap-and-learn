@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart and putting together numbers",
+  "scenes": [
+    {
+      "visual": "6 green geckos on screen, 3 with spots and 3 without spots",
+      "narration": "Look! We have 6 geckos. Some have spots. Some have no spots."
+    },
+    {
+      "visual": "Circle the 3 spotted geckos, then circle the 3 plain geckos",
+      "narration": "Here are 3 geckos with spots. And here are 3 without spots."
+    },
+    {
+      "visual": "Show number sentence: 3 plus 3 equals 6",
+      "narration": "When we put them together, 3 plus 3 equals 6."
+    },
+    {
+      "visual": "Show the flipped equation: 6 equals 3 plus 3",
+      "narration": "We can write it a different way too. 6 equals 3 plus 3."
+    },
+    {
+      "visual": "6 monkeys: 4 swinging in tree, 2 taking a nap; show both equations: 6 = 4 + 2 and 4 + 2 = 6",
+      "narration": "Here are 6 monkeys. 4 are swinging. 2 are napping. We can write 6 equals 4 plus 2. Or 4 plus 2 equals 6."
+    },
+    {
+      "visual": "Blank space for a child's story with empty boxes for a number sentence",
+      "narration": "Now you make up your own story. Tell your partner about it. What numbers will you use?"
+    }
+  ],
+  "check_question": "What story will you tell your partner?",
+  "answer": "Answers will vary. Children should make up their own story with numbers that add to 6 or less."
+}
+```

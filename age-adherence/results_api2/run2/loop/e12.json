@@ -1,0 +1,92 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Number bonds show parts that make 5\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 cats in a circle, with 5 circled and 4 below\",\n      \"narration\": \"Look at these cats! We can circle 5 cats. That's one part.\"\n    },\n    {\n      \"visual\": \"The circled 5 and the 4 below, with a number bond diagram showing 5 and a blank box pointing to 5\",\n      \"narration\": \"We have 5 in this part. We have 4 in this part. A number bond shows the parts.\"\n    },\n    {\n      \"visual\": \"7 bones: 5 on top, 2 on bottom, with number bond showing 5 and empty box both pointing to 7\",\n      \"narration\": \"Here are 7 bones. We split them into 5 and 2. That's a number bond for 7!\"\n    },\n    {\n      \"visual\": \"5 black dots on top, 1 black dot below, with empty boxes in the number bond\",\n      \"narration\": \"Your turn! Here are 5 dots and 1 dot. How many dots are there in all?\"\n    }\n  ],\n  \"check_question\": \"5 and 1. How many altogether?\",\n  \"answer\": \"6\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 1.01,
+      "spache": 1.68,
+      "pct_unfamiliar": 4.8,
+      "words": 63,
+      "sentences": 12,
+      "avg_sentence_len": 5.25,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Calls the animals 'cats'; the page shows dogs.",
+        "Never states the total of 9 for the first number bond, so the whole is missing.",
+        "Says 'We have 4 in this part' without saying what the 4 is (the animals not circled).",
+        "The 'Your turn' dots question has the answer 6, but the narration never says it, which is fine as a prompt, though it skips the other pages' examples (10 bowls, 5 paw prints)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Number bonds show parts that make a whole\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 dogs: 5 circled together, 4 not circled below\",\n      \"narration\": \"Look at these 9 dogs! We circle 5 dogs. We have 4 dogs left over.\"\n    },\n    {\n      \"visual\": \"Number bond diagram with 5 and 4 as parts, pointing to 9 as the whole\",\n      \"narration\": \"A number bond shows the parts. 5 and 4 are the parts. 9 is the whole.\"\n    },\n    {\n      \"visual\": \"10 bowls: 5 on top, 5 on bottom, with number bond showing 5 and 5 pointing to 10\",\n      \"narration\": \"Here are 10 bowls. We split them: 5 and 5. The whole is 10.\"\n    },\n    {\n      \"visual\": \"5 paw prints on top, 0 paw prints below, with number bond showing 5 and 0 pointing to 5\",\n      \"narration\": \"Look! 5 paw prints and 0 more. The parts are 5 and 0. The whole is 5.\"\n    },\n    {\n      \"visual\": \"5 black dots on top, 3 black dots below, with empty number bond boxes\",\n      \"narration\": \"Your turn! Here are some dots split into two parts. One part is 5. The other part is 3.\"\n    }\n  ],\n  \"check_question\": \"If one part is 5 and the other part is 3, what is the whole?\",\n  \"answer\": \"8\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.8,
+      "reading_ease": 116.75,
+      "gunning_fog": 2.16,
+      "dale_chall": 0.82,
+      "spache": 1.54,
+      "pct_unfamiliar": 3.7,
+      "words": 81,
+      "sentences": 17,
+      "avg_sentence_len": 4.76,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "The narration skips the 7 bones example (5 and 2), so it does not cover every item on the page.",
+        "The ending names only one dot example (5 and 3) and never says that 5 and 3 make 8, so the whole is missing.",
+        "The dots are called 'Your turn' but are then partly explained, which is confusing."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Number bonds show parts that make a whole\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 dogs: 5 circled together, 4 not circled below, with number bond showing 5 and 4 pointing to 9\",\n      \"narration\": \"Look at these 9 dogs! We can split them into 2 parts. 5 dogs and 4 dogs. The number bond shows this.\"\n    },\n    {\n      \"visual\": \"7 bones: 5 on top, 2 on bottom, with number bond showing 5 and 2 pointing to 7\",\n      \"narration\": \"Here are 7 bones. We split them: 5 and 2. The number bond shows 5 plus 2 equals 7.\"\n    },\n    {\n      \"visual\": \"10 bowls: 5 on top, 5 on bottom, with number bond showing 5 and 5 pointing to 10\",\n      \"narration\": \"Now we have 10 bowls. Split them: 5 and 5. The whole is 10.\"\n    },\n    {\n      \"visual\": \"5 paw prints: 5 on top, 0 on bottom, with number bond showing 5 and 0 pointing to 5\",\n      \"narration\": \"Here are 5 paw prints. We split them: 5 and 0. That makes 5.\"\n    },\n    {\n      \"visual\": \"4 number bonds with black dots: (5 and 3), (5 and 1), (5 and 2), (5 and 5), all empty\",\n      \"narration\": \"Now it is your turn! Look at these dot groups. Fill in the number bonds. What whole numbers do they make?\"\n    }\n  ],\n  \"check_question\": \"When you split dots into 5 and 3, what is the whole?\",\n  \"answer\": \"8\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.4,
+      "gunning_fog": 2.12,
+      "dale_chall": 5.3,
+      "spache": 2.03,
+      "pct_unfamiliar": 8.9,
+      "words": 90,
+      "sentences": 17,
+      "avg_sentence_len": 5.29,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

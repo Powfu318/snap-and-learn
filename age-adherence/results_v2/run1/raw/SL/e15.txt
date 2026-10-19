@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Finding different number sentences that equal the same amount",
+  "scenes": [
+    {
+      "visual": "Problem 5c domino: 5 dots on left, 5 dots on right. Label shows '2+5' example at top",
+      "narration": "We write number sentences for dominoes. Look at domino 5c. It shows 5 and 5. We write 5 plus 5."
+    },
+    {
+      "visual": "Problem 5e domino: 6 dots on left, 4 dots on right",
+      "narration": "Now look at domino 5e. It shows 6 and 4. We write 6 plus 4."
+    },
+    {
+      "visual": "Show both: 5 plus 5 from 5c, and 6 plus 4 from 5e. Count dots on each: both equal 10",
+      "narration": "Let's count domino 5c. It has 10 dots. Let's count domino 5e. It also has 10 dots! 5 plus 5 equals 6 plus 4."
+    },
+    {
+      "visual": "Problem 6a domino: 10 dots on left, 0 dots on right",
+      "narration": "Here's domino 6a. It has 10 dots and 0 dots. That's 10 plus 0."
+    },
+    {
+      "visual": "Problem 6f domino: 1 dot on left, empty space on right",
+      "narration": "Here's domino 6f. It has 1 dot and something on the right. What does it show?"
+    }
+  ],
+  "check_question": "How many dots does domino 6f have on the right side?",
+  "answer": "0 dots"
+}
+```

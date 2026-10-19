@@ -1,0 +1,15 @@
+This page is a Grade 1 lesson (Unit 3, Lesson 12) on solving take-away story problems with numbers within 20.
+
+The story: there are 12 birds on a fence, and 5 of them fly away. The question asks how many birds are left on the fence.
+
+The picture shows the situation. There are 12 circles in a row. The 7 blue circles are the birds still on the fence, and the 5 grey dashed circles are the birds that flew away. The grey ones are the ones being taken away.
+
+To solve it, start with the total (12) and take away the number that leaves (5):
+
+12 − 5 = 7
+
+So 7 birds are left on the fence. You can check by counting the blue circles: 1 through 7.
+
+The blanks on the page are for you to fill in: the number sentence 12 − 5 = ____, and the sentence "There are ____ birds left."
+
+Key idea: in a take-away problem, the total is the starting amount, the number you subtract is what goes away, and the answer is what remains.

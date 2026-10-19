@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Make 10 first, then add the last number\",\n  \"strategy\": \"Find the two numbers that make 10, circle them, then add 10 plus the other number\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"Three groups of simple circle icons with labels: 1 circle labeled apple, 9 circles labeled banana (a row of 5 and a row of 4), 6 circles labeled pears (a row of 5 and 1 circle below)\",\n      \"on_screen_text\": \"1 + 9 + 6\",\n      \"narration\": \"Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears. How many fruits in all?\"\n    },\n    {\n      \"visual\": \"The 1 apple circle and the 9 banana circles glow. A dashed loop is drawn around them. The number 10 appears above the loop. The 6 pears stay outside the loop.\",\n      \"on_screen_text\": \"1 + 9 = 10\",\n      \"narration\": \"Let's make a 10 first. Look for two numbers that make 10. 1 and 9 make 10! Let's circle them.\"\n    },\n    {\n      \"visual\": \"The circled 10 moves into a ten-frame with 10 filled spots. The 6 pear circles (5 in a row, then 1) are placed beside the ten-frame. A bouncing dot counts 11, 12, 13, 14, 15, 16 on the pears.\",\n      \"on_screen_text\": \"10 + 6 = 16\",\n      \"narration\": \"Now we have 10, and 6 pears. Start at 10. Count 6 more. 10 plus 6 equals 16.\"\n    },\n    {\n      \"visual\": \"All 16 circles shown together: 10 in the ten-frame and 6 beside it. The equation 1 + 9 + 6 = 16 appears.\",\n      \"on_screen_text\": \"1 + 9 + 6 = 16\",\n      \"narration\": \"Bill bought 16 pieces of fruit. Making 10 first made it easy!\"\n    },\n    {\n      \"visual\": \"4 doll icons, 7 ball icons, and 3 game icons, each in their own labeled group\",\n      \"on_screen_text\": \"4 + 7 + 3\",\n      \"narration\": \"Your turn! Maria gets 4 dolls, 7 balls, and 3 games. Which two make 10? Then how many toys?\"\n    }\n  ],\n  \"check_question\": \"4 + 7 + 3. How many toys did Maria get?\",\n  \"answer\": \"14\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 10,\n    \"notes\": \"The page does not show the answer to problem 1. The answer 16 comes from 1 + 9 = 10 and 10 + 6 = 16. Objects on the page are drawn as empty circles, so they are shown as simple circle icons with the page's labels.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.19,
+      "gunning_fog": 2.2,
+      "dale_chall": 0.62,
+      "spache": 1.47,
+      "pct_unfamiliar": 2.3,
+      "words": 88,
+      "sentences": 17,
+      "avg_sentence_len": 5.18,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

@@ -1,0 +1,48 @@
+```json
+{
+  "concept": "Add two-digit numbers with a place value chart",
+  "strategy": "use a place value chart to add tens and ones",
+  "problem_taught": "3",
+  "your_turn_problem": "4",
+  "scenes": [
+    {
+      "visual": "A place value chart with two columns labeled 'tens' and 'ones'",
+      "on_screen_text": "Place Value Chart",
+      "narration": "Today we add using a place value chart. It shows tens and ones."
+    },
+    {
+      "visual": "Problem 3 text: 'Melissa has 36 more crayons than her brother. Her brother has 49 crayons.' A place value chart shows 4 tens and 9 ones in the top row.",
+      "on_screen_text": "49",
+      "narration": "Melissa's brother has 49 crayons. That is 4 tens and 9 ones."
+    },
+    {
+      "visual": "The place value chart now shows a second row below: 3 tens and 6 ones",
+      "on_screen_text": "36",
+      "narration": "Melissa has 36 more crayons. That is 3 tens and 6 ones."
+    },
+    {
+      "visual": "The two rows combine. Top row shows 4 tens, bottom row shows 3 tens. Top row shows 9 ones, bottom row shows 6 ones. A new row shows the sum: 7 tens and 15 ones.",
+      "on_screen_text": "4 + 3 = 7 tens\n9 + 6 = 15 ones",
+      "narration": "Add the tens first. 4 plus 3 equals 7 tens. Now add the ones. 9 plus 6 equals 15 ones."
+    },
+    {
+      "visual": "The 15 ones are regrouped: 10 ones become 1 ten, leaving 5 ones. The place value chart shows 8 tens and 5 ones.",
+      "on_screen_text": "7 tens + 1 ten = 8 tens\n8 tens 5 ones = 85",
+      "narration": "But wait! 15 ones is 1 ten and 5 ones. So now we have 8 tens and 5 ones. That equals 85."
+    },
+    {
+      "visual": "Problem 4 text displayed: '67 candles on the cake and 26 in the box. How many in all?' Empty place value chart.",
+      "on_screen_text": "67 + 26 = ?",
+      "narration": "Your turn! Grandma has 67 candles on the cake and 26 in the box. Use a place value chart. How many candles in all?"
+    }
+  ],
+  "check_question": "67 candles plus 26 candles. How many in all?",
+  "answer": "93 candles",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 3: 49 + 36. Break into tens and ones: (40 + 30) + (9 + 6) = 70 + 15 = 85. ✓ Problem 4 (your turn): 67 + 26 = (60 + 20) + (7 + 6) = 80 + 13 = 93. ✓ Longest sentence: 'So now we have 8 tens and 5 ones' (10 words). All constraints met."
+  }
+}
+```

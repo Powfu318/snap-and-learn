@@ -1,0 +1,82 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends",
+  "page_type": "problem set",
+  "grade": "2",
+  "main_idea": "Students solve two-digit addition and comparison problems involving buttons and hair ribbons.",
+  "strategy": "Two-digit addition and comparison; composing tens and ones",
+  "math_words": [
+    "blue buttons",
+    "black buttons",
+    "two-digit addends",
+    "compose",
+    "tens",
+    "ones"
+  ],
+  "problems": [
+    {
+      "id": "3",
+      "instruction": "There are 47 blue buttons and 25 black buttons in Sean's drawer. How many buttons are in his drawer?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [
+        "47",
+        "25"
+      ],
+      "solution_steps": "47 + 25 = 72",
+      "answer": "72"
+    },
+    {
+      "id": "4",
+      "instruction": "Leslie has 24 blue and 24 pink hair ribbons. She buys 17 more blue ribbons and 13 more pink ribbons from the store.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [
+        "24",
+        "24",
+        "17",
+        "13"
+      ],
+      "solution_steps": null,
+      "answer": null
+    },
+    {
+      "id": "4a",
+      "instruction": "How many blue hair ribbons does she have now?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [
+        "24",
+        "17"
+      ],
+      "solution_steps": "24 + 17 = 41",
+      "answer": "41"
+    },
+    {
+      "id": "4b",
+      "instruction": "How many pink hair ribbons does she have now?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [
+        "24",
+        "13"
+      ],
+      "solution_steps": "24 + 13 = 37",
+      "answer": "37"
+    },
+    {
+      "id": "4c",
+      "instruction": "Jada has 29 more pink ribbons than Leslie. How many pink ribbons does Jada have?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [
+        "29"
+      ],
+      "solution_steps": "37 + 29 = 66",
+      "answer": "66"
+    }
+  ],
+  "uncertain": []
+}
+```

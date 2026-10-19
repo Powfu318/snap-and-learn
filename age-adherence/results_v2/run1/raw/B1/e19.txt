@@ -1,0 +1,38 @@
+# How to Explain This Page to Your 6-Year-Old
+
+## The big idea
+The lesson is **"adding three numbers, where two of them make 10."** The trick is to find the two numbers that team up to make 10 and add them first. Then add the last number. Adding to 10 is easy!
+
+---
+
+## Problem 3: Maddy at the pond
+*Maddy catches 8 bugs, 3 frogs, and 2 tadpoles. How many animals altogether?*
+
+**Steps to walk through with your child:**
+1. **Draw it.** Let your child draw 8 bugs, 3 frogs, and 2 tadpoles (circles or quick doodles are fine).
+2. **Find the friends that make 10.** Ask, *"Which two numbers make 10?"* 8 and 2 do!
+3. **Fill in the first line:** 8 + 3 + 2 = 13
+4. **Fill in the second line:** The 8 and 2 became 10, so it's **10 + 3 = 13**.
+5. **Finish the sentence:** Maddy caught **13** animals.
+
+---
+
+## Problem 4: Balloons at the party
+*Molly brings 4 red balloons, Kenny brings 2 green, and Dara brings 6 blue. How many balloons in all?*
+
+1. **Draw it.** 4 red, 2 green, 6 blue.
+2. **Find the two that make 10.** 4 and 6 do!
+3. **First line:** 4 + 2 + 6 = 12
+4. **Second line:** The 4 and 6 became 10, so it's **10 + 2 = 12**.
+5. **Finish the sentence:** There are **12** balloons.
+
+---
+
+## Tips for helping
+- **Use the "make 10" idea as a game.** Ask, *"What goes with 7 to make 10?"* (3.) Kids this age should get quick at these pairs.
+- **The numbers can be added in any order.** In Problem 4, the 2 is in the middle, but we can still add 4 + 6 first. It's okay to skip around!
+- **Use the second line to show the shortcut.** The "10 + ___" line is easy because adding to 10 just gives you "teen" numbers (10 + 3 = 13, 10 + 2 = 12).
+- **Use objects.** Coins, blocks, or snacks can stand in for the bugs and balloons.
+- **Ask your child to explain.** *"How did you know which two to add first?"* Saying it out loud helps the idea stick.
+
+**Answers:** #3 → 8 + 3 + 2 = 13, 10 + 3 = 13, **13 animals**. #4 → 4 + 2 + 6 = 12, 10 + 2 = 12, **12 balloons**.

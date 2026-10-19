@@ -1,0 +1,7 @@
+{"concept": "When 10 ones make 1 ten, move it to the tens place", "scenes": [
+{"visual": "Birthday cake with 67 candles, and a box with 26 candles", "narration": "Grandma's cake has 67 candles. There are 26 more in the box. How many candles in all?"},
+{"visual": "Place value chart with a tens column and a ones column. 67 shows 6 tens and 7 ones. 26 shows 2 tens and 6 ones.", "narration": "Let's use a place value chart. Tens go on the left. Ones go on the right."},
+{"visual": "7 ones and 6 ones join. 10 of them circle and slide over as 1 ten. 3 ones are left.", "narration": "Add the ones first. 7 plus 6 equals 13. 10 ones make 1 ten. Move that ten over. 3 ones stay."},
+{"visual": "6 tens, 2 tens and the 1 new ten join to make 9 tens. 93 appears.", "narration": "Now add the tens. 6 plus 2 plus 1 equals 9. We have 9 tens and 3 ones. That is 93 candles!"},
+{"visual": "Frank with $38 and $25 in a place value chart", "narration": "Your turn! Frank has $38. He gets $25 more. How much money now?"}
+], "check_question": "Frank has $38 and gets $25 more. How much money does he have?", "answer": "$63"}

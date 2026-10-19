@@ -1,0 +1,47 @@
+# Explaining this page to your 6-year-old
+
+This is a **2nd grade** page, so it may be a stretch for a 6-year-old. Keep it playful and don't worry if it takes a few tries.
+
+## The big idea: 10 ones make 1 ten
+
+Imagine ones are single pennies and tens are dimes. When you have **10 pennies, you swap them for 1 dime**. That swap is called **"making a ten"** (the page says "composing a ten").
+
+## What the page asks
+
+**Problem 1** has patterns that build up step by step:
+- 6 + 8 → 30 + 8 → 36 + 8 → 36 + 48
+
+The first problem is small and easy. Each one after it is a bit bigger, but uses the same trick. Your child can use the easy ones to help with the harder ones.
+
+**Problem 2** has pairs of problems. In the first, the ones *don't* make a new ten. In the second, they *do*.
+
+## Example to try together: 36 + 8
+
+1. Draw 3 tens and 6 ones. Add 8 more ones.
+2. Count the ones: 6 + 8 = 14. That's too many for the ones place!
+3. Swap 10 ones for 1 ten. Now there are 4 ones left.
+4. Count the tens: 3 + 1 = 4 tens.
+5. 4 tens and 4 ones = **44**
+
+## Tools to use
+- **Place value chart:** a paper with a "Tens" column and a "Ones" column.
+- **Place value disks:** you can use coins, buttons, or paper circles instead. Dimes and pennies work well.
+
+## Answer key (for you)
+
+**1a.** 14, 38, 44, 84
+**1b.** 12, 27, 32, 82
+
+**2a.** 40, 41
+**2b.** 30, 31
+**2c.** 69, 72
+**2d.** 90, 92
+**2e.** 71, 68
+**2f.** 81, 83
+**2g.** 86, 88
+
+## Tips
+- Ask "**Do I have 10 or more ones?** If so, make a ten!"
+- Let your child do the easy ones in their head, like 35 + 5, which is "just 4 tens."
+- Do a few problems at a time and take breaks.
+- Ask "How did you figure it out?" instead of only checking the answer.

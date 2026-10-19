@@ -1,0 +1,35 @@
+# Lesson 1 Homework - Number Bonds Explanation
+
+This page teaches students about **number bonds**, a foundational concept for understanding how numbers can be broken into parts.
+
+## Section 1: Domino Number Bonds (Problems 9-12)
+
+Students examine dominoes (which show two groups of dots) and create number bonds showing:
+- The total dots on the domino
+- How that total breaks into two parts (the dots on each half)
+
+**Example (Problem 9):**
+- Top half: 6 dots
+- Bottom half: 7 dots
+- Number bond shows: 6 and 7 make 13
+
+## Section 2: Counting & Number Bonds (Problems 13-16)
+
+Students must:
+1. **Circle 5** dots to establish a starting group
+2. **Count** all the remaining dots
+3. **Create a number bond** showing how the total breaks into parts
+
+**Example (Problem 13):**
+- 8 dots total
+- Circle 5 dots
+- 5 and 3 make 8
+
+## Key Learning Objective
+
+Students are learning to:
+- **Decompose numbers** (break them apart)
+- **Analyze embedded numbers** (seeing numbers within groups)
+- **Understand part-whole relationships** (how parts combine to make a whole)
+
+This foundation helps develop strong number sense and prepares students for addition and subtraction.

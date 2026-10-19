@@ -1,0 +1,41 @@
+{
+  "concept": "Make 10 first, then add the last number",
+  "strategy": "find the two numbers that make 10, then add the third number (10 + ___)",
+  "problem_taught": "3",
+  "your_turn_problem": "4",
+  "scenes": [
+    {
+      "visual": "3 groups of stickers: 7 puffy stickers, 6 smelly stickers, 3 flat stickers, each group with its own icon style",
+      "on_screen_text": "7 + 6 + 3",
+      "narration": "Mary got stickers for good work. She got 7 puffy stickers, 6 smelly stickers, and 3 flat stickers. How many stickers in all?"
+    },
+    {
+      "visual": "The 7 puffy stickers and 3 flat stickers move into a ten-frame and fill it with 10. The 6 smelly stickers wait on the side.",
+      "on_screen_text": "7 + 3 = 10",
+      "narration": "Let's make 10 first! 7 and 3 make 10. See the full ten-frame?"
+    },
+    {
+      "visual": "The full ten-frame of 10 stickers sits next to the 6 smelly stickers, shown as 5 in a row plus 1",
+      "on_screen_text": "10 + 6 = 16",
+      "narration": "Now add the 6 smelly stickers. 10 plus 6 equals 16."
+    },
+    {
+      "visual": "16 stickers counted by a bouncing dot: 10 in the ten-frame, then 6 more",
+      "on_screen_text": "16",
+      "narration": "Mary got 16 stickers! Making 10 first made it easy."
+    },
+    {
+      "visual": "A table with 4 teacher icons, 9 child icons, and 1 Jim icon, shown in three groups",
+      "on_screen_text": "? + ? + ?",
+      "narration": "Your turn! Jim sat with 4 teachers and 9 children. Jim counts too! Which two make 10?"
+    }
+  ],
+  "check_question": "Jim sat at a table with 4 teachers and 9 children. How many people were at the table after Jim sat down?",
+  "answer": "14",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 3 taught: 7 + 3 = 10, 10 + 6 = 16. Problem 4 is not solved in the narration. The hint that Jim counts as 1 person is inferred from 'after Jim sat down', as the page reading notes. The word 'altogether' is replaced by 'in all'."
+  }
+}

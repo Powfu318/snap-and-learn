@@ -1,0 +1,42 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade K Module 4, Lesson 1 Homework (engageny)",
+  "lesson_objective": "Model composition and decomposition of numbers to 5 using actions, objects, and drawings.",
+  "page_type": "homework",
+  "grade": "K",
+  "main_idea": "Children sort fish pictured in fishbowls into the parts of a number bond, then show the parts and the whole with drawn fish or squares and write the numbers in 'and ... make ...' boxes.",
+  "strategy": "Number bond (two parts and a whole) with drawings, squares as counters, and the sentence frame '__ and __ make __'.",
+  "math_words": ["and", "make", "number bond", "part", "whole", "circle", "square"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Draw the blue fish in the first circle on top. Draw the orange fish in the next circle on top. Draw all the fish in the bottom circle.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "blue fish (looks dark blue or black) in a fishbowl with red plants and colored pebbles", "count": 1, "arrangement": "one fish in the top bowl"},
+        {"name": "orange fish (goldfish) in a blue bowl with bubbles", "count": 2, "arrangement": "two fish in the bottom bowl, one on the left and one on the right"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top left circle: draw 1 blue fish. Top right circle: draw 2 orange fish. Bottom circle: draw all 3 fish. Boxes: 1 and 2 make 3.",
+      "answer": "1 and 2 make 3. The number bond has parts 1 and 2 and the whole 3."
+    },
+    {
+      "id": "2",
+      "instruction": "Draw a square for each fish in the top circle. Draw a square for each goldfish in the bottom circle. In the last circle on the bottom, draw a square for each spiny fish.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "orange goldfish (look like orange puffer-style fish)", "count": 3, "arrangement": "scattered in the bowl: one at the top left, one at the top right, one at the bottom left"},
+        {"name": "spiny fish (gray and white, spiky, look like pufferfish)", "count": 2, "arrangement": "scattered in the bowl: one in the middle left, one at the lower right"},
+        {"name": "all fish in the bowl", "count": 5, "arrangement": "3 orange and 2 spiny, scattered"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Top circle: draw 5 squares, one for each fish. Bottom left circle: draw 3 squares for the goldfish. Bottom right circle: draw 2 squares for the spiny fish. 3 + 2 = 5. Boxes: 3 and 2 make 5.",
+      "answer": "3 and 2 make 5. The number bond has whole 5 and parts 3 and 2."
+    }
+  ],
+  "uncertain": [
+    "The blue fish in problem 1 looks black or very dark blue in the picture.",
+    "The orange fish in problem 2 look like puffer-type fish, but the page calls them goldfish.",
+    "The page has no printed numbers apart from the page number 19.",
+    "The order of the boxes in the 'and ... make ...' sentence is assumed to be part, part, whole. Problem 1 may be answered as 1 and 2 or as 2 and 1."
+  ]
+}

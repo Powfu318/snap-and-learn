@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Adding by tens and ones separately",
+  "scenes": [
+    {
+      "visual": "The problem 46 + 27 = ? appears with a question mark",
+      "narration": "Let's add 46 plus 27. How can we do this?"
+    },
+    {
+      "visual": "A chart shows: Tens column has 4 and 2, Ones column has 6 and 7",
+      "narration": "First, we split the numbers by tens and ones. 46 has 4 tens and 6 ones. 27 has 2 tens and 7 ones."
+    },
+    {
+      "visual": "The ones column (6 and 7) is highlighted. Numbers show: 6 plus 7 equals 13",
+      "narration": "Let's add the ones first. 6 plus 7 equals 13. That's 1 ten and 3 ones!"
+    },
+    {
+      "visual": "The tens column shows: 4 tens plus 2 tens plus 1 ten equals 7 tens",
+      "narration": "Now add the tens. 4 tens plus 2 tens plus 1 ten equals 7 tens."
+    },
+    {
+      "visual": "The answer appears: 46 + 27 = 73. Show 7 tens and 3 ones",
+      "narration": "7 tens and 3 ones makes 73. So 46 plus 27 equals 73!"
+    },
+    {
+      "visual": "A new problem: 35 + 28 = ? with a chart ready for filling",
+      "narration": "Your turn! What is 35 plus 28? Use tens and ones to find it."
+    }
+  ],
+  "check_question": "What is 35 plus 28?",
+  "answer": "63"
+}
+```

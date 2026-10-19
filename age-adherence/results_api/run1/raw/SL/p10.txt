@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Counting coins by starting with the biggest",
+  "scenes": [
+    {
+      "visual": "A quarter, dime, nickel, and penny appear one by one",
+      "narration": "Let's learn about coins! Here's a quarter. It's worth 25 cents."
+    },
+    {
+      "visual": "All four coins show: quarter (25¢), dime (10¢), nickel (5¢), penny (1¢)",
+      "narration": "A dime is 10 cents. A nickel is 5 cents. A penny is 1 cent."
+    },
+    {
+      "visual": "The quarter is highlighted, then numbers appear: 25",
+      "narration": "Start with the biggest coin. It's the quarter. That's 25."
+    },
+    {
+      "visual": "Each coin lights up in order: quarter, dime, nickel, penny with running total",
+      "narration": "Now count up. 25, then add the dime. 35. Add the nickel. 40. Add the penny. 41 cents total!"
+    },
+    {
+      "visual": "All four coins with '41¢' displayed below them",
+      "narration": "We counted from the biggest coin first. That makes it easy!"
+    },
+    {
+      "visual": "A different set of coins appears: quarter, dime, and nickel",
+      "narration": "Try this! Start with the biggest coin. Count up from there."
+    }
+  ],
+  "check_question": "Start with the quarter. Count up. What's the total?",
+  "answer": "40 cents"
+}
+```

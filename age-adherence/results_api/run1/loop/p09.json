@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Adding tens and ones separately to find the answer\",\n  \"scenes\": [\n    {\n      \"visual\": \"The problem 46 + 27 = ? on screen\",\n      \"narration\": \"We need to add 46 plus 27. Let's use tens and ones to help us!\"\n    },\n    {\n      \"visual\": \"A chart showing Tens column with 4 and 2, Ones column with 6 and 7\",\n      \"narration\": \"Look at the chart. 46 has 4 tens and 6 ones. 27 has 2 tens and 7 ones.\"\n    },\n    {\n      \"visual\": \"Ones column highlighted: 6 + 7\",\n      \"narration\": \"First, add the ones. 6 plus 7 equals 13. That's 1 ten and 3 ones!\"\n    },\n    {\n      \"visual\": \"Tens column highlighted: 4 + 2 + 1\",\n      \"narration\": \"Now add the tens. 4 tens plus 2 tens plus 1 new ten equals 7 tens.\"\n    },\n    {\n      \"visual\": \"7 tens and 3 ones shown, then 73 displayed\",\n      \"narration\": \"7 tens and 3 ones makes 73. So 46 plus 27 equals 73!\"\n    },\n    {\n      \"visual\": \"New problem: 34 + 28 = ? with empty chart\",\n      \"narration\": \"Your turn! Try 34 plus 28. Use tens and ones. What do you get?\"\n    }\n  ],\n  \"check_question\": \"What is 34 plus 28?\",\n  \"answer\": \"62\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.5,
+      "reading_ease": 116.04,
+      "gunning_fog": 2.44,
+      "dale_chall": 4.96,
+      "spache": 1.89,
+      "pct_unfamiliar": 6.6,
+      "words": 91,
+      "sentences": 16,
+      "avg_sentence_len": 5.69,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

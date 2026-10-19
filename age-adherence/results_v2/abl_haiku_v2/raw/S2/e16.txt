@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Equal means both sides are the same",
+  "strategy": "make both sides have the same amount, then write a true number sentence with the equal sign",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "one basket with 3 bananas, one empty basket beside it",
+      "on_screen_text": "",
+      "narration": "Look! One basket has 3 bananas. The other basket is empty. We need to make them equal."
+    },
+    {
+      "visual": "one basket with 3 bananas, second basket now also with 3 bananas",
+      "on_screen_text": "",
+      "narration": "Now both baskets have 3 bananas. The baskets are equal!"
+    },
+    {
+      "visual": "two baskets with 3 bananas each, an equals sign between them, then the equation below",
+      "on_screen_text": "3 = 3",
+      "narration": "When both sides are the same, we write equals. 3 equals 3."
+    },
+    {
+      "visual": "three dominoes shown: left domino has 4 dots and 6 dots (5 on top, 1 on bottom), middle domino has 4 dots and 4 dots, right domino has 2 dots and 5 dots",
+      "on_screen_text": "",
+      "narration": "Now look at these dominoes. Two of them are equal. Find which two have the same total."
+    },
+    {
+      "visual": "middle domino glows with 4 dots on left, 4 dots on right",
+      "on_screen_text": "4 + 4 = 8",
+      "narration": "This domino has 4 plus 4. That makes 8. Can you find another domino that also makes 8?"
+    }
+  ],
+  "check_question": "Which other domino makes 8? What number sentence will you write?",
+  "answer": "None of the other dominoes shown equal 8, so the child should identify the domino with 4 + 6 = 10 or 2 + 5 = 7 and note it is not equal to 8.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Problem 2 is ambiguous in the page reading itself—no two dominoes have equal totals (the sums are 10, 8, and 7). I taught the strategy (finding equal dominoes and writing a number sentence) and modeled with the middle domino (4 + 4 = 8). The your-turn asks the child to find a match, which will help reveal understanding. The narration stays true to the page's strategy of identifying equal totals and writing a true number sentence."
+  }
+}
+```

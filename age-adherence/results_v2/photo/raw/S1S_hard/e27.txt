@@ -1,0 +1,8 @@
+{"concept": "Make a new ten when ones add up to 10", "scenes": [
+{"visual": "Place value chart with 47 (4 tens, 7 ones) and 23 (2 tens, 3 ones) shown as disks", "narration": "Let's add 47 plus 23. We can use a place value chart."},
+{"visual": "7 ones disks and 3 ones disks slide together in the ones column, 10 ones in all", "narration": "Start with the ones. 7 plus 3 equals 10."},
+{"visual": "10 ones disks swap into 1 ten disk that hops to the tens column", "narration": "10 ones make 1 new ten. Let's move it to the tens."},
+{"visual": "Tens column: 4 tens, 2 tens, and 1 new ten; count to 7 tens; 0 ones left", "narration": "Now count the tens. 4 tens, 2 tens, and 1 more ten. That is 7 tens."},
+{"visual": "47 + 23 = 70 appears, with confetti", "narration": "47 plus 23 equals 70. You made a new ten!"},
+{"visual": "28 and 2 shown as disks, 8 ones and 2 ones glowing", "narration": "Your turn! 28 plus 2. What do the ones make?"}
+], "check_question": "28 plus 2 equals what number?", "answer": "30"}

@@ -1,0 +1,41 @@
+# Explaining This Page to Your 6-Year-Old
+
+## The big idea
+Numbers can be built from smaller numbers. A **number bond** shows this. Two small numbers (the **parts**) join together to make a bigger number (the **whole**).
+
+Think of it like two friends holding hands. Each friend is a part, and together they make a team, which is the whole.
+
+## How to read the picture
+- The **dots** are what we count.
+- The top row always has **5 dots**. That's a "5-group," like the 5 fingers on one hand.
+- The bottom row has some more dots.
+- The **two small boxes** are for the parts, one for each row of dots.
+- The **big box** is for the whole, which is all the dots together.
+
+## The example (top right)
+There are 5 dots on top and 1 dot on the bottom. So 5 goes in one small box, 1 goes in the other, and the big box gets **6**, because 5 and 1 make 6.
+
+## What your child does
+For each problem (7–12):
+1. Count the dots in the top row and write that number in the top small box.
+2. Count the dots in the bottom row and write that number in the bottom small box.
+3. Count all the dots, or add the two parts, and write the total in the big box.
+
+**Tip:** Because the top row is always 5, your child doesn't need to count it again. They can say "5... 6, 7, 8..." and count on from there.
+
+## Answer key for parents
+| # | Top part | Bottom part | Whole |
+|---|---|---|---|
+| 7 | 5 | 1 | 6 |
+| 8 | 5 | 2 | 7 |
+| 9 | 5 | 5 | 10 |
+| 10 | 5 | 3 | 8 |
+| 11 | 5 | 4 | 9 |
+| 12 | 5 | 0 | 5 |
+
+**Problem 12** may be tricky. There's no bottom row, so the bottom part is **0**. You can say, "5 dots and no more dots is still 5."
+
+## Questions to ask while working
+- "How many dots are in the top row? How do you know without counting?"
+- "What do you get when you add 1 more dot?"
+- "Can you point to the parts? Can you point to the whole?"

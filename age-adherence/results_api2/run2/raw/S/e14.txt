@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Making equal groups with addition",
+  "scenes": [
+    {
+      "visual": "Two plates with fruit. Left plate: 2 apples plus 3 more apples. Right plate: 1 apple plus 4 more apples.",
+      "narration": "Look at these two plates of fruit. One plate has 2 plus 3. The other plate has 1 plus 4. Do they have the same amount?"
+    },
+    {
+      "visual": "Count the fruit on the left plate: 2 plus 3 equals 5 apples total.",
+      "narration": "Let's count the left plate. 2 plus 3 equals 5 apples."
+    },
+    {
+      "visual": "Count the fruit on the right plate: 1 plus 4 equals 5 apples total.",
+      "narration": "Now count the right plate. 1 plus 4 equals 5 apples."
+    },
+    {
+      "visual": "Both expressions with equals sign between them: 2 + 3 = 1 + 4",
+      "narration": "Both plates have 5 apples! So 2 plus 3 equals 1 plus 4."
+    },
+    {
+      "visual": "Two new plates. Left: 5 grapes plus 2 grapes. Right plate empty with blanks to fill.",
+      "narration": "Your turn! This plate has 5 plus 2. What numbers make the same total? Fill in the blanks."
+    }
+  ],
+  "check_question": "5 plus 2 equals how many?",
+  "answer": "7"
+}
+```

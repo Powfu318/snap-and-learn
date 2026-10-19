@@ -1,0 +1,8 @@
+{"concept": "Find two numbers that make 10, then add the last number", "scenes": [
+{"visual": "Toby with 2 dimes in his hand, smiling", "narration": "Meet Toby. He has 2 dimes for ice cream."},
+{"visual": "4 dimes fall out of a jacket pocket, then 8 dimes sit on a table", "narration": "He finds 4 more dimes in his jacket. Then he finds 8 more on the table."},
+{"visual": "Number sentence 2 + 4 + 8 appears. A circle swings around the 2 and the 8, with a line joining them", "narration": "Let's look for two numbers that make 10. 2 and 8 make 10! Let's circle them."},
+{"visual": "2 dimes and 8 dimes slide together into a ten-frame of 10 dimes. Show 2 + 8 = 10", "narration": "2 plus 8 equals 10. Now we have a group of 10 dimes."},
+{"visual": "10 dimes next to 4 dimes. Show 10 + 4 = 14. Toby holds 14 dimes", "narration": "Now add the 4 dimes. 10 plus 4 equals 14. Toby has 14 dimes!"},
+{"visual": "10 dimes and 4 dimes with a question mark", "narration": "Your turn! 10 plus 4 equals what?"}
+], "check_question": "10 plus 4 equals what?", "answer": "14"}

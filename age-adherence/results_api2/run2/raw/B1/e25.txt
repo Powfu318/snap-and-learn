@@ -1,0 +1,32 @@
+# Let's Learn About These Math Problems! 🧮
+
+## Problem 3: Buttons in a Drawer
+**Sean has buttons in his drawer:**
+- 47 blue buttons
+- 25 black buttons
+
+**The question:** How many buttons altogether?
+
+*Think of it like this:* Imagine you're putting all the buttons in a pile. You'd count the blue ones, then add all the black ones to the pile. That's your answer!
+
+---
+
+## Problem 4: Hair Ribbons (For kids who finish early)
+
+**Leslie starts with:**
+- 24 blue ribbons
+- 24 pink ribbons
+
+**Then she buys more:**
+- 17 more blue ones
+- 13 more pink ones
+
+**Part a:** How many blue ribbons now? (She adds 17 blue ones to her 24)
+
+**Part b:** How many pink ribbons now? (She adds 13 pink ones to her 24)
+
+**Part c:** Jada has 29 MORE pink ribbons than Leslie. How many does Jada have? (You figure out Leslie's total first, then add 29 more!)
+
+---
+
+**The big idea:** These are **addition problems**! We're putting groups together to find out how many we have in total. 🎀

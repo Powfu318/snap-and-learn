@@ -1,0 +1,29 @@
+# Ways to Make 5 - Explanation
+
+## Overview
+This kindergarten lesson teaches students that the number **5 can be decomposed (broken apart) into different pairs of numbers** that add together to equal 5.
+
+## Key Components:
+
+### Visual Representation (Top)
+- **Ten-frame**: Shows 2 yellow circles and 3 red circles = 5 total
+- This demonstrates one way to make 5
+
+### Part 1: Fill in the Blanks
+**"2 yellow and ___ red make 5."**
+- Answer: **3**
+- Equation: **5 = 2 + 3**
+
+### Part 2: Find Another Way
+**"Find another way to make 5: 5 = ___ + ___"**
+- Example answers could include:
+  - 5 = 1 + 4
+  - 5 = 0 + 5
+  - 5 = 4 + 1
+  - (or any other pair that totals 5)
+
+## Learning Goal
+Students learn that:
+- Numbers can be broken into pairs in multiple ways
+- Each decomposition can be written as an equation
+- This builds foundational understanding of number composition and addition

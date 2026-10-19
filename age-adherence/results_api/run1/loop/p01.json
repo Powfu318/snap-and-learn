@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart 10 into smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"A ten-frame with 4 yellow circles filled, 1 empty space\",\n      \"narration\": \"Look at this frame. It holds 10 spots. Right now we see 4 filled in.\"\n    },\n    {\n      \"visual\": \"Two hands shown, one with 8 fingers up, one with 2 fingers up\",\n      \"narration\": \"Here's another way to show 10. One hand has 8 fingers. The other has 2 fingers.\"\n    },\n    {\n      \"visual\": \"The number sentence: 10 = 8 + 2\",\n      \"narration\": \"Watch: 8 plus 2 equals 10. We broke 10 into 8 and 2!\"\n    },\n    {\n      \"visual\": \"A ten-frame with 6 circles filled, 4 empty; two hands with 6 and 4 fingers\",\n      \"narration\": \"Here's your turn! How can we break 10 into 6 and 4?\"\n    },\n    {\n      \"visual\": \"The number sentence: 10 = 6 + 4, with checkmark\",\n      \"narration\": \"Yes! 6 plus 4 equals 10. You can break 10 many ways!\"\n    }\n  ],\n  \"check_question\": \"What plus 4 equals 10?\",\n  \"answer\": \"6\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 0.72,
+      "spache": 1.53,
+      "pct_unfamiliar": 2.9,
+      "words": 68,
+      "sentences": 13,
+      "avg_sentence_len": 5.23,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.5,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says one hand has 8 fingers and the other has 2. Each hand in the picture has 5 fingers, so the two hands together show 10 fingers. A child could learn this wrongly.",
+        "Never says that 6 more dots fill the ten-frame after the 4 shown. The 6 and 4 appear only later as the child's turn, with no link to the frame."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart 10 into smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"A ten-frame with 4 yellow circles filled, 6 empty spaces\",\n      \"narration\": \"Look! This frame holds 10 spots. Right now 4 are filled.\"\n    },\n    {\n      \"visual\": \"The same ten-frame with 6 more circles filled in, all 10 spots now full\",\n      \"narration\": \"Now we fill 6 more spots. Count: 4 plus 6 equals 10!\"\n    },\n    {\n      \"visual\": \"Two hands shown, each with 5 fingers up, totaling 10 fingers\",\n      \"narration\": \"Here's another way to show 10. Each hand has 5 fingers. 5 plus 5 equals 10.\"\n    },\n    {\n      \"visual\": \"The number sentence displayed: 10 = 8 + 2\",\n      \"narration\": \"We can break 10 into 8 and 2. That's another way!\"\n    },\n    {\n      \"visual\": \"A ten-frame with 6 circles filled, 4 empty spaces\",\n      \"narration\": \"Your turn! This frame has 6 filled. How many empty spaces?\"\n    }\n  ],\n  \"check_question\": \"6 circles are filled. How many empty spaces to make 10?\",\n  \"answer\": \"4\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.19,
+      "gunning_fog": 2.2,
+      "dale_chall": 0.75,
+      "spache": 1.5,
+      "pct_unfamiliar": 3.3,
+      "words": 61,
+      "sentences": 13,
+      "avg_sentence_len": 4.69,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 3.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

@@ -1,0 +1,8 @@
+{"concept": "A number bond shows a whole and its two parts", "scenes": [
+{"visual": "8 soccer balls in two rows: 5 on top, 3 on the bottom", "narration": "Look at all these soccer balls! Let's count them. There are 8."},
+{"visual": "A circle draws around the 5 balls in the top row, counting 1 to 5", "narration": "Let's circle 5 balls. 1, 2, 3, 4, 5."},
+{"visual": "The 3 balls outside the circle glow, counting 1 to 3", "narration": "Now look outside the circle. There are 3 more balls."},
+{"visual": "A number bond appears: 8 in the top box, 5 and 3 in the two bottom boxes, lines connecting them", "narration": "This is a number bond. The top number is all the balls. The bottom boxes are the parts. 5 is one part. 3 is the other part."},
+{"visual": "The parts 5 and 3 slide together to make 8, with the text 5 plus 3 equals 8", "narration": "5 and 3 make 8. 5 plus 3 equals 8!"},
+{"visual": "5 butterflies circled and 1 butterfly outside, with an empty number bond", "narration": "Your turn! 5 butterflies are in the circle. 1 butterfly is outside. How many butterflies in all?"}
+], "check_question": "5 butterflies are in the circle and 1 is outside. How many butterflies in all?", "answer": "6"}

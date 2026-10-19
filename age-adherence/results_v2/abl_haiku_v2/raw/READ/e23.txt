@@ -1,0 +1,93 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Compare the efficiency of counting by ones and counting by tens.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "Students complete number bonds by decomposing groups of objects into two parts.",
+  "strategy": "number bond, decomposition into parts and whole",
+  "math_words": ["number bonds", "complete", "parts", "whole"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "basket or bowl of popcorn",
+          "count": 2,
+          "arrangement": "two baskets stacked vertically"
+        },
+        {
+          "name": "popcorn kernel or berry",
+          "count": 8,
+          "arrangement": "scattered around the baskets, 4 on the left side and 4 on the right side"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count the two baskets: 2. Count the scattered kernels: 8. The number bond shows a whole at the top (blank box) with two parts below (blank boxes). Students should determine the total or decompose the whole into parts.",
+      "answer": "Whole could be 10 (2 + 8), or the parts are 2 and 8"
+    },
+    {
+      "id": "2",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "mouth or smile shape",
+          "count": 3,
+          "arrangement": "three mouths arranged with 2 on top and 1 on bottom"
+        },
+        {
+          "name": "socks or legs",
+          "count": 2,
+          "arrangement": "2 socks in the middle area"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count the mouths: 3. Count the socks: 2. The number bond has a whole at the top (blank box) with two parts below (blank boxes). Students should complete: 3 + 2 = 5 or identify parts 3 and 2 with whole 5.",
+      "answer": "Whole is 5, parts are 3 and 2"
+    },
+    {
+      "id": "3",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "bundle of sticks or pencils",
+          "count": 4,
+          "arrangement": "four bundles arranged in a 2x2 grid"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count the bundles: 4. The number bond has a whole at the top (blank box) with two parts below (blank boxes). If each bundle represents 10, then 4 bundles = 40. Or the parts could be 2 and 2 (two bundles in top row, two in bottom row).",
+      "answer": "If counting bundles as units: whole is 4, parts are 2 and 2. If counting by tens: whole is 40, parts are 20 and 20"
+    },
+    {
+      "id": "4",
+      "instruction": "Complete the number bonds.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "ten-frame or counting grid",
+          "count": 2,
+          "arrangement": "two full ten-frames stacked vertically"
+        },
+        {
+          "name": "small square or unit",
+          "count": 7,
+          "arrangement": "7 squares in a row below the ten-frames, with 5 in one row and 2 separate"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count the full ten-frames: 2 (representing 20). Count the additional squares: 7. The number bond shows a whole at the top (blank box) with two parts below (blank boxes). Total: 20 + 7 = 27, or parts are 20 and 7.",
+      "answer": "Whole is 27, parts are 20 and 7"
+    }
+  ],
+  "uncertain": [
+    "Problem 1: The exact count of scattered popcorn kernels is difficult to determine from the image; counted as approximately 8",
+    "Problem 2: The mouth shapes may represent something else; unclear if they are meant to be objects being counted or just decorative images",
+    "Problem 4: Unclear if the squares at the bottom represent individual ones or if some grouping is intended; counted as 7 individual squares"
+  ]
+}
+```

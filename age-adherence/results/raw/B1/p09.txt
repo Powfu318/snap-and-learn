@@ -1,0 +1,11 @@
+Let's figure out this page together! It's a math puzzle about adding two numbers: 46 + 27.
+
+Think of 46 as 4 bundles of ten and 6 single ones. 27 is 2 bundles of ten and 7 single ones.
+
+Step 1: Add the ones first. 6 + 7 = 13. Thirteen is one bundle of ten and 3 ones. So we keep the 3 ones and move the bundle of ten over to join the other tens.
+
+Step 2: Add the tens. We have 4 tens, plus 2 tens, plus the 1 ten we moved. That makes 7 tens.
+
+Step 3: Put it together. 7 tens and 3 ones is 73.
+
+So 46 + 27 = 73!

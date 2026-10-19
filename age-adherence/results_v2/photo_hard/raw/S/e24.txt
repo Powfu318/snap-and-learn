@@ -1,0 +1,12 @@
+{
+  "concept": "Make a new ten when ones add up to 10",
+  "scenes": [
+    {"visual": "Place value chart showing 3 ten-sticks and 5 single cubes, label 35", "narration": "Look! This is 35. It has 3 tens and 5 ones."},
+    {"visual": "5 more single cubes slide in next to the 5 ones, 35 + 5 shown", "narration": "Let's add 5 more ones. That is 35 plus 5."},
+    {"visual": "The 10 single cubes glow and snap together into 1 new ten-stick", "narration": "5 ones and 5 more ones make 10 ones. We put them together into 1 new ten!"},
+    {"visual": "Chart now shows 4 ten-sticks and 0 cubes, then 35 + 5 = 40", "narration": "Now we have 4 tens and 0 ones. 35 plus 5 equals 40."},
+    {"visual": "2 ten-sticks and 6 cubes, 4 more cubes waiting, 26 + 4 = ?", "narration": "Your turn! Here is 26. Add 4 more ones. What do you get?"}
+  ],
+  "check_question": "26 plus 4 equals what number?",
+  "answer": "30"
+}

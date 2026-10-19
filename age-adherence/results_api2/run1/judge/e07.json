@@ -1,0 +1,204 @@
+{
+  "keys": [
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the gecko story shows the commutative property, but the 3 + 3 and 6 = 3 + 3 equations show composing and decomposing 6, not commutativity.",
+          "Calls the monkey equations 'commutative' as well; 6 = 4 + 2 and 4 + 2 = 6 show the equal sign works in either direction, which is not the commutative property.",
+          "Says 'any number can be broken into parts', which is too broad for a page about numbers to 6.",
+          "Written as a teacher outline with headings and terms like 'composing', 'decomposing' and 'commutative property'; it is not child-friendly narration."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says 'Addition is just putting groups together', which leaves out the page's decomposing idea (6 = 4 + 2).",
+          "Leaves out the 6 = 3 + 3 equation and the 6 = 4 + 2 form that the page shows.",
+          "Includes headings, '---' separators and 'Your teacher wants you to understand', which do not work as spoken narration.",
+          "Says 'Draw a picture showing 4 monkeys playing', but the page says swinging."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says the monkey story's number sentence is only 4 plus 2 equals 6, leaving out the 6 = 4 + 2 form the page asks for",
+          "Says 'Total equals 6' in a stilted way, and the narration reads like a label list with 'Why This Matters' and 'Your teacher wants you...' adult talk",
+          "Calls addition 'just putting groups together', which skips the decomposition idea (breaking 6 into parts) in the lesson title",
+          "Leaves out the final task of making up your own story"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'We can write this two ways' for 6 = 4 + 2 and 4 + 2 = 6 but never mentions the gecko page's 6 = 3 + 3 form, a minor omission",
+          "The 'make a story with 6 things' prompt skips the partner and drawing parts of the final task"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'We can write this two ways' for 6 = 4 + 2 and 4 + 2 = 6 but never mentions the gecko page's 6 = 3 + 3 form, a minor omission",
+          "The 'make a story with 6 things' prompt skips the partner and drawing parts of the final task"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls 6 = 4 + 2 and 4 + 2 = 6 the 'commutative property'; this is wrong, since they are the same equation written with the sides swapped",
+          "Says the bottom gecko equation is 'the reverse' of the top one, which is loose wording",
+          "Written as a teacher's summary of the page, not narration for a child"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says \"Your teacher wants you to understand\" and uses adult-style headings and \"---\" markers that read oddly aloud",
+          "Gives \"4 plus 2 equals 6\" as the only number sentence and omits the page's 6 = 4 + 2 form",
+          "Calls the monkeys \"playing\", but the page says swinging on the tree",
+          "Describes addition as just putting groups together, but the page also covers breaking a number apart"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says \"Make a story with 6 things\", but the page lets the child choose any story, so this is slightly restrictive",
+          "Does not mention drawing a picture or telling a partner"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says \"Make a story with 6 things\", but the page lets the child choose any story, so this is slightly restrictive",
+          "Does not mention drawing a picture or telling a partner"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written for teachers, with terms like \"commutative property\", \"decomposition\" and \"composition\"; it is not child narration",
+          "The bottom gecko equation is 6 = 3 + 3, but the description of it as the reverse is fine; the label \"Concept: Composing numbers\" for the gecko problem is a loose fit with the page's decomposition focus",
+          "Says students create stories using numbers to 6 and mentions the commutative property, which the page does not teach"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the gecko story shows the commutative property, but the 3 + 3 and 6 = 3 + 3 equations show composing and decomposing 6, not commutativity.",
+        "Calls the monkey equations 'commutative' as well; 6 = 4 + 2 and 4 + 2 = 6 show the equal sign works in either direction, which is not the commutative property.",
+        "Says 'any number can be broken into parts', which is too broad for a page about numbers to 6.",
+        "Written as a teacher outline with headings and terms like 'composing', 'decomposing' and 'commutative property'; it is not child-friendly narration."
+      ]
+    },
+    "B1": {
+      "age_fit": 2.33,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 2.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'Addition is just putting groups together', which leaves out the page's decomposing idea (6 = 4 + 2).",
+        "Leaves out the 6 = 3 + 3 equation and the 6 = 4 + 2 form that the page shows.",
+        "Includes headings, '---' separators and 'Your teacher wants you to understand', which do not work as spoken narration.",
+        "Says 'Draw a picture showing 4 monkeys playing', but the page says swinging."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 4.33,
+      "focus": 4.67,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Says 'We can write this two ways' for 6 = 4 + 2 and 4 + 2 = 6 but never mentions the gecko page's 6 = 3 + 3 form, a minor omission",
+        "The 'make a story with 6 things' prompt skips the partner and drawing parts of the final task"
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4.33,
+      "focus": 4.67,
+      "engagement": 4,
+      "error_votes": "2/3",
+      "errors": [
+        "Says 'We can write this two ways' for 6 = 4 + 2 and 4 + 2 = 6 but never mentions the gecko page's 6 = 3 + 3 form, a minor omission",
+        "The 'make a story with 6 things' prompt skips the partner and drawing parts of the final task"
+      ]
+    }
+  }
+}

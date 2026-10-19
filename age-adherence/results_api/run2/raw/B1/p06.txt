@@ -1,0 +1,26 @@
+# Let me explain this in a fun, simple way!
+
+## What are tens and ones?
+
+Imagine you have a bunch of sticks bundled together. When you bundle 10 sticks together, that's called a **TEN**. 
+
+If you have sticks left over that aren't bundled, those are called **ONES**.
+
+## Looking at the picture:
+
+- The **3 tall blue sticks** = 3 TENS (that's 30!)
+- The **4 small yellow squares** = 4 ONES
+
+## So the number is:
+
+**3 tens + 4 ones = 34**
+
+---
+
+### Think of it like this:
+- Imagine you have 10 cookies stacked in one box 📦 (that's a TEN)
+- If you have 3 boxes, that's 30 cookies
+- Plus 4 loose cookies sitting next to the boxes
+- **Total: 34 cookies!** 🍪
+
+That's how we read numbers - we count the big groups of 10 first, then add the leftover ones! ✨

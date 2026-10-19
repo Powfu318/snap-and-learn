@@ -1,0 +1,26 @@
+{
+  "source": "Eureka Math (EngageNY), NYS Common Core Mathematics Curriculum, Grade 2 Module 4, Lesson 6 Homework (page 84)",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends.",
+  "page_type": "homework",
+  "grade": "2",
+  "main_idea": "Add one- and two-digit numbers, using a place value chart and place value disks to show 10 ones being composed (bundled) into 1 ten, and use mental math when possible.",
+  "strategy": "Place value chart and place value disks: add the ones, compose a ten when there are 10 or more ones, then add the tens. Use mental math for the easy ones. Problems come in pairs that build on each other (4 + 9, 30 + 9, 34 + 9, 34 + 49).",
+  "math_words": ["place value chart", "place value disks", "mental math", "compose a ten", "ones", "tens"],
+  "problems": [
+    {"id": "1a", "instruction": "Solve using mental math, if you can. Use your place value chart and place value disks to solve those you cannot do mentally.", "is_worked_example": false, "objects": [], "printed_numbers": ["4", "9", "30", "9", "34", "9", "34", "49"], "solution_steps": "4 + 9 = 13; 30 + 9 = 39; 34 + 9: 4 + 9 = 13 (10 ones make 1 ten, 3 ones), 30 + 10 = 40, 40 + 3 = 43; 34 + 49: 4 + 9 = 13, 30 + 40 = 70, 70 + 13 = 83", "answer": "4 + 9 = 13; 30 + 9 = 39; 34 + 9 = 43; 34 + 49 = 83"},
+    {"id": "1b", "instruction": "Same instruction as 1 (part b).", "is_worked_example": false, "objects": [], "printed_numbers": ["6", "8", "20", "8", "26", "8", "26", "58"], "solution_steps": "6 + 8 = 14; 20 + 8 = 28; 26 + 8: 6 + 8 = 14, 20 + 14 = 34; 26 + 58: 6 + 8 = 14, 20 + 50 = 70, 70 + 14 = 84", "answer": "6 + 8 = 14; 20 + 8 = 28; 26 + 8 = 34; 26 + 58 = 84"},
+    {"id": "2a", "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!", "is_worked_example": false, "objects": [], "printed_numbers": ["21", "9", "22", "9"], "solution_steps": "21 + 9 = 30 (1 + 9 = 10 ones make 1 ten, 2 tens + 1 ten = 3 tens); 22 + 9 = 31 (2 + 9 = 11, 20 + 11 = 31)", "answer": "21 + 9 = 30; 22 + 9 = 31"},
+    {"id": "2b", "instruction": "Same instruction as 2 (part b).", "is_worked_example": false, "objects": [], "printed_numbers": ["28", "2", "28", "4"], "solution_steps": "28 + 2 = 30; 28 + 4: 8 + 4 = 12, 20 + 12 = 32", "answer": "28 + 2 = 30; 28 + 4 = 32"},
+    {"id": "2c", "instruction": "Same instruction as 2 (part c).", "is_worked_example": false, "objects": [], "printed_numbers": ["32", "16", "34", "17"], "solution_steps": "32 + 16: 2 + 6 = 8, 30 + 10 = 40, 48; 34 + 17: 4 + 7 = 11, 30 + 10 = 40, 40 + 11 = 51", "answer": "32 + 16 = 48; 34 + 17 = 51"},
+    {"id": "2d", "instruction": "Same instruction as 2 (part d).", "is_worked_example": false, "objects": [], "printed_numbers": ["47", "23", "47", "25"], "solution_steps": "47 + 23: 7 + 3 = 10 (compose a ten), 40 + 20 = 60, 60 + 10 = 70; 47 + 25: 7 + 5 = 12, 40 + 20 = 60, 60 + 12 = 72", "answer": "47 + 23 = 70; 47 + 25 = 72"},
+    {"id": "2e", "instruction": "Same instruction as 2 (part e).", "is_worked_example": false, "objects": [], "printed_numbers": ["53", "35", "58", "35"], "solution_steps": "53 + 35: 3 + 5 = 8, 50 + 30 = 80, 88; 58 + 35: 8 + 5 = 13, 50 + 30 = 80, 80 + 13 = 93", "answer": "53 + 35 = 88; 58 + 35 = 93"},
+    {"id": "2f", "instruction": "Same instruction as 2 (part f).", "is_worked_example": false, "objects": [], "printed_numbers": ["58", "42", "58", "45"], "solution_steps": "58 + 42: 8 + 2 = 10, 50 + 40 = 90, 90 + 10 = 100; 58 + 45: 8 + 5 = 13, 50 + 40 = 90, 90 + 13 = 103", "answer": "58 + 42 = 100; 58 + 45 = 103"},
+    {"id": "2g", "instruction": "Same instruction as 2 (part g).", "is_worked_example": false, "objects": [], "printed_numbers": ["69", "32", "36", "62"], "solution_steps": "69 + 32: 9 + 2 = 11, 60 + 30 = 90, 90 + 11 = 101; 36 + 62: 6 + 2 = 8, 30 + 60 = 90, 98", "answer": "69 + 32 = 101; 36 + 62 = 98"},
+    {"id": "2h", "instruction": "Same instruction as 2 (part h).", "is_worked_example": false, "objects": [], "printed_numbers": ["77", "13", "16", "77"], "solution_steps": "77 + 13: 7 + 3 = 10, 70 + 10 = 80, 80 + 10 = 90; 16 + 77: 6 + 7 = 13, 10 + 70 = 80, 80 + 13 = 93", "answer": "77 + 13 = 90; 16 + 77 = 93"},
+    {"id": "2i", "instruction": "Same instruction as 2 (part i).", "is_worked_example": false, "objects": [], "printed_numbers": ["59", "34", "31", "58"], "solution_steps": "59 + 34: 9 + 4 = 13, 50 + 30 = 80, 80 + 13 = 93; 31 + 58: 1 + 8 = 9, 30 + 50 = 80, 89", "answer": "59 + 34 = 93; 31 + 58 = 89"}
+  ],
+  "uncertain": [
+    "No pictures on the page; the place value chart and disks are tools the child uses but they are not printed here.",
+    "Problem 1 has 4 equations per row (a and b); problem 2 has 2 equations per row (a to i). Each row is listed as one entry."
+  ]
+}

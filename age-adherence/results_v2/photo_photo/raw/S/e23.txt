@@ -1,0 +1,8 @@
+{"concept": "Count by tens to go fast, then show the parts in a number bond", "scenes": [
+{"visual": "3 ten-sticks and 6 loose cubes sit on a table", "narration": "Look at all these cubes! Let's find out how many."},
+{"visual": "Each of the 3 ten-sticks glows, with '10' written on it", "narration": "Each long stick is a ten. A ten means 10 cubes."},
+{"visual": "Point to the sticks one by one: 10, 20, 30", "narration": "Count by tens. 10, 20, 30. That is quick!"},
+{"visual": "6 loose cubes light up one at a time, counting 1 to 6", "narration": "Now count the loose cubes. 1, 2, 3, 4, 5, 6."},
+{"visual": "Number bond: top box 36, bottom boxes 30 and 6", "narration": "A number bond shows the parts and the whole. 30 and 6 make 36."},
+{"visual": "4 bundles of sticks, each tied with a string and marked 10", "narration": "Your turn! Each bundle has 10 sticks. Count the bundles by tens. How many sticks?"}
+], "check_question": "There are 4 bundles of 10 sticks. How many sticks in all?", "answer": "40"}

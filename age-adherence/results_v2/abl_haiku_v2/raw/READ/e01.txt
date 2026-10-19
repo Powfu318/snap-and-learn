@@ -1,0 +1,77 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math, Lesson 25 Problem Set",
+  "lesson_objective": "Match and count to compare a number of objects. State which quantity is more.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "Count objects in two groups and compare using the phrase 'more than' to determine which group has more.",
+  "strategy": "count and compare using 'more than'",
+  "math_words": ["count", "more than", "compare"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below. Use the words more than to compare the numbers.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "small raspberries with leaves",
+          "count": 3,
+          "arrangement": "a row of 3 at the top"
+        },
+        {
+          "name": "large strawberries with leaves",
+          "count": 5,
+          "arrangement": "a row of 5 below the raspberries"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count raspberries: 3. Count strawberries: 5. 5 is more than 3.",
+      "answer": "5 is more than 3"
+    },
+    {
+      "id": "2",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below. Use the words more than to compare the numbers.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "panda faces (mix of black and pink/white colored)",
+          "count": 7,
+          "arrangement": "a row of 7 panda heads"
+        },
+        {
+          "name": "cat faces",
+          "count": 9,
+          "arrangement": "a row of 9 cat heads"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count pandas: 7. Count cats: 9. 9 is more than 7.",
+      "answer": "9 is more than 7"
+    },
+    {
+      "id": "3",
+      "instruction": "Count the objects in each line. Write how many in the box. Then, fill in the blanks below. Use the words more than to compare the numbers.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "blue footprints or paw prints",
+          "count": 8,
+          "arrangement": "a row of 8 blue prints"
+        },
+        {
+          "name": "gray seals",
+          "count": 10,
+          "arrangement": "a row of 10 gray seal heads"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count blue prints: 8. Count seals: 10. 10 is more than 8.",
+      "answer": "10 is more than 8"
+    }
+  ],
+  "uncertain": [
+    "The first group of small red objects in problem 1 could be raspberries or a type of red fruit with leaves; they appear smaller than the strawberries below them",
+    "The blue objects in problem 3 could be footprints, paw prints, or bean-shaped marks; they are not clearly defined"
+  ]
+}
+```

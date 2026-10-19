@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart a number into two parts",
+  "scenes": [
+    {
+      "visual": "5 black dots in a row, then 1 black dot below. A number bond shows 5 and 1 connecting to 6.",
+      "narration": "Look at these dots. There are 5 dots here and 1 dot here."
+    },
+    {
+      "visual": "Point to the 5 dots, then the 1 dot, then the 6 in the number bond.",
+      "narration": "5 and 1 make 6. We can show this with a number bond."
+    },
+    {
+      "visual": "Problem 8: 5 black dots in one row, 2 black dots below. Empty boxes in the number bond.",
+      "narration": "Now look at problem 8. How many dots on top? Let's count."
+    },
+    {
+      "visual": "Count the top row: 1, 2, 3, 4, 5. Highlight the 5.",
+      "narration": "1, 2, 3, 4, 5. There are 5 dots on top."
+    },
+    {
+      "visual": "Count the bottom dots: 1, 2. Highlight the 2. Show the number bond with 5 and 2.",
+      "narration": "And 2 dots on the bottom. So 5 and 2 make 7."
+    },
+    {
+      "visual": "Problem 12 with 5 dots on top, empty bottom row. Empty number bond boxes.",
+      "narration": "Your turn! How many dots on top? How many on bottom? What number bond?"
+    }
+  ],
+  "check_question": "Problem 12: How many dots are on the top?",
+  "answer": "5 dots"
+}
+```

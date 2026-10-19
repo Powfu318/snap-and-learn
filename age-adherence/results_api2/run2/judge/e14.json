@@ -1,0 +1,223 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says \"Your child\", which is parent-directed language and not suited to a child listener",
+          "Calls the example 2 apples + 3 oranges and 1 apple + 4 oranges, which is a loose reading of the picture",
+          "Includes stray formatting such as \"---.\" and \"equals\" in parentheses"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "The example's left plate, 2 + 3, is given as 5 total, which fits the page, but the narration never says what the numbers count",
+          "Problem 3 describes the plates only as 5 plus 4 and 6 plus 3, which is fine but vague",
+          "In the right plate of problem 2 the fruit counts are given as 6 oranges + 2 lemons, which matches the key"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the plates have 5 apples, but the fruit is apples and oranges, so the total is 5 pieces of fruit, not 5 apples",
+          "Invents a \"5 plus 2\" practice problem that is not on the page",
+          "Does not cover problems 1-4 from the page"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says to use a circle if the plates don't match; the circle is where the equal sign goes",
+          "Problem 2 is described as Berries + Mangoes, but the page shows oranges and lemons",
+          "Problem 3 is described as Grapes, but the page shows oranges",
+          "Problem 4 is described as Grapes + Bananas and Bananas + Grapes, but the page shows oranges and bananas",
+          "Says \"Problems 1 minus 4\", which is wrong",
+          "The table is unreadable when spoken aloud and uses teacher language"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 2,
+        "errors": [
+          "Says \"Your child\", which is parent-directed rather than child-directed",
+          "Describes the top example as 2 apples + 3 oranges and 1 apple + 4 oranges, which is not clearly supported by the page",
+          "Does not explain the problems 1-4 or give their numbers",
+          "Stray formatting such as '---.' and 'equals' in parentheses would read oddly aloud"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 3,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the fruit in the example all \"apples\" (2+3 and 1+4), but the plates show mixed fruit",
+          "Invents a \"5 plus 2\" problem that is not on the page",
+          "Does not cover the actual problems 1-4"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the unequal case uses a circle, but the circle is where the equal sign goes",
+          "Says \"Problems 1 minus 4\"",
+          "Problem 2 is described as Berries + Mangoes, but it shows oranges and lemons",
+          "Problem 3 is described as grapes, but it shows oranges",
+          "Problem 4 is described as Grapes + Bananas and Bananas + Grapes, but it shows oranges and bananas",
+          "Written in teacher/adult language with a table, not suitable for a child to hear"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 3,
+        "errors": [
+          "Example plates are described as '2 plus 3' and '1 plus 4' without saying the fruit (apples and oranges), but the numbers are correct",
+          "Problem 3 does not name the fruit (all oranges), which is fine but vague"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says students use a circle if the totals don't match; the circle is where the equal sign goes, and the page doesn't say to draw a circle",
+          "Problem 2 is described as berries and mangoes; it is oranges and lemons",
+          "Problem 3 is described as grapes; it is oranges",
+          "Problem 4 is described as grapes and bananas, with the order reversed on the right plate; it is oranges and bananas, same order",
+          "Problem 1 is described as 'apples + oranges' with no counts, and the answers are never given",
+          "Says 'Problems 1 minus 4' instead of 1 to 4",
+          "Written in adult/teacher language with a table that cannot be read aloud"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Describes the example as '2 apples + 3 oranges' and '1 apple + 4 oranges'; the fruits on the page are a mix of apples and other fruit, so the details are guessed",
+          "Addressed to parents ('Your child'), not to the child",
+          "Does not cover any of problems 1-4"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says both plates have 5 apples; the plates hold mixed fruit, not only apples",
+          "Invites the child to try '5 plus 2', which is not on the page and does not match the problems",
+          "Does not cover problems 1-4"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 3,
+      "focus": 3.67,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Says \"Your child\", which is parent-directed rather than child-directed",
+        "Describes the top example as 2 apples + 3 oranges and 1 apple + 4 oranges, which is not clearly supported by the page",
+        "Does not explain the problems 1-4 or give their numbers",
+        "Stray formatting such as '---.' and 'equals' in parentheses would read oddly aloud"
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4.33,
+      "focus": 4.67,
+      "engagement": 3,
+      "error_votes": "2/3",
+      "errors": [
+        "The example's left plate, 2 + 3, is given as 5 total, which fits the page, but the narration never says what the numbers count",
+        "Problem 3 describes the plates only as 5 plus 4 and 6 plus 3, which is fine but vague",
+        "In the right plate of problem 2 the fruit counts are given as 6 oranges + 2 lemons, which matches the key"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3.33,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the plates have 5 apples, but the fruit is apples and oranges, so the total is 5 pieces of fruit, not 5 apples",
+        "Invents a \"5 plus 2\" practice problem that is not on the page",
+        "Does not cover problems 1-4 from the page"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2.33,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says students use a circle if the totals don't match; the circle is where the equal sign goes, and the page doesn't say to draw a circle",
+        "Problem 2 is described as berries and mangoes; it is oranges and lemons",
+        "Problem 3 is described as grapes; it is oranges",
+        "Problem 4 is described as grapes and bananas, with the order reversed on the right plate; it is oranges and bananas, same order",
+        "Problem 1 is described as 'apples + oranges' with no counts, and the answers are never given",
+        "Says 'Problems 1 minus 4' instead of 1 to 4",
+        "Written in adult/teacher language with a table that cannot be read aloud"
+      ]
+    }
+  }
+}

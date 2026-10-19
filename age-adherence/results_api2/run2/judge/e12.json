@@ -1,0 +1,207 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals cats; the key facts and the page show dogs.",
+          "Says 'We have 4 in this part' but never says the total is 9, so the bond is incomplete.",
+          "Ends with a question about 5 dots and 1 dot but gives no answer and skips the other problems."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the animals cats; they are dogs.",
+          "Says 'drums' among the objects; problem 3 shows bowls.",
+          "Says 'Problems 5 minus 8' where it means 'Problems 5 to 8'; a child could read this as subtraction.",
+          "Written for parents, not a child; says 'Your 6-Year-Old' and 'Your child'.",
+          "Says the circles are counted, but the page shows dots."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 3,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the animals cats; they are dogs.",
+          "Calls the bowls drums in problem 3.",
+          "Uses 'Problems 1 minus 4' and 'Problems 5 minus 8' where it means 'to'; this is confusing.",
+          "Written in teacher language for adults, not as narration for a child."
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the dogs \"cats\" (problem 1 shows dogs)",
+          "Calls the bowls \"drums\" (problem 3 shows dog bowls)",
+          "Written in teacher/adult language (\"foundational\", \"decomposing\", \"number sense\") and reads like a worksheet summary, not narration for a child"
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls the dogs \"cats\"",
+          "Calls the bowls \"drums\"",
+          "Addressed to parents (\"your 6-year-old\", \"Your child should\"), not to the child",
+          "Says to circle 5 \"that's the main part\", which is vague",
+          "Calls the dots \"circles\""
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the dogs \"cats\"",
+          "Says \"5 dots and 1 dot\" but never gives the answer 6, so the closing question is left open",
+          "Skips the bowls and paw prints problems, so coverage is incomplete"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals cats, but the page shows dogs (key facts say 9 dogs).",
+          "Never says the total of 9, so the number bond is incomplete.",
+          "Says the 7 bones are a number bond 'for 7', which is fine, but the final question asks for the total of 5 and 1 without giving the answer, and the narration skips the bowls and paw prints."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Calls the animals cats instead of dogs.",
+          "Mentions 'drums' instead of bowls.",
+          "Says 'Problems 5 minus 8' when it means problems 5 to 8.",
+          "Addressed to parents, not to a child.",
+          "The bottom-left box is said to hold 5, but the page already has 5 printed in a particular box, and the description of the box layout is muddled."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 3,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 1,
+        "errors": [
+          "Calls the animals cats instead of dogs.",
+          "Calls the bowls drums.",
+          "Says 'Problems 1 minus 4' and 'Problems 5 minus 8' when it means 'to'; a child could be confused about minus.",
+          "Written as a teacher summary, not narration a child can follow."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals cats; the key facts and the page show dogs.",
+        "Says 'We have 4 in this part' but never says the total is 9, so the bond is incomplete.",
+        "Ends with a question about 5 dots and 1 dot but gives no answer and skips the other problems."
+      ]
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 1.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals cats; they are dogs.",
+        "Says 'drums' among the objects; problem 3 shows bowls.",
+        "Says 'Problems 5 minus 8' where it means 'Problems 5 to 8'; a child could read this as subtraction.",
+        "Written for parents, not a child; says 'Your 6-Year-Old' and 'Your child'.",
+        "Says the circles are counted, but the page shows dots."
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 3.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 3.33,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals cats; they are dogs.",
+        "Calls the bowls drums in problem 3.",
+        "Uses 'Problems 1 minus 4' and 'Problems 5 minus 8' where it means 'to'; this is confusing.",
+        "Written in teacher language for adults, not as narration for a child."
+      ]
+    }
+  }
+}

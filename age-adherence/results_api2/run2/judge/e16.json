@@ -1,0 +1,233 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL",
+      "cand_3": "B0",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the first basket has only bananas; it has 3 oranges and 2 bananas (5 fruits).",
+          "Says to write '6 equals 6'; the correct count is 5 fruits in each basket.",
+          "Says to shade the pair with the same dots on each side of a domino, but the task is to shade the equal dominoes (4+4 and 2+6, both 8).",
+          "Suggests sentences like '4 equals 4' or '6 equals 6' instead of 4 + 4 = 2 + 6.",
+          "Uses teacher-style framing ('Question 1', 'What it means') and does not give the real answers."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 'These are equal!' right after listing all three dominoes, although only the middle and last are equal; the first (10) is not.",
+          "Does not say which dominoes to shade."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the basket is a plate with 3 bananas; it is a basket with 3 oranges and 2 bananas (5 fruits).",
+          "Says to draw 3 bananas; it should be 5 fruits.",
+          "Says the first domino is 4 plus 5 equals 9; it is 4 + 6 = 10.",
+          "Says the right domino is 4 plus 4 equals 8 and that they are not equal, but 4 + 4 and 2 + 6 are both 8 and are equal.",
+          "Does not give the correct number sentence 4 + 4 = 2 + 6."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the left container has only bananas; it has 3 oranges and 2 bananas (5 fruits).",
+          "Treats each domino as two separate halves, with wrong values: '6 plus 1' for the first, '2 plus 5' for the third.",
+          "Says '4 plus 6 equals 6 plus 1' for the first domino, but it is 4 + 6 = 10.",
+          "Says the second pair is 4+4 = 4+4 and is the only equal one; the equal dominoes are 4 + 4 and 2 + 6, both 8.",
+          "Says the third domino is 2 + 5 = 5 + 1 and '7 \u2260 6', which is wrong; it is 2 + 6 = 8.",
+          "Written in adult teacher language ('Objective', 'algebraic thinking') and not usable as child narration."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says the dominoes are 'equal' without being specific that only the 4+4 and 2+6 dominoes are equal; the 4+6=10 domino is not equal to them, so 'These are equal!' is ambiguous"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says one basket has only bananas; it has 3 oranges and 2 bananas (5 fruits)",
+          "Says the number sentence is 6 equals 6; it should be 5 fruits, so 5 = 5",
+          "Says to shade a single domino with matching dots on each side, but the task is to shade the two dominoes with equal totals (4+4 and 2+6)",
+          "Suggests number sentences like 4 = 4 or 6 = 6 instead of 4 + 4 = 2 + 6",
+          "Uses teacher language and a formatted outline ('Question 1', 'What it means', 'The Big Idea')"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says the left container has bananas only; it has 3 oranges and 2 bananas",
+          "Dominoes are misread: says 4+6 = 6+1, 2+5 = 5+1 and 4+4 = 4+4",
+          "Claims the second domino pair alone is the equal pair; the equal dominoes are 4+4 and 2+6",
+          "Says 6+1 = 7 and 7 \u2260 6, which are invented numbers not on the page",
+          "Written for adults ('Objective', 'Purpose', 'algebraic thinking'), not for a child"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the plate has 3 bananas; it has 3 oranges and 2 bananas (5 fruits)",
+          "Says to draw 3, but 5 are needed",
+          "Calls the objects plates; they are baskets",
+          "Says one domino is 4+5 = 9; the first domino is 4+6 = 10",
+          "Does not identify the correct equal dominoes (4+4 and 2+6) or write 4+4 = 2+6"
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the plate has 3 bananas; the first basket has 3 oranges and 2 bananas (5 fruits)",
+          "Calls the baskets plates",
+          "Says the dominoes are 4 plus 5 equals 9; the first domino is 4 + 6 = 10",
+          "Says the dominoes are not equal and asks the child to pick two that match, but never gives the answer 4 + 4 = 2 + 6",
+          "Does not mention the third domino (2 + 6 = 8)"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 3,
+        "errors": [
+          "Says 'Both equal 8' while the sentence is 4 + 4 = 2 + 6, which is fine; slightly unclear that the first domino is the one that is not equal"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the left container has bananas only; it has 3 oranges and 2 bananas",
+          "Says the first domino is 4 + 6 = 6 + 1; it is 4 + 6 (a blank left half with 4 dots, right half 6)",
+          "Says the second domino is 4 + 4 = 4 + 4; the middle domino is a single 4 + 4 = 8",
+          "Says the third domino is 2 + 5 = 5 + 1; it is 2 + 6 = 8",
+          "Says the equal pair is one domino pair with equal sides; the correct sentence is 4 + 4 = 2 + 6",
+          "Uses teacher or adult language and is not child-directed narration"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says one basket has bananas only; it has 3 oranges and 2 bananas",
+          "Says the number is 6 equals 6; the correct number is 5 and 5",
+          "Says to shade the pair with the same dots on each side and write 4 = 4 or 6 = 6; the correct answer is 4 + 4 = 2 + 6",
+          "Misreads the dominoes as having matching halves",
+          "Written as teacher-directed explanation, not child narration"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2.67,
+      "accuracy": 1.33,
+      "focus": 2.67,
+      "engagement": 2.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the first basket has only bananas; it has 3 oranges and 2 bananas (5 fruits).",
+        "Says to write '6 equals 6'; the correct count is 5 fruits in each basket.",
+        "Says to shade the pair with the same dots on each side of a domino, but the task is to shade the equal dominoes (4+4 and 2+6, both 8).",
+        "Suggests sentences like '4 equals 4' or '6 equals 6' instead of 4 + 4 = 2 + 6.",
+        "Uses teacher-style framing ('Question 1', 'What it means') and does not give the real answers."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 4,
+      "focus": 4.33,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'These are equal!' right after listing all three dominoes, although only the middle and last are equal; the first (10) is not.",
+        "Does not say which dominoes to shade."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the basket is a plate with 3 bananas; it is a basket with 3 oranges and 2 bananas (5 fruits).",
+        "Says to draw 3 bananas; it should be 5 fruits.",
+        "Says the first domino is 4 plus 5 equals 9; it is 4 + 6 = 10.",
+        "Says the right domino is 4 plus 4 equals 8 and that they are not equal, but 4 + 4 and 2 + 6 are both 8 and are equal.",
+        "Does not give the correct number sentence 4 + 4 = 2 + 6."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the left container has only bananas; it has 3 oranges and 2 bananas (5 fruits).",
+        "Treats each domino as two separate halves, with wrong values: '6 plus 1' for the first, '2 plus 5' for the third.",
+        "Says '4 plus 6 equals 6 plus 1' for the first domino, but it is 4 + 6 = 10.",
+        "Says the second pair is 4+4 = 4+4 and is the only equal one; the equal dominoes are 4 + 4 and 2 + 6, both 8.",
+        "Says the third domino is 2 + 5 = 5 + 1 and '7 \u2260 6', which is wrong; it is 2 + 6 = 8.",
+        "Written in adult teacher language ('Objective', 'algebraic thinking') and not usable as child narration."
+      ]
+    }
+  }
+}

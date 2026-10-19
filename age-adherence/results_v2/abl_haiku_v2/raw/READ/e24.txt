@@ -1,0 +1,95 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Lesson 6 Problem Set 2•4",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends",
+  "page_type": "problem set",
+  "grade": "2",
+  "main_idea": "Students solve two-digit addition problems using mental math, place value charts, and place value disks, with emphasis on composing tens when needed.",
+  "strategy": "Place value chart and place value disks; compose a ten when needed; mental math",
+  "math_words": ["mental math", "place value chart", "place value disks", "compose a ten"],
+  "problems": [
+    {
+      "id": "1.a",
+      "instruction": "Solve using mental math, if you can. Use your place value chart and place value disks to solve those you cannot solve mentally.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["6", "8", "30", "8", "36", "8", "36", "48"],
+      "solution_steps": "6 + 8 = 14; 30 + 8 = 38; 36 + 8 = 44; 36 + 48 = 84",
+      "answer": "14; 38; 44; 84"
+    },
+    {
+      "id": "1.b",
+      "instruction": "Solve using mental math, if you can. Use your place value chart and place value disks to solve those you cannot solve mentally.",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["5", "7", "20", "7", "25", "7", "25", "57"],
+      "solution_steps": "5 + 7 = 12; 20 + 7 = 27; 25 + 7 = 32; 25 + 57 = 82",
+      "answer": "12; 27; 32; 82"
+    },
+    {
+      "id": "2.a",
+      "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["35", "5", "35", "6"],
+      "solution_steps": "35 + 5 = 40; 35 + 6 = 41",
+      "answer": "40; 41"
+    },
+    {
+      "id": "2.b",
+      "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["26", "4", "26", "5"],
+      "solution_steps": "26 + 4 = 30; 26 + 5 = 31",
+      "answer": "30; 31"
+    },
+    {
+      "id": "2.c",
+      "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["54", "15", "54", "18"],
+      "solution_steps": "54 + 15 = 69; 54 + 18 = 72",
+      "answer": "69; 72"
+    },
+    {
+      "id": "2.d",
+      "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["67", "23", "67", "25"],
+      "solution_steps": "67 + 23 = 90; 67 + 25 = 92",
+      "answer": "90; 92"
+    },
+    {
+      "id": "2.e",
+      "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["45", "26", "45", "23"],
+      "solution_steps": "45 + 26 = 71; 45 + 23 = 68",
+      "answer": "71; 68"
+    },
+    {
+      "id": "2.f",
+      "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["58", "23", "58", "25"],
+      "solution_steps": "58 + 23 = 81; 58 + 25 = 83",
+      "answer": "81; 83"
+    },
+    {
+      "id": "2.g",
+      "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["49", "37", "52", "36"],
+      "solution_steps": "49 + 37 = 86; 52 + 36 = 88",
+      "answer": "86; 88"
+    }
+  ],
+  "uncertain": []
+}
+```

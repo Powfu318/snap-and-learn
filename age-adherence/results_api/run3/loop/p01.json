@@ -1,0 +1,90 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking 10 into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"A ten-frame with 4 yellow circles filled, 1 empty space\",\n      \"narration\": \"Look at this ten-frame. It shows 4 circles. How many empty spaces are left?\"\n    },\n    {\n      \"visual\": \"Two hands appear, showing 5 fingers on each hand\",\n      \"narration\": \"Here's another way to see 10. You have 2 hands. Count them. 5 fingers and 5 fingers makes 10!\"\n    },\n    {\n      \"visual\": \"The number sentence appears: 10 = 8 + 2\",\n      \"narration\": \"We can break 10 into different groups. 8 plus 2 equals 10.\"\n    },\n    {\n      \"visual\": \"Show 8 fingers on left, 2 fingers on right\",\n      \"narration\": \"See? 8 fingers here. 2 fingers there. Together they make 10.\"\n    },\n    {\n      \"visual\": \"A ten-frame with 6 circles filled, 4 empty\",\n      \"narration\": \"Your turn! This ten-frame has 6 circles. How many empty spaces make 10?\"\n    }\n  ],\n  \"check_question\": \"6 plus how many equals 10?\",\n  \"answer\": \"4\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.8,
+      "reading_ease": 91.48,
+      "gunning_fog": 2.12,
+      "dale_chall": 0.44,
+      "spache": 1.31,
+      "pct_unfamiliar": 1.4,
+      "words": 71,
+      "sentences": 16,
+      "avg_sentence_len": 4.44,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 4.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'This ten-frame has 6 circles,' but the page's ten-frame shows 4 circles. A child looking at the page would be confused.",
+        "Asks how many empty spaces are left on the 4-circle ten-frame but never gives the answer (6), so the key fact '4 and 6 make 10' is never stated.",
+        "'Count them' comes right after '2 hands,' so it is unclear whether to count the hands or the fingers.",
+        "Does not say that the 8 + 2 split is shown as 10 = 8 + 2 on the page."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking 10 into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"A ten-frame with 4 yellow circles filled, 6 empty spaces\",\n      \"narration\": \"Look at this ten-frame. It shows 4 circles. Count the empty spaces. 1, 2, 3, 4, 5, 6. There are 6 empty spaces.\"\n    },\n    {\n      \"visual\": \"The 4 circles and 6 empty spaces stay visible\",\n      \"narration\": \"4 circles plus 6 empty spaces makes 10. That's how many a ten-frame holds.\"\n    },\n    {\n      \"visual\": \"Two hands appear, showing all 10 fingers\",\n      \"narration\": \"Here's another way to see 10. Count all the fingers on 2 hands. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.\"\n    },\n    {\n      \"visual\": \"The number sentence appears: 10 = 8 + 2\",\n      \"narration\": \"We can break 10 into different groups. Look! 10 equals 8 plus 2.\"\n    },\n    {\n      \"visual\": \"Two hands with 8 fingers showing, 2 fingers hidden\",\n      \"narration\": \"8 fingers here. 2 fingers here. Together they make 10. Can you break 10 another way?\"\n    }\n  ],\n  \"check_question\": \"Can you show 10 as 7 plus something?\",\n  \"answer\": \"7 plus 3 equals 10\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.63,
+      "gunning_fog": 2.24,
+      "dale_chall": 0.61,
+      "spache": 1.49,
+      "pct_unfamiliar": 2.2,
+      "words": 91,
+      "sentences": 17,
+      "avg_sentence_len": 5.35,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 4.4,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says to count 'empty spaces' and 'circles' accurately, but the narration says '8 fingers here. 2 fingers here' as if the page's hands show an 8 and 2 split, which the picture does not show (both hands show 5 fingers each)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Breaking 10 into two smaller groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"A ten-frame with 4 yellow circles filled, 6 empty spaces\",\n      \"narration\": \"Look at this ten-frame. It shows 4 circles. Count the empty spaces. 1, 2, 3, 4, 5, 6. There are 6 empty spaces.\"\n    },\n    {\n      \"visual\": \"The 4 circles and 6 empty spaces stay visible\",\n      \"narration\": \"4 circles plus 6 empty spaces makes 10. That's how many a ten-frame holds.\"\n    },\n    {\n      \"visual\": \"Two hands appear, showing all 10 fingers\",\n      \"narration\": \"Here's another way to see 10. Count all the fingers on 2 hands. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.\"\n    },\n    {\n      \"visual\": \"The number sentence appears: 10 = 8 + 2\",\n      \"narration\": \"We can break 10 into different groups. 10 equals 8 plus 2. That's one way to break it!\"\n    },\n    {\n      \"visual\": \"Two hands, both showing 5 fingers each\",\n      \"narration\": \"You can also break 10 as 5 plus 5. See? 5 fingers on this hand. 5 fingers on that hand.\"\n    },\n    {\n      \"visual\": \"Blank with question mark\",\n      \"narration\": \"Now it's your turn. Can you think of another way to break 10?\"\n    }\n  ],\n  \"check_question\": \"What is another way to break 10?\",\n  \"answer\": \"Many answers work, like 9 plus 1, or 7 plus 3, or 6 plus 4\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.0,
+      "reading_ease": 99.02,
+      "gunning_fog": 2.48,
+      "dale_chall": 0.71,
+      "spache": 1.6,
+      "pct_unfamiliar": 2.7,
+      "words": 113,
+      "sentences": 19,
+      "avg_sentence_len": 5.95,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 2.7,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 5,
+      "errors": []
+    },
+    "kept": true
+  }
+]

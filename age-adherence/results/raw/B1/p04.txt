@@ -1,0 +1,11 @@
+This page is about different ways to make the number 5 by putting two smaller numbers together.
+
+Look at the row of 5 boxes at the top. Two circles are yellow and three circles are red. Together that makes 5 circles in all.
+
+Now look at the tree with 5 at the top. The 5 splits into two smaller parts: a 2 on the left and a question mark on the right. The question mark is asking, "how many more do we need to make 5?" Count the red circles to find out. There are 3, so the question mark is 3.
+
+The first sentence says "2 yellow and ___ red make 5." The blank is 3, because 2 yellow and 3 red make 5 circles.
+
+The next line is a math sentence: 5 = 2 + ___. Again the blank is 3, because 2 + 3 = 5.
+
+The last line says "Find another way to make 5." That means you can split 5 into different pairs of numbers. For example, 5 = 1 + 4 works, and so does 4 + 1 or 3 + 2. Try counting blocks, fingers, or toys to find more ways. Can you think of one more way to make 5 and write it in the blanks?

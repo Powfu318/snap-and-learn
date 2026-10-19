@@ -1,0 +1,8 @@
+{"concept": "Circle 5, then show the parts in a number bond", "scenes": [
+{"visual": "8 soccer balls: a row of 5 on top, 3 below", "narration": "Look at all these soccer balls! Let's find a group of 5."},
+{"visual": "A circle draws around 5 balls as each is counted, 1 to 5", "narration": "Let's circle 5. 1, 2, 3, 4, 5. Nice circle!"},
+{"visual": "The 3 balls outside the circle glow and are counted, 1 to 3", "narration": "Now count the balls left over. 1, 2, 3. There are 3 more."},
+{"visual": "A number bond appears with the top box empty and two small boxes below. 5 and 3 slide into the small boxes.", "narration": "This is a number bond. It has two parts. One part is 5. The other part is 3."},
+{"visual": "All 8 balls bounce together, then 8 appears in the top box", "narration": "Put the parts together. 5 plus 3 equals 8. All the balls make 8!"},
+{"visual": "5 butterflies in a circle, 1 butterfly outside, empty number bond", "narration": "Your turn! 5 butterflies are circled. 1 butterfly is left. How many in all?"}
+], "check_question": "5 butterflies are circled and 1 more is outside. How many butterflies in all?", "answer": "6"}

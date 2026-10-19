@@ -1,0 +1,7 @@
+{"concept": "Circle 5, then see the other part in a number bond", "scenes": [
+{"visual": "8 soccer balls in two rows: 5 on top, 3 on the bottom", "narration": "Look! There are 8 soccer balls."},
+{"visual": "A circle wraps around 5 balls as numbers 1 to 5 pop up", "narration": "Let's circle 5 of them. 1, 2, 3, 4, 5."},
+{"visual": "3 balls outside the circle glow and are counted 1 to 3", "narration": "Some balls are left over. Let's count them. 1, 2, 3. There are 3 left."},
+{"visual": "A number bond appears: 8 on top, 5 and 3 in the two boxes below, with arrows from the balls", "narration": "This is a number bond. It shows parts. 8 is the whole. 5 is one part. 3 is the other part."},
+{"visual": "5 bees in a row and 1 bee below, with a empty number bond with 6 on top and 5 in one box", "narration": "Your turn! Here are 6 bees. Circle 5 bees. How many bees are left?"}
+], "check_question": "6 bees. You circle 5. How many bees are left?", "answer": "1"}

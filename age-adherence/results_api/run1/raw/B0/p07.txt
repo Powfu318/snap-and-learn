@@ -1,0 +1,28 @@
+# Story Problems: Take Away - Explanation
+
+## Overview
+This is a **Grade 1 math lesson** teaching students how to solve **subtraction (take away) word problems** using visual models.
+
+## The Problem
+- **Starting amount:** 12 birds on a fence
+- **Amount taken away:** 5 birds fly away
+- **Question:** How many birds are left?
+
+## Visual Learning Tool
+The diagram shows:
+- **7 blue circles** = birds remaining on the fence
+- **5 gray dashed circles** = birds that flew away
+- The fence acts as a reference line
+
+## Solution
+**12 − 5 = 7**
+
+**Answer:** There are **7 birds left** on the fence.
+
+## Learning Strategy
+This lesson uses three methods to help students understand subtraction:
+1. **Objects** (circles representing birds)
+2. **Drawings** (visual representation on the fence)
+3. **Equations** (symbolic math: 12 − 5 = ___)
+
+This multi-sensory approach helps first graders connect concrete objects to abstract mathematical concepts.

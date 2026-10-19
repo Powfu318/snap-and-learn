@@ -1,0 +1,8 @@
+{"concept": "A story with 6 can be two smaller groups: 3 and 3, or 4 and 2", "scenes": [
+{"visual": "6 green geckos on a rock, 3 with black spots and 3 with no spots", "narration": "Look at 6 geckos! Some have spots. Some do not."},
+{"visual": "3 spotted geckos glow, then 3 plain geckos glow", "narration": "3 geckos have black spots. 3 geckos have no spots."},
+{"visual": "3 + 3 = 6 appears, with 6 in a box that fills in", "narration": "3 plus 3 equals 6. That is a number sentence!"},
+{"visual": "6 monkeys on a tree: 4 swinging, 2 napping on the ground", "narration": "Now see 6 monkeys. 4 are swinging. 2 are taking a nap."},
+{"visual": "4 + 2 = 6 appears under the monkeys", "narration": "4 plus 2 equals 6. Same 6 monkeys, new groups!"},
+{"visual": "5 geckos, 2 spotted and 3 plain, with an empty box after 2 + ", "narration": "Your turn! 2 geckos have spots. 3 do not. How many geckos?"}
+], "check_question": "2 geckos have spots and 3 have no spots. How many geckos in all?", "answer": "5"}

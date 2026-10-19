@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Making a ten to add",
+  "scenes": [
+    {
+      "visual": "Two ten-frames shown: left frame has 8 yellow circles and 2 red circles; right frame is empty",
+      "narration": "We need to solve 8 plus 5. Look at our ten-frames!"
+    },
+    {
+      "visual": "Left ten-frame: 8 yellow on top, 2 red on bottom. Show arrows pointing 2 red circles moving right",
+      "narration": "We have 8 yellow and 5 red. We need 2 more to make a ten."
+    },
+    {
+      "visual": "Right ten-frame now shows 2 red circles in the top row, completing a full ten on the left frame",
+      "narration": "Move 2 red circles over. Now the left frame has 10!"
+    },
+    {
+      "visual": "Show: 8 plus 2 equals 10 written below left frame. Right frame shows 3 red circles remaining.",
+      "narration": "8 plus 2 equals 10. We have 3 red circles left."
+    },
+    {
+      "visual": "Show: 10 plus 3 equals 13 written below. Show all circles: 10 on left, 3 on right.",
+      "narration": "10 plus 3 equals 13. So 8 plus 5 equals 13!"
+    },
+    {
+      "visual": "New problem: 9 plus 4, with empty ten-frames",
+      "narration": "Your turn! 9 plus 4. How many do you need to make a ten?"
+    }
+  ],
+  "check_question": "We have 9. How many more do we need to make 10?",
+  "answer": "1"
+}
+```

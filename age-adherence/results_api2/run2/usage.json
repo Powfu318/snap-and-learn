@@ -1,0 +1,44 @@
+{
+  "generate_B0": {
+    "calls": 28,
+    "input_tokens": 35224,
+    "output_tokens": 9607,
+    "model": "claude-haiku-4-5",
+    "pages": 28
+  },
+  "generate_B1": {
+    "calls": 28,
+    "input_tokens": 35476,
+    "output_tokens": 8524,
+    "model": "claude-haiku-4-5",
+    "pages": 28
+  },
+  "generate_S": {
+    "calls": 28,
+    "input_tokens": 56140,
+    "output_tokens": 11507,
+    "model": "claude-haiku-4-5",
+    "pages": 28
+  },
+  "generate_SL": {
+    "calls": 34,
+    "input_tokens": 106517,
+    "output_tokens": 15344,
+    "model": "claude-haiku-4-5",
+    "pages": 28
+  },
+  "SL_fact_check": {
+    "calls": 62,
+    "input_tokens": 116490,
+    "output_tokens": 11476,
+    "model": "claude-sonnet-5-5",
+    "pages": 28
+  },
+  "judge": {
+    "calls": 84,
+    "input_tokens": 235464,
+    "output_tokens": 45386,
+    "model": "claude-sonnet-5-5",
+    "pages": 28
+  }
+}

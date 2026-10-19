@@ -1,0 +1,64 @@
+[
+  {
+    "round": 0,
+    "output": "{\"concept\": \"Two parts make a whole\",\n\"strategy\": \"number bond with drawings and the sentence '__ and __ make __'\",\n\"problem_taught\": \"1\",\n\"your_turn_problem\": \"2\",\n\"scenes\": [\n{\"visual\": \"Two fishbowls side by side. The first has 1 blue fish. The second has 2 orange fish.\", \"on_screen_text\": \"\", \"narration\": \"Look at these fishbowls! One has a blue fish. One has orange fish.\"},\n{\"visual\": \"An empty number bond: 2 circles on top, 1 circle on the bottom, joined by lines. The 1 blue fish floats into the top left circle. The 2 orange fish float into the top right circle.\", \"on_screen_text\": \"1   2\", \"narration\": \"This is a number bond. It has two parts and a whole. The blue fish is one part. That is 1 fish. The orange fish are the other part. That is 2 fish.\"},\n{\"visual\": \"All 3 fish (1 blue, 2 orange) float into the bottom circle. A bouncing dot counts them one by one.\", \"on_screen_text\": \"3\", \"narration\": \"Now put all the fish in the bottom circle. Let's count. 1, 2, 3 fish!\"},\n{\"visual\": \"Three boxes appear with the words 'and' and 'make': 1 in the first box, 2 in the second, 3 in the third. The number bond glows beside them.\", \"on_screen_text\": \"1 and 2 make 3\", \"narration\": \"1 and 2 make 3. The two parts make the whole.\"},\n{\"visual\": \"One fishbowl with 3 orange fish and 2 spiny gray fish. An empty number bond is beside it.\", \"on_screen_text\": \"? and ? make ?\", \"narration\": \"Your turn! Look at this bowl. It has orange fish and spiny fish. Can you fill in the number bond?\"}\n],\n\"check_question\": \"How many orange fish? How many spiny fish? How many fish in all?\",\n\"answer\": \"3 and 2 make 5\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 12, \"notes\": \"The blue fish looks very dark in the picture, but the page calls it blue, so the narration does too. The your-turn answer is not given in the narration.\"}}",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 0.94,
+      "spache": 1.63,
+      "pct_unfamiliar": 4.3,
+      "words": 92,
+      "sentences": 18,
+      "avg_sentence_len": 5.11,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'One has a blue fish. One has orange fish.' but the page shows the blue fish in the top bowl and the orange fish in the bottom bowl; this is correct. The fish is dark blue or black, so 'blue' follows the page wording.",
+        "Does not give the second problem's counts (3 orange, 2 spiny, 5 in all), and does not mention squares, so only half the page is covered."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\"concept\": \"Two parts make a whole\",\n\"strategy\": \"number bond with drawings, squares as counters, and the sentence '__ and __ make __'\",\n\"problem_taught\": \"1\",\n\"your_turn_problem\": \"2\",\n\"scenes\": [\n{\"visual\": \"Two fishbowls stacked. The top bowl has 1 blue fish, red plants and colored pebbles. The bottom bowl has 2 orange fish and bubbles.\", \"on_screen_text\": \"\", \"narration\": \"Look at these two fish bowls! The top bowl has 1 blue fish. The bottom bowl has 2 orange fish.\"},\n{\"visual\": \"An empty number bond: 2 circles on top, 1 circle on the bottom, joined by lines. The 1 blue fish floats into the top left circle. The 2 orange fish float into the top right circle.\", \"on_screen_text\": \"1   2\", \"narration\": \"This is a number bond. It shows two parts and one whole. The blue fish are one part. That is 1 fish. The orange fish are the other part. That is 2 fish.\"},\n{\"visual\": \"All 3 fish (1 blue, 2 orange) float into the bottom circle. A bouncing dot counts them one by one.\", \"on_screen_text\": \"3\", \"narration\": \"Now put all the fish in the bottom circle. Count with me. 1, 2, 3 fish!\"},\n{\"visual\": \"Beside the bond, three boxes with the words 'and' and 'make'. 1 goes in the first box, 2 in the second, 3 in the third. Then 1 square and 2 squares slide into the top circles and 3 squares into the bottom circle.\", \"on_screen_text\": \"1 and 2 make 3\", \"narration\": \"1 and 2 make 3. Two parts make the whole. You can draw squares too. One square for each fish.\"},\n{\"visual\": \"One fishbowl with 3 orange fish and 2 spiny gray fish. Beside it, an empty number bond with 1 circle on top and 2 circles on the bottom, and empty boxes: ? and ? make ?\", \"on_screen_text\": \"? and ? make ?\", \"narration\": \"Your turn! Here is a new bowl. Draw a square for each orange fish. Then draw a square for each spiny fish. What do you find?\"}\n],\n\"check_question\": \"How many orange fish? How many spiny fish? How many fish in all?\",\n\"answer\": \"3 and 2 make 5\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 12, \"notes\": \"The blue fish looks very dark in the picture, but the page calls it blue, so the narration does too. The your-turn counts (3 orange, 2 spiny, 5 in all) are only in the visual and answer, not in the narration, so the child still has to count them. Problem 2's number bond has its whole on top and its parts at the bottom, which is the opposite of problem 1, so the visual draws it that way.\"}}",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 0.55,
+      "spache": 1.46,
+      "pct_unfamiliar": 1.7,
+      "words": 115,
+      "sentences": 21,
+      "avg_sentence_len": 5.48,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says \"The blue fish are one part\" (plural) when there is only one blue fish.",
+        "Says \"The top bowl has 1 blue fish. The bottom bowl has 2 orange fish\" as if bowls are the parts; fine, but the instruction to \"put all the fish in the bottom circle\" is placed after \"bottom bowl\" which could confuse bowls and circles.",
+        "Does not mention that the top circle on problem 2 gets squares for all 5 fish (whole), and omits that the bottom circles hold 3 orange and 2 spiny; the answer 3 and 2 make 5 is left unstated.",
+        "Says \"Draw a square for each orange fish. Then draw a square for each spiny fish\" without the top circle of all fish, which slightly misstates the page's directions."
+      ]
+    },
+    "kept": false
+  }
+]

@@ -1,0 +1,8 @@
+{"concept": "Count tens and ones, then show them in a number bond", "scenes": [
+{"visual": "A pile of cubes: 3 long sticks and 6 single cubes", "narration": "Look at all these cubes! Counting one by one takes a long time."},
+{"visual": "3 long sticks highlighted one at a time, with 10, 20, 30 popping up", "narration": "Here is a faster way. Each long stick is 1 ten. That means 10 cubes. Count by tens. 10, 20, 30."},
+{"visual": "6 single cubes highlighted, counted 1 to 6", "narration": "Now count the single cubes. 1, 2, 3, 4, 5, 6. That is 6 ones."},
+{"visual": "Number bond: 36 on top, 30 and 6 on the bottom boxes filling in", "narration": "A number bond shows the whole and its parts. The parts are 30 and 6."},
+{"visual": "30 + 6 = 36 shown, with 36 glowing on top", "narration": "30 plus 6 equals 36. The whole is 36 cubes!"},
+{"visual": "3 ten-sticks, with a question mark", "narration": "Your turn! Count these 3 tens by tens. How many cubes?"}
+], "check_question": "3 tens is how many?", "answer": "30"}

@@ -1,0 +1,8 @@
+{"concept": "Different number problems can have the same answer", "scenes": [
+{"visual": "Four hearts on screen showing 5 + 2, 8 - 2, 4 + 3, 7 + 1", "narration": "Look at these hearts! Each one has a number problem."},
+{"visual": "Heart 5 + 2: 5 dots and 2 dots slide together and count to 7", "narration": "Let's solve 5 plus 2. 5, then 6, 7. It makes 7."},
+{"visual": "Heart 4 + 3: 4 dots and 3 dots slide together and count to 7", "narration": "Now 4 plus 3. 4, then 5, 6, 7. It also makes 7!"},
+{"visual": "The two hearts glow and join with an equal sign: 5 + 2 = 4 + 3", "narration": "Both hearts make 7. They are equal. Equal means the same amount."},
+{"visual": "Number sentence 5 + 2 = 4 + 3 written large, both sides show 7 dots", "narration": "We can write it. 5 plus 2 equals 4 plus 3."},
+{"visual": "Heart 5 + 2 with two choices: 4 + 3 and 7 + 1", "narration": "Your turn! Which one is equal to 5 plus 2?"}
+], "check_question": "Which one is equal to 5 + 2: 4 + 3 or 7 + 1?", "answer": "4 + 3"}

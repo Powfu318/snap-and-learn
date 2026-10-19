@@ -1,0 +1,41 @@
+{
+  "concept": "Make 10 first, then add the last number",
+  "strategy": "Circle the two numbers that make 10, then add the third number to 10, with a simple labeled drawing",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "Three labeled groups of icons in a row: 5 granola bars, 6 boxes of raisins, 4 cookies",
+      "on_screen_text": "5 + 6 + 4",
+      "narration": "Chris bought some treats. He bought 5 granola bars. He bought 6 boxes of raisins. And 4 cookies! How many treats in all?"
+    },
+    {
+      "visual": "A circle is drawn around the 6 boxes of raisins and the 4 cookies. The 5 granola bars stay outside the circle.",
+      "on_screen_text": "6 + 4 = 10",
+      "narration": "Let's make a 10 first. 6 and 4 make 10. Circle them!"
+    },
+    {
+      "visual": "The 6 raisin boxes and 4 cookies fill a ten-frame (10 icons). The 5 granola bars sit beside it.",
+      "on_screen_text": "10 + 5 = 15",
+      "narration": "Now add the 5 granola bars. 10 plus 5 equals 15."
+    },
+    {
+      "visual": "All 15 treat icons, counted by a bouncing dot from 1 to 15. The full number sentence is shown.",
+      "on_screen_text": "5 + 6 + 4 = 15",
+      "narration": "Chris bought 15 treats. Making 10 first helps a lot!"
+    },
+    {
+      "visual": "Three labeled groups: 5 cat icons, 7 goldfish icons, 5 dog icons",
+      "on_screen_text": "5 + 7 + 5",
+      "narration": "Your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. Which two numbers make 10? How many pets in all?"
+    }
+  ],
+  "check_question": "Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets does she have in all?",
+  "answer": "17",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 14,
+    "notes": "The last scene's final sentence 'Which two numbers make 10?' is short, but 'Your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs.' has 10 words. The longest sentence is 'Cindy has 5 cats, 7 goldfish, and 5 dogs' at 9 words; the 14 above is wrong and the true longest is 9 words. The answer to the your-turn problem (17) is not said in the narration."
+  }
+}

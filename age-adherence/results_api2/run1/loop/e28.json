@@ -1,0 +1,60 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Adding two numbers to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Grandma's birthday cake with candles on it\",\n      \"narration\": \"Look! Grandma has a birthday cake with candles.\"\n    },\n    {\n      \"visual\": \"67 candles on the cake, then 26 candles in a box next to it\",\n      \"narration\": \"There are 67 candles on the cake. And 26 more candles in a box.\"\n    },\n    {\n      \"visual\": \"A place value chart showing 6 tens and 7 ones, then 2 tens and 6 ones\",\n      \"narration\": \"Let's use a place value chart. We see the tens and ones.\"\n    },\n    {\n      \"visual\": \"Combining: 8 tens and 13 ones, then regrouping to 9 tens and 3 ones\",\n      \"narration\": \"Add the ones: 7 plus 6 equals 13. That's 1 ten and 3 ones!\"\n    },\n    {\n      \"visual\": \"Final chart showing 9 tens and 3 ones, with 93 written below\",\n      \"narration\": \"Add the tens: 6 plus 2 plus 1 equals 9. So 67 plus 26 equals 93.\"\n    },\n    {\n      \"visual\": \"A new problem: 38 crayons and 24 more crayons\",\n      \"narration\": \"Your turn! 38 plus 24. Use a place value chart. How many?\"\n    }\n  ],\n  \"check_question\": \"What is 38 plus 24?\",\n  \"answer\": \"62\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.1,
+      "reading_ease": 106.77,
+      "gunning_fog": 2.76,
+      "dale_chall": 4.94,
+      "spache": 1.86,
+      "pct_unfamiliar": 6.6,
+      "words": 76,
+      "sentences": 14,
+      "avg_sentence_len": 5.43,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "The tens should be 6 tens plus 2 tens plus 1 ten (the regrouped ten), but the narration says only '6 plus 2 plus 1' without naming the units. This is mostly fine but could confuse a child.",
+        "The 'Your turn' problem '38 plus 24' does not match the page, which has 38 + 25 (Frank's problem); it is a new problem, not an error in itself, but it is inconsistent with the page.",
+        "Says 'Grandma has a birthday cake' and '26 more candles'; the page says 26 are left in the box, which is fine, but 'more' slightly changes the framing."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Adding two numbers to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Grandma's birthday cake with candles on it\",\n      \"narration\": \"Look! Grandma's birthday cake has candles on it.\"\n    },\n    {\n      \"visual\": \"67 candles on the cake, then 26 candles in a box next to it\",\n      \"narration\": \"There are 67 candles on the cake. There are 26 candles in the box.\"\n    },\n    {\n      \"visual\": \"A place value chart showing 6 tens and 7 ones, then 2 tens and 6 ones\",\n      \"narration\": \"Let's use a place value chart. We see the tens and ones.\"\n    },\n    {\n      \"visual\": \"Combining: 8 tens and 13 ones, then regrouping to 9 tens and 3 ones\",\n      \"narration\": \"Add the ones: 7 plus 6 equals 13. That's 1 ten and 3 ones!\"\n    },\n    {\n      \"visual\": \"Final chart showing 9 tens and 3 ones, with 93 written below\",\n      \"narration\": \"Add the tens: 6 tens plus 2 tens plus 1 ten equals 9 tens. So 67 plus 26 equals 93.\"\n    },\n    {\n      \"visual\": \"Frank's problem: $38 saved and $25 more to save\",\n      \"narration\": \"Your turn! Frank has 38 dollars saved. His mom gave him 25 more dollars. How much does he have now?\"\n    }\n  ],\n  \"check_question\": \"Frank had 38 dollars. He got 25 more. How much now?\",\n  \"answer\": \"63 dollars\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.2,
+      "reading_ease": 106.37,
+      "gunning_fog": 2.92,
+      "dale_chall": 5.02,
+      "spache": 1.98,
+      "pct_unfamiliar": 6.8,
+      "words": 88,
+      "sentences": 14,
+      "avg_sentence_len": 6.29,
+      "max_sentence_len": 14,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

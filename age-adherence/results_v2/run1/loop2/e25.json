@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\"concept\": \"Ones make a new ten\", \"strategy\": \"add the ones, bundle 10 ones into 1 ten, then add the tens\", \"problem_taught\": \"3\", \"your_turn_problem\": \"4a\",\n\"scenes\": [\n{\"visual\": \"47 blue button icons shown as 4 base-ten rods and 7 cubes on the left, 25 black button icons shown as 2 rods and 5 cubes on the right, a drawer outline around them\", \"on_screen_text\": \"47 + 25\", \"narration\": \"Sean has 47 blue buttons. He has 25 black buttons. How many buttons are in his drawer?\"},\n{\"visual\": \"7 blue cubes and 5 black cubes slide together, a counter shows 12\", \"on_screen_text\": \"7 + 5 = 12\", \"narration\": \"Let's add the ones first. 7 ones plus 5 ones equals 12 ones.\"},\n{\"visual\": \"10 of the 12 cubes slide together and turn into 1 rod, 2 cubes are left over\", \"on_screen_text\": \"12 ones = 1 ten 2 ones\", \"narration\": \"10 ones make 1 ten. A ten is a bundle of 10 ones. Now we have 1 new ten and 2 ones.\"},\n{\"visual\": \"4 rods, 2 rods and the 1 new rod line up to make 7 rods, with 2 cubes beside them\", \"on_screen_text\": \"4 + 2 + 1 = 7 tens, 70 + 2 = 72\", \"narration\": \"Now count the tens. 4 tens plus 2 tens plus the new ten is 7 tens. 7 tens and 2 ones is 72.\"},\n{\"visual\": \"72 button icons shown as 7 rods and 2 cubes, a bouncing dot touches each rod and cube\", \"on_screen_text\": \"72 buttons\", \"narration\": \"Sean has 72 buttons in his drawer!\"},\n{\"visual\": \"24 blue ribbon icons shown as 2 rods and 4 cubes, next to 17 blue ribbon icons shown as 1 rod and 7 cubes\", \"on_screen_text\": \"24 + 17\", \"narration\": \"Your turn! Leslie has 24 blue ribbons. She buys 17 more. Add the ones first. Do they make a new ten?\"}\n],\n\"check_question\": \"24 + 17. How many blue ribbons does Leslie have now?\", \"answer\": \"41\",\n\"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 12, \"notes\": \"Taught problem 3 (47 + 25 = 72). Your-turn 4a (24 + 17 = 41) is not answered in the narration. Page has no pictures, so buttons and ribbons are drawn as base-ten rods and cubes.\"}}",
+    "metrics": {
+      "fk_grade": -0.2,
+      "reading_ease": 107.28,
+      "gunning_fog": 2.56,
+      "dale_chall": 4.86,
+      "spache": 1.87,
+      "pct_unfamiliar": 5.8,
+      "words": 103,
+      "sentences": 17,
+      "avg_sentence_len": 6.06,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

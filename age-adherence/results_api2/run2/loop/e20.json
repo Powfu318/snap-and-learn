@@ -1,0 +1,95 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Adding three groups of coins together\",\n  \"scenes\": [\n    {\n      \"visual\": \"Toby holding 2 dimes\",\n      \"narration\": \"Toby has ice cream money. He starts with 2 dimes.\"\n    },\n    {\n      \"visual\": \"4 more dimes appearing from Toby's jacket\",\n      \"narration\": \"He finds 4 more dimes in his jacket. Now he has more!\"\n    },\n    {\n      \"visual\": \"8 dimes on a table\",\n      \"narration\": \"He also finds 8 more dimes on the table. Wow!\"\n    },\n    {\n      \"visual\": \"All dimes grouped, showing 2 plus 4 plus 8\",\n      \"narration\": \"Let's count all his dimes. 2 plus 4 plus 8. We can make 10 first!\"\n    },\n    {\n      \"visual\": \"2 and 4 dimes combined into one group of 6, plus 8\",\n      \"narration\": \"2 plus 4 makes 10. Then 10 plus 4 more equals 14.\"\n    },\n    {\n      \"visual\": \"Toby with 14 dimes circled\",\n      \"narration\": \"Your turn! If you had 3 plus 5 plus 2, how many would you have?\"\n    }\n  ],\n  \"check_question\": \"3 plus 5 plus 2. How many altogether?\",\n  \"answer\": \"10\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.0,
+      "reading_ease": 106.97,
+      "gunning_fog": 2.68,
+      "dale_chall": 5.63,
+      "spache": 2.23,
+      "pct_unfamiliar": 10.8,
+      "words": 74,
+      "sentences": 13,
+      "avg_sentence_len": 5.69,
+      "max_sentence_len": 13,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says '2 plus 4 makes 10', but 2 + 4 = 6. The pair that makes 10 is 2 + 8.",
+        "Says 'then 10 plus 4 more equals 14', but the 4 was already used in the false '2 plus 4 makes 10' step, so the steps do not match the story.",
+        "The final answer of 14 is correct, but the reasoning shown to reach it is wrong and would teach a child an incorrect fact.",
+        "The 'Your turn' problem 3 + 5 + 2 does not contain a pair that makes 10, so it does not practice the page's make-ten strategy."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making 10 to add three groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"Toby holding 2 dimes\",\n      \"narration\": \"Toby has ice cream money. He starts with 2 dimes.\"\n    },\n    {\n      \"visual\": \"4 more dimes appearing from Toby's jacket\",\n      \"narration\": \"He finds 4 more dimes in his jacket. Now he has 2 and 4.\"\n    },\n    {\n      \"visual\": \"8 dimes on a table\",\n      \"narration\": \"He also finds 8 more dimes on the table. Now he has 2, 4, and 8.\"\n    },\n    {\n      \"visual\": \"2 dimes and 8 dimes circled together, 4 dimes separate\",\n      \"narration\": \"Let's make 10! 2 plus 8 equals 10. That's smart!\"\n    },\n    {\n      \"visual\": \"10 dimes in one group, 4 dimes in another group\",\n      \"narration\": \"Now we have 10 plus 4. That equals 14 dimes.\"\n    },\n    {\n      \"visual\": \"3 dimes, 7 dimes, and 2 dimes shown separately\",\n      \"narration\": \"Your turn! Here are 3 dimes, 7 dimes, and 2 dimes. Which two make 10?\"\n    }\n  ],\n  \"check_question\": \"Which two groups make 10: 3, 7, or 2?\",\n  \"answer\": \"3 and 7\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.38,
+      "gunning_fog": 2.52,
+      "dale_chall": 0.9,
+      "spache": 1.64,
+      "pct_unfamiliar": 4.0,
+      "words": 75,
+      "sentences": 14,
+      "avg_sentence_len": 5.36,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "errors": [
+        "Says 'Now he has 2 and 4' and 'Now he has 2, 4, and 8' which is loose wording, since it lists the groups but does not say the totals (6 and 14).",
+        "The practice question gives 3, 7 and 2 dimes, and the answer is 3 and 7, which is correct. It does not say that the question is a new example, so it could confuse a child."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Making 10 to add three groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"Toby holding 2 dimes\",\n      \"narration\": \"Toby has ice cream money. He starts with 2 dimes.\"\n    },\n    {\n      \"visual\": \"4 more dimes appearing from Toby's jacket\",\n      \"narration\": \"He finds 4 more dimes in his jacket. Now he has 6 dimes.\"\n    },\n    {\n      \"visual\": \"8 dimes on a table\",\n      \"narration\": \"He also finds 8 more dimes on the table. Now he has 14 dimes.\"\n    },\n    {\n      \"visual\": \"2 dimes and 8 dimes circled together, 4 dimes separate\",\n      \"narration\": \"Let's make 10! 2 plus 8 equals 10. That's a smart way!\"\n    },\n    {\n      \"visual\": \"10 dimes in one group, 4 dimes in another group\",\n      \"narration\": \"Now we have 10 plus 4. That equals 14 dimes total.\"\n    },\n    {\n      \"visual\": \"3 dimes, 7 dimes, and 5 dimes shown separately\",\n      \"narration\": \"Your turn! Here are 3 dimes, 7 dimes, and 5 dimes. Can you make 10?\"\n    }\n  ],\n  \"check_question\": \"Which two groups make 10: 3, 7, or 5?\",\n  \"answer\": \"3 and 7\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 4.74,
+      "spache": 1.74,
+      "pct_unfamiliar": 5.3,
+      "words": 75,
+      "sentences": 14,
+      "avg_sentence_len": 5.36,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "The closing practice question is wrong: 3 + 7 makes 10, but the 5 dimes does not belong in the pair, so the question 'Can you make 10?' with 3, 7 and 5 is confusing and not tied to the page.",
+        "It adds 4 first (2 + 4 = 6, then 6 + 8 = 14). This is correct math but it does not match the page's 'make ten' strategy. The narration then switches to 2 + 8 = 10 without explaining why, which could confuse a child.",
+        "'Here are 3 dimes, 7 dimes, and 5 dimes' brings in new numbers that are not on the page."
+      ]
+    },
+    "kept": false
+  }
+]

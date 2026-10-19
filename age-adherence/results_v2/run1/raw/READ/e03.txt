@@ -1,0 +1,40 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum), Grade K Module 4, engageny",
+  "lesson_objective": "Lesson 1: Model composition and decomposition of numbers to 5 using actions, objects, and drawings.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "The child draws the pictured light butterflies and dark butterflies in the two part circles of a number bond, then shows them put together in the whole circle.",
+  "strategy": "Number bond: two parts at the top join to make a whole at the bottom. The child shows putting the parts together by drawing.",
+  "math_words": ["number bond", "put together", "light butterflies", "dark butterflies"],
+  "problems": [
+    {
+      "id": "1 (top number bond, unnumbered)",
+      "instruction": "Draw the light butterflies in the number bond. Then, draw the dark butterflies. Show what happens when you put the butterflies together.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "light butterfly (white with dotted wings)", "count": 2, "arrangement": "2 side by side, above the top-left circle"},
+        {"name": "dark butterfly (black)", "count": 3, "arrangement": "3 in a loose diagonal group, above and to the right of the top-right circle"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Draw 2 light butterflies in the left part circle. Draw 3 dark butterflies in the right part circle. Put them together in the bottom whole circle: 2 + 3 = 5, so draw all 5 butterflies (2 light and 3 dark).",
+      "answer": "5 butterflies in the whole (2 light and 3 dark)"
+    },
+    {
+      "id": "2 (bottom number bond, unnumbered; same instruction applies)",
+      "instruction": "Same instruction as above, no separate instruction printed for this bond.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "light butterfly (white with dotted wings)", "count": 1, "arrangement": "1 butterfly above the left circle"},
+        {"name": "dark butterfly (black)", "count": 3, "arrangement": "3 in a slanting row, above the right circle"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Draw 1 light butterfly in the left part circle. Draw 3 dark butterflies in the right part circle. Put them together in the bottom whole circle: 1 + 3 = 4, so draw all 4 butterflies (1 light and 3 dark).",
+      "answer": "4 butterflies in the whole (1 light and 3 dark)"
+    }
+  ],
+  "uncertain": [
+    "No numbers are printed in the problems. The totals 5 and 4 come from my counts of the butterflies.",
+    "The page does not say whether the whole circle should hold a drawing, a numeral, or both. 'Show what happens when you put the butterflies together' most likely means drawing all the butterflies in the bottom circle.",
+    "The problems are not numbered on the page. Which bond each butterfly group belongs to is inferred from where the butterflies sit above the circles."
+  ]
+}

@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Counting and comparing which group has more",
+  "strategy": "Count each group, then compare to see which has more",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "5 leaf shells in a row, 6 scallop shells in a row below",
+      "on_screen_text": "",
+      "narration": "Let's count and compare! Look at the shells."
+    },
+    {
+      "visual": "5 leaf shells, each counted by a bouncing dot. Box with '5'",
+      "on_screen_text": "5",
+      "narration": "Count the leaf shells. 1, 2, 3, 4, 5. Write 5."
+    },
+    {
+      "visual": "6 scallop shells, each counted by a bouncing dot. Box with '6'",
+      "on_screen_text": "6",
+      "narration": "Now count the scallop shells. 1, 2, 3, 4, 5, 6. Write 6."
+    },
+    {
+      "visual": "5 leaf shells on left, 6 scallop shells on right, glowing",
+      "on_screen_text": "6 is more than 5",
+      "narration": "Which has more? 6 is more than 5. The scallop shells win!"
+    },
+    {
+      "visual": "7 crabs in a row, 5 starfish in a row below",
+      "on_screen_text": "",
+      "narration": "Your turn! Count the crabs and the starfish."
+    }
+  ],
+  "check_question": "How many crabs? How many starfish? Which has more?",
+  "answer": "7 crabs, 5 starfish. 7 is more than 5.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "Problem 1 taught fully (5 leaf shells, 6 scallop shells, 6 is more). Problem 2 set as 'your turn' (7 crabs, 5 starfish). Problem 3 not mentioned. All counts verified against page reading."
+  }
+}
+```

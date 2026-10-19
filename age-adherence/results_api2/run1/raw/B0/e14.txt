@@ -1,0 +1,31 @@
+# Lesson 17 Problem Set Explanation
+
+## Objective
+This lesson teaches students to **understand the equal sign by creating equivalent expressions** using addition with visual representations of fruit on plates.
+
+## Key Concept
+The equal sign (=) means both sides have the **same total amount**. Students must:
+1. Count the fruit on each plate
+2. Write an addition expression for each plate
+3. Use the equal sign only if both plates have the same total
+
+## How the Example Works
+The example at the top shows:
+- **Left plate:** 2 + 3 = 5 pieces of fruit
+- **Right plate:** 1 + 4 = 5 pieces of fruit
+- Therefore: **2 + 3 = 1 + 4** ✓
+
+## The Four Problems
+
+Students must complete Problems 1-4 by:
+- **Counting** apples/oranges/bananas on each plate
+- **Writing** the numbers in the addition expressions (□ + □)
+- **Using the circle** to write = (if equal) or ≠ (if not equal)
+
+### Example of Problem Structure:
+**Left plate:** 3 apples + 2 apples = 3 + 2
+**Right plate:** 2 apples + 3 apples = 2 + 3
+**Answer:** 3 + 2 = 2 + 3 (both equal 5)
+
+## Learning Goal
+Students learn that addition is **commutative** (order doesn't matter) and develop number sense by recognizing equivalent expressions.

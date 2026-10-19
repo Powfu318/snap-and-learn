@@ -1,0 +1,8 @@
+{"concept": "Start with the biggest coin and count on", "scenes": [
+ {"visual": "Four coins on a table: quarter, dime, nickel, penny", "narration": "Look at these coins! Cents are money. Let's count them together."},
+ {"visual": "Quarter circled, 25 cents shown", "narration": "Start with the biggest coin. The quarter is 25 cents. Easy!"},
+ {"visual": "Dime added next to quarter, count 25 then 35", "narration": "Next is the dime. It is 10 more. Count on: 25, then 35!"},
+ {"visual": "Nickel added, count 35 then 40", "narration": "Now the nickel. It is 5 more. Count on: 35, then 40!"},
+ {"visual": "Penny added, count 40 then 41, total 41 cents", "narration": "Last is the penny. It is 1 more. Count on: 40, then 41! Hooray! So there are 41 cents in all."},
+ {"visual": "A dime and a nickel with a question mark", "narration": "Your turn! Here is a dime and a nickel. Start with the biggest coin. How many cents?"}
+], "check_question": "A dime and a nickel. How many cents in all?", "answer": "15"}

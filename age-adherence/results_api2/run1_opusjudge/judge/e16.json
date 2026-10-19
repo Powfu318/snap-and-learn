@@ -1,0 +1,110 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the first basket has only bananas piled up; it has 3 oranges and 2 bananas (5 fruits)",
+          "Never says how many to draw (5)",
+          "Misreads the domino task: you shade the two dominoes with equal totals (4 + 4 and 2 + 6), not one domino with matching sides",
+          "Gives '6 equals 6' as the sentence; the correct sentence is 4 + 4 = 2 + 6",
+          "Leftover text fragment 'equals .' would confuse a listener"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the first basket has 3 bananas; it has 3 oranges and 2 bananas (5 fruits)",
+          "Says to draw 3 bananas and write 3 equals 3; it should be 5 fruits and 5 equals 5",
+          "Says the first domino's right side has 5 dots; it has 6",
+          "Says the third domino's right side has 5 dots; it has 6",
+          "Treats 4 equals 4 as the answer and misses that 4 + 4 = 2 + 6"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes the first basket as bananas only; it has 3 oranges and 2 bananas",
+          "Says the third domino is 2 + 5 = 7; it is 2 + 6 = 8",
+          "Says the first domino (4 + 6 = 10) equals the second domino (8), which is false",
+          "Never identifies the correct match, 4 + 4 = 2 + 6"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Says the first basket has only bananas piled up; it has 3 oranges and 2 bananas (5 fruits)",
+        "Never says how many to draw (5)",
+        "Misreads the domino task: you shade the two dominoes with equal totals (4 + 4 and 2 + 6), not one domino with matching sides",
+        "Gives '6 equals 6' as the sentence; the correct sentence is 4 + 4 = 2 + 6",
+        "Leftover text fragment 'equals .' would confuse a listener"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Says the first basket has 3 bananas; it has 3 oranges and 2 bananas (5 fruits)",
+        "Says to draw 3 bananas and write 3 equals 3; it should be 5 fruits and 5 equals 5",
+        "Says the first domino's right side has 5 dots; it has 6",
+        "Says the third domino's right side has 5 dots; it has 6",
+        "Treats 4 equals 4 as the answer and misses that 4 + 4 = 2 + 6"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Describes the first basket as bananas only; it has 3 oranges and 2 bananas",
+        "Says the third domino is 2 + 5 = 7; it is 2 + 6 = 8",
+        "Says the first domino (4 + 6 = 10) equals the second domino (8), which is false",
+        "Never identifies the correct match, 4 + 4 = 2 + 6"
+      ]
+    }
+  }
+}

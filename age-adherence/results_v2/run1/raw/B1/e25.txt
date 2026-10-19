@@ -1,0 +1,49 @@
+# Explaining This Page to a 6-Year-Old
+
+This is a **2nd grade** page, so it may feel a little tricky at 6. The big idea is **adding two-digit numbers** by using **tens and ones**.
+
+## The Big Idea: 10 ones make 1 ten
+Imagine ones are single crayons and tens are boxes of 10 crayons. When you have **10 loose crayons**, you can pack them into **1 new box**. Math calls this "making a ten."
+
+---
+
+## Problem 3: Sean's Buttons
+*47 blue buttons and 25 black buttons. How many in all?*
+
+This is a **"put together"** problem, so we add: **47 + 25**
+
+1. **Ones first:** 7 + 5 = 12 ones. That's 10 ones and 2 more, so **pack 10 ones into 1 new ten**. Now there are 2 ones left.
+2. **Count the tens:** 4 tens + 2 tens + the 1 new ten = 7 tens.
+3. **Put it together:** 7 tens and 2 ones = **72 buttons**
+
+---
+
+## Problem 4: Leslie's Hair Ribbons
+Leslie starts with 24 blue and 24 pink ribbons, then buys more.
+
+**a. Blue ribbons now:** 24 + 17
+- Ones: 4 + 7 = 11, which is 1 ten and 1 one
+- Tens: 2 + 1 + the new 1 = 4 tens
+- **41 blue ribbons**
+
+**b. Pink ribbons now:** 24 + 13
+- Ones: 4 + 3 = 7 (no new ten this time)
+- Tens: 2 + 1 = 3 tens
+- **37 pink ribbons**
+
+**c. Jada has 29 more pink ribbons than Leslie.**
+Leslie has 37 pink ribbons now, so we do 37 + 29.
+- Ones: 7 + 9 = 16, which is 1 ten and 6 ones
+- Tens: 3 + 2 + the new 1 = 6 tens
+- **66 pink ribbons**
+
+---
+
+## Tips for Helping
+- Use **real objects** like buttons, beans, or coins. Make piles of 10 and watch 10 ones turn into a ten.
+- Ask: *"Do we have 10 or more ones? Can we make a new ten?"*
+- Drawing **dots for ones** and **sticks for tens** works well too.
+- If it's too hard, start with easier problems like 12 + 5 and work up.
+- Problem 4 is "for early finishers," so it's a bonus. It's fine to skip it.
+
+**Answers:** 3) 72  4a) 41  4b) 37  4c) 66

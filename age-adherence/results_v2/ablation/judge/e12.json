@@ -1,0 +1,184 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2H",
+      "cand_2": "S1S",
+      "cand_3": "S2",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S1S",
+      "cand_3": "S2H",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S2H",
+      "cand_2": "S1S",
+      "cand_3": "S2",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals 'cats', but the page shows dogs."
+        ]
+      },
+      "S1S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals 'squirrels', but the page shows dogs."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the animals 'squirrels', but the page shows dogs."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the animals 'kittens', but the page shows dogs.",
+          "Says 'we have 5 kittens', which suggests there are only 5. The page shows 9 dogs, and it never explains where the 4 come from."
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the animals in problem 1 'kittens', but the page shows dogs.",
+          "Says 'We have 5 kittens right here' without making clear there are 9 animals in all."
+        ]
+      },
+      "S1S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals in problem 1 'squirrels', but the page shows dogs."
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals in problem 1 'cats', but the page shows dogs."
+        ]
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the animals in problem 1 'squirrels', but the page shows dogs."
+        ]
+      }
+    },
+    {
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals 'cats'; the page shows dogs"
+        ]
+      },
+      "S1S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the animals 'squirrels'; the page shows dogs"
+        ]
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Calls the animals 'squirrels'; the page shows dogs"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the animals 'kittens'; the page shows dogs",
+          "Says 'we have 5 kittens' but never mentions the 9 in all or circling 5, so the parts and whole are unclear"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S2H": {
+      "age_fit": 4.67,
+      "accuracy": 3.33,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals 'cats', but the page shows dogs."
+      ]
+    },
+    "S1S": {
+      "age_fit": 4,
+      "accuracy": 3.33,
+      "focus": 4.67,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals 'squirrels', but the page shows dogs."
+      ]
+    },
+    "S2": {
+      "age_fit": 4.33,
+      "accuracy": 3.33,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals 'squirrels', but the page shows dogs."
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the animals 'kittens', but the page shows dogs.",
+        "Says 'we have 5 kittens', which suggests there are only 5. The page shows 9 dogs, and it never explains where the 4 come from."
+      ]
+    }
+  }
+}

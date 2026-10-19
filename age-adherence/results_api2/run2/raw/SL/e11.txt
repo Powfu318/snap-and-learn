@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking apart a number into two smaller parts",
+  "scenes": [
+    {
+      "visual": "9 footballs on screen",
+      "narration": "Look at all these footballs! Let's count them. 1, 2, 3, 4, 5, 6, 7, 8, 9."
+    },
+    {
+      "visual": "5 footballs move to the left, 4 stay on the right",
+      "narration": "Watch! We split them into two groups. 5 footballs here. 4 footballs there."
+    },
+    {
+      "visual": "Number bond showing 9 at top, 5 and 4 below connected by lines",
+      "narration": "This is a number bond. It shows that 5 is one part of 9."
+    },
+    {
+      "visual": "7 football shoes: 5 shoes in one group, 2 in another",
+      "narration": "Now look at these shoes. We have 7 shoes. Let's split them too."
+    },
+    {
+      "visual": "Number bond showing 7 at top, 5 and 2 below connected by lines",
+      "narration": "Here 5 is one part. And 2 is the other part. 5 and 2 make 7!"
+    },
+    {
+      "visual": "Blank number bond template",
+      "narration": "You can make number bonds too. Find two parts that make a number."
+    }
+  ],
+  "check_question": "What are the two parts that make 9?",
+  "answer": "5 and 4"
+}
+```

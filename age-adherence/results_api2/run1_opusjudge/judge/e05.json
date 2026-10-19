@@ -1,0 +1,88 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Says to draw squares for the first problem, but the page asks children to draw the fish themselves (squares are only for the second problem)"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Second activity leaves out drawing a square for every fish (all 5) in the top circle, so the instructions are incomplete"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Says to draw squares in the circles for the first problem, but the page asks children to draw the fish themselves"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 1,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 5,
+      "error_votes": "1/1",
+      "errors": [
+        "Says to draw squares for the first problem, but the page asks children to draw the fish themselves (squares are only for the second problem)"
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Second activity leaves out drawing a square for every fish (all 5) in the top circle, so the instructions are incomplete"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Says to draw squares in the circles for the first problem, but the page asks children to draw the fish themselves"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

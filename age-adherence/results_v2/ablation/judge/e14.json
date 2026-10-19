@@ -1,0 +1,180 @@
+{
+  "keys": [
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2",
+      "cand_3": "S2H",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2",
+      "cand_3": "S2H",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S2",
+      "cand_2": "S",
+      "cand_3": "S1S",
+      "cand_4": "S2H"
+    }
+  ],
+  "runs": [
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 3,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The 'your turn' plates (4 plums + 3 lemons vs 6 plums + 1 lemon) do not match the page. Problem 2 shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, so a child counting the page would get different numbers.",
+          "It calls the round fruit 'plums', but the problems show oranges."
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Each example plate holds two different kinds of fruit, but it calls them all apples ('2 apples plus 3 apples').",
+          "The 'your turn' says '3 apples and 2 more' for the left plate, which reverses the page's 2 + 3 grouping."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Each example plate holds two different kinds of fruit, but it calls them all apples."
+        ]
+      }
+    },
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 3,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The 'your turn' problem does not match the page. Problem 2 is 4 oranges + 4 lemons and 6 oranges + 2 lemons, not 4 + 3 and 6 + 1.",
+          "It calls the oranges 'plums'."
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "It calls all the example fruit 'apples', but each plate has two kinds of fruit."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 3,
+        "errors": [
+          "It calls all the example fruit 'apples', but each plate has two kinds of fruit."
+        ]
+      }
+    },
+    {
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The 'your turn' plates (4 plums + 3 lemons vs 6 plums + 1 lemon) do not match any problem on the page. Problem 2 is 4 oranges + 4 lemons = 6 oranges + 2 lemons. The math itself (7 = 7) is correct."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls all the fruit in the example 'apples', but each plate shows apples and a different round fruit."
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 3,
+        "errors": []
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the plates 'plates of apples', but they hold mixed fruit.",
+          "The 'your turn' describes the left plate as '3 apples and 2 more'. This matches neither the example (2 + 3) nor problem 1 (3 apples + 4 oranges).",
+          "The 'your turn' only asks for a total. It drops the page's idea of comparing two plates and using the equal sign."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 3,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 4.33,
+      "accuracy": 2.67,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "The 'your turn' plates (4 plums + 3 lemons vs 6 plums + 1 lemon) do not match the page. Problem 2 shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, so a child counting the page would get different numbers.",
+        "It calls the round fruit 'plums', but the problems show oranges."
+      ]
+    },
+    "S2H": {
+      "age_fit": 5,
+      "accuracy": 3.33,
+      "focus": 4,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the plates 'plates of apples', but they hold mixed fruit.",
+        "The 'your turn' describes the left plate as '3 apples and 2 more'. This matches neither the example (2 + 3) nor problem 1 (3 apples + 4 oranges).",
+        "The 'your turn' only asks for a total. It drops the page's idea of comparing two plates and using the equal sign."
+      ]
+    },
+    "S": {
+      "age_fit": 5,
+      "accuracy": 3.67,
+      "focus": 4.33,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Each example plate holds two different kinds of fruit, but it calls them all apples."
+      ]
+    }
+  }
+}

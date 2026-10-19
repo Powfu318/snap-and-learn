@@ -1,0 +1,46 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "Students create number bonds to show how a total can be decomposed into parts, with one part being 5.",
+  "strategy": "number bond with 5-group decomposition",
+  "math_words": ["number bond", "part", "whole", "5-group"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Make a number bond for the pictures that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "football",
+          "count": 9,
+          "arrangement": "a row of 5 footballs and a row of 4 footballs"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count the footballs: 5 + 4 = 9. Draw a number bond with 9 at the top, and 5 and 4 as the two parts below.",
+      "answer": "Number bond showing whole: 9, parts: 5 and 4"
+    },
+    {
+      "id": "2",
+      "instruction": "Make a number bond for the pictures that shows 5 as one part.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "cleats/soccer shoe",
+          "count": 7,
+          "arrangement": "a row of 5 cleats and a row of 2 cleats"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count the cleats: 5 + 2 = 7. Draw a number bond with 7 at the top, and 5 and 2 as the two parts below.",
+      "answer": "Number bond showing whole: 7, parts: 5 and 2"
+    }
+  ],
+  "uncertain": [
+    "The exact object in problem 2 appears to be cleats or soccer shoes, but the image is small and stylized; it could potentially be another type of athletic shoe"
+  ]
+}
+```

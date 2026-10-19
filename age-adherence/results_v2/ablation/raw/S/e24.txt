@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Making a ten to add easier",
+  "scenes": [
+    {
+      "visual": "35 shown with place value disks: 3 tens and 5 ones",
+      "narration": "Let's add 35 plus 5. We can use tens and ones to help us."
+    },
+    {
+      "visual": "The 5 ones are highlighted, then combined with 5 more ones",
+      "narration": "We have 5 ones. We're adding 5 more ones. That makes 10 ones!"
+    },
+    {
+      "visual": "10 ones transform into 1 ten disk",
+      "narration": "10 ones make 1 ten. We can put them together!"
+    },
+    {
+      "visual": "Now showing 4 tens total (the original 3 tens plus the new 1 ten) and 0 ones",
+      "narration": "Now we have 4 tens and 0 ones. That equals 40."
+    },
+    {
+      "visual": "26 shown with place value disks: 2 tens and 6 ones",
+      "narration": "Your turn! Try 26 plus 4. How many tens and ones will you make?"
+    }
+  ],
+  "check_question": "If you add 26 plus 4, do you make a new ten?",
+  "answer": "Yes, 6 ones plus 4 ones makes 10 ones, which is 1 ten."
+}
+```

@@ -1,0 +1,23 @@
+# Lesson 17 Exit Ticket Explanation
+
+This is a math worksheet designed to help students understand **equality and number sentences**. Here's what each section covers:
+
+## **Question 1: Making Pictures Equal**
+- **Objective**: Students use math drawings to make two pictures represent the same amount
+- **Task**: Add drawings to the empty container on the right so it has the same number of bananas as the left container, then connect them with an "=" sign
+- **Purpose**: Introduces the concept of equivalent quantities
+
+## **Question 2: Equal Dominoes**
+- **Objective**: Identify which domino pairs are equal in total value
+- **Task**: 
+  - Count the dots on each side of the dominoes
+  - **Shade** (highlight) the domino pair that has equal totals on both sides
+  - Write a true number sentence
+
+### **Analysis of the Dominoes:**
+1. **First pair**: 4 + 6 = 6 + 1 (4+6=10, but 6+1=7) ❌ NOT equal
+2. **Second pair**: 4 + 4 = 4 + 4 (8 = 8) ✅ **EQUAL** (This should be shaded)
+3. **Third pair**: 2 + 5 = 5 + 1 (7 ≠ 6) ❌ NOT equal
+
+## **Learning Goal**
+Students learn that the equal sign (=) means both sides must represent the same value, building foundational understanding for algebraic thinking.

@@ -1,0 +1,91 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together to find how many in all\",\n  \"scenes\": [\n    {\n      \"visual\": \"Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies\",\n      \"narration\": \"Chris bought treats. He has 5 granola bars, 6 boxes of raisins, and 4 cookies.\"\n    },\n    {\n      \"visual\": \"Three circles showing 5, 6, and 4 items separately\",\n      \"narration\": \"Let's draw circles to show what Chris bought. Circle 1 has 5. Circle 2 has 6. Circle 3 has 4.\"\n    },\n    {\n      \"visual\": \"Number sentence: 5 + 6 + 4 = ___\",\n      \"narration\": \"Now let's write it as a number sentence. 5 plus 6 plus 4 equals how many?\"\n    },\n    {\n      \"visual\": \"Combining 5 and 6 to make 10, with 4 left over\",\n      \"narration\": \"Look! 5 plus 6 equals 10. We already have 10! Now add the 4 more.\"\n    },\n    {\n      \"visual\": \"10 + 4 = 15 shown with the answer\",\n      \"narration\": \"10 plus 4 equals 15. Chris bought 15 treats in all!\"\n    },\n    {\n      \"visual\": \"5 cats, 7 goldfish, 5 dogs with circles\",\n      \"narration\": \"Your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets does she have?\"\n    }\n  ],\n  \"check_question\": \"Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets total?\",\n  \"answer\": \"17 pets\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.38,
+      "gunning_fog": 2.52,
+      "dale_chall": 5.42,
+      "spache": 2.11,
+      "pct_unfamiliar": 9.6,
+      "words": 94,
+      "sentences": 17,
+      "avg_sentence_len": 5.53,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says 5 plus 6 equals 10; 5 + 6 = 11. The page's make-ten pair is 6 + 4 = 10.",
+        "Says 10 plus 4 equals 15; 10 + 4 = 14. The final answer 15 only comes out right with the correct make-ten steps (6 + 4 = 10, then 10 + 5).",
+        "Describes the 5, 6 and 4 as circles in a drawing, rather than circling the 10 (6 and 4) as the page directs.",
+        "Does not solve problem 2 (Cindy's pets, answer 17) and only reads it out as a 'your turn'."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together by making ten first\",\n  \"scenes\": [\n    {\n      \"visual\": \"Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies\",\n      \"narration\": \"Chris bought treats. He has 5 granola bars, 6 boxes of raisins, and 4 cookies.\"\n    },\n    {\n      \"visual\": \"Numbers 5, 6, and 4 with 6 and 4 circled together\",\n      \"narration\": \"Let's look at the numbers. We see 5, 6, and 4. Look! We can circle 6 and 4 together.\"\n    },\n    {\n      \"visual\": \"6 + 4 = 10 shown clearly\",\n      \"narration\": \"6 plus 4 equals 10. We made ten! Now we have 5 left over.\"\n    },\n    {\n      \"visual\": \"10 + 5 = 15 shown with the numbers\",\n      \"narration\": \"Now add the 5. 10 plus 5 equals 15. Chris bought 15 treats!\"\n    },\n    {\n      \"visual\": \"Numbers 5, 7, and 5 with the 5s circled together\",\n      \"narration\": \"Now look at Cindy's pets. She has 5 cats, 7 goldfish, and 5 dogs. Circle the two 5s!\"\n    },\n    {\n      \"visual\": \"5 + 5 = 10 and 10 + 7 = 17 shown step by step\",\n      \"narration\": \"5 plus 5 equals 10. Then 10 plus 7 equals 17. Cindy has 17 pets in all!\"\n    }\n  ],\n  \"check_question\": \"How many treats did Chris buy?\",\n  \"answer\": \"15 treats\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 108.09,
+      "gunning_fog": 2.24,
+      "dale_chall": 5.55,
+      "spache": 2.16,
+      "pct_unfamiliar": 10.4,
+      "words": 96,
+      "sentences": 18,
+      "avg_sentence_len": 5.33,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 1.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'He has' 5 granola bars, but the page says Chris bought them (minor tense inconsistency)",
+        "Says 'Now we have 5 left over', which is slightly imprecise; the 5 is the remaining addend, not a leftover"
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Putting three groups together by making ten first\",\n  \"scenes\": [\n    {\n      \"visual\": \"Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies\",\n      \"narration\": \"Chris bought treats. He bought 5 granola bars, 6 boxes of raisins, and 4 cookies.\"\n    },\n    {\n      \"visual\": \"Numbers 5, 6, and 4 with 6 and 4 circled together\",\n      \"narration\": \"Let's look at the numbers. We see 5, 6, and 4. Circle the 6 and the 4 together.\"\n    },\n    {\n      \"visual\": \"6 + 4 = 10 shown clearly\",\n      \"narration\": \"6 plus 4 equals 10. We made ten!\"\n    },\n    {\n      \"visual\": \"10 + 5 = 15 shown with the numbers\",\n      \"narration\": \"Now add the 5. 10 plus 5 equals 15. Chris bought 15 treats!\"\n    },\n    {\n      \"visual\": \"Cindy with 5 cats, 7 goldfish, and 5 dogs\",\n      \"narration\": \"Now look at Cindy. She has 5 cats, 7 goldfish, and 5 dogs. Can you circle two groups to make ten?\"\n    },\n    {\n      \"visual\": \"5 + 5 = 10 and 10 + 7 = 17 shown step by step\",\n      \"narration\": \"5 plus 5 equals 10. Then 10 plus 7 equals 17. Cindy has 17 pets in all.\"\n    }\n  ],\n  \"check_question\": \"How many pets does Cindy have?\",\n  \"answer\": \"17 pets\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 5.47,
+      "spache": 2.16,
+      "pct_unfamiliar": 9.8,
+      "words": 92,
+      "sentences": 16,
+      "avg_sentence_len": 5.75,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 1.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

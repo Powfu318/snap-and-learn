@@ -1,0 +1,26 @@
+# Lesson 1 Problem Set - K-4 Mathematics
+
+## Overview
+This is a **number bond worksheet** from the NYS Common Core Mathematics Curriculum designed to teach composition and decomposition of numbers.
+
+## Instructions
+Students are asked to:
+1. **Draw light butterflies** in the left circles (representing one part of a number)
+2. **Draw dark butterflies** in the right circles (representing another part)
+3. **Show the total** in the center circle (demonstrating how parts combine to make a whole)
+
+## What This Teaches
+This activity introduces fundamental mathematical concepts:
+- **Part + Part = Whole**: Understanding how numbers can be broken down and combined
+- **Number bonds**: Visual models showing relationships between numbers
+- **Decomposition**: Breaking a number into smaller parts
+- **Composition**: Combining parts to form a whole
+
+## Example
+If a student draws:
+- 2 light butterflies (left) + 3 dark butterflies (right) = 5 total butterflies (center)
+
+This demonstrates that **2 + 3 = 5**
+
+## Purpose
+Using familiar objects (butterflies) and visual representations helps young kindergarten students understand abstract number relationships in a concrete, engaging way.

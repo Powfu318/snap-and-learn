@@ -1,0 +1,64 @@
+{
+  "keys": [
+    {
+      "cand_1": "S1S",
+      "cand_2": "S1S_hard",
+      "cand_3": "S1S_photo"
+    }
+  ],
+  "runs": [
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S1S_hard": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says 9 tomatoes instead of 9 bananas, which does not match the page."
+        ]
+      },
+      "S1S_photo": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "S1S_hard": {
+      "age_fit": 5,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Says 9 tomatoes instead of 9 bananas, which does not match the page."
+      ]
+    },
+    "S1S_photo": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

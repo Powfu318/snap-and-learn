@@ -1,0 +1,34 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, EngageNY), Grade 1 Module 2, Lesson 1 Problem Set",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Add three numbers in a word problem by finding the two addends that make 10, adding those first, and then adding the third number to 10.",
+  "strategy": "Make 10 first: find the two addends that make ten, add them to get 10, then add the remaining addend (10 + __ = __). The page's header says 'two of which make ten'.",
+  "math_words": ["addends", "altogether", "how many", "10", "+", "="],
+  "problems": [
+    {
+      "id": "3",
+      "instruction": "Maddy goes to the pond and catches 8 bugs, 3 frogs, and 2 tadpoles. How many animals did she catch altogether?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["8", "3", "2", "10"],
+      "solution_steps": "8 and 2 make 10 (8 + 2 = 10). Then 10 + 3 = 13. Written as 8 + 3 + 2 = 13 (or 8 + 2 + 3 = 13 if the child reorders the addends). Second line: 10 + 3 = 13.",
+      "answer": "13 animals. Fill-ins: ___ + ___ + ___ = ___ (8 + 3 + 2 = 13), 10 + ___ = ___ (10 + 3 = 13), Maddy caught 13 animals."
+    },
+    {
+      "id": "4",
+      "instruction": "Molly arrived at the party first with 4 red balloons. Kenny came next with 2 green balloons. Dara came last with 6 blue balloons. How many balloons did these friends bring?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["4", "2", "6", "10"],
+      "solution_steps": "4 and 6 make 10 (4 + 6 = 10). Then 10 + 2 = 12. Written in story order as 4 + 2 + 6 = 12 (or 4 + 6 + 2 = 12 if reordered). Second line: 10 + 2 = 12.",
+      "answer": "12 balloons. Fill-ins: ___ + ___ + ___ = ___ (4 + 2 + 6 = 12), 10 + ___ = ___ (10 + 2 = 12), There are 12 balloons."
+    }
+  ],
+  "uncertain": [
+    "The page has no pictures. There is a large blank space in each problem for the child to draw or work.",
+    "Only problems 3 and 4 are on this page (page number 22). Problems 1 and 2 are on another page.",
+    "The child could write the addends in story order or in a reordered form. The page does not say which."
+  ]
+}

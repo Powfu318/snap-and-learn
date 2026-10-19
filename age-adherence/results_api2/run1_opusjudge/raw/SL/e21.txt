@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Making ten to add three groups together",
+  "scenes": [
+    {
+      "visual": "Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies",
+      "narration": "Chris bought treats. He got 5 granola bars, 6 boxes of raisins, and 4 cookies."
+    },
+    {
+      "visual": "Circle around 6 raisins and 4 cookies, showing they make 10",
+      "narration": "Look! 6 plus 4 makes 10. We circled them."
+    },
+    {
+      "visual": "The circled group of 10 plus the 5 granola bars separate",
+      "narration": "Now we have 10 and 5 granola bars left."
+    },
+    {
+      "visual": "All groups combined, showing 10 plus 5 equals 15",
+      "narration": "10 plus 5 equals 15. Chris bought 15 treats in all!"
+    },
+    {
+      "visual": "Cindy with 5 cats, 7 goldfish, and 5 dogs shown in three groups",
+      "narration": "Your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. Can you make ten first?"
+    }
+  ],
+  "check_question": "How many pets does Cindy have in all?",
+  "answer": "17 pets"
+}
+```

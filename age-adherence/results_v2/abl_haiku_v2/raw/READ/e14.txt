@@ -1,0 +1,116 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Lesson 17 Problem Set",
+  "lesson_objective": "Understand the meaning of the equal sign by pairing equivalent expressions and constructing true number sentences.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Write expressions matching groups of fruit on plates and use the equal sign to show when two plates have the same amount.",
+  "strategy": "Comparing quantities by counting objects on plates and writing equivalent expressions with the equal sign",
+  "math_words": ["expression", "equal sign", "groups", "amount"],
+  "problems": [
+    {
+      "id": "Example (in instruction box)",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": true,
+      "objects": [
+        {
+          "name": "apples on left plate",
+          "count": 5,
+          "arrangement": "group of apples"
+        },
+        {
+          "name": "apples on right plate",
+          "count": 5,
+          "arrangement": "group of apples"
+        }
+      ],
+      "printed_numbers": ["2", "3", "1", "4"],
+      "solution_steps": "Left plate: 2 + 3 = 5. Right plate: 1 + 4 = 5. Therefore: 2 + 3 = 1 + 4",
+      "answer": "2 + 3 = 1 + 4"
+    },
+    {
+      "id": "1",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "apples on left plate",
+          "count": 5,
+          "arrangement": "3 apples and 2 apples"
+        },
+        {
+          "name": "apples on right plate",
+          "count": 5,
+          "arrangement": "group of apples"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Left plate: count the dark apples and light apples = 3 + 2. Right plate: count all apples = 5. Both equal 5, so write: 3 + 2 = 5",
+      "answer": "3 + 2 = 5"
+    },
+    {
+      "id": "2",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "apples and leaves on left plate",
+          "count": 7,
+          "arrangement": "4 apples and 3 leaves"
+        },
+        {
+          "name": "apples and leaves on right plate",
+          "count": 7,
+          "arrangement": "5 apples and 2 leaves"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Left plate: 4 + 3 = 7. Right plate: 5 + 2 = 7. Both equal 7, so write: 4 + 3 = 5 + 2",
+      "answer": "4 + 3 = 5 + 2"
+    },
+    {
+      "id": "3",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "apples on left plate",
+          "count": 9,
+          "arrangement": "5 apples and 4 apples"
+        },
+        {
+          "name": "apples on right plate",
+          "count": 9,
+          "arrangement": "4 apples and 5 apples"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Left plate: 5 + 4 = 9. Right plate: 4 + 5 = 9. Both equal 9, so write: 5 + 4 = 4 + 5",
+      "answer": "5 + 4 = 4 + 5"
+    },
+    {
+      "id": "4",
+      "instruction": "Write an expression that matches the groups on each plate. If the plates have the same amount of fruit, write the equal sign between the expressions.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "apples and bananas on left plate",
+          "count": 8,
+          "arrangement": "5 apples and 3 bananas"
+        },
+        {
+          "name": "bananas and apples on right plate",
+          "count": 8,
+          "arrangement": "3 bananas and 2 apples"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Left plate: 5 + 3 = 8. Right plate: 3 + 2 = 5. Left has 8, right has 5. Not equal, so do not write equal sign. Write: 5 + 3 and 3 + 2",
+      "answer": "5 + 3 ≠ 3 + 2"
+    }
+  ],
+  "uncertain": [
+    "In Problem 4, the exact count of apples on the right plate is difficult to determine from the image; I counted 2 apples but could be off by one"
+  ]
+}
+```

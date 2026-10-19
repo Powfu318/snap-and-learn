@@ -1,0 +1,58 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"A whole can be broken into two parts\",\n  \"strategy\": \"Show the whole (6) and its two parts in a number bond, then say it with 'is ... and ...' and '= ... + ...'\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"4 tiger icons (2 on top, 2 below) on the left, 2 lion icons (one higher, one lower) on the right\",\n      \"on_screen_text\": \"\",\n      \"narration\": \"Look at the circus animals! There are 4 tigers and 2 lions.\"\n    },\n    {\n      \"visual\": \"The 4 tigers glow and a '4' appears under them. Then the 2 lions glow and a '2' appears under them.\",\n      \"on_screen_text\": \"4   2\",\n      \"narration\": \"The tigers are one part. The lions are the other part.\"\n    },\n    {\n      \"visual\": \"A number bond with 3 circles. The whole circle is on the left and the 2 part circles are on the right. All 6 animals slide into the whole circle and '6' appears. '4' appears in one part circle and '2' in the other.\",\n      \"on_screen_text\": \"6 (whole), 4 and 2 (parts)\",\n      \"narration\": \"This is a number bond. It shows the whole and its parts. All the animals make 6. The parts are 4 and 2.\"\n    },\n    {\n      \"visual\": \"Two number sentences appear one after the other. The tigers and lions stay below, in a group of 4 and a group of 2.\",\n      \"on_screen_text\": \"6 is 4 and 2\\n6 = 4 + 2\",\n      \"narration\": \"Now say it! 6 is 4 and 2. 4 plus 2 equals 6.\"\n    },\n    {\n      \"visual\": \"3 monkey icons in a row, with 3 elephant icons in a row underneath. An empty number bond is next to them, with the whole circle at the bottom and 2 part circles on top.\",\n      \"on_screen_text\": \"3 and 3\",\n      \"narration\": \"Your turn! 3 monkeys and 3 elephants. Can you fill in the number bond?\"\n    }\n  ],\n  \"check_question\": \"3 monkeys and 3 elephants. How many animals in all? What goes in the number bond?\",\n  \"answer\": \"6 animals in all. The parts are 3 and 3, and the whole is 6. 3 + 3 = 6.\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 11,\n    \"notes\": \"In problem 1 on the image, both lines run from the left circle to the two right circles, so the left circle is the whole and the right circles are the parts. The page reading put the whole at the upper right. I followed the image. Problem 2 has the whole at the bottom, as the reading says. The your-turn answer is not given in the narration.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.63,
+      "gunning_fog": 2.79,
+      "dale_chall": 0.91,
+      "spache": 1.63,
+      "pct_unfamiliar": 4.1,
+      "words": 73,
+      "sentences": 14,
+      "avg_sentence_len": 5.21,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 2.7,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says the tigers and lions are 'circus animals' in the first problem, but the page only puts the animals in the circus tent in the second problem (minor)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\n  \"concept\": \"A whole can be broken into two parts\",\n  \"strategy\": \"Show the whole (6) and its two parts in a number bond, then say it with 'is ... and ...' and '= ... + ...'\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"4 tiger icons (2 in an upper row, 2 in a lower row) on the left. 2 lion icons (one higher, one lower) on the right.\",\n      \"on_screen_text\": \"\",\n      \"narration\": \"Look! There are 6 animals. 4 are tigers, and 2 are lions.\"\n    },\n    {\n      \"visual\": \"The 4 tigers glow and a '4' appears under them. Then the 2 lions glow and a '2' appears under them.\",\n      \"on_screen_text\": \"4   2\",\n      \"narration\": \"Let's break them apart. The tigers are one part. The lions are the other part.\"\n    },\n    {\n      \"visual\": \"A number bond with 3 circles. The whole circle is on the left and the 2 part circles are on the right, one above the other. '6' appears in the whole circle. '4' appears in one part circle and '2' in the other.\",\n      \"on_screen_text\": \"6, 4, 2\",\n      \"narration\": \"This is a number bond. The whole is all 6 animals. The parts are 4 tigers and 2 lions.\"\n    },\n    {\n      \"visual\": \"Two number sentences appear one after the other. The 4 tigers and 2 lions stay below.\",\n      \"on_screen_text\": \"6 is 4 and 2\\n6 = 4 + 2\",\n      \"narration\": \"Now say it with numbers! 6 is 4 and 2. 6 equals 4 plus 2.\"\n    },\n    {\n      \"visual\": \"A row of 3 monkey icons, with a row of 3 elephant icons underneath. Next to them, an empty number bond with 3 circles: 2 part circles on top and the whole circle at the bottom.\",\n      \"on_screen_text\": \"3 and 3\",\n      \"narration\": \"Your turn! 3 monkeys and 3 elephants. Can you fill in this number bond? Which numbers go in the circles?\"\n    }\n  ],\n  \"check_question\": \"3 monkeys and 3 elephants. Which numbers go in the number bond circles?\",\n  \"answer\": \"The parts are 3 and 3, and the whole is 6. 3 + 3 = 6.\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 8,\n    \"notes\": \"Removed 'circus' from problem 1, since only problem 2 mentions the circus tent. In the image for problem 1, the left circle connects to both other circles, so it is the whole and the two right circles are the parts. The page reading placed the whole at the upper right, but I followed the image. In problem 2 the bottom circle connects to both upper circles, so the bottom circle is the whole. The narration right before the your-turn question does not say the answer 6.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.43,
+      "gunning_fog": 2.81,
+      "dale_chall": 0.84,
+      "spache": 1.58,
+      "pct_unfamiliar": 3.7,
+      "words": 81,
+      "sentences": 16,
+      "avg_sentence_len": 5.06,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 2.5,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

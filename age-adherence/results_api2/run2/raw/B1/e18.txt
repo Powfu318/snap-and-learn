@@ -1,0 +1,40 @@
+# Let me explain this math lesson in a simple way! 📚
+
+## **Problem 1: Bill's Fruit**
+
+Bill went shopping and bought fruit. Let's count what he got:
+- 🍎 **1 apple**
+- 🍌 **9 bananas**
+- 🍐 **6 pears**
+
+**The question:** How many pieces of fruit did he buy *altogether*?
+
+The picture shows circles (○) for each fruit so you can count them!
+
+**How to solve it:**
+1. First, add the apple and bananas together: 1 + 9 = **10**
+2. Then add the pears: 10 + 6 = **16**
+
+**Answer:** Bill bought **16 pieces of fruit**
+
+---
+
+## **Problem 2: Maria's Birthday Toys**
+
+Maria got gifts for her birthday:
+- 💵 **4 dollars**
+- ⚽ **7 balls**
+- 🎮 **3 games**
+
+**The question:** How many toys did she get *altogether*?
+
+(Note: The dollars aren't toys, so we only count the balls and games!)
+
+**How to solve it:**
+1. Add: 7 + 3 = **10**
+
+**Answer:** Maria received **10 toys**
+
+---
+
+**The big idea:** When we want to know "how many altogether," we *add* the groups together! ➕

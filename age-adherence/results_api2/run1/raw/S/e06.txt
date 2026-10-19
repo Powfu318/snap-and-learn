@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart a number into two parts",
+  "scenes": [
+    {
+      "visual": "6 cornstalks in a field, 5 in one row and 1 in another",
+      "narration": "Look at these cornstalks! There are 6 altogether."
+    },
+    {
+      "visual": "Circle around the 5 cornstalks, then circle around the 1 cornstalk",
+      "narration": "We can split them into two groups. 5 cornstalks here. 1 cornstalk here."
+    },
+    {
+      "visual": "Number bond showing 6 at top, 5 and 1 at bottom",
+      "narration": "A number bond shows how we break apart 6."
+    },
+    {
+      "visual": "Empty boxes with equation: 6 = ___ plus ___",
+      "narration": "Now we write it as a number sentence. 6 equals 5 plus 1."
+    },
+    {
+      "visual": "6 cars on road: 2 big cars and 4 small cars",
+      "narration": "Your turn! There are 6 cars. 2 are big and 4 are small. How would you break apart 6?"
+    }
+  ],
+  "check_question": "6 cars: 2 big and 4 small. What number sentence?",
+  "answer": "6 equals 2 plus 4"
+}
+```

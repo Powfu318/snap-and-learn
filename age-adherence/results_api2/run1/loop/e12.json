@@ -1,0 +1,63 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making a number bond with 5 as one part\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 kittens circled together, with 4 kittens below\",\n      \"narration\": \"Look at this! We have 5 kittens right here.\"\n    },\n    {\n      \"visual\": \"Arrow pointing from the 5 kittens to a number bond diagram, showing 5 as one part\",\n      \"narration\": \"We put 5 in one box. That is one part.\"\n    },\n    {\n      \"visual\": \"The 4 kittens below, with an arrow pointing to the second box in the number bond\",\n      \"narration\": \"We put 4 in the other box. That is the other part.\"\n    },\n    {\n      \"visual\": \"Complete number bond: top box shows 9, bottom boxes show 5 and 4\",\n      \"narration\": \"5 and 4 make 9 all together. That is a number bond!\"\n    },\n    {\n      \"visual\": \"5 black dots on top, 2 black dots on bottom, with empty number bond boxes\",\n      \"narration\": \"Your turn! You have 5 dots and 2 dots. Make a number bond with 5 as one part.\"\n    }\n  ],\n  \"check_question\": \"When 5 is one part, what number goes in the other box?\",\n  \"answer\": \"2\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.58,
+      "gunning_fog": 2.44,
+      "dale_chall": 0.79,
+      "spache": 1.6,
+      "pct_unfamiliar": 3.3,
+      "words": 61,
+      "sentences": 11,
+      "avg_sentence_len": 5.55,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.6,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Calls the animals 'kittens' but the page shows 9 dogs.",
+        "Does not say that the whole (9) goes in the top box of the number bond."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making a number bond with 5 as one part\",\n  \"scenes\": [\n    {\n      \"visual\": \"9 dogs: 5 dogs circled on top, 4 dogs circled on bottom\",\n      \"narration\": \"Look! We have 9 dogs. 5 dogs here and 4 dogs here.\"\n    },\n    {\n      \"visual\": \"Number bond diagram with empty top box, two bottom boxes showing 5 and 4\",\n      \"narration\": \"Let's make a number bond. 5 goes in one part. 4 goes in the other part.\"\n    },\n    {\n      \"visual\": \"Number bond diagram: top box fills with 9, bottom boxes show 5 and 4\",\n      \"narration\": \"The whole number goes on top. 5 plus 4 equals 9.\"\n    },\n    {\n      \"visual\": \"5 black dots on top, 3 black dots on bottom, with empty number bond boxes\",\n      \"narration\": \"Let's try again! 5 dots here. 3 dots here. What is the whole number?\"\n    },\n    {\n      \"visual\": \"Number bond: top box shows 8, bottom boxes show 5 and 3\",\n      \"narration\": \"Great! 5 and 3 make 8. The number bond shows it all!\"\n    }\n  ],\n  \"check_question\": \"If one part is 5 and the other part is 2, what is the whole?\",\n  \"answer\": \"7\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.8,
+      "reading_ease": 108.7,
+      "gunning_fog": 2.0,
+      "dale_chall": 0.94,
+      "spache": 1.56,
+      "pct_unfamiliar": 4.6,
+      "words": 65,
+      "sentences": 15,
+      "avg_sentence_len": 4.33,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says the whole number goes on top; the page puts the whole in the top box, so this is fine, but the narration never clearly says the whole is 9 in the bond, and \"5 dogs here and 4 dogs here\" is vague about circling.",
+        "Does not mention circling 5, which is the main instruction on the page.",
+        "Skips over the other problems (bones, bowls, paw prints, and the other dot sets) and jumps to dots without explaining that 5 is always one part."
+      ]
+    },
+    "kept": false
+  }
+]

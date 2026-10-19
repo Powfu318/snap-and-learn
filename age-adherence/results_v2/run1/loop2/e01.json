@@ -1,0 +1,59 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Count two lines, then say which has more\",\n  \"strategy\": \"count each line, match them up, then say '___ is more than ___'\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\"visual\": \"a row of 3 raspberries above a row of 5 strawberries, with two empty boxes at the right\", \"on_screen_text\": \"Which has more?\", \"narration\": \"Look at these two lines. Which line has more? Let's find out!\"},\n    {\"visual\": \"a bouncing dot touches each of the 3 raspberries in turn; the top box fills with 3\", \"on_screen_text\": \"1, 2, 3\", \"narration\": \"Let's count the raspberries. 1, 2, 3. There are 3 raspberries.\"},\n    {\"visual\": \"a bouncing dot touches each of the 5 strawberries in turn; the bottom box fills with 5\", \"on_screen_text\": \"1, 2, 3, 4, 5\", \"narration\": \"Now count the strawberries. 1, 2, 3, 4, 5. There are 5 strawberries.\"},\n    {\"visual\": \"each of the 3 raspberries is joined by a line to a strawberry; the last 2 strawberries glow with no partner\", \"on_screen_text\": \"5 is more than 3\", \"narration\": \"Match them up. 2 strawberries have no partner. So 5 is more than 3!\"},\n    {\"visual\": \"a row of 7 panda faces above a row of 8 cat faces, with two empty boxes at the right\", \"on_screen_text\": \"7 or 8?\", \"narration\": \"Your turn! Count the pandas. Count the cats. Which line has more?\"}\n  ],\n  \"check_question\": \"Count the panda faces and the cat faces. Which line has more?\",\n  \"answer\": \"8 is more than 7 (8 cat faces, 7 panda faces)\",\n  \"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 8, \"notes\": \"Matching strawberries to raspberries leaves 2 over (5 - 3 = 2). The your-turn answer is not said in the narration. Counts of 3, 5, 7 and 8 match the image.\"}\n}",
+    "metrics": {
+      "fk_grade": 0.2,
+      "reading_ease": 101.15,
+      "gunning_fog": 2.93,
+      "dale_chall": 0.96,
+      "spache": 1.52,
+      "pct_unfamiliar": 4.8,
+      "words": 62,
+      "sentences": 16,
+      "avg_sentence_len": 3.88,
+      "max_sentence_len": 6,
+      "pct_3plus_syllable": 8.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'Match them up. 2 strawberries have no partner' without showing how; the math is correct (5-3=2) but is not shown on the page.",
+        "Does not walk through problem 3 or write the answers for problems 2 and 3, so it only partly covers the page."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\n  \"concept\": \"Count two lines, then say which has more\",\n  \"strategy\": \"count each line, write the number in the box, then fill in '___ is more than ___'\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"3\",\n  \"scenes\": [\n    {\"visual\": \"a top row of 3 raspberries above a bottom row of 5 strawberries, with two empty boxes at the right and the sentence '__ is more than __' below\", \"on_screen_text\": \"Which has more?\", \"narration\": \"Look at these two lines. Which line has more? Let's count and see!\"},\n    {\"visual\": \"a bouncing dot touches each of the 3 raspberries in turn; the top box fills with 3\", \"on_screen_text\": \"1, 2, 3\", \"narration\": \"Count the raspberries. 1, 2, 3. Write 3 in the box.\"},\n    {\"visual\": \"a bouncing dot touches each of the 5 strawberries in turn; the bottom box fills with 5\", \"on_screen_text\": \"1, 2, 3, 4, 5\", \"narration\": \"Now count the strawberries. 1, 2, 3, 4, 5. Write 5 in the box.\"},\n    {\"visual\": \"the blanks fill in: 5 on the first blank, 3 on the second; the 5 strawberries glow\", \"on_screen_text\": \"5 is more than 3\", \"narration\": \"Now fill in the blanks. 5 is more than 3. The strawberry line has more!\"},\n    {\"visual\": \"a top row of 8 blue whales above a bottom row of 10 gray seals, with two empty boxes at the right and the sentence '__ is more than __' below\", \"on_screen_text\": \"\", \"narration\": \"Other lines work the same way. Your turn! Count the whales. Count the seals. Which line has more?\"}\n  ],\n  \"check_question\": \"Count the whales and the seals. Which line has more?\",\n  \"answer\": \"10 is more than 8 (10 gray seals, 8 blue whales)\",\n  \"self_check\": {\"all_numbers_match_page\": true, \"all_math_true\": true, \"longest_sentence_words\": 7, \"notes\": \"Removed the matching-up step because the page does not show it. Taught problem 1 fully using counting, boxes and the page's sentence frame. Problem 3 is the your-turn, so its answer is not given; problem 2 (pandas 7, cats 8) is only mentioned as working the same way. Counts of 3, 5, 8 and 10 match the page reading; the whale and seal counts were less certain but counted twice.\"}\n}",
+    "metrics": {
+      "fk_grade": -1.0,
+      "reading_ease": 109.31,
+      "gunning_fog": 2.89,
+      "dale_chall": 0.43,
+      "spache": 1.28,
+      "pct_unfamiliar": 1.4,
+      "words": 71,
+      "sentences": 17,
+      "avg_sentence_len": 4.18,
+      "max_sentence_len": 6,
+      "pct_3plus_syllable": 4.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

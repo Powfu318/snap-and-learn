@@ -1,0 +1,216 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B0",
+      "cand_2": "SL",
+      "cand_3": "S",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Never says the total is 8 for the soccer balls or 7 for the strawberries, so the whole number in the top box is missing",
+          "The fingernail question gives 'You have 8 fingernails' but the child is not guided to the answer of 3 clearly"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written as a teacher overview with headings and adult words (subitizing, decomposition, foundational concepts), not narration a child could follow",
+          "Says 'Students paint nail polish', which is not spoken to the child",
+          "Says 'Number Bonds with 5-Groups' and 'Problems 1 minus 4', which would be read aloud wrongly"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Never says the total is 8 for the soccer balls or 7 for the strawberries, so the whole number in the top box is missing",
+          "The fingernail question gives 'You have 8 fingernails' but the child is not guided to the answer of 3 clearly"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the butterflies 'flowers'",
+          "Says to fill in 'how many you circled (5)' and 'how many are left over' but never mentions the totals of 8, 6, 7 and 9",
+          "Talks to the parent ('Your 6-Year-Old'), not the child",
+          "Says 'Problems 1 minus 4' and 'Problems 5 minus 6'",
+          "Says the 'nail polish' shows which hand has 5 and 3, which is loosely worded; the 8 total is described as 'maybe' 5 on the left hand"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Never states the whole numbers (8 soccer balls, 7 strawberries), so the bond is incomplete",
+          "'5 is one part. 3 is another part' omits that together they make 8"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written in teacher/adult language (overview, subitizing, decomposition), not suited to a child",
+          "Spoken symbols like 'Problems 1 minus 4' and '---' would be confusing",
+          "Says 'paint 5, leaving 3', but the page has 8 fingernails painted, split as 5 and 3 (misdescribed)"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Calls the butterflies 'flowers'",
+          "Does not give the correct totals or parts for problems 1-4",
+          "Says 'Problems 1 minus 4' which is wrong when read aloud",
+          "Says 'Maybe 5 fingernails on the left hand', hedging on a fixed fact",
+          "Addresses the parent, not the child"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Never states the whole numbers (8 soccer balls, 7 strawberries), so the bond is incomplete",
+          "'5 is one part. 3 is another part' omits that together they make 8"
+        ]
+      }
+    },
+    {
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written in adult/teacher language (\"subitizing\", \"decomposition\", \"Overview\", \"Students\") that a child cannot follow when heard aloud",
+          "Reads out formatting like \"minus\" and \"---\" as if spoken, so \"Problems 1 minus 4\" is misleading",
+          "Says nail polish is painted on 5 and 3 as if it were a count of 8 fingernails, but one hand is 5 and the number is shown across both hands; slightly muddled but not wrong",
+          "Does not mention that the whole is written in the top box, so the child cannot tell which number goes where"
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says \"5 soccer balls in a group and 3 more\" but never states the total of 8, so the whole is missing",
+          "Final prompt \"You have 8 fingernails\" is slightly loose, since the page asks the child to paint 8 fingernails from left to right"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says \"5 soccer balls in a group and 3 more\" but never states the total of 8, so the whole is missing",
+          "Final prompt \"You have 8 fingernails\" is slightly loose, since the page asks the child to paint 8 fingernails from left to right"
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the butterflies \"flowers\" \u2013 the page shows butterflies",
+          "Addressed to a parent (\"Let Me Explain This Page to Your 6-Year-Old\"), not to the child",
+          "Says \"Circle the 5 that go together... show how many you circled (5)\" but the 5 is already printed in the bond, so this is misleading",
+          "Says the numbers are \"how many are left over\" without giving the totals of 8, 6, 7 and 9",
+          "Says \"Maybe 5 fingernails on the left hand have polish\" and then \"3 on the right hand\" - the page says to polish the number shown from left to right, with one hand as 5, which is fine, but 'maybe' makes it vague",
+          "Reads out \"minus\" and \"---\" as formatting"
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Never says the total is 8 for the soccer balls or 7 for the strawberries, so the whole number in the top box is missing",
+        "The fingernail question gives 'You have 8 fingernails' but the child is not guided to the answer of 3 clearly"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Written in adult/teacher language (\"subitizing\", \"decomposition\", \"Overview\", \"Students\") that a child cannot follow when heard aloud",
+        "Reads out formatting like \"minus\" and \"---\" as if spoken, so \"Problems 1 minus 4\" is misleading",
+        "Says nail polish is painted on 5 and 3 as if it were a count of 8 fingernails, but one hand is 5 and the number is shown across both hands; slightly muddled but not wrong",
+        "Does not mention that the whole is written in the top box, so the child cannot tell which number goes where"
+      ]
+    },
+    "SL": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Never says the total is 8 for the soccer balls or 7 for the strawberries, so the whole number in the top box is missing",
+        "The fingernail question gives 'You have 8 fingernails' but the child is not guided to the answer of 3 clearly"
+      ]
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 2.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the butterflies \"flowers\" \u2013 the page shows butterflies",
+        "Addressed to a parent (\"Let Me Explain This Page to Your 6-Year-Old\"), not to the child",
+        "Says \"Circle the 5 that go together... show how many you circled (5)\" but the 5 is already printed in the bond, so this is misleading",
+        "Says the numbers are \"how many are left over\" without giving the totals of 8, 6, 7 and 9",
+        "Says \"Maybe 5 fingernails on the left hand have polish\" and then \"3 on the right hand\" - the page says to polish the number shown from left to right, with one hand as 5, which is fine, but 'maybe' makes it vague",
+        "Reads out \"minus\" and \"---\" as formatting"
+      ]
+    }
+  }
+}

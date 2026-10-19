@@ -1,0 +1,32 @@
+# Number Bonds Lesson - NYS Common Core Mathematics
+
+## Overview
+This page teaches students how to **decompose numbers into parts using number bonds** and **5-groups** (a visual strategy grouping objects in sets of 5).
+
+## Key Concept
+**Number Bond**: A diagram showing how a whole number breaks down into two or more parts.
+
+The example at the top shows:
+- **6 total** (the whole) = **5** (one part shown with 5 dots) + **1** (another part shown with 1 dot)
+- This demonstrates that 5 + 1 = 6
+
+## Problems 7-12
+Each problem shows:
+- **Dots grouped in 5-groups** (representing the "5" structure)
+- **Additional loose dots** (representing the remainder)
+- **Empty boxes** for students to fill in the number bond
+
+### Example Problem 7:
+- 5 dots in top group + 1 dot below = **6 total**
+- Students would fill in: 5 and 1
+
+### Problem 11 (More Complex):
+- 5 dots in top group + 5 dots in second group + 4 dots = **14 total**
+- Students decompose: 5 + 5 + 4
+
+## Learning Goal
+Students learn to:
+✓ Recognize quantities using 5-groups
+✓ Break apart numbers into component parts
+✓ Understand part-whole relationships
+✓ Build foundation for addition and subtraction

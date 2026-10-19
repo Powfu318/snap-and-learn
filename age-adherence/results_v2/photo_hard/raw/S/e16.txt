@@ -1,0 +1,8 @@
+{"concept": "Equal means the same amount", "scenes": [
+{"visual": "Three dominoes on a table, the middle one glowing", "narration": "Look at these dominoes! Let's find the one with the same on both sides."},
+{"visual": "Left side of the middle domino: 4 dots, counted one by one", "narration": "This side has 4 dots. Let's count. 1, 2, 3, 4."},
+{"visual": "Right side of the same domino: 4 dots, counted one by one", "narration": "This side has 4 dots too. 1, 2, 3, 4."},
+{"visual": "Two matching rows of 4 dots lined up, then an equal sign appears between them", "narration": "Both sides are the same. The same amount means equal. We use this sign: equals."},
+{"visual": "The domino gets shaded in, and 4 = 4 appears under it", "narration": "Let's shade this domino. Now we write 4 equals 4. That is a true number sentence!"},
+{"visual": "A domino with 4 dots on each side, question mark between the sides", "narration": "Your turn! This domino has 4 dots and 4 dots. Are both sides equal?"}
+], "check_question": "A domino has 4 dots on one side and 4 dots on the other. Are the sides equal?", "answer": "Yes, 4 equals 4"}

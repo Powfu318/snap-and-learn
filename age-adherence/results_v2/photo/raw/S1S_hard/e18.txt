@@ -1,0 +1,7 @@
+{"concept": "Make a 10 first, then add the rest", "scenes": [
+{"visual": "Bill walks out of a store with a bag of fruit", "narration": "Bill went to the store. He bought some fruit."},
+{"visual": "1 apple circle, 9 tomato circles, and 6 pear circles appear in rows", "narration": "He got 1 apple, 9 tomatoes, and 6 pears. Let's draw a dot for each one."},
+{"visual": "A big loop circles the 1 apple dot and the 9 tomato dots. Text: 1 + 9 = 10", "narration": "Look! The apple and the tomatoes make a group of 10. 1 plus 9 equals 10."},
+{"visual": "The loop turns into a big 10, with 6 pear dots beside it. Text: 10 + 6 = 16", "narration": "Now we have 10 and 6 more pears. 10 plus 6 equals 16. Bill bought 16 pieces of fruit!"},
+{"visual": "Maria with 4 dolls, 7 balls, and 3 games in three groups", "narration": "Your turn! Maria got 4 dolls, 7 balls, and 3 games. Which two groups make 10?"}
+], "check_question": "Maria has 4 dolls, 7 balls, and 3 games. Which two groups make 10?", "answer": "7 balls and 3 games"}

@@ -1,0 +1,96 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making groups equal with the equals sign\",\n  \"scenes\": [\n    {\n      \"visual\": \"A basket with 3 bananas on the left, an empty basket on the right\",\n      \"narration\": \"Look at these two baskets. One has 3 bananas. One is empty. Are they equal? No!\"\n    },\n    {\n      \"visual\": \"The right basket now shows 3 bananas drawn in it\",\n      \"narration\": \"Now we draw 3 bananas in the empty basket. Now both baskets have 3.\"\n    },\n    {\n      \"visual\": \"Both baskets with 3 bananas each, equals sign between them\",\n      \"narration\": \"When both sides are the same, we write equals. 3 equals 3.\"\n    },\n    {\n      \"visual\": \"First domino pair: 4 dots and 5 dots shown separately\",\n      \"narration\": \"Look at this domino. Left side has 4 dots. Right side has 5 dots. Not equal.\"\n    },\n    {\n      \"visual\": \"Second domino pair: 4 dots on both sides\",\n      \"narration\": \"This domino has 4 dots on each side. They match! 4 equals 4.\"\n    },\n    {\n      \"visual\": \"Third domino pair: 2 dots and 5 dots shown\",\n      \"narration\": \"Your turn! Count these dots. Left is 2. Right is 5. Are they equal?\"\n    }\n  ],\n  \"check_question\": \"Are 2 dots and 5 dots equal?\",\n  \"answer\": \"No, they are not equal.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.8,
+      "reading_ease": 108.7,
+      "gunning_fog": 2.0,
+      "dale_chall": 0.57,
+      "spache": 1.34,
+      "pct_unfamiliar": 2.4,
+      "words": 85,
+      "sentences": 21,
+      "avg_sentence_len": 4.05,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says the first basket has 3 bananas; the page shows 3 oranges and 2 bananas (5 fruits).",
+        "Says to draw 3 bananas in the empty basket and that both baskets then have 3; the correct total is 5 fruits, so 5 should be drawn.",
+        "Says the equal sentence is 3 equals 3; it should be 5 = 5.",
+        "First domino described as 4 dots on the left and 5 on the right; the page shows a blank left side with 4 dots and a right side with 6 dots (4 + 6 = 10).",
+        "Says the second domino is 4 and 4 so 4 equals 4; each side is 4, but the total is 4 + 4 = 8, and the point is that the equal dominoes are 4 + 4 and 2 + 6, so 4 + 4 = 2 + 6.",
+        "Third domino described as left 2, right 5; the right side actually has 6 dots (2 + 6 = 8), and it is equal to the second domino.",
+        "Never compares dominoes by their totals, so the key idea of pairing equivalent expressions is missed."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Number sentences that are equal\",\n  \"scenes\": [\n    {\n      \"visual\": \"Left basket with 3 oranges and 2 bananas, right basket empty\",\n      \"narration\": \"Look! The left basket has 3 oranges and 2 bananas. That is 5 fruits. The right basket is empty.\"\n    },\n    {\n      \"visual\": \"Right basket now shows 5 fruits drawn in it\",\n      \"narration\": \"We draw 5 fruits in the right basket. Now both baskets have 5 fruits!\"\n    },\n    {\n      \"visual\": \"Both baskets with 5 fruits each, equals sign between them\",\n      \"narration\": \"Both sides are the same. We write 5 equals 5.\"\n    },\n    {\n      \"visual\": \"First domino: blank left side, 4 dots, right side 6 dots\",\n      \"narration\": \"Look at this domino. We draw 4 dots on the left. The right side has 6 dots. 4 plus 6 makes 10.\"\n    },\n    {\n      \"visual\": \"Second domino: left side 4 dots, right side 4 dots\",\n      \"narration\": \"This domino has 4 dots and 4 dots. 4 plus 4 makes 8.\"\n    },\n    {\n      \"visual\": \"Third domino: left side 2 dots, right side 6 dots\",\n      \"narration\": \"This domino has 2 dots and 6 dots. 2 plus 6 makes 8. It equals 4 plus 4!\"\n    }\n  ],\n  \"check_question\": \"Does 4 plus 4 equal 2 plus 6?\",\n  \"answer\": \"Yes!\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.69,
+      "gunning_fog": 2.4,
+      "dale_chall": 5.07,
+      "spache": 1.94,
+      "pct_unfamiliar": 7.3,
+      "words": 96,
+      "sentences": 17,
+      "avg_sentence_len": 5.65,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'We draw 4 dots on the left' for the first domino, but the 4 dots are already printed on the page. Children are not asked to draw them.",
+        "Omits the shading step: the child should shade the two equal dominoes (4+4 and 2+6), and the narration never says this.",
+        "Does not say which dominoes are equal, and the closing 'It equals 4 plus 4!' is vague. The full sentence 4 + 4 = 2 + 6 is never stated.",
+        "Says 'Look at this domino' without saying which one, which could confuse a child listening."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Number sentences that are equal\",\n  \"scenes\": [\n    {\n      \"visual\": \"Left basket with 3 oranges and 2 bananas, right basket empty\",\n      \"narration\": \"Look! The left basket has 3 oranges and 2 bananas. That is 5 fruits. The right basket is empty.\"\n    },\n    {\n      \"visual\": \"Child draws 5 fruits in the right basket\",\n      \"narration\": \"You draw 5 fruits in the right basket. Now both baskets have 5 fruits!\"\n    },\n    {\n      \"visual\": \"Both baskets with 5 fruits each, equals sign between them\",\n      \"narration\": \"Both sides are the same. We write 5 equals 5. They match!\"\n    },\n    {\n      \"visual\": \"Three dominoes shown: first shows 4 plus 6, second shows 4 plus 4, third shows 2 plus 6\",\n      \"narration\": \"Now look at the dominoes. The first one has 4 plus 6. That equals 10.\"\n    },\n    {\n      \"visual\": \"Second and third dominoes are shaded; both show 8 dots total\",\n      \"narration\": \"Shade the second domino. It has 4 plus 4. That equals 8. Now shade the third domino. It has 2 plus 6. That also equals 8!\"\n    },\n    {\n      \"visual\": \"Second and third dominoes highlighted side by side with equals sign\",\n      \"narration\": \"These two are equal! 4 plus 4 equals 2 plus 6. They both make 8.\"\n    }\n  ],\n  \"check_question\": \"Which two dominoes are equal?\",\n  \"answer\": \"4 plus 4 and 2 plus 6\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.4,
+      "gunning_fog": 2.12,
+      "dale_chall": 5.13,
+      "spache": 1.89,
+      "pct_unfamiliar": 7.9,
+      "words": 101,
+      "sentences": 21,
+      "avg_sentence_len": 4.81,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

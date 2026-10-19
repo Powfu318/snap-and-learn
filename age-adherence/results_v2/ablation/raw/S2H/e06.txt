@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Break apart 6 into two parts",
+  "strategy": "number bond to show how 6 breaks into two smaller numbers",
+  "problem_taught": "1",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "6 cornstalks: 5 in a group on the left, 1 in a group on the right",
+      "on_screen_text": "6 cornstalks",
+      "narration": "Look! There are 6 cornstalks. 5 are in the first row."
+    },
+    {
+      "visual": "6 cornstalks: 5 in a group on the left, 1 in a group on the right, with the 1 highlighted",
+      "on_screen_text": "",
+      "narration": "And 1 cornstalk is in the second row. How do we break apart 6?"
+    },
+    {
+      "visual": "A number bond with 6 in the top circle, two empty circles below connected by lines",
+      "on_screen_text": "6",
+      "narration": "We use a number bond. The top shows 6, the whole. Now we put the parts below."
+    },
+    {
+      "visual": "A number bond with 6 at top, 5 in the bottom left circle, 1 in the bottom right circle",
+      "on_screen_text": "6 = 5 + 1",
+      "narration": "5 goes here. 1 goes here. So 6 equals 5 plus 1."
+    },
+    {
+      "visual": "6 cars: 2 dark blue cars and 4 orange cars in a row",
+      "on_screen_text": "6 cars",
+      "narration": "Your turn! There are 6 cars. 2 are big. 4 are small. Break apart 6!"
+    }
+  ],
+  "check_question": "6 cars: 2 big and 4 small. Write: 6 is ___ and ___. Then 6 = ___ + ___",
+  "answer": "6 is 2 and 4. Then 6 = 2 + 4",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "All counts verified against page reading. Problem 1 taught fully with number bond and number sentence. Problem 2 as your-turn. Sentences simple and concrete for kindergarten. Math facts correct: 5 + 1 = 6 and 2 + 4 = 6."
+  }
+}
+```

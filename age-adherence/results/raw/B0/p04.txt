@@ -1,0 +1,11 @@
+This page is a kindergarten math lesson (Unit 6, Lesson 4) called "Ways to Make 5." The learning goal is for students to split a number into two parts in more than one way and write each split as an equation.
+
+Here is what each part shows:
+
+- Ten-frame (left): a row of five boxes holding 2 yellow counters and 3 red counters. It shows 5 as 2 yellow plus 3 red.
+- Part-part-whole diagram (right): the top circle is the whole, 5. The two circles below are the parts. One part is 2, and the other is a "?" the student has to find. Since 2 + 3 = 5, the answer is 3.
+- Sentence: "2 yellow and ___ red make 5." The answer is 3.
+- Equation: "5 = 2 + ___." The answer is again 3.
+- Challenge: "Find another way to make 5: 5 = ___ + ___." Any pair that adds to 5 works, such as 1 + 4, 4 + 1, 0 + 5, or 5 + 0. Students can check their pair by drawing it on the ten-frame.
+
+The main idea is that 5 can be broken into different pairs, and writing each pair as an equation shows that the two parts always add back to the whole.

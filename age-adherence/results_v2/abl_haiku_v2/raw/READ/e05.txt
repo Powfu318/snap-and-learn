@@ -1,0 +1,70 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Model composition and decomposition of numbers to 5 using actions, objects, and drawings",
+  "page_type": "homework",
+  "grade": "K",
+  "main_idea": "Students draw fish by type in circles and use squares to represent quantities, then write number sentences showing composition and decomposition.",
+  "strategy": "Composition and decomposition using part-whole models with circles and symbolic representations with squares",
+  "math_words": ["compose", "decompose", "part", "whole", "and", "make"],
+  "problems": [
+    {
+      "id": "Problem 1",
+      "instruction": "Draw the blue fish in the first circle on top. Draw the orange fish in the next circle on top. Draw all the fish in the bottom circle.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "fishbowl with blue fish and colorful plants",
+          "count": 1,
+          "arrangement": "top image showing 1 blue fish"
+        },
+        {
+          "name": "fishbowl with orange fish",
+          "count": 2,
+          "arrangement": "bottom image showing 2 orange fish"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count blue fish: 1. Count orange fish: 2. Total fish: 1 + 2 = 3. Draw 1 blue fish in first circle, 1 orange fish in second circle, 3 fish in bottom circle.",
+      "answer": "1 blue fish, 2 orange fish, 3 total fish"
+    },
+    {
+      "id": "Number sentence 1",
+      "instruction": "Fill in the boxes to show: ___ and ___ make ___",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "From the fishbowls: 1 and 2 make 3",
+      "answer": "1 and 2 make 3"
+    },
+    {
+      "id": "Problem 2",
+      "instruction": "Draw a square for each fish in the top circle. Draw a square for each goldfish in the bottom circle. In the last circle on the bottom, draw a square for each spiny fish.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "fishbowl with orange goldfish and spiny fish",
+          "count": 6,
+          "arrangement": "3 orange goldfish and 2 spiny fish (total 5 visible)"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count orange goldfish: 3. Count spiny fish: 2. Draw 3 squares in top circle for goldfish, 2 squares in bottom-left circle for spiny fish.",
+      "answer": "3 squares for goldfish, 2 squares for spiny fish"
+    },
+    {
+      "id": "Number sentence 2",
+      "instruction": "Fill in the boxes to show: ___ and ___ make ___",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": [],
+      "solution_steps": "From the second fishbowl: 3 and 2 make 5",
+      "answer": "3 and 2 make 5"
+    }
+  ],
+  "uncertain": [
+    "The exact number of orange fish in the second fishbowl image - appears to be 2 but could verify by closer inspection",
+    "Whether the spiny fish are meant to be counted as a distinct type or category in the composition problem"
+  ]
+}
+```

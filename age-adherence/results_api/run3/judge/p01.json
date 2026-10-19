@@ -1,0 +1,193 @@
+{
+  "keys": [
+    {
+      "cand_1": "SL",
+      "cand_2": "B1",
+      "cand_3": "B0",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Addressed to a parent ('your 6-year-old') rather than to the child",
+          "Treats the page as a unit overview and never explains the page's actual math: 4 dots plus 6 more make 10, and 10 = 8 + 2",
+          "The '2 plus 2' idea for the 4 yellow circles is not what the page shows"
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes the ten-frame as a '5-box frame'; it has 10 boxes",
+          "Never says that 6 more make 10",
+          "Written for teachers, with a table and jargon, not for a child to hear"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "The 'your turn' question says 'This ten-frame has 6 circles', but the page's frame has 4 circles, which is confusing",
+          "Never answers its own first question (6 empty spaces)",
+          "'8 fingers here, 2 fingers there' is not clearly shown on the page; the hands show 5 and 5"
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Opens with adult-facing framing ('how to explain Unit 8 to your 6-year-old'), so the child is not addressed directly.",
+          "Calls the 4 yellow circles '2 plus 2', which is true but is not what the page shows (4 filled, 6 empty). The page's 10 = 8 + 2 is never mentioned."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Says the ten-frame is a '5-box frame'. It is a ten-frame with 10 boxes, 4 filled and 6 empty.",
+          "Never states that 6 more make 10 or that the hands show 10 fingers.",
+          "Written as a teacher or adult summary with a table-style layout, not narration for a child."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says '8 fingers here. 2 fingers there' while pointing at the two hands. Each hand has only 5 fingers, so this teaches the wrong picture of 8 + 2.",
+          "Asks how many empty spaces are left but never gives the answer, 6."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Addresses a parent ('explain to your 6-year-old') rather than the child.",
+          "Calls the 4 yellow circles '2 plus 2', which is true but does not match the page's point that 6 more make 10.",
+          "Never says that 6 more dots fill the ten-frame, and never mentions 10 = 8 + 2."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Asks how many empty spaces are left but never gives the answer of 6.",
+          "The final question ('This ten-frame has 6 circles. How many empty spaces make 10?') is confusingly worded."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes the ten-frame as a '5-box frame'; it has 10 boxes.",
+          "Never says that 6 more make 10 or that there are 10 fingers.",
+          "Is written as a teacher-facing outline with a table, not as narration a child could follow."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 3.33,
+      "focus": 2.33,
+      "engagement": 2.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Addressed to a parent ('your 6-year-old') rather than to the child",
+        "Treats the page as a unit overview and never explains the page's actual math: 4 dots plus 6 more make 10, and 10 = 8 + 2",
+        "The '2 plus 2' idea for the 4 yellow circles is not what the page shows"
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Describes the ten-frame as a '5-box frame'; it has 10 boxes",
+        "Never says that 6 more make 10",
+        "Written for teachers, with a table and jargon, not for a child to hear"
+      ]
+    },
+    "S": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "The 'your turn' question says 'This ten-frame has 6 circles', but the page's frame has 4 circles, which is confusing",
+        "Never answers its own first question (6 empty spaces)",
+        "'8 fingers here, 2 fingers there' is not clearly shown on the page; the hands show 5 and 5"
+      ]
+    }
+  }
+}

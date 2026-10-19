@@ -1,0 +1,33 @@
+# Make a Ten to Add - Explanation
+
+## What This Lesson Teaches
+
+This page teaches students a **mental math strategy** for adding numbers within 20 by:
+1. **Making a ten** (filling a ten-frame)
+2. **Decomposing** (breaking apart) one addend
+3. **Adding the remaining ones**
+
+---
+
+## Example: 8 + 5 = ?
+
+### Step 1: Start with what you have
+- 8 yellow counters (shown in the left ten-frame)
+- 5 red counters (shown in the left ten-frame)
+
+### Step 2: Make a ten
+- Move **2 red counters** from the 5 to complete the ten-frame with 8
+- Now: **8 + 2 = 10** ✓
+
+### Step 3: Add the remaining ones
+- After moving 2, there are **3 red counters left**
+- Add: **10 + 3 = 13**
+
+### Step 4: Final Answer
+**8 + 5 = 13**
+
+---
+
+## Why This Strategy Works
+
+By breaking down 5 into 2 + 3, students create a "friendly" ten, which is easier to count from than 8 + 5. This builds number sense and mental math skills for quick calculation.

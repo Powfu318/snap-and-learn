@@ -1,0 +1,11 @@
+Key facts for this page: 3 tens; 4 ones; the number is 34
+
+Candidates:
+[cand_1]
+This page is about counting with tens and ones. . The tall blue sticks are tens. Each tall stick is made of 10 little squares, so it counts as 10. Look at the picture: there are 3 tall sticks, so that is 3 tens. Count them as 10, 20, 30. . The small yellow squares are ones. Each small square is 1 one. There are 4 yellow squares, so that is 4 ones. . Put them together: 3 tens and 4 ones make 34. . So the number on the page is 34. The blanks ask you to fill in how many tens and ones there are: 3 tens and 4 ones. Then you write the number, which is 34. . A fun way to remember it: the tens are the bundles of 10, and the ones are the single pieces left over.
+
+[cand_2]
+Look at these blocks! Let's find the number they make. Each tall stick is 1 ten. A ten is 10 little squares stuck together. Count the tall sticks. 1 ten, 2 tens, 3 tens. Good counting! Each small cube is 1 one. Count them: 1, 2, 3, 4. Those are 4 ones! 3 tens and 4 ones make 34. The 3 means tens. The 4 means ones. Your turn! Look at 3 tens and 4 ones. What number is it? Tap it! 3 tens and 4 ones. Tap the number: 34, 43, or 37?
+
+[cand_3]
+This page teaches place value: the two digits of a two-digit number tell you how many tens and how many ones it has. . The picture shows: 3 tall sticks. Each stick is a bundle of 10 ones, so 3 sticks equals 3 tens (30). 4 small cubes. Each cube is 1 one, so 4 cubes equals 4 ones. . So there are 3 tens and 4 ones, which makes the number 34. . To fill in the blanks: tens: 3. ones: 4. The number is 34. . The key idea is that the digit on the left stands for tens and the digit on the right stands for ones. In 34, the 3 is worth 30 and the 4 is worth 4.

@@ -1,0 +1,8 @@
+{"concept": "10 ones make a new ten", "scenes": [
+ {"visual": "Number sentence 36 + 8 with a place value chart beside it", "narration": "Look! Here is 36 plus 8. Let's solve it with place value disks."},
+ {"visual": "3 ten disks and 6 one disks, then 8 more one disks slide in", "narration": "36 is 3 tens and 6 ones. Now we add 8 more ones."},
+ {"visual": "6 ones and 8 ones counted to 14. 10 of the ones circle and turn into 1 ten disk that hops to the tens place", "narration": "6 ones and 8 ones make 14 ones. Count 10 ones. They make 1 new ten!"},
+ {"visual": "Chart now shows 4 tens and 4 ones", "narration": "Now count the tens. 3 tens plus 1 new ten is 4 tens. We have 4 ones left."},
+ {"visual": "36 + 8 = 44 appears, 44 sparkles", "narration": "4 tens and 4 ones is 44. So 36 plus 8 equals 44!"},
+ {"visual": "3 ten disks and 5 one disks, then 6 more one disks", "narration": "Your turn! 35 plus 6. Make a new ten. How many?"}
+], "check_question": "What is 35 plus 6?", "answer": "41"}

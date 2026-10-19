@@ -1,0 +1,58 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Tens and ones make numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"3 tall blue sticks (tens) and 4 small yellow squares (ones)\",\n      \"narration\": \"Look at these sticks and squares! Each tall stick is 1 ten. Each small square is 1 one.\"\n    },\n    {\n      \"visual\": \"Point to the 3 blue sticks one by one\",\n      \"narration\": \"Let's count the tens. 1 ten, 2 tens, 3 tens. That's 30!\"\n    },\n    {\n      \"visual\": \"Point to the 4 yellow squares one by one\",\n      \"narration\": \"Now count the ones. 1 one, 2 ones, 3 ones, 4 ones. That's 4!\"\n    },\n    {\n      \"visual\": \"Show 3 tens and 4 ones together, then show the number 34\",\n      \"narration\": \"3 tens plus 4 ones equals 34. The number is 34!\"\n    },\n    {\n      \"visual\": \"2 blue sticks and 5 yellow squares appear\",\n      \"narration\": \"Your turn! Here are 2 tens and 5 ones. What number is that?\"\n    }\n  ],\n  \"check_question\": \"2 tens and 5 ones. What is the number?\",\n  \"answer\": \"25\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.5,
+      "reading_ease": 115.94,
+      "gunning_fog": 2.48,
+      "dale_chall": 0.47,
+      "spache": 1.37,
+      "pct_unfamiliar": 1.5,
+      "words": 68,
+      "sentences": 14,
+      "avg_sentence_len": 4.86,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "errors": [
+        "Calls the small cubes 'squares' while the page calls them 'small cubes' (minor wording mismatch, not a math error)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Tens and ones make numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"3 tall blue sticks (tens) and 4 small yellow cubes (ones)\",\n      \"narration\": \"Look at these sticks and cubes! Each tall stick is 1 ten. Each small cube is 1 one.\"\n    },\n    {\n      \"visual\": \"Point to the 3 blue sticks one by one\",\n      \"narration\": \"Let's count the tens. 1 ten, 2 tens, 3 tens. That's 30!\"\n    },\n    {\n      \"visual\": \"Point to the 4 yellow cubes one by one\",\n      \"narration\": \"Now count the ones. 1 one, 2 ones, 3 ones, 4 ones. That's 4!\"\n    },\n    {\n      \"visual\": \"Show 3 tens and 4 ones together, then show the number 34\",\n      \"narration\": \"3 tens plus 4 ones equals 34. The number is 34!\"\n    },\n    {\n      \"visual\": \"2 blue sticks and 5 yellow cubes appear on screen\",\n      \"narration\": \"Your turn! Here are 2 tens and 5 ones. What number do they make?\"\n    }\n  ],\n  \"check_question\": \"2 tens and 5 ones. What is the number?\",\n  \"answer\": \"25\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.4,
+      "reading_ease": 115.84,
+      "gunning_fog": 2.52,
+      "dale_chall": 0.7,
+      "spache": 1.49,
+      "pct_unfamiliar": 2.9,
+      "words": 69,
+      "sentences": 14,
+      "avg_sentence_len": 4.93,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "errors": []
+    },
+    "kept": true
+  }
+]

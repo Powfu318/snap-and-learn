@@ -1,0 +1,62 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Add with tens and ones. 10 ones make 1 new ten.\",\n  \"strategy\": \"place value chart: add the ones, make a new ten from 10 ones, then add the tens\",\n  \"problem_taught\": \"3\",\n  \"your_turn_problem\": \"4\",\n  \"scenes\": [\n    {\n      \"visual\": \"A brother figure with 49 crayon icons and Melissa with 36 more crayon icons, shown as two groups.\",\n      \"on_screen_text\": \"49 + 36\",\n      \"narration\": \"Melissa's brother has 49 crayons. Melissa has 36 more! How many does Melissa have? Let's add 49 and 36.\"\n    },\n    {\n      \"visual\": \"A place value chart with a Tens side and a Ones side. 49 is shown as 4 tens rods and 9 ones cubes. 36 is shown as 3 tens rods and 6 ones cubes.\",\n      \"on_screen_text\": \"tens | ones\",\n      \"narration\": \"This is a place value chart. Tens are rods. Ones are little cubes. We start with the ones.\"\n    },\n    {\n      \"visual\": \"9 ones cubes and 6 ones cubes move together to make 15 cubes. 10 of them slide together and turn into 1 new tens rod. 5 cubes stay in the ones side.\",\n      \"on_screen_text\": \"9 + 6 = 15 ones\",\n      \"narration\": \"9 plus 6 equals 15 ones. 10 ones make 1 new ten! Now 5 ones are left.\"\n    },\n    {\n      \"visual\": \"In the tens side: 4 rods, 3 rods and 1 new rod, counted one by one up to 8 rods. 5 cubes in the ones side. The number 85 appears.\",\n      \"on_screen_text\": \"4 + 3 + 1 = 8 tens, 8 tens 5 ones = 85\",\n      \"narration\": \"Now the tens. 4 tens plus 3 tens plus 1 new ten equals 8 tens. 8 tens and 5 ones is 85. Melissa has 85 crayons!\"\n    },\n    {\n      \"visual\": \"A birthday cake with 67 candle icons and a box with 26 candle icons, beside an empty place value chart.\",\n      \"on_screen_text\": \"67 + 26\",\n      \"narration\": \"Your turn! 67 candles are on the cake. 26 are in the box. How many candles in all? Look for a new ten!\"\n    }\n  ],\n  \"check_question\": \"67 + 26. How many candles were there in all?\",\n  \"answer\": \"93 candles\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 11,\n    \"notes\": \"49 + 36: 9 + 6 = 15, 4 + 3 + 1 = 8 tens, 85. Problem 3 says 36 more than 49, so we add. The page has no pictures, so the visuals are made up from the page's numbers and objects. Your-turn answer (93) is not said in the narration.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 5.42,
+      "spache": 2.08,
+      "pct_unfamiliar": 9.7,
+      "words": 103,
+      "sentences": 20,
+      "avg_sentence_len": 5.15,
+      "max_sentence_len": 12,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'This is a place value chart. Tens are rods. Ones are little cubes.' but the page shows no chart, rods or cubes, so it describes things that are not on the page.",
+        "Only problem 3 is solved. Problem 4 is posed as 'your turn' with no answer, and problem 5 is skipped, so the page is only partly covered."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\n  \"concept\": \"Add with tens and ones. 10 ones make 1 new ten.\",\n  \"strategy\": \"place value chart: add the ones, make a new ten from 10 ones, then add the tens\",\n  \"problem_taught\": \"3\",\n  \"your_turn_problem\": \"4\",\n  \"scenes\": [\n    {\n      \"visual\": \"1 crayon icon on the left with the number 49 beside it, and 1 crayon icon on the right with the number 36 beside it. A question mark floats above.\",\n      \"on_screen_text\": \"49  36  ?\",\n      \"narration\": \"Her brother has 49 crayons. Melissa has 36 more crayons than her brother. How many crayons does Melissa have?\"\n    },\n    {\n      \"visual\": \"An empty place value chart is drawn with 2 columns, tens and ones. The number 49 is written with 4 in tens and 9 in ones. The number 36 is written under it with 3 in tens and 6 in ones.\",\n      \"on_screen_text\": \"tens | ones\",\n      \"narration\": \"More means we add 49 and 36. The page says to use a place value chart. It has a tens side and a ones side.\"\n    },\n    {\n      \"visual\": \"In the ones column, 9 and 6 slide together and show 15. A small 1 moves from the ones column to the top of the tens column. A 5 stays in the ones column.\",\n      \"on_screen_text\": \"9 + 6 = 15 ones\",\n      \"narration\": \"Ones first. 9 plus 6 equals 15 ones. 10 ones make 1 new ten. 5 ones stay.\"\n    },\n    {\n      \"visual\": \"In the tens column, 4, 3 and the new 1 glow one at a time and add up to 8. The chart now shows 8 in tens and 5 in ones. The number 85 appears next to 1 crayon icon.\",\n      \"on_screen_text\": \"4 + 3 + 1 = 8 tens, 85\",\n      \"narration\": \"Now the tens. 4 plus 3 plus the new 1 equals 8 tens. 8 tens and 5 ones is 85. Melissa has 85 crayons!\"\n    },\n    {\n      \"visual\": \"An empty place value chart with tens and ones columns. Beside it, 1 candle icon with the number 67 and 1 box icon with the number 26 and a question mark.\",\n      \"on_screen_text\": \"67 + 26\",\n      \"narration\": \"Frank's money problem works the same way. Now your turn! 67 candles are on the cake. 26 are in the box. How many candles in all?\"\n    }\n  ],\n  \"check_question\": \"67 + 26. How many candles were there in all?\",\n  \"answer\": \"93 candles\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 10,\n    \"notes\": \"Removed rods and cubes because the page shows none; the chart is drawn only with digits, as the page instruction asks. 9 + 6 = 15, 4 + 3 + 1 = 8 tens, 85. Problem 5 (25 + 38 = 63) is only mentioned as working the same way, and the your-turn answer 93 is not said.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.48,
+      "gunning_fog": 2.48,
+      "dale_chall": 5.63,
+      "spache": 2.25,
+      "pct_unfamiliar": 10.8,
+      "words": 111,
+      "sentences": 19,
+      "avg_sentence_len": 5.84,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'More means we add', which is an oversimplification; 'more' does not always mean add.",
+        "Ends by asking the child to solve problem 4 without giving the answer. This is not wrong, but the narration skips problem 4's solution and gives Frank's problem only a passing mention."
+      ]
+    },
+    "kept": false
+  }
+]

@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Putting two groups together to find how many",
+  "scenes": [
+    {
+      "visual": "Sean's drawer with 47 blue buttons shown in a pile",
+      "narration": "Sean has 47 blue buttons in his drawer."
+    },
+    {
+      "visual": "25 black buttons added next to the blue buttons",
+      "narration": "He also has 25 black buttons. Now we put them together."
+    },
+    {
+      "visual": "All buttons together, counting by tens and ones",
+      "narration": "Let's count all the buttons. 47 plus 25 equals 72."
+    },
+    {
+      "visual": "The number sentence 47 + 25 = 72 displayed clearly",
+      "narration": "47 plus 25 equals 72. That's how many buttons in all!"
+    },
+    {
+      "visual": "30 red blocks and 15 yellow blocks separated on screen",
+      "narration": "Your turn! 30 red blocks and 15 yellow blocks. How many altogether?"
+    }
+  ],
+  "check_question": "30 plus 15 equals how many?",
+  "answer": "45"
+}
+```

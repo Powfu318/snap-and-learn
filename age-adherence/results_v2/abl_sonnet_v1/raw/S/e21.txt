@@ -1,0 +1,7 @@
+{"concept": "Find two numbers that make 10, then add the last one", "scenes": [
+{"visual": "Chris with a basket. 5 granola bars, 6 boxes of raisins, 4 cookies appear in rows", "narration": "Chris bought some treats. He got 5 granola bars, 6 boxes of raisins, and 4 cookies."},
+{"visual": "A circle wraps around the 6 raisin boxes and the 4 cookies. A big 10 pops up", "narration": "Let's look for two numbers that make 10. 6 and 4 make 10! Let's circle them."},
+{"visual": "The circled group becomes one big 10 next to the 5 granola bars. Then 10 + 5 = 15 appears", "narration": "Now we have 10 and 5. 10 plus 5 equals 15. That is easy to add!"},
+{"visual": "Number sentence 5 + 6 + 4 = 15 appears, then 'Chris bought 15 treats'", "narration": "So 5 plus 6 plus 4 equals 15. Chris bought 15 treats. Yum!"},
+{"visual": "Cindy with 5 cats, 7 goldfish, 5 dogs. Question mark appears", "narration": "Your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. Find the two that make 10. How many pets in all?"}
+], "check_question": "Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets does she have in all?", "answer": "17"}

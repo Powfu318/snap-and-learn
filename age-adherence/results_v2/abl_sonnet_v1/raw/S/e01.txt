@@ -1,0 +1,8 @@
+{"concept": "Counting two groups to find which has more", "scenes": [
+{"visual": "A row of raspberries above a row of strawberries, in a box", "narration": "Look! Some berries are in two rows. Which row has more?"},
+{"visual": "Count the 3 raspberries one by one. A box shows 3.", "narration": "Let's count the top row. 1, 2, 3. There are 3 raspberries."},
+{"visual": "Count the 5 strawberries one by one. A box shows 5.", "narration": "Now the bottom row. 1, 2, 3, 4, 5. There are 5 strawberries."},
+{"visual": "Lines match each raspberry to a strawberry. 2 strawberries glow with no match.", "narration": "Let's match them up. Each raspberry gets a strawberry. 2 strawberries have no match!"},
+{"visual": "Sentence appears: 5 is more than 3. The 5 strawberries bounce.", "narration": "So 5 is more than 3. The strawberries are more."},
+{"visual": "4 apples in one row, 2 apples in another row", "narration": "Your turn! Here are 4 apples and 2 apples. Which number is more?"}
+], "check_question": "Which number is more, 4 or 2?", "answer": "4"}

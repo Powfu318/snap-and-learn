@@ -1,0 +1,29 @@
+# Let me explain this page in a simple way! 🐱
+
+## What We're Doing:
+
+Look at all the kitties at the top! We need to count them and separate them into **two groups**:
+- Kitties that are **sleeping** (with the Z's above their heads)
+- Kitties that are **awake** (with their eyes open)
+
+## How to Do It:
+
+1. **Count all the cats** at the top - there are 5 kitties total!
+
+2. **Look carefully** - some cats have little Z's floating above them (that means they're sleeping and tired)
+
+3. **Separate them:**
+   - Put the sleeping cats in one group
+   - Put the awake cats in another group
+
+4. **Fill in the boxes** at the top with your answers for how many in each group
+
+## The Big Circle at the Bottom:
+
+This is like a **tree diagram** - it shows how we're breaking apart one big group (the OOOOO at top) into two smaller groups (the circles below).
+
+---
+
+**The main idea:** We can take one group of things and split it into smaller groups! That's called **decomposition** - it's just a fancy word for "taking apart." 
+
+Does that help? 😊

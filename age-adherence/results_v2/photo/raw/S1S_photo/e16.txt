@@ -1,0 +1,8 @@
+{"concept": "The equal sign means both sides are the same amount", "scenes": [
+{"visual": "3 dominoes appear on the screen: 4 and 6, 4 and 4, 2 and 6", "narration": "Look at these 3 dominoes! Each one has 2 sides."},
+{"visual": "First domino: 4 dots on one side, 6 dots on the other. Dots are counted one by one.", "narration": "This one has 4 dots and 6 dots. Let's count. The sides are not the same."},
+{"visual": "Third domino: 2 dots and 6 dots, counted. A red X appears.", "narration": "This one has 2 dots and 6 dots. Not the same, either."},
+{"visual": "Middle domino: 4 dots and 4 dots. Dots match up in pairs with lines. The domino glows and is shaded.", "narration": "Now look at this one. 4 dots and 4 dots! Both sides match. Let's shade it."},
+{"visual": "Number sentence 4 = 4 appears under the shaded domino. The equal sign pulses.", "narration": "We write 4 equals 4. The equal sign says both sides are the same."},
+{"visual": "A domino with 2 dots on one side and 6 dots on the other", "narration": "Your turn! A domino has 2 dots and 6 dots. Are both sides the same?"}
+], "check_question": "A domino has 2 dots and 6 dots. Are both sides the same?", "answer": "No"}

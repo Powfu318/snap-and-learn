@@ -1,0 +1,37 @@
+# Let Me Explain This Math Page! 🍎
+
+## Problem 1: Bill's Fruit
+
+**The Story:** Bill went to a store and bought:
+- 1 apple 🍎
+- 9 bananas 🍌
+- 6 pears 🍐
+
+**What we need to find:** How many pieces of fruit in total?
+
+**How to solve it:**
+1. First, add the apple and bananas together: 1 + 9 = **10**
+2. Then add the pears: 10 + 6 = **16**
+
+**Answer: Bill bought 16 pieces of fruit!**
+
+---
+
+## Problem 2: Maria's Birthday Toys
+
+**The Story:** Maria got birthday presents:
+- 4 dollars 💵
+- 7 balls ⚽
+- 3 games 🎮
+
+**What we need to find:** How many toys did she receive?
+
+**How to solve it:**
+1. Add them up: 4 + 7 + 3 = **14**
+
+**Answer: Maria received 14 toys!**
+
+---
+
+## 💡 The Main Idea:
+When we add three numbers together, we can add two first, then add the third one. It's like collecting all your toys in one pile!

@@ -1,0 +1,7 @@
+{"concept": "A number bond shows how a number breaks into two parts", "scenes": [
+{"visual": "A field with 6 cornstalks growing", "narration": "Look! 6 cornstalks are growing in a field."},
+{"visual": "5 cornstalks in the first row glow, 1 cornstalk in the second row glows a different color", "narration": "5 cornstalks are in the first row. 1 cornstalk is in the second row."},
+{"visual": "A number bond appears: 6 on top, circles below fill in with 5 and 1", "narration": "This is a number bond. It shows a number and its two parts. 6 is the whole. 5 and 1 are the parts."},
+{"visual": "Number sentence 6 = 5 + 1 appears under the bond", "narration": "We can say it with numbers. 6 equals 5 plus 1."},
+{"visual": "6 cars: 2 big cars and 4 small cars, with an empty number bond with 6 on top", "narration": "Your turn! There are 6 cars. 2 cars are big. The rest are small. How many are small?"}
+], "check_question": "6 cars. 2 are big. How many are small?", "answer": "4"}

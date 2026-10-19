@@ -1,0 +1,58 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Counting coins from biggest to smallest\",\n  \"scenes\": [\n    {\n      \"visual\": \"Four coins displayed: quarter (25\u00a2), dime (10\u00a2), nickel (5\u00a2), penny (1\u00a2)\",\n      \"narration\": \"Do you know about coins? Let's learn them! A quarter is worth 25 cents. A dime is worth 10 cents. A nickel is worth 5 cents. A penny is worth 1 cent.\"\n    },\n    {\n      \"visual\": \"The four coins from the page highlighted in order: quarter, dime, nickel, penny\",\n      \"narration\": \"Look at these coins. We start with the biggest coin first. That's the quarter. It's worth the most!\"\n    },\n    {\n      \"visual\": \"Point to quarter, then show: 25\",\n      \"narration\": \"The quarter is worth 25 cents. Let's start counting there. Say 25.\"\n    },\n    {\n      \"visual\": \"Add dime to the count, show: 25, 35\",\n      \"narration\": \"Now we add a dime. A dime is worth 10 cents. 25 plus 10 equals 35 cents.\"\n    },\n    {\n      \"visual\": \"Add nickel to the count, show: 25, 35, 40\",\n      \"narration\": \"Now a nickel. A nickel is worth 5 cents. 35 plus 5 equals 40 cents.\"\n    },\n    {\n      \"visual\": \"Add penny to the count, show: 25, 35, 40, 41\",\n      \"narration\": \"Last is a penny. A penny is worth 1 cent. 40 plus 1 equals 41 cents. We have 41 cents in all!\"\n    }\n  ],\n  \"check_question\": \"How much money is there in all?\",\n  \"answer\": \"41 cents\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.4,
+      "gunning_fog": 2.12,
+      "dale_chall": 0.66,
+      "spache": 1.48,
+      "pct_unfamiliar": 2.6,
+      "words": 116,
+      "sentences": 23,
+      "avg_sentence_len": 5.04,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 3,
+      "errors": [
+        "Says the quarter is the biggest coin and that it is 'worth the most', which is true on this page, but the dime is physically smaller than the nickel in the picture (and in real life), and the narration says 'start with the biggest coin' without clarifying that it means biggest value, which could confuse children."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Counting coins from highest value to lowest\",\n  \"scenes\": [\n    {\n      \"visual\": \"Four coins displayed: quarter (25\u00a2), dime (10\u00a2), nickel (5\u00a2), penny (1\u00a2)\",\n      \"narration\": \"Do you know about coins? A quarter is worth 25 cents. A dime is worth 10 cents. A nickel is worth 5 cents. A penny is worth 1 cent.\"\n    },\n    {\n      \"visual\": \"The four coins from the page highlighted in order: quarter, dime, nickel, penny\",\n      \"narration\": \"Look at these coins. We start with the quarter. It's worth the most money. Then the dime, nickel, and penny.\"\n    },\n    {\n      \"visual\": \"Point to quarter, then show: 25\",\n      \"narration\": \"The quarter is worth 25 cents. Let's start counting there. Say 25.\"\n    },\n    {\n      \"visual\": \"Add dime to the count, show: 25, 35\",\n      \"narration\": \"Now we add a dime. That's 10 more cents. 25 plus 10 equals 35 cents.\"\n    },\n    {\n      \"visual\": \"Add nickel to the count, show: 25, 35, 40\",\n      \"narration\": \"Now a nickel. That's 5 more cents. 35 plus 5 equals 40 cents.\"\n    },\n    {\n      \"visual\": \"Add penny to the count, show: 25, 35, 40, 41\",\n      \"narration\": \"Last is a penny. That's 1 more cent. 40 plus 1 equals 41 cents total.\"\n    },\n    {\n      \"visual\": \"All four coins with a question mark above them\",\n      \"narration\": \"Your turn! Count the quarter, dime, nickel, and penny. How much money is there?\"\n    }\n  ],\n  \"check_question\": \"How much money is there in all?\",\n  \"answer\": \"41 cents\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 0.78,
+      "spache": 1.53,
+      "pct_unfamiliar": 3.4,
+      "words": 118,
+      "sentences": 24,
+      "avg_sentence_len": 4.92,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

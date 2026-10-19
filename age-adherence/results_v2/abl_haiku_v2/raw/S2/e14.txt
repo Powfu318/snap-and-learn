@@ -1,0 +1,43 @@
+```json
+{
+  "concept": "Equal sign means same amount",
+  "strategy": "Count groups on each plate and use the equal sign when amounts match",
+  "problem_taught": "Example (in instruction box)",
+  "your_turn_problem": "1",
+  "scenes": [
+    {
+      "visual": "Left plate with 2 apples and 3 apples in separate groups. Right plate with 1 apple and 4 apples in separate groups.",
+      "on_screen_text": "2 + 3 = 1 + 4",
+      "narration": "Look at these two plates of apples. Can we write number sentences to match them?"
+    },
+    {
+      "visual": "Left plate: 2 apples glow, then 3 apples glow. A bouncing dot counts: 1, 2, then 3, 4, 5.",
+      "on_screen_text": "2 + 3 = 5",
+      "narration": "Left plate: 2 apples plus 3 apples. That is 5 apples."
+    },
+    {
+      "visual": "Right plate: 1 apple glows, then 4 apples glow. A bouncing dot counts: 1, then 2, 3, 4, 5.",
+      "on_screen_text": "1 + 4 = 5",
+      "narration": "Right plate: 1 apple plus 4 apples. That is also 5 apples."
+    },
+    {
+      "visual": "Both plates glow side by side. An equals sign appears between them.",
+      "on_screen_text": "2 + 3 = 1 + 4",
+      "narration": "Both plates have the same amount! So we write the equal sign between them."
+    },
+    {
+      "visual": "Left plate with 3 apples and 2 apples. Right plate with 5 apples.",
+      "on_screen_text": "3 + 2 = ?",
+      "narration": "Your turn! Count the left plate. 3 apples and 2 more. How many altogether?"
+    }
+  ],
+  "check_question": "What number sentence matches the left plate with 3 and 2 apples? Does it equal the right plate with 5 apples?",
+  "answer": "3 + 2 = 5",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Taught the worked example (2+3=1+4) showing that different number sentences can equal the same amount. Turn problem is #1, which has 3+2=5. All arithmetic verified. Narration avoids reading and uses concrete first-hearing language."
+  }
+}
+```

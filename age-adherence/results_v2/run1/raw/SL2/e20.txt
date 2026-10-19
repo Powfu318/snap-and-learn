@@ -1,0 +1,41 @@
+{
+  "concept": "Make 10 first, then add the last number",
+  "strategy": "Make a simple drawing with labels, circle the two groups that make 10 (2 and 8), then add the third group (4) to 10",
+  "problem_taught": "1",
+  "your_turn_problem": "1 (the last step, the page's blank '10 + ___ = ___')",
+  "scenes": [
+    {
+      "visual": "A simple drawing of dime coins in three groups: 2 dimes, then 4 dimes, then 8 dimes. Under each group is a label: 2, 4, 8.",
+      "on_screen_text": "2 + 4 + 8",
+      "narration": "Toby has 2 dimes. He finds 4 more in his jacket. He finds 8 more on the table."
+    },
+    {
+      "visual": "The same drawing. Each group gets a number label one at a time: 2, then 4, then 8. A dime icon pops in for each coin.",
+      "on_screen_text": "2   4   8",
+      "narration": "Let's draw a dime for each one. We write a number label by each group."
+    },
+    {
+      "visual": "A circle is drawn around the group of 2 dimes and the group of 8 dimes. The 4 dimes stay outside the circle. The 2 dimes and 8 dimes then slide into a ten-frame and fill all 10 spaces, 2 in one color and 8 in another.",
+      "on_screen_text": "2 + 8 = 10",
+      "narration": "Now find two groups that make 10. Circle the 2 and the 8. 2 plus 8 equals 10!"
+    },
+    {
+      "visual": "A full ten-frame of 10 dimes on the left. The 4 dimes slide in beside it. A bracket wraps all of them.",
+      "on_screen_text": "10 + 4",
+      "narration": "Now we add the 4 dimes to the 10 dimes. That is all of Toby's dimes."
+    },
+    {
+      "visual": "A full ten-frame of 10 dimes and 4 dimes beside it, with a question mark above them",
+      "on_screen_text": "10 + 4 = ?",
+      "narration": "Your turn! What is 10 plus 4? How many dimes does Toby have?"
+    }
+  ],
+  "check_question": "10 + 4. How many dimes does Toby have?",
+  "answer": "14",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 10,
+    "notes": "The page has only one problem, so the your-turn is its last step (10 + 4), the page's own blank. The line before the your-turn does not say 14. The drawing with labels and the circle around 2 and 8 are now shown, as the page asks. I used the story order 2, 4, 8 and added no new numbers or stories. Dimes are not given a value because the page does not."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "generate_READ": {
+    "calls": 28,
+    "input_tokens": 62944,
+    "output_tokens": 54306,
+    "model": "claude-sonnet-5-5",
+    "pages": 28
+  },
+  "generate_S2": {
+    "calls": 28,
+    "input_tokens": 132305,
+    "output_tokens": 43228,
+    "model": "claude-sonnet-5-5",
+    "pages": 28
+  },
+  "generate_SL2": {
+    "calls": 14,
+    "input_tokens": 113103,
+    "output_tokens": 32935,
+    "model": "claude-sonnet-5-5",
+    "pages": 28
+  },
+  "SL_fact_check": {
+    "calls": 42,
+    "input_tokens": 141132,
+    "output_tokens": 5383,
+    "model": "claude-sonnet-5-5",
+    "pages": 28
+  },
+  "generate_B1": {
+    "calls": 28,
+    "input_tokens": 35532,
+    "output_tokens": 28574,
+    "model": "claude-sonnet-5-5",
+    "pages": 28
+  },
+  "judge": {
+    "calls": 84,
+    "input_tokens": 239304,
+    "output_tokens": 48877,
+    "model": "claude-opus-5-5",
+    "pages": 28
+  }
+}

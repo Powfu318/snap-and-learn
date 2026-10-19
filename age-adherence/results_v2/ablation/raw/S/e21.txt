@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Putting three groups together to find how many in all",
+  "scenes": [
+    {
+      "visual": "Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies",
+      "narration": "Chris bought treats. He got 5 granola bars, 6 boxes of raisins, and 4 cookies."
+    },
+    {
+      "visual": "Three circles showing 5, 6, and 4 items separately",
+      "narration": "Let's count what Chris bought. We have 5, then 6, then 4."
+    },
+    {
+      "visual": "First two groups combine into 10, then the third group of 4",
+      "narration": "5 plus 6 makes 10. Then we add 4 more."
+    },
+    {
+      "visual": "All items together, counting 14 total treats",
+      "narration": "10 plus 4 equals 14. Chris bought 14 treats in all!"
+    },
+    {
+      "visual": "Cindy with 5 cats, 7 goldfish, 5 dogs shown separately",
+      "narration": "Now it's your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets does she have?"
+    }
+  ],
+  "check_question": "Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets in all?",
+  "answer": "17 pets"
+}
+```

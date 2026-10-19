@@ -1,0 +1,31 @@
+# Ways to Make 5 - Simple Explanation
+
+## What We See:
+
+The picture shows **5 circles** - 2 yellow ones and 3 red ones.
+
+## The First Part:
+
+**"2 yellow and ___ red make 5."**
+
+We count: 2 yellow + 3 red = 5 total
+
+So the answer is **3 red**
+
+The equation shows: **5 = 2 + 3**
+
+## The Second Part:
+
+**"Find another way to make 5"**
+
+This means: *Can we split 5 a different way?*
+
+Instead of 2 + 3, we could use:
+- **5 = 1 + 4** (1 and 4)
+- **5 = 0 + 5** (0 and 5)
+- **5 = 3 + 2** (3 and 2)
+- **5 = 4 + 1** (4 and 1)
+
+## The Main Idea:
+
+There are many ways to make the number 5 by adding two numbers together! Just like you can split 5 toys into different piles - the piles will be different, but you'll always have 5 toys total.

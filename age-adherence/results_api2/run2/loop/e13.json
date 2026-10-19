@@ -1,0 +1,96 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking a number into two smaller parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino with 4 dots on top and 3 dots on bottom\",\n      \"narration\": \"Look at this domino. It shows 4 dots and 3 dots.\"\n    },\n    {\n      \"visual\": \"Count the top part: 4 dots highlighted, then count the bottom part: 3 dots highlighted\",\n      \"narration\": \"Let's count the top. 1, 2, 3, 4. That's 4 dots. Now the bottom. 1, 2, 3. That's 3 dots.\"\n    },\n    {\n      \"visual\": \"A number bond diagram with 7 at the top, and 4 and 3 in the boxes below\",\n      \"narration\": \"When we put them together, we get 7. The 7 breaks into 4 and 3.\"\n    },\n    {\n      \"visual\": \"Another domino showing 5 dots on top and 2 dots on bottom\",\n      \"narration\": \"Here's another domino. 5 dots on top and 2 dots on bottom.\"\n    },\n    {\n      \"visual\": \"A number bond diagram with 7 at the top, and 5 and 2 in the boxes below\",\n      \"narration\": \"5 plus 2 equals 7. So 7 breaks into 5 and 2.\"\n    },\n    {\n      \"visual\": \"A domino with 6 dots on top and 1 dot on bottom, with empty number bond boxes below\",\n      \"narration\": \"Your turn! This domino has 6 dots and 1 dot. What two parts make this number?\"\n    }\n  ],\n  \"check_question\": \"A domino shows 6 dots and 1 dot. What number breaks into 6 and 1?\",\n  \"answer\": \"7\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.29,
+      "gunning_fog": 2.16,
+      "dale_chall": 0.99,
+      "spache": 1.65,
+      "pct_unfamiliar": 4.7,
+      "words": 86,
+      "sentences": 17,
+      "avg_sentence_len": 5.06,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 2.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Describes a domino with 4 dots on top and 3 on the bottom; the page's dominoes show 5 and 3, 1 and 5, 5 and 2, and 5 and 5, so this domino is not on the page.",
+        "Says 7 breaks into 4 and 3, which does not match the page's dominoes or its 5-group focus.",
+        "Does not mention that the page uses 5 as a part (5-groups), the page's main idea.",
+        "Says a domino has 6 dots and 1 dot, which is not on the page; the page shows 1 and 5 making 6.",
+        "Does not cover the 8, 6, or 10 dominoes or the circle-5 dot groups, and makes no mention of the number bond boxes."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Using 5 to break apart numbers into two parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino with 5 dots on top and 3 dots on bottom\",\n      \"narration\": \"Look at this domino. It has 5 dots on top and 3 dots on bottom.\"\n    },\n    {\n      \"visual\": \"Count the top: 5 dots. Count the bottom: 3 dots. Then show number bond with 8 at top, 5 and 3 below\",\n      \"narration\": \"5 plus 3 equals 8. So 8 breaks into 5 and 3.\"\n    },\n    {\n      \"visual\": \"A domino with 5 dots on top and 2 dots on bottom\",\n      \"narration\": \"Here's another domino. It shows 5 dots and 2 dots.\"\n    },\n    {\n      \"visual\": \"Show number bond with 7 at top, 5 and 2 below\",\n      \"narration\": \"5 plus 2 equals 7. The number 7 is 5 and 2.\"\n    },\n    {\n      \"visual\": \"Black dots arranged in a circle around 5: one group of 5 dots, and 1 extra dot\",\n      \"narration\": \"We can also use 5 with dots. Circle 5 dots. Count the rest. That's 1 more.\"\n    },\n    {\n      \"visual\": \"A domino with 5 dots on top and 1 dot on bottom, with empty number bond boxes below\",\n      \"narration\": \"Your turn! This domino shows 5 and 1. What number is 5 plus 1?\"\n    }\n  ],\n  \"check_question\": \"What number is 5 plus 1?\",\n  \"answer\": \"6\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 108.09,
+      "gunning_fog": 2.24,
+      "dale_chall": 5.1,
+      "spache": 1.92,
+      "pct_unfamiliar": 7.6,
+      "words": 79,
+      "sentences": 15,
+      "avg_sentence_len": 5.27,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 1.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says the second domino shows 5 and 2 making 7, but it is not clearly matched to the page's domino (domino 10 is 1 and 5 making 6; domino 11 is 5 and 2 making 7), so the example ordering is confusing.",
+        "The 'Circle 5 dots. Count the rest. That's 1 more' example does not match a specific page problem (problem 13 has 8 dots, so 3 more; problem 16 has 6 dots, 1 more), which could confuse a child.",
+        "The domino 5 and 1 is presented as 'your turn' with no mention that the page's domino is 1 on top and 5 on the bottom."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Using 5 to break apart numbers into two parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"Domino 9 with 5 dots on top and 3 dots on bottom\",\n      \"narration\": \"Look at this domino. It has 5 dots on top and 3 dots on bottom.\"\n    },\n    {\n      \"visual\": \"Number bond showing 8 at top, 5 and 3 in boxes below\",\n      \"narration\": \"5 plus 3 equals 8. So 8 breaks into 5 and 3.\"\n    },\n    {\n      \"visual\": \"Domino 10 with 1 dot on top and 5 dots on bottom\",\n      \"narration\": \"Here's another domino. It has 1 dot on top and 5 dots on bottom.\"\n    },\n    {\n      \"visual\": \"Number bond showing 6 at top, 1 and 5 in boxes below\",\n      \"narration\": \"1 plus 5 equals 6. The number 6 is 1 and 5.\"\n    },\n    {\n      \"visual\": \"Problem 13: 8 black dots shown, with 5 circled and 3 separate\",\n      \"narration\": \"Let's try with dots. Circle 5. Count the rest. That's 3 more. Total is 8.\"\n    },\n    {\n      \"visual\": \"Domino 12 with 5 dots on top and 5 dots on bottom, empty number bond below\",\n      \"narration\": \"Your turn! Look at this domino. What two parts make this number?\"\n    }\n  ],\n  \"check_question\": \"This domino has 5 on top and 5 on bottom. What number?\",\n  \"answer\": \"10\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.53,
+      "gunning_fog": 2.28,
+      "dale_chall": 5.07,
+      "spache": 1.88,
+      "pct_unfamiliar": 7.5,
+      "words": 80,
+      "sentences": 16,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "The narration's dominoes 9 and 10 are described correctly (5 and 3, 1 and 5), but it ignores dominoes 11 and 12 (5 and 2, 5 and 5) and dot groups 14-16 (9, 6, 7), so the page is only partly covered.",
+        "The 'dots' example (circle 5, 3 more, total 8) matches problem 13, which is correct, but it is only loosely tied to the page."
+      ]
+    },
+    "kept": true
+  }
+]

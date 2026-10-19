@@ -1,0 +1,62 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Break 6 into two parts\",\n  \"strategy\": \"number bond with whole 6 and two parts, then the matching number sentence 6 = part + part\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"A field with 6 cornstalk icons standing in a line\",\n      \"on_screen_text\": \"6\",\n      \"narration\": \"Look at this field! There are 6 cornstalks.\"\n    },\n    {\n      \"visual\": \"5 cornstalks close together on the left glow. 1 cornstalk stands apart on the right and glows a different color.\",\n      \"on_screen_text\": \"5   1\",\n      \"narration\": \"5 cornstalks are together. 1 cornstalk stands by itself.\"\n    },\n    {\n      \"visual\": \"A number bond. 6 in the top circle. The 5 cornstalks slide into the bottom left circle as the number 5. The 1 cornstalk slides into the bottom right circle as the number 1.\",\n      \"on_screen_text\": \"6 on top, 5 and 1 below\",\n      \"narration\": \"This is a number bond. It shows a whole and its two parts. The whole is 6. The parts are 5 and 1.\"\n    },\n    {\n      \"visual\": \"The equation 6 = 5 + 1 appears one number at a time, beside the 6 cornstalks.\",\n      \"on_screen_text\": \"6 = 5 + 1\",\n      \"narration\": \"Now we write it as a number sentence. 6 equals 5 plus 1. 5 and 1 make 6!\"\n    },\n    {\n      \"visual\": \"6 cars in 2 rows of 3. 2 blue cars glow. 4 orange cars glow in another color. Next to them: an empty number bond with 6 on top and the empty sentence 6 = _ + _\",\n      \"on_screen_text\": \"6 = _ + _\",\n      \"narration\": \"Your turn! There are 6 cars on the road. 2 cars are big. 4 cars are small. Can you fill in the number bond?\"\n    }\n  ],\n  \"check_question\": \"6 cars. 2 are big and 4 are small. Fill in 6 = _ + _.\",\n  \"answer\": \"6 = 2 + 4\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 9,\n    \"notes\": \"The cornstalk picture shows a group of 5 with 1 apart, not clear rows, so the narration says 'together' and 'by itself'. The 2 blue cars look bigger and the 4 orange cars look smaller.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.6,
+      "reading_ease": 108.19,
+      "gunning_fog": 2.2,
+      "dale_chall": 5.05,
+      "spache": 1.88,
+      "pct_unfamiliar": 7.3,
+      "words": 82,
+      "sentences": 16,
+      "avg_sentence_len": 5.12,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "The closing question asks the child to fill in a number bond for the cars, but the car problem has no number bond. It has the sentences '6 is 2 and 4' and '6 = 2 + 4'.",
+        "It never mentions the 'is/and' number sentence for the cars. It also glosses over the page's 'first row' and 'second' wording, though the picture does not show clear rows."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\n  \"concept\": \"Break 6 into two parts\",\n  \"strategy\": \"number bond with whole 6 and two parts, then matching number sentences 6 = part + part and 6 is part and part\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"A field with 6 cornstalk icons: a close group of 5 on the left and 1 standing apart on the right\",\n      \"on_screen_text\": \"6\",\n      \"narration\": \"Look at this field! There are 6 cornstalks.\"\n    },\n    {\n      \"visual\": \"The 5 close cornstalks glow blue and are labeled 'first row'. The 1 cornstalk standing apart glows yellow and is labeled 'second'.\",\n      \"on_screen_text\": \"5   1\",\n      \"narration\": \"5 cornstalks are in the first row. 1 is in the second.\"\n    },\n    {\n      \"visual\": \"A number bond with 6 in the top circle. The group of 5 cornstalks slides into the bottom left circle and becomes the number 5. The 1 cornstalk slides into the bottom right circle and becomes the number 1.\",\n      \"on_screen_text\": \"6 on top, 5 and 1 below\",\n      \"narration\": \"This is a number bond. It has a whole and two parts. The whole is all 6. The parts are 5 and 1.\"\n    },\n    {\n      \"visual\": \"Beside the 6 cornstalks, the number sentence 6 = 5 + 1 appears one number at a time. Then the words 6 is 5 and 1 appear below it.\",\n      \"on_screen_text\": \"6 = 5 + 1     6 is 5 and 1\",\n      \"narration\": \"Now we write a number sentence. 6 equals 5 plus 1. We can also say it: 6 is 5 and 1.\"\n    },\n    {\n      \"visual\": \"6 cars in 2 rows of 3. Top row: blue, orange, orange. Bottom row: orange, orange, blue. The 2 blue cars look bigger and the 4 orange cars look smaller. Beside them are two empty-box sentences: '_ is _ and _' and '_ = _ + _', with 6 already in the first box of each.\",\n      \"on_screen_text\": \"6 is _ and _     6 = _ + _\",\n      \"narration\": \"Your turn! 6 cars are on the road. Some are big. Some are small. Count each kind. Can you finish: 6 is what and what?\"\n    }\n  ],\n  \"check_question\": \"6 cars. Count the big cars and the small cars. Fill in: 6 is _ and _.\",\n  \"answer\": \"6 is 2 and 4 (also 6 = 2 + 4)\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 9,\n    \"notes\": \"The cornstalk picture shows a group of 5 with 1 apart, not clear rows. The narration keeps the page's words 'first row' and 'second' and the visual matches the picture. The 2 blue cars look bigger and the 4 orange cars look smaller. The line before the your-turn question does not say 2 or 4. The your-turn question uses the page's 'is/and' sentence and number sentence for the cars, not a number bond.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 108.09,
+      "gunning_fog": 2.24,
+      "dale_chall": 0.97,
+      "spache": 1.66,
+      "pct_unfamiliar": 4.5,
+      "words": 89,
+      "sentences": 17,
+      "avg_sentence_len": 5.24,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Says 'We can also say it: 6 is 5 and 1' in the cornstalk part, but the page's 'is ... and' sentence is only for the cars problem (minor).",
+        "Leaves out the numbers for the cars (2 big, 4 small) that the page states, so the child is not told the parts; says 'Some are big. Some are small.' instead."
+      ]
+    },
+    "kept": false
+  }
+]

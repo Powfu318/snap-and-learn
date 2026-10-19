@@ -1,0 +1,33 @@
+# Let Me Explain This Page Simply! 👶
+
+## **Problem 5: Matching Dots to Math**
+
+This section shows **dominos with dots on them**. Your job is to:
+1. **Count the dots** on each domino
+2. **Write a number sentence** that matches
+
+For example:
+- If one side has 4 dots and the other has 3 dots, you write: **4 + 3**
+
+---
+
+## **Problem 6: Counting Dots**
+
+More dominos! Count all the dots and write down what number they make.
+
+---
+
+## **Problem 7: Finding Matching Pairs** 🎯
+
+This is like a matching game! 
+
+- Look at dominos **a through f** (from problem 6)
+- Find **TWO dominos that have the same total number of dots**
+- When you find a matching pair, draw a line between them and write an **equals sign (=)**
+
+**Example:** If domino (a) has 10 dots total and domino (d) also has 10 dots total, you'd connect them: **(a) = (d)**
+
+---
+
+## **The Big Idea:**
+Different-looking groups of dots can equal the same number! 🎨✨

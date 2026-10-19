@@ -1,0 +1,8 @@
+{"concept": "Adding two-digit numbers: 10 ones make 1 ten", "scenes": [
+{"visual": "Sean's drawer with 47 blue buttons and 25 black buttons, shown as 4 tens and 7 ones, and 2 tens and 5 ones", "narration": "Look! Sean has 47 blue buttons and 25 black buttons. How many buttons in all?"},
+{"visual": "7 loose blue ones and 5 loose black ones slide together, count to 12", "narration": "First, let's look at the ones. 7 ones plus 5 ones equals 12 ones."},
+{"visual": "10 of the ones circle up and turn into 1 ten stick, leaving 2 ones", "narration": "12 ones is too many ones. Let's trade 10 ones for 1 new ten. Now we have 1 ten and 2 ones."},
+{"visual": "4 tens, 2 tens, and 1 new ten stack up to 7 tens, with 2 ones beside them", "narration": "Now the tens. 4 tens plus 2 tens plus 1 more ten equals 7 tens."},
+{"visual": "7 tens and 2 ones shown with 47 + 25 = 72", "narration": "7 tens and 2 ones is 72. So 47 plus 25 equals 72 buttons!"},
+{"visual": "Leslie with 24 blue ribbons and 17 more ribbons coming, shown as tens and ones", "narration": "Your turn! Leslie has 24 blue ribbons. She gets 17 more. How many now?"}
+], "check_question": "Leslie has 24 blue ribbons and gets 17 more. How many blue ribbons does she have now?", "answer": "41"}

@@ -1,0 +1,25 @@
+# Let's Learn About Number Bonds! 🎲
+
+## Top Section (Problems 9-12): Dominoes
+This part shows **dominoes** - those rectangular tiles with dots on them.
+
+**What to do:** Look at each domino and count all the dots. Then fill in the empty boxes to show:
+- How many dots on the **top** part
+- How many dots on the **bottom** part
+- How many dots **in total**
+
+For example, if the top has 6 dots and the bottom has 7 dots, you'd write those numbers and then add them together!
+
+---
+
+## Bottom Section (Problems 13-16): Counting & Number Bonds
+This part has **black dots** instead of dominoes.
+
+**What to do:**
+1. **Circle 5 dots** first (to help you count easier!)
+2. **Count all the dots** and write the total in the top box
+3. **Fill in the bottom boxes** to show how the dots could split into two groups
+
+💡 **Example:** If you have 8 dots total, you could split them as 5 and 3, or 4 and 4!
+
+A **number bond** just shows how numbers go together! 🧮

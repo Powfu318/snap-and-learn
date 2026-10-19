@@ -1,0 +1,23 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "Solve a word problem with three addends by making ten first, then adding the remaining amount.",
+  "strategy": "Make ten first (or make 10 first). Add three numbers by combining two that make 10, then adding the third.",
+  "math_words": ["dimes", "make a simple math drawing", "Circle 10"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Read the math story. Make a simple math drawing with labels. Circle 10 and solve. Toby has ice cream money. He has 2 dimes. He finds 4 more dimes in his jacket and 8 more on the table. How many dimes does Toby have?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["2", "4", "8", "10"],
+      "solution_steps": "2 + 4 + 8 = ? First, make 10: 2 + 8 = 10. Then add the remaining amount: 10 + 4 = 14",
+      "answer": "14 dimes"
+    }
+  ],
+  "uncertain": ["Whether the child is expected to draw circles representing dimes or use another representation for the 'simple math drawing with labels'"]
+}
+```

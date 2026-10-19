@@ -1,0 +1,41 @@
+{
+  "concept": "The equal sign means the same amount",
+  "strategy": "write a plus sentence for each plate, compare the totals, and put the equal sign between them when the plates have the same amount",
+  "problem_taught": "Example (box at top right)",
+  "your_turn_problem": "2",
+  "scenes": [
+    {
+      "visual": "Two plates side by side. Left plate has 2 dark fruit and 3 plums. Right plate has 1 dark fruit and 4 plums. A question mark sits between the plates.",
+      "on_screen_text": "?",
+      "narration": "Look at two plates of fruit. Do they have the same amount?"
+    },
+    {
+      "visual": "Left plate only. The 2 dark fruit glow, then the 3 plums glow. Boxes below fill in with 2 and 3. Then 5 appears.",
+      "on_screen_text": "2 + 3 = 5",
+      "narration": "This plate has 2 dark fruit and 3 plums. 2 plus 3 equals 5."
+    },
+    {
+      "visual": "Right plate only. The 1 dark fruit glows, then the 4 plums glow. Boxes below fill in with 1 and 4. Then 5 appears.",
+      "on_screen_text": "1 + 4 = 5",
+      "narration": "This plate has 1 dark fruit and 4 plums. 1 plus 4 equals 5."
+    },
+    {
+      "visual": "Both plates return. A big 5 sits under each plate. An equal sign pops into the circle between them.",
+      "on_screen_text": "2 + 3 = 1 + 4",
+      "narration": "Both plates have 5. Same amount! So we write an equal sign. It means the same as."
+    },
+    {
+      "visual": "Left plate with 4 plums and 3 lemons. Right plate with 6 plums and 1 lemon. An empty circle sits between them.",
+      "on_screen_text": "4 + 3  ○  6 + 1",
+      "narration": "Your turn! One plate has 4 plums and 3 lemons. The other has 6 plums and 1 lemon. Are they the same amount?"
+    }
+  ],
+  "check_question": "4 plums and 3 lemons on one plate, 6 plums and 1 lemon on the other. Do the plates have the same amount? Is there an equal sign?",
+  "answer": "Yes. 4 + 3 = 7 and 6 + 1 = 7, so 4 + 3 = 6 + 1.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 8,
+    "notes": "The page reading was cut off after problem 3, so I used problem 2, which is complete. In the worked example I called the dark fruit 'dark fruit' because the reading says 'apples or pears'. The narration does not give the answer to problem 2."
+  }
+}

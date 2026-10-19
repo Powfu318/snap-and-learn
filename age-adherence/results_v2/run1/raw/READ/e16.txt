@@ -1,0 +1,45 @@
+```json
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, engageNY), Grade 1 Module 1, Lesson 17 Exit Ticket, page 221",
+  "lesson_objective": "Understand the meaning of the equal sign by pairing equivalent expressions and constructing true number sentences.",
+  "page_type": "exit ticket",
+  "grade": "1",
+  "main_idea": "The equal sign means both sides are the same amount, so the child makes two pictures match and finds the domino whose two sides are equal, then writes true number sentences.",
+  "strategy": "Use math drawings to make two groups equal, then connect them with = to make a true number sentence. Compare the two sides of each domino to see if they are equal.",
+  "math_words": ["equal", "=", "true number sentence", "math drawings", "dominoes", "shade"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Use math drawings to make the pictures equal. Connect them below with = to make true number sentences.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "round fruit (plum or apple, with a small star-shaped stem mark) in the left basket", "count": 3, "arrangement": "3 overlapping round fruits sitting in the basket"},
+        {"name": "banana (curved yellow-looking shape) in the left basket", "count": 1, "arrangement": "behind and to the right of the round fruits; a second small curved piece at the top right may be a second banana or a leaf (unsure)"},
+        {"name": "empty basket (right)", "count": 0, "arrangement": "the right basket is empty and the child draws in it"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Draw in the right basket the same fruit as in the left basket: 3 round fruits and the banana. Then write the number of fruit under each basket with = between them. If the left basket has 4 fruit (3 round + 1 banana), then 4 = 4.",
+      "answer": "The child draws a matching group in the right basket and writes a true sentence such as 4 = 4 (the count depends on how the left picture is read)."
+    },
+    {
+      "id": "2",
+      "instruction": "Shade the equal dominoes. Write a true number sentence.",
+      "is_worked_example": false,
+      "objects": [
+        {"name": "domino 1 (left)", "count": 10, "arrangement": "left half 4 dots in a row; right half 5 dots in a row plus 1 dot below = 6 dots"},
+        {"name": "domino 2 (middle)", "count": 8, "arrangement": "left half 4 dots in a row; right half 4 dots in a row"},
+        {"name": "domino 3 (right)", "count": 8, "arrangement": "left half 2 dots in a row; right half 5 dots in a row plus 1 dot below = 6 dots"}
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Domino 1: 4 and 6, not equal. Domino 2: 4 and 4, equal. Domino 3: 2 and 6, not equal. Shade domino 2 and write 4 = 4.",
+      "answer": "Shade the middle domino; write 4 = 4"
+    }
+  ],
+  "uncertain": [
+    "The fruit in the left basket in problem 1 is a small grayscale picture. It looks like 3 round fruits and 1 banana, but the curved pieces at the top right could be 2 bananas or a banana and a leaf.",
+    "The kinds of round fruit are not clear (plums, apples, or something else).",
+    "Problem 1 has two blank lines, one under each basket, and the page does not say what goes on them. They are likely the number sentence parts, with = written between them.",
+    "Problem 2 has two blank lines, likely for the number sentence, for example 4 on one line and 4 on the other with = between them."
+  ]
+}
+```

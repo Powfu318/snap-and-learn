@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Adding two-digit numbers by making a ten\",\n  \"scenes\": [\n    {\n      \"visual\": \"53 and 19 shown with base-ten blocks (5 tens and 3 ones, 1 ten and 9 ones)\",\n      \"narration\": \"Let's add 53 plus 19. We have 53. We have 19.\"\n    },\n    {\n      \"visual\": \"The 3 ones and 9 ones are pushed together, becoming 12\",\n      \"narration\": \"Look at the ones. 3 ones plus 9 ones makes 12.\"\n    },\n    {\n      \"visual\": \"The 12 ones break apart: 10 ones become 1 ten, 2 ones left over\",\n      \"narration\": \"We can make a new ten! 10 ones equals 1 ten.\"\n    },\n    {\n      \"visual\": \"All tens grouped together (5 plus 1 plus 1 equals 7 tens), with 2 ones separate\",\n      \"narration\": \"Now count all the tens. 5 tens plus 1 ten plus 1 ten equals 7 tens.\"\n    },\n    {\n      \"visual\": \"72 displayed clearly with 7 tens and 2 ones\",\n      \"narration\": \"7 tens and 2 ones equals 72. So 53 plus 19 equals 72!\"\n    },\n    {\n      \"visual\": \"44 and 27 shown with base-ten blocks\",\n      \"narration\": \"Your turn! Try 44 plus 27. What do you get?\"\n    }\n  ],\n  \"check_question\": \"What is 44 plus 27?\",\n  \"answer\": \"71\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.7,
+      "reading_ease": 116.65,
+      "gunning_fog": 2.2,
+      "dale_chall": 5.21,
+      "spache": 1.96,
+      "pct_unfamiliar": 8.3,
+      "words": 72,
+      "sentences": 14,
+      "avg_sentence_len": 5.14,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

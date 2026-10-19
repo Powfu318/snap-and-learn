@@ -1,0 +1,48 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Solve word problems by making a ten and then adding the remaining addend.",
+  "strategy": "Make ten first: identify two addends that sum to 10, circle them, add that ten to the remaining addend.",
+  "math_words": ["addends", "make ten", "circle"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Bill went to the store. He bought 1 apple, 9 bananas, and 6 pears. How many pieces of fruit did he buy in all? Read the math story. Make a simple math drawing with labels. Circle 10 and solve.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "circles representing apple",
+          "count": 1,
+          "arrangement": "one circle labeled 'apple'"
+        },
+        {
+          "name": "circles representing bananas",
+          "count": 9,
+          "arrangement": "nine circles labeled 'banana', arranged in a row of 5 and a row of 4"
+        },
+        {
+          "name": "circles representing pears",
+          "count": 6,
+          "arrangement": "six circles labeled 'pears', arranged in a row of 5 and a single circle below"
+        }
+      ],
+      "printed_numbers": ["1", "9", "6", "10", "1", "9", "6"],
+      "solution_steps": "Circle the 1 apple and 9 bananas to make 10. Then 10 + 6 = 16.",
+      "answer": "16"
+    },
+    {
+      "id": "2",
+      "instruction": "Maria gets some new toys for her birthday. She gets 4 dolls, 7 balls, and 3 games. How many toys did she receive?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["4", "7", "3"],
+      "solution_steps": "Make 10 from 7 and 3: 7 + 3 = 10. Then 10 + 4 = 14.",
+      "answer": "14"
+    }
+  ],
+  "uncertain": []
+}
+```

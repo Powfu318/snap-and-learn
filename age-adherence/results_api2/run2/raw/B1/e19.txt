@@ -1,0 +1,31 @@
+# Let me explain these math problems in a simple way! 🐸🎈
+
+## Problem 3: Maddy's Pond Animals
+
+**What's happening:** Maddy caught different animals at the pond.
+
+- 8 **bugs** 🐛
+- 3 **frogs** 🐸
+- 2 **tadpoles** 🌊
+
+**What we need to do:** Count ALL the animals together!
+
+**The math:** 8 + 3 + 2 = **13 animals**
+
+Think of it like collecting toys - if you have 8 toy bugs, 3 toy frogs, and 2 toy tadpoles, and you put them all together in one bucket, you'd have 13 toys!
+
+---
+
+## Problem 4: Balloons at the Party
+
+**What's happening:** Three friends brought balloons!
+
+- Molly brought 4 **red** balloons 🔴
+- Kenny brought 2 **green** balloons 🟢
+- Dara brought 6 **blue** balloons 🔵
+
+**What we need to do:** Count ALL the balloons together!
+
+**The math:** 4 + 2 + 6 = **12 balloons**
+
+Imagine blowing up balloons - if you have a pile of 4, then add 2 more, then add 6 more, you'd have 12 balloons total for the party! 🎉

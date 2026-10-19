@@ -1,0 +1,38 @@
+# Lesson 6 Problem Set Overview
+
+This is a **NYS Common Core Mathematics Curriculum** worksheet focused on **addition with two-digit numbers**, specifically working with place value concepts.
+
+## Key Learning Objectives
+
+The lesson emphasizes:
+- **Mental math strategies** for addition
+- **Place value understanding** using tens and ones
+- **Composing a ten** when needed (regrouping)
+
+---
+
+## Problem Set Breakdown
+
+### **Problem 1: Mental Math Addition**
+Students solve basic addition problems mentally, starting with simpler facts:
+- **Row a:** 6+8, 30+8, 36+8, 36+48
+- **Row b:** 5+7, 20+7, 25+7, 25+57
+
+*Strategy: Each row builds on the previous answer, helping students see place value patterns*
+
+---
+
+### **Problem 2: Two-Digit Addition with Place Value**
+Students solve 12 addition problems (a-g) using place value disks or charts:
+- Problems involving sums less than 10 in the ones place (easier)
+- Problems requiring **composing a ten** (regrouping)
+
+**Examples of strategies:**
+- **35 + 5 = 40** (makes a ten)
+- **54 + 18 = 72** (compose ten: 4+8=12, so regroup)
+
+---
+
+## Teaching Method
+
+Students use **manipulatives** (place value disks/charts) to physically represent tens and ones, helping them visualize and understand addition with regrouping before using symbolic notation.

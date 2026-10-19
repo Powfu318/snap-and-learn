@@ -1,0 +1,8 @@
+{"concept": "Add 3 numbers by making a 10 first", "scenes": [
+{"visual": "Chris with 5 granola bars, 6 boxes of raisins, and 4 cookies on a table", "narration": "Chris bought some treats. He got 5 granola bars, 6 boxes of raisins, and 4 cookies."},
+{"visual": "Question mark over the treats, then the numbers 5, 6, 4 appear", "narration": "How many treats is that? Let's add 3 numbers. We can start with a friendly 10."},
+{"visual": "Circle drawn around the 6 raisin boxes and 4 cookies, 10 dots appear", "narration": "Look for two numbers that make 10. 6 and 4 do! Let's circle them."},
+{"visual": "6 + 4 = 10 appears under the circled group", "narration": "6 plus 4 equals 10. That was easy!"},
+{"visual": "10 + 5 = 15 appears, the 5 granola bars join the 10", "narration": "Now add the 5 granola bars. 10 plus 5 equals 15. Chris bought 15 treats!"},
+{"visual": "Cindy with 5 cats, 7 goldfish, and 5 dogs; the 5 cats and 5 dogs glow", "narration": "Your turn! Cindy has 5 cats, 7 goldfish, and 5 dogs. Which two make 10? Then add the last one."}
+], "check_question": "Cindy has 5 cats, 7 goldfish, and 5 dogs. How many pets in all?", "answer": "17"}

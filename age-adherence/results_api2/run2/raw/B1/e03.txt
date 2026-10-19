@@ -1,0 +1,32 @@
+# Understanding the Butterfly Number Bond
+
+Here's how to explain this to your child:
+
+## What's a Number Bond?
+
+It's like a number family! The circles show how numbers go together.
+
+## What to Do:
+
+**Step 1:** Look at the top number bond
+- Count the **light (outline) butterflies** - there are **2**
+- Draw them in the top left circle
+
+**Step 2:** Count the **dark (filled in) butterflies** - there are **3**
+- Draw them in the top right circle
+
+**Step 3:** Put them together
+- In the middle circle, draw **all 5 butterflies together** (2 + 3 = 5)
+
+## Do the Same for the Bottom Bond:
+- Light butterflies: **1** (top left)
+- Dark butterflies: **4** (top right)  
+- Together: **5** (middle)
+
+## Why This Matters:
+Your child learns that:
+- 2 + 3 = 5
+- 1 + 4 = 5
+- Different groups can make the same total! 🦋
+
+It's like saying "2 toys and 3 toys make 5 toys altogether!"

@@ -1,0 +1,30 @@
+# Tens and Ones - Explanation
+
+## Learning Goal
+Students need to understand that **two-digit numbers are made up of tens and ones** (place value concept).
+
+## How to Read the Visual
+
+The image shows:
+- **3 tall blue sticks** = 3 tens = 30
+- **4 small yellow squares** = 4 ones = 4
+
+## The Answer
+
+**The number is 34**
+
+### Breaking it down:
+- 3 tens = 30
+- 4 ones = 4
+- 30 + 4 = **34**
+
+## Key Concept
+This lesson teaches that in any two-digit number:
+- The **first digit** represents how many tens
+- The **second digit** represents how many ones
+
+So in the number 34:
+- **3** = tens place (worth 30)
+- **4** = ones place (worth 4)
+
+This is the foundation for understanding place value in our base-10 number system.

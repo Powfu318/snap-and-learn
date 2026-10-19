@@ -1,0 +1,29 @@
+# Adding Tens and Ones - Simple Explanation for Your Child
+
+## The Big Idea
+We're learning to add bigger numbers by breaking them into **tens** (groups of 10) and **ones** (single numbers).
+
+## Let's Look at 46 + 27:
+
+**Step 1: Break apart the numbers**
+- 46 = 4 tens and 6 ones
+- 27 = 2 tens and 7 ones
+
+**Step 2: Add the ones first**
+- 6 + 7 = 13
+- That makes 1 new ten and 3 ones left over! ✓
+
+**Step 3: Add all the tens**
+- 4 tens + 2 tens + 1 new ten = **7 tens**
+
+**Step 4: Put it together**
+- 7 tens and 3 ones = **73**
+
+## Think of It This Way 🎯
+Imagine you have:
+- 46 = four groups of 10 sticks + 6 loose sticks
+- 27 = two groups of 10 sticks + 7 loose sticks
+
+When you push the loose sticks together (6 + 7), you can make another group of 10!
+
+Now you have 7 groups of 10 + 3 loose sticks = **73**

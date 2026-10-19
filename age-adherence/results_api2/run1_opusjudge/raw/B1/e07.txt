@@ -1,0 +1,34 @@
+# Understanding Lesson 13: Adding Stories with Geckos and Monkeys
+
+## **The Gecko Problem** 🦎
+
+Look at those cute geckos! Here's what we're learning:
+
+- **3 geckos have black spots**
+- **3 geckos have no spots**
+- **Total = 6 geckos**
+
+So we're showing: **3 + 3 = 6**
+
+This teaches us that when we **put two groups together**, we can **add them** to find how many we have altogether!
+
+---
+
+## **The Monkey Story** 🐵
+
+Now read about the monkeys:
+- **4 monkeys are swinging** on the tree
+- **2 monkeys are napping**
+- **Total = 6 monkeys**
+
+Your job is to:
+1. **Draw a picture** showing 4 monkeys playing and 2 monkeys sleeping
+2. **Write the number sentence**: 4 + 2 = 6
+
+---
+
+## **Why This Matters**
+
+Your teacher wants you to understand that **stories can become math**! When you see a story with groups of things, you can turn it into an addition problem.
+
+**The big idea:** Addition is just putting groups together and counting them all! 🎉

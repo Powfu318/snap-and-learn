@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking numbers into two parts",
+  "scenes": [
+    {
+      "visual": "A bowl of popcorn with loose popcorn pieces beside it",
+      "narration": "Look at this popcorn! Some is in the bowl. Some is loose. How do we show all the popcorn?"
+    },
+    {
+      "visual": "The bowl popcorn and loose pieces with a number bond diagram below showing two empty boxes connected to a top box",
+      "narration": "We can break the total into two parts. One part goes here. The other part goes here."
+    },
+    {
+      "visual": "Problem 1: two bowls with popcorn and loose pieces. The number bond shows the two parts connecting to the total",
+      "narration": "See? We count the popcorn in one bowl. We count the loose pieces. These two parts make the whole."
+    },
+    {
+      "visual": "Problem 3: four bundles of sticks arranged in a square with a number bond below",
+      "narration": "Here are 4 bundles of sticks. We can split them into two groups. Maybe 2 bundles and 2 bundles."
+    },
+    {
+      "visual": "The number bond completed: 4 at top, 2 and 2 in the bottom boxes",
+      "narration": "2 bundles plus 2 bundles equals 4. The number bond shows how we broke 4 into parts."
+    },
+    {
+      "visual": "Problem 4: ten-frames with blocks showing 10 total, with an empty number bond",
+      "narration": "Your turn! Here are 10 blocks in these ten-frames. How would you break 10 into two parts?"
+    }
+  ],
+  "check_question": "How many blocks do you see? Can you split 10 into two parts?",
+  "answer": "10 blocks total. You can split it as 10 and 0, or 9 and 1, or 5 and 5, and more ways!"
+}
+```

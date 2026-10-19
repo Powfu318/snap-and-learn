@@ -1,0 +1,229 @@
+{
+  "keys": [
+    {
+      "cand_1": "B1",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "B0",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Calls problem 2 'happy faces'; it shows crayon boxes (3 boxes of 10 plus 2 loose crayons).",
+          "Says problem 4 is 'Boxes' and 'count all the small squares'; it shows 3 ten-sticks and 6 single cubes (36).",
+          "Never gives the page's numbers (28, 32, 40, 36) or the tens-and-ones breakdown.",
+          "Describes a 'tree' and cookie example that do not match the page; parent-directed, adult language ('Activity for Your Child', 'foundation for all math')."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Calls problem 2 'smiling faces'; they are crayon boxes of 10 crayons with 2 loose crayons.",
+          "Never states the totals 28, 32 or 36, nor the tens-and-ones splits.",
+          "Written for teachers ('assess students', 'decompose', 'addends'), not for a child.",
+          "Says 'base-ten blocks' without counting 3 tens and 6 ones."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Slight inconsistency: problem 4 is presented as '4 bundles', but the bundles are not an obvious 'extra loose' case; '40 plus 0' is acceptable. Order of problems 3 and 4 is fine.",
+          "Calls the 10 cubes 'sticks of 10 cubes' without naming base-ten rods; minor."
+        ]
+      },
+      "S": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Talks about popcorn; the page has strawberries, crayons, bundles and cubes.",
+          "Says to split 4 bundles into 2 and 2; the page's point is 40 as 4 tens, and the bond is not 2+2.",
+          "Mentions 10 blocks in ten-frames; there are none on the page.",
+          "Does not give 28, 32, 40 or 36."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Problem 3 is described as 4 bundles of 10 giving 40 with '40 plus 0', but a number bond needs two parts; the page's key facts give 40 as 4 tens, so this is only loosely a bond.",
+          "Problem 4 (3 ten-sticks and 6 cubes) is labeled 'Three sticks of 10 cubes'; the image shows 2 tall rods, 1 long flat rod and 6 single cubes, which is acceptable but not a clear correspondence.",
+          "Problem order and phrasing says 'Your turn' but then gives the answer immediately."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes problem 2 as 'smiling faces' when the page shows boxes of crayons.",
+          "Never gives the totals (28, 32, 40, 36) or the parts of the bonds.",
+          "Written in adult/teacher language, unsuitable for children.",
+          "Says the lesson introduces place value, which wanders from the page's main idea."
+        ]
+      },
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Problem 2 is called happy or smiley faces, but it shows boxes of crayons.",
+          "Problem 4 is called 'Boxes' with small squares, but it shows base-ten blocks (tens rods and ones cubes).",
+          "For problem 1 says 'fill in how many in each bowl', but the parts are 20 (two bowls) and 8 loose strawberries.",
+          "Addressed to parents, not children, and gives no actual answers for the page."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Describes popcorn; the page shows strawberries.",
+          "Says 4 bundles split into 2 bundles and 2 bundles gives a bond of 4, but the page treats 4 bundles of 10 as 40.",
+          "Mentions 10 blocks in ten-frames, which are not on the page.",
+          "Never gives the page's numbers (28, 32, 40, 36)."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 2,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Problem 2 is described as 'happy faces' or 'smiley faces'; the page shows boxes of crayons.",
+          "Problem 4 is described as 'Boxes' with small squares; the page shows tens sticks and single cubes.",
+          "Problem 3 is described as bundles with 'the groups and total', with no mention that each bundle has 10 sticks or that the total is 40.",
+          "The page's numbers (28, 32, 40, 36) are never given.",
+          "The 10 cookies example does not match the page.",
+          "Problem 1 is described as counting 'how many in each bowl', which overlooks the loose strawberries.",
+          "Problem 3 treats the bundles as a split into two parts, but the page has a different structure."
+        ]
+      },
+      "S": {
+        "age_fit": 3,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "The page shows strawberries, not popcorn.",
+          "Describes 'popcorn in the bowl' and 'loose', which misrepresents the strawberries.",
+          "Says 4 bundles split into '2 bundles and 2 bundles', but the page's idea is 4 tens = 40, not 4.",
+          "It says 2 + 2 = 4 when the bundles represent 4 tens, so the total of 40 is missed.",
+          "It refers to '10 blocks in these ten-frames', but there are no ten-frames; problem 4 shows 3 ten-sticks and 6 single cubes (36).",
+          "The crayon boxes are not mentioned."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Describes 'Smiling Faces' for problem 2, but the page shows crayon boxes (3 boxes of 10 and 2 loose crayons = 32).",
+          "It never gives the totals 28, 32 or 36.",
+          "Written for teachers, not children, and not narration a child could follow.",
+          "It says students decompose 40 into two groups, but the bundles show 4 tens making 40, not a split into two arbitrary groups."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "B1": {
+      "age_fit": 2,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 2.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Problem 2 is described as 'happy faces' or 'smiley faces'; the page shows boxes of crayons.",
+        "Problem 4 is described as 'Boxes' with small squares; the page shows tens sticks and single cubes.",
+        "Problem 3 is described as bundles with 'the groups and total', with no mention that each bundle has 10 sticks or that the total is 40.",
+        "The page's numbers (28, 32, 40, 36) are never given.",
+        "The 10 cookies example does not match the page.",
+        "Problem 1 is described as counting 'how many in each bowl', which overlooks the loose strawberries.",
+        "Problem 3 treats the bundles as a split into two parts, but the page has a different structure."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls problem 2 'smiling faces'; they are crayon boxes of 10 crayons with 2 loose crayons.",
+        "Never states the totals 28, 32 or 36, nor the tens-and-ones splits.",
+        "Written for teachers ('assess students', 'decompose', 'addends'), not for a child.",
+        "Says 'base-ten blocks' without counting 3 tens and 6 ones."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.67,
+      "accuracy": 4,
+      "focus": 4.67,
+      "engagement": 4.33,
+      "error_votes": "2/3",
+      "errors": [
+        "Problem 3 is described as 4 bundles of 10 giving 40 with '40 plus 0', but a number bond needs two parts; the page's key facts give 40 as 4 tens, so this is only loosely a bond.",
+        "Problem 4 (3 ten-sticks and 6 cubes) is labeled 'Three sticks of 10 cubes'; the image shows 2 tall rods, 1 long flat rod and 6 single cubes, which is acceptable but not a clear correspondence.",
+        "Problem order and phrasing says 'Your turn' but then gives the answer immediately."
+      ]
+    },
+    "S": {
+      "age_fit": 3.33,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "The page shows strawberries, not popcorn.",
+        "Describes 'popcorn in the bowl' and 'loose', which misrepresents the strawberries.",
+        "Says 4 bundles split into '2 bundles and 2 bundles', but the page's idea is 4 tens = 40, not 4.",
+        "It says 2 + 2 = 4 when the bundles represent 4 tens, so the total of 40 is missed.",
+        "It refers to '10 blocks in these ten-frames', but there are no ten-frames; problem 4 shows 3 ten-sticks and 6 single cubes (36).",
+        "The crayon boxes are not mentioned."
+      ]
+    }
+  }
+}

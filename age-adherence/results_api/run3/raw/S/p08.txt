@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Reading a clock to tell time on the hour and half past",
+  "scenes": [
+    {
+      "visual": "First clock with short hand on 12 and long hand on 12",
+      "narration": "Look at this clock! The short hand points to 12. The long hand points to 12."
+    },
+    {
+      "visual": "Zoom in on the short hand, highlight it",
+      "narration": "The short hand tells us the hour. It's pointing to 12."
+    },
+    {
+      "visual": "Zoom in on the long hand, highlight it",
+      "narration": "The long hand tells us the minutes. It's pointing to 12 too."
+    },
+    {
+      "visual": "First clock with both hands, show '12 o'clock' label below",
+      "narration": "When both hands point to 12, the time is 12 o'clock."
+    },
+    {
+      "visual": "Second clock with short hand between 1 and 2, long hand on 6",
+      "narration": "Now look at this clock. The short hand is between 1 and 2. The long hand points to 6."
+    },
+    {
+      "visual": "Second clock highlighted, show 'half past 1' label below",
+      "narration": "When the long hand points to 6, it means half past. This is half past 1."
+    }
+  ],
+  "check_question": "The long hand points to 6. What does that mean?",
+  "answer": "It means half past the hour."
+}
+```

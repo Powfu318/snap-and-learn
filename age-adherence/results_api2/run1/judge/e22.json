@@ -1,0 +1,207 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL",
+      "cand_4": "B0"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "B0"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Does not use the make-ten strategy (7+3=10, then 10+6), which is the page's main idea.",
+          "Gives 7+6+3=16 without showing the steps.",
+          "Problem 4 leaves out Jim, so a child would answer 13 instead of 14.",
+          "Poses problem 4 as 'your turn' with no answer or solution."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Problem 4 skips the make-ten approach (1+9=10, then 10+4) that the page asks for, so it contradicts the page's strategy.",
+          "Does not use make-ten for 7+3 in problem 3 beyond a brief parenthetical.",
+          "Written as an adult or teacher summary with headings and 'students must do', which is unsuitable to hear aloud.",
+          "Says it teaches 'three or more addends', which is wrong for this page."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Adds 7+6 first, then 13+3, so it never uses the make-ten strategy (7+3=10).",
+          "Problem 4 adds 4+9 first, then Jim, ignoring making ten with 1+9.",
+          "Invents details: puffy stickers are 'bumpy', smelly stickers 'smell yummy'.",
+          "Final summary is vague and misses the main idea."
+        ]
+      },
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "The 'your turn' problem, 5 apples and 7 bananas, is not a make-ten problem and has no answer given; this is minor."
+        ]
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Describes puffy stickers as 'the bumpy ones' and smelly stickers as 'the ones that smell yummy', which the page does not say",
+          "Solves by adding in order (7+6=13, 13+3=16) and (4+9=13, 13+1=14) instead of the page's make-ten strategy; the page's equation '10 + ___' implies 7+3 or 1+9 first",
+          "Says Jim 'sits down too' with 'already a table' but never makes ten, so the page's main idea is missed",
+          "Uses written formatting such as 'Problem 3' and '---' that doesn't suit a child listening"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Never mentions making ten, the page's main idea",
+          "Does not solve Problem 4 and leaves out Jim as one of the people at the table, so a child might count only 13"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written in teacher language ('students must do', 'addends', 'Learning Goal') and describes the page instead of teaching a child",
+          "Solves by adding in order (7+6+3, 4+9+1) rather than making ten first, while claiming the lesson is make ten",
+          "Says 'three or more addends' although both problems have exactly three"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 4,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 5,
+        "errors": [
+          "Adds an unrelated 'apples and bananas' practice problem. It is not on the page, but it is not wrong.",
+          "Says '1 Jim plus 9 children equals 10' with awkward phrasing, though the math is correct."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the smelly stickers 'smell yummy', which is invented and not on the page.",
+          "Describes puffy stickers as 'bumpy' and flat as 'regular smooth', which is invented detail.",
+          "Does not use the make-ten strategy of 7+3=10, which the page sets up with '10 + __'.",
+          "Solves 7+6+3 by adding left to right, which does not match the page's 10 + __ structure."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Written in teacher language, not for a child ('addends', 'NYS Common Core', 'What students must do').",
+          "Solves Problem 4 as 4+9+1 and 4+9=13 instead of making ten with 1+9, which does not match the page's make-ten goal.",
+          "Says the problem has 'three or more addends', which is imprecise."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 4,
+      "focus": 2.33,
+      "engagement": 3.33,
+      "error_votes": "2/3",
+      "errors": [
+        "Does not use the make-ten strategy (7+3=10, then 10+6), which is the page's main idea.",
+        "Gives 7+6+3=16 without showing the steps.",
+        "Problem 4 leaves out Jim, so a child would answer 13 instead of 14.",
+        "Poses problem 4 as 'your turn' with no answer or solution."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 2.67,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Problem 4 skips the make-ten approach (1+9=10, then 10+4) that the page asks for, so it contradicts the page's strategy.",
+        "Does not use make-ten for 7+3 in problem 3 beyond a brief parenthetical.",
+        "Written as an adult or teacher summary with headings and 'students must do', which is unsuitable to hear aloud.",
+        "Says it teaches 'three or more addends', which is wrong for this page."
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2.33,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Adds 7+6 first, then 13+3, so it never uses the make-ten strategy (7+3=10).",
+        "Problem 4 adds 4+9 first, then Jim, ignoring making ten with 1+9.",
+        "Invents details: puffy stickers are 'bumpy', smelly stickers 'smell yummy'.",
+        "Final summary is vague and misses the main idea."
+      ]
+    },
+    "SL": {
+      "age_fit": 4.33,
+      "accuracy": 4.33,
+      "focus": 4.67,
+      "engagement": 5,
+      "error_votes": "2/3",
+      "errors": [
+        "Adds an unrelated 'apples and bananas' practice problem. It is not on the page, but it is not wrong.",
+        "Says '1 Jim plus 9 children equals 10' with awkward phrasing, though the math is correct."
+      ]
+    }
+  }
+}

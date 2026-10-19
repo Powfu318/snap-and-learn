@@ -1,0 +1,65 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a number into two parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 black dots in a row, then 1 black dot below. A number bond shows 5 and 1 connecting to 6.\",\n      \"narration\": \"Look at these dots. There are 5 dots here and 1 dot here.\"\n    },\n    {\n      \"visual\": \"Point to the 5 dots, then the 1 dot, then the 6 in the number bond.\",\n      \"narration\": \"5 and 1 make 6. We can show this with a number bond.\"\n    },\n    {\n      \"visual\": \"Problem 8: 5 black dots in one row, 2 black dots below. Empty boxes in the number bond.\",\n      \"narration\": \"Now look at problem 8. How many dots on top? Let's count.\"\n    },\n    {\n      \"visual\": \"Count the top row: 1, 2, 3, 4, 5. Highlight the 5.\",\n      \"narration\": \"1, 2, 3, 4, 5. There are 5 dots on top.\"\n    },\n    {\n      \"visual\": \"Count the bottom dots: 1, 2. Highlight the 2. Show the number bond with 5 and 2.\",\n      \"narration\": \"And 2 dots on the bottom. So 5 and 2 make 7.\"\n    },\n    {\n      \"visual\": \"Problem 12 with 5 dots on top, empty bottom row. Empty number bond boxes.\",\n      \"narration\": \"Your turn! How many dots on top? How many on bottom? What number bond?\"\n    }\n  ],\n  \"check_question\": \"Problem 12: How many dots are on the top?\",\n  \"answer\": \"5 dots\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 0.88,
+      "spache": 1.59,
+      "pct_unfamiliar": 4.0,
+      "words": 75,
+      "sentences": 15,
+      "avg_sentence_len": 5.0,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Calls the example 'these dots' without explaining that the number bond has two small boxes for the parts and a big box for the whole, so the 'number bond' idea is left unexplained.",
+        "Skips problems 7 and 9-12 and ends with a vague 'Your turn' that does not tell the child which problem to try."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Using a number bond to show two parts that make a whole\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 black dots in a row, then 1 black dot below. A number bond with two small boxes at bottom (labeled 5 and 1) connecting to one big box at top (labeled 6).\",\n      \"narration\": \"A number bond shows parts and a whole. Here are 5 dots and 1 dot.\"\n    },\n    {\n      \"visual\": \"Point to the two small boxes in the number bond, then the big box at top.\",\n      \"narration\": \"The small boxes show the parts. 5 and 1. The big box shows the whole. 6.\"\n    },\n    {\n      \"visual\": \"Problem 7: 5 black dots on top row, 1 black dot on bottom row. Number bond with empty boxes.\",\n      \"narration\": \"Problem 7. Five dots and 1 dot. What is the whole? 5 and 1 make 6.\"\n    },\n    {\n      \"visual\": \"Problem 8: 5 black dots on top row, 2 black dots on bottom row. Number bond with empty boxes.\",\n      \"narration\": \"Problem 8. Five dots and 2 dots. 5 and 2 make 7. Fill in the number bond.\"\n    },\n    {\n      \"visual\": \"Problem 9: 5 black dots on top row, 5 black dots on bottom row. Number bond with empty boxes.\",\n      \"narration\": \"Problem 9. Five dots and 5 dots. 5 and 5 make 10.\"\n    },\n    {\n      \"visual\": \"Problem 11: 5 black dots on top row, 4 black dots on bottom row. Number bond with empty boxes ready to fill.\",\n      \"narration\": \"Now it's your turn. Problem 11. How many dots here?\"\n    }\n  ],\n  \"check_question\": \"In problem 11, how many dots are in the bottom row?\",\n  \"answer\": \"4 dots\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 107.99,
+      "gunning_fog": 2.28,
+      "dale_chall": 4.95,
+      "spache": 1.75,
+      "pct_unfamiliar": 7.0,
+      "words": 86,
+      "sentences": 20,
+      "avg_sentence_len": 4.3,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 2,
+      "errors": [
+        "Skips problem 10 (5 and 3 make 8) and jumps from 9 to 11, so the sequence is incomplete.",
+        "Does not give 5 and 4 make 9 for problem 11. It only asks 'How many dots here?', so the answer is missing.",
+        "Does not mention problem 12 (5 and 0 make 5).",
+        "The line 'Fill in the number bond' comes after the answer to problem 8, which is confusing.",
+        "Problem 7 is repeated as 'Five dots and 1 dot', which duplicates the example without noting it is the same."
+      ]
+    },
+    "kept": false
+  }
+]

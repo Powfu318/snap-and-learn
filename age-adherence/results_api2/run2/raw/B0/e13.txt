@@ -1,0 +1,30 @@
+# Lesson 1 Homework: Number Bonds Explanation
+
+This page teaches students about **number bonds** using two main activities:
+
+## Part 1: Domino Number Bonds (Problems 9-12)
+
+Students examine domino patterns and create number bonds showing:
+- The **total dots** on the entire domino (top box)
+- The **two parts** (the dots on each half of the domino) shown in the two lower boxes
+
+**Example for Problem 9:**
+- Top domino half: 6 dots
+- Bottom domino half: 5 dots
+- Number bond shows: **6 and 5 make 11**
+
+## Part 2: Circle 5 and Count (Problems 13-16)
+
+Students:
+1. **Circle groups of 5 dots** from the scattered dots shown
+2. **Count the remaining dots**
+3. **Create a number bond** showing:
+   - The total number of dots (top box)
+   - 5 (left box) + the remaining amount (right box)
+
+**Example for Problem 13:**
+- 8 dots total: 5 (circled) + 3 (remaining)
+- Number bond: **5 and 3 make 8**
+
+## Learning Goal
+Students develop **subitizing and counting strategies** by recognizing that numbers can be broken into parts, foundational skills for addition and subtraction.

@@ -1,0 +1,60 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Reading a clock to tell time on the hour and half past\",\n  \"scenes\": [\n    {\n      \"visual\": \"Close-up of a clock face with numbers 1-12\",\n      \"narration\": \"A clock helps us know what time it is. Let's learn how to read it!\"\n    },\n    {\n      \"visual\": \"First clock showing short hand on 12, long hand on 3\",\n      \"narration\": \"See the short hand? It points to 12. See the long hand? It points to 3. This means 3 o'clock.\"\n    },\n    {\n      \"visual\": \"Text appears: '3 o'clock' with the first clock\",\n      \"narration\": \"The short hand shows the hour. The long hand shows the minutes. When they're here, it's 3 o'clock.\"\n    },\n    {\n      \"visual\": \"Second clock showing short hand between 1 and 2, long hand on 6\",\n      \"narration\": \"Now look at this clock. The long hand points to 6. That means 30 minutes. It's half past!\"\n    },\n    {\n      \"visual\": \"Text appears: 'half past 1' with the second clock\",\n      \"narration\": \"The short hand is between 1 and 2. So this time is half past 1.\"\n    },\n    {\n      \"visual\": \"A blank clock with hands you can move\",\n      \"narration\": \"Your turn! Can you show 3 o'clock on a clock?\"\n    }\n  ],\n  \"check_question\": \"Where does the long hand point at 3 o'clock?\",\n  \"answer\": \"The long hand points to 3\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.7,
+      "reading_ease": 116.55,
+      "gunning_fog": 2.24,
+      "dale_chall": 0.26,
+      "spache": 1.3,
+      "pct_unfamiliar": 0.0,
+      "words": 96,
+      "sentences": 18,
+      "avg_sentence_len": 5.33,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says the short hand points to 12 and the long hand points to 3 on the first clock. It is the reverse: the short hand points to 3 and the long hand points to 12.",
+        "Says the second clock is half past 1 with the short hand between 1 and 2. The short hand is between 7 and 8, so the time is half past 7 (7:30).",
+        "This contradicts the sentence it states, that the short hand shows the hour, because it reads the hour from the wrong hand on the first clock."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Reading a clock to tell time on the hour and half past\",\n  \"scenes\": [\n    {\n      \"visual\": \"Close-up of a clock face with numbers 1-12\",\n      \"narration\": \"A clock helps us know what time it is. Let's learn how to read it!\"\n    },\n    {\n      \"visual\": \"First clock showing short hand on 3, long hand on 12\",\n      \"narration\": \"The short hand shows the hour. The long hand shows the minutes. Look at this clock.\"\n    },\n    {\n      \"visual\": \"First clock with short hand on 3, long hand on 12, labeled '3 o'clock'\",\n      \"narration\": \"The short hand points to 3. The long hand points to 12. This means 3 o'clock.\"\n    },\n    {\n      \"visual\": \"Second clock showing short hand between 7 and 8, long hand on 6\",\n      \"narration\": \"Now look at this clock. The long hand points to 6. That means 30 minutes.\"\n    },\n    {\n      \"visual\": \"Second clock labeled 'half past 7'\",\n      \"narration\": \"The short hand is between 7 and 8. So this time is half past 7.\"\n    },\n    {\n      \"visual\": \"A blank clock face waiting to be set\",\n      \"narration\": \"Now you try! What time do you see on a clock?\"\n    }\n  ],\n  \"check_question\": \"What time does the second clock show?\",\n  \"answer\": \"Half past 7\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.6,
+      "reading_ease": 116.25,
+      "gunning_fog": 2.36,
+      "dale_chall": 0.29,
+      "spache": 1.37,
+      "pct_unfamiliar": 0.0,
+      "words": 88,
+      "sentences": 15,
+      "avg_sentence_len": 5.87,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

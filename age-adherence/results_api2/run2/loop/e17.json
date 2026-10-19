@@ -1,0 +1,61 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Finding number sentences that are equal\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two dominoes side by side with dots. Left domino shows 6 dots on top, 3 dots on bottom. Right domino shows 4 dots on top, 5 dots on bottom.\",\n      \"narration\": \"Look at these dominoes! They both show the same total number of dots. Let's count and find out.\"\n    },\n    {\n      \"visual\": \"Count the dots on the left domino: 6 plus 3. Show the number sentence 6 + 3.\",\n      \"narration\": \"The first domino has 6 dots and 3 dots. That's 6 plus 3.\"\n    },\n    {\n      \"visual\": \"Count the dots on the right domino: 4 plus 5. Show the number sentence 4 + 5.\",\n      \"narration\": \"The second domino has 4 dots and 5 dots. That's 4 plus 5.\"\n    },\n    {\n      \"visual\": \"Both number sentences appear: 6 + 3 and 4 + 5. Arrows point to equals sign between them. Show 6 + 3 = 4 + 5.\",\n      \"narration\": \"Both make 9 dots! So 6 plus 3 equals 4 plus 5. They are equal!\"\n    },\n    {\n      \"visual\": \"Four hearts with number sentences: 5 + 2, 8 + 2, 4 + 3, 7 + 3. Two hearts glow.\",\n      \"narration\": \"Your turn! Look at these four number sentences. Which two make the same number?\"\n    }\n  ],\n  \"check_question\": \"Do 4 plus 3 and 7 plus 3 make the same number?\",\n  \"answer\": \"No. 4 plus 3 equals 7. 7 plus 3 equals 10. They are not equal.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.58,
+      "gunning_fog": 2.44,
+      "dale_chall": 5.65,
+      "spache": 2.24,
+      "pct_unfamiliar": 11.0,
+      "words": 73,
+      "sentences": 13,
+      "avg_sentence_len": 5.62,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says the second domino shows 4 dots and 5 dots (4 + 5). No domino on the page shows 4 + 5. The right-hand domino that matches 6 + 3 is 0 + 9.",
+        "The statement 6 + 3 = 4 + 5 is true in itself but does not match the page. A child would look for a domino that is not there.",
+        "Says 'four number sentences' for the hearts. They are expressions, not number sentences, and the page has no number sentences to choose from at that point.",
+        "Does not mention the page's actual example (4 + 4 = 5 + 3) or the other matches (6 + 4 = 5 + 5, and the hearts 5 + 2 = 4 + 3 and 8 + 2 = 7 + 3)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Finding equal number sentences\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two dominoes side by side. Left domino: 4 dots on top, 4 dots on bottom. Right domino: 5 dots on top, 3 dots on bottom.\",\n      \"narration\": \"Look at these two dominoes. Do they show the same total? Let's find out.\"\n    },\n    {\n      \"visual\": \"Count dots on left domino. Show 4 plus 4 equals 8.\",\n      \"narration\": \"The left domino is 4 plus 4. That makes 8.\"\n    },\n    {\n      \"visual\": \"Count dots on right domino. Show 5 plus 3 equals 8.\",\n      \"narration\": \"The right domino is 5 plus 3. That makes 8 too!\"\n    },\n    {\n      \"visual\": \"Write the number sentence: 4 + 4 = 5 + 3. Both sides glow.\",\n      \"narration\": \"They both make 8! So 4 plus 4 equals 5 plus 3.\"\n    },\n    {\n      \"visual\": \"Four hearts with expressions inside: 5 + 2, 8 + 2, 4 + 3, 7 + 3.\",\n      \"narration\": \"Your turn! Find the two that make the same number. Which match?\"\n    }\n  ],\n  \"check_question\": \"Which two make the same number: 5 + 2, 8 + 2, 4 + 3, 7 + 3?\",\n  \"answer\": \"5 plus 2 and 4 plus 3 both make 7. And 8 plus 2 and 7 plus 3 both make 10.\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.79,
+      "gunning_fog": 2.36,
+      "dale_chall": 6.02,
+      "spache": 2.37,
+      "pct_unfamiliar": 13.6,
+      "words": 59,
+      "sentences": 12,
+      "avg_sentence_len": 4.92,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

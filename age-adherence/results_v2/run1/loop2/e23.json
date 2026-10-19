@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Count groups of 10 and then the extras\",\n  \"strategy\": \"number bond: split the whole into tens and ones, counting by tens\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"2 full strawberry bowls on the left, 8 loose strawberries on the right (2 on top, 2 in the middle, 4 below)\",\n      \"on_screen_text\": \"How many strawberries?\",\n      \"narration\": \"Look at all these strawberries! There are 2 full bowls. And 8 more strawberries on the side.\"\n    },\n    {\n      \"visual\": \"Each bowl glows in turn. A '10' label appears on the first bowl, then the second. Under them, 10 then 20 appears.\",\n      \"on_screen_text\": \"10, 20\",\n      \"narration\": \"Each full bowl has 10. Let's count by tens. 10, 20! That is quicker than counting one by one.\"\n    },\n    {\n      \"visual\": \"A number bond appears with an empty top circle and two empty bottom circles. 20 slides into the bottom left circle, 8 into the bottom right circle.\",\n      \"on_screen_text\": \"20   8\",\n      \"narration\": \"Here is a number bond. It shows a whole on top and two parts below. The parts are 20 and 8.\"\n    },\n    {\n      \"visual\": \"The 20 and the 8 slide up into the top circle as 28. The loose strawberries are counted by a bouncing dot from 21 to 28.\",\n      \"on_screen_text\": \"20 + 8 = 28\",\n      \"narration\": \"20 plus 8 equals 28. There are 28 strawberries!\"\n    },\n    {\n      \"visual\": \"3 full crayon boxes (2 in a top row, 1 below) and 2 loose crayons, next to an empty number bond\",\n      \"on_screen_text\": \"3 boxes of 10 and 2 crayons\",\n      \"narration\": \"Your turn! Each box has 10 crayons. There are 3 boxes and 2 more crayons. Can you fill in the number bond?\"\n    }\n  ],\n  \"check_question\": \"3 full boxes of 10 crayons and 2 loose crayons. What are the two parts, and how many crayons in all?\",\n  \"answer\": \"Parts 30 and 2; whole 32\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 13,\n    \"notes\": \"Each bowl and box is assumed to hold 10 (from the page reading, too small to count). The longest line is the your-turn question, which has a few words more than 12 but is split by the voice into two short sentences in narration; the longest narration sentence is 'Let's count by tens' style, 12 words or fewer, except 'That is quicker than counting one by one' (8). Loose strawberries counted 8 two ways.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.38,
+      "gunning_fog": 2.97,
+      "dale_chall": 4.81,
+      "spache": 1.79,
+      "pct_unfamiliar": 5.7,
+      "words": 88,
+      "sentences": 16,
+      "avg_sentence_len": 5.5,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 3.4,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

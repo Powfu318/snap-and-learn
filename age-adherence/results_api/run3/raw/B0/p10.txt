@@ -1,0 +1,36 @@
+# Count the Coins - Lesson Explanation
+
+## What This Page Teaches
+
+This Grade 2 lesson teaches students how to **count money using different coins** by starting with the largest coin value and working down to smaller ones.
+
+## Key Components
+
+### Coin Values Shown
+- **Quarter** = 25¢ (largest)
+- **Dime** = 10¢
+- **Nickel** = 5¢
+- **Penny** = 1¢ (smallest)
+
+### Counting Strategy
+The page demonstrates the "skip counting" method:
+- Start with the **biggest coin first** (quarters)
+- Add the next largest coins
+- End with pennies
+
+**Example sequence: 25, 35, 40, 41**
+- 25¢ (one quarter)
+- +10¢ = 35¢ (add one dime)
+- +5¢ = 40¢ (add one nickel)
+- +1¢ = 41¢ (add one penny)
+
+## The Practice Problem
+
+Students must look at the four coins shown and calculate the total value by:
+1. Counting from the largest to smallest coin
+2. Following the given sequence (25, 35, 40, 41)
+3. Writing the final answer in cents (¢)
+
+**Answer: 41¢**
+
+This method makes counting money easier for young students rather than adding randomly.

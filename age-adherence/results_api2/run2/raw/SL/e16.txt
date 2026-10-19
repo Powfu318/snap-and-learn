@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Making equal amounts with pictures and number sentences",
+  "scenes": [
+    {
+      "visual": "First basket with 3 oranges and 2 bananas (5 fruits total), second empty basket",
+      "narration": "Look! This basket has 3 oranges and 2 bananas. That is 5 fruits."
+    },
+    {
+      "visual": "Animator draws 5 fruits in the empty basket",
+      "narration": "Now let's draw 5 fruits in this basket too."
+    },
+    {
+      "visual": "Both baskets now show 5 fruits each, side by side",
+      "narration": "Both baskets have 5 fruits. They are equal!"
+    },
+    {
+      "visual": "Three dominoes shown: 4+6, 4+4, and 2+6 with dots",
+      "narration": "Look at these dominoes. The first one: 4 plus 6 equals 10."
+    },
+    {
+      "visual": "The middle and right dominoes highlighted: 4+4=8 and 2+6=8",
+      "narration": "The middle: 4 plus 4 equals 8. The last: 2 plus 6 equals 8. These are equal!"
+    },
+    {
+      "visual": "Number sentence written: 4 plus 4 equals 2 plus 6",
+      "narration": "We can write: 4 plus 4 equals 2 plus 6. Both equal 8!"
+    }
+  ],
+  "check_question": "Which two dominoes show equal amounts?",
+  "answer": "4 plus 4 and 2 plus 6 both equal 8"
+}
+```

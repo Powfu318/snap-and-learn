@@ -1,0 +1,171 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2H",
+      "cand_2": "S2",
+      "cand_3": "S",
+      "cand_4": "S1S"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S2H",
+      "cand_3": "S2",
+      "cand_4": "S1S"
+    },
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2",
+      "cand_3": "S",
+      "cand_4": "S2H"
+    }
+  ],
+  "runs": [
+    {
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the cone shells 'leaf shells', which is not what they are"
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Calls the top row of cone shells 'leaves'; they are shells",
+          "Calls the hermit crabs 'snails'",
+          "Counts 7 crabs and 5 starfish but never says which is more"
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Calls the cone shells 'leaves'; they are shells, not leaves",
+          "Calls the hermit crabs 'snails'",
+          "Counts crabs and starfish but never says which is more (7 is more than 5)"
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the cone shells 'leaf shells', a confusing name not used on the page"
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls the cone shells 'leaves', but they are shells.",
+          "Calls the hermit crabs 'snails'."
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the cone shells 'leaf shells', a made-up name that could confuse."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S2H": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4.33,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the cone shells 'leaf shells', which is not what they are"
+      ]
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 2.33,
+      "focus": 3.33,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls the top row of cone shells 'leaves'; they are shells",
+        "Calls the hermit crabs 'snails'",
+        "Counts 7 crabs and 5 starfish but never says which is more"
+      ]
+    },
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.67,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

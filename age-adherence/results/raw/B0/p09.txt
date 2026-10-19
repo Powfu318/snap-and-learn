@@ -1,0 +1,13 @@
+This page teaches adding two-digit numbers using place value. The problem is 46 + 27, and the method is to add the ones first, regroup if needed, then add the tens.
+
+1. Split each number into tens and ones. The table shows 46 as 4 tens and 6 ones, and 27 as 2 tens and 7 ones.
+
+2. Add the ones: 6 + 7 = 13. Thirteen is more than ten, so make one new ten and keep 3 ones. That gives 1 ten and 3 ones.
+
+3. Add the tens: 4 tens + 2 tens + the 1 new ten = 7 tens.
+
+4. Put it together: 7 tens and 3 ones is 73, so 46 + 27 = 73.
+
+The blanks at the bottom are for filling in. "4 tens + 2 tens + 1 ten = ____ tens" has the answer 7, and "46 + 27 = ____" has the answer 73.
+
+The learning goal is adding within 100 using place value, and composing a ten when the ones add up to ten or more. Regrouping the 13 ones into a ten is the key step on this page.

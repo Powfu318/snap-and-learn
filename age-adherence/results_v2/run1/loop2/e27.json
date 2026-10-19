@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Make a new ten when you have 10 ones\",\n  \"strategy\": \"place value chart and disks: add the ones, compose a ten from 10 ones, then count the tens\",\n  \"problem_taught\": \"1a\",\n  \"your_turn_problem\": \"1b\",\n  \"scenes\": [\n    {\n      \"visual\": \"A place value chart with a tens side and a ones side. 3 tens disks on the tens side and 4 ones disks on the ones side. Then 9 more ones disks slide in next to the 4.\",\n      \"on_screen_text\": \"34 + 9\",\n      \"narration\": \"Let's solve 34 plus 9! We use a place value chart. Disks show tens and ones.\"\n    },\n    {\n      \"visual\": \"The 4 ones disks and the 9 ones disks glow. A bouncing dot counts them: 13 ones disks in total.\",\n      \"on_screen_text\": \"4 + 9 = 13\",\n      \"narration\": \"Add the ones first. 4 plus 9 equals 13.\"\n    },\n    {\n      \"visual\": \"10 of the 13 ones disks are circled and trade into 1 new tens disk that moves to the tens side. 3 ones disks stay on the ones side.\",\n      \"on_screen_text\": \"10 ones = 1 ten\",\n      \"narration\": \"10 ones make 1 ten. Trade them for 1 ten disk. That is called composing a ten. 3 ones are left.\"\n    },\n    {\n      \"visual\": \"The tens side now shows 4 tens disks (3 old, 1 new). The ones side shows 3 ones disks.\",\n      \"on_screen_text\": \"30 + 10 = 40, 40 + 3 = 43\",\n      \"narration\": \"Now count the tens. 3 tens plus 1 ten is 4 tens. 4 tens and 3 ones is 43!\"\n    },\n    {\n      \"visual\": \"A place value chart with 2 tens disks and 6 ones disks, plus 8 more ones disks waiting beside it.\",\n      \"on_screen_text\": \"26 + 8\",\n      \"narration\": \"Your turn! 26 plus 8. Add the ones. Can you make a ten?\"\n    }\n  ],\n  \"check_question\": \"26 + 8 = ?\",\n  \"answer\": \"34\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 8,\n    \"notes\": \"The page has no pictures, so the disks and chart are drawn as simple circles in two columns. Taught problem 1a, using 34 + 9 from its chain. The your-turn problem 26 + 8 comes from 1b, and its answer is not given in the narration.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -1.9,
+      "reading_ease": 116.96,
+      "gunning_fog": 2.59,
+      "dale_chall": 5.5,
+      "spache": 2.09,
+      "pct_unfamiliar": 10.3,
+      "words": 78,
+      "sentences": 16,
+      "avg_sentence_len": 4.88,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 1.3,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

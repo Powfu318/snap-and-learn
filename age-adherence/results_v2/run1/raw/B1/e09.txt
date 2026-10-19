@@ -1,0 +1,37 @@
+# How to explain this page to your 6-year-old
+
+## The big idea
+Big numbers are easier when we break them into smaller groups. Here, we always use a **group of 5**, like the 5 fingers on one hand. The rest are "extras."
+
+## What's a number bond?
+A number bond looks like an upside-down "V" with three boxes.
+- The **top box** is the **whole**, which is everything together.
+- The **two bottom boxes** are the **parts**, the smaller groups that make the whole.
+
+You could say: *"A number bond is like a family tree. The parts are the children, and the whole is the parent."*
+
+## Problems 1–4: "Circle 5, then make a number bond"
+Each picture shows a row of 5 objects and a few extras. Your child should:
+1. **Circle 5** of the objects. Problem 1 is already done as an example.
+2. **Count the extras** that are not circled.
+3. **Count everything** and write that number in the top box.
+4. Write the **extras** in the empty bottom box. The 5 is already filled in.
+
+| Problem | Picture | Number bond |
+|---|---|---|
+| 1 | 5 soccer balls + 3 | **8** is made of 5 and **3** |
+| 2 | 5 butterflies + 1 | **6** is made of 5 and **1** |
+| 3 | 5 strawberries + 2 | **7** is made of 5 and **2** |
+| 4 | 5 pencils + 4 | **9** is made of 5 and **4** |
+
+## Problems 5–6: "Nail polish"
+The top number is given. Your child colors that many fingernails, going left to right across both hands, and fills in the parts. One hand always gets 5, which is one part.
+
+- **Problem 5 (8):** Color all 5 nails on the left hand, then 3 on the right hand. The parts are **5 and 3**.
+- **Problem 6 (6):** Color all 5 nails on the left hand, then 1 on the right hand. The parts are **5 and 1**.
+
+## Tips for helping
+- Let your child **touch and count** each object out loud.
+- Ask, *"How many on this hand? How many on the other hand?"*
+- If they get stuck, have them hold up their own fingers. *"Show me 5 on one hand. Now how many more do we need?"*
+- Praise the thinking, not just the right answer: *"I like how you circled 5 first!"*

@@ -1,0 +1,8 @@
+{"concept": "The equal sign means the same amount", "scenes": [
+{"visual": "Two plates of fruit side by side, a blank circle between them", "narration": "Look at these two plates of fruit. Do they have the same amount?"},
+{"visual": "Left plate: 2 peppers and 3 round fruits. Boxes show 2 + 3", "narration": "This plate has 2 peppers and 3 round fruits. That is 2 plus 3."},
+{"visual": "Right plate: 1 pepper and 4 round fruits. Boxes show 1 + 4", "narration": "This plate has 1 pepper and 4 round fruits. That is 1 plus 4."},
+{"visual": "Count each plate, 1 to 5. Both plates glow with a 5", "narration": "Let's count each plate. 1, 2, 3, 4, 5. Both plates have 5!"},
+{"visual": "Equal sign fills the circle: 2 + 3 = 1 + 4", "narration": "The plates match. So we write an equal sign. 2 plus 3 equals 1 plus 4. Equal means the same amount."},
+{"visual": "Two new plates with 2 + 3 and 1 + 4, question mark between them", "narration": "Your turn! Is 2 plus 3 the same amount as 1 plus 4?"}
+], "check_question": "Is 2 + 3 the same amount as 1 + 4?", "answer": "Yes, they both make 5, so we can use the equal sign."}

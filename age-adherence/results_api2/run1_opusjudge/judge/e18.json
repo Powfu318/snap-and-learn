@@ -1,0 +1,94 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "SL"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says Maria got '4 dollars' instead of '4 dolls'."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 1,
+        "errors": [
+          "Reads the lesson label '1\u20222' as '1 minus 2'.",
+          "Says Maria got '4 dollars' instead of '4 dolls'.",
+          "Its note says dollars are not toys and the answer focuses on balls and games, yet it still adds the 4 to get 14. This contradicts itself."
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says Maria got '4 dollars' instead of '4 dolls'.",
+          "Problem 2 adds 4 + 7 + 3 straight through instead of grouping 7 + 3 = 10 first. This misses the page's make-ten strategy."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 2,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Says Maria got '4 dollars' instead of '4 dolls'."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Reads the lesson label '1\u20222' as '1 minus 2'.",
+        "Says Maria got '4 dollars' instead of '4 dolls'.",
+        "Its note says dollars are not toys and the answer focuses on balls and games, yet it still adds the 4 to get 14. This contradicts itself."
+      ]
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Says Maria got '4 dollars' instead of '4 dolls'.",
+        "Problem 2 adds 4 + 7 + 3 straight through instead of grouping 7 + 3 = 10 first. This misses the page's make-ten strategy."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

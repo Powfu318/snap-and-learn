@@ -1,0 +1,72 @@
+{
+  "keys": [
+    {
+      "cand_1": "S1S_photo",
+      "cand_2": "S1S_hard",
+      "cand_3": "S1S"
+    }
+  ],
+  "runs": [
+    {
+      "S1S_photo": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Calls the small fruits on the example plates 'peppers'; they appear to be apples."
+        ]
+      },
+      "S1S_hard": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the second plate has 3 apples and 2 pears (3 plus 2); the page shows 1 plus 4.",
+          "Writes 2 plus 3 equals 3 plus 2 instead of the page's 2 plus 3 equals 1 plus 4.",
+          "Says the fruits are apples and pears, which does not match the page."
+        ]
+      },
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 3,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S1S_photo": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Calls the small fruits on the example plates 'peppers'; they appear to be apples."
+      ]
+    },
+    "S1S_hard": {
+      "age_fit": 5,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "Says the second plate has 3 apples and 2 pears (3 plus 2); the page shows 1 plus 4.",
+        "Writes 2 plus 3 equals 3 plus 2 instead of the page's 2 plus 3 equals 1 plus 4.",
+        "Says the fruits are apples and pears, which does not match the page."
+      ]
+    },
+    "S1S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 3,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

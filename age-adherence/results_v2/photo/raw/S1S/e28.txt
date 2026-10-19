@@ -1,0 +1,7 @@
+{"concept": "10 ones make 1 ten when we add", "scenes": [
+{"visual": "A birthday cake with 67 candles. A box beside it holds 26 more candles.", "narration": "Grandma's cake has 67 candles. There are 26 more in the box. How many candles in all?"},
+{"visual": "A place value chart with a tens side and a ones side. 67 is shown as 6 tens and 7 ones. 26 is shown as 2 tens and 6 ones.", "narration": "Let's use a place value chart. It has a tens side and a ones side."},
+{"visual": "The ones are circled: 7 dots plus 6 dots makes 13 dots. 10 dots slide together and turn into 1 ten stick. 3 dots are left.", "narration": "First, add the ones. 7 plus 6 equals 13. 10 ones make 1 ten. So we trade them for 1 ten. 3 ones are left."},
+{"visual": "The new ten stick moves to the tens side. 6 tens, 2 tens and 1 ten make 9 tens. 9 tens and 3 ones show 93.", "narration": "Now add the tens. 6 tens plus 2 tens plus 1 new ten is 9 tens. We have 9 tens and 3 ones. That is 93 candles!"},
+{"visual": "Frank holds $38 and gets $25 more. An empty place value chart appears.", "narration": "Your turn! Frank had $38. His mom gave him $25. How much money now?"}
+], "check_question": "Frank had $38 and got $25 more. How much money does he have now?", "answer": "$63"}

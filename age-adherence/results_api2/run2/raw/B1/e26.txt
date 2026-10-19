@@ -1,0 +1,28 @@
+# Let Me Explain This Page to Your 6-Year-Old! 📚
+
+## What is this page about?
+
+This is a **math practice sheet** where you solve addition problems by thinking about **tens and ones** — like groups of 10!
+
+## The Three Problems:
+
+**1. 53 + 19 = ?**
+- Think: 53 is 5 tens and 3 ones
+- 19 is 1 ten and 9 ones
+- When you add the ones (3 + 9), you get 12 — that's 1 MORE ten! 
+- Answer: **72**
+
+**2. 44 + 27 = ?**
+- 44 is 4 tens and 4 ones
+- 27 is 2 tens and 7 ones
+- Add: 4 + 7 = 11 ones (that's 1 more ten!)
+- Answer: **71**
+
+**3. 64 + 28 = ?**
+- 64 is 6 tens and 4 ones
+- 28 is 2 tens and 8 ones
+- Add: 4 + 8 = 12 ones (make another ten!)
+- Answer: **92**
+
+## The Big Idea:
+Sometimes when you add the "ones," you get 10 or more. When that happens, you make a **new ten**! This is called "composing a ten." 🎉

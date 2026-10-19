@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking 5 into two groups in different ways",
+  "scenes": [
+    {
+      "visual": "Ten-frame with 2 yellow circles and 3 red circles",
+      "narration": "Look at this frame. We have 2 yellow and 3 red circles."
+    },
+    {
+      "visual": "Count all circles: 1, 2, 3, 4, 5",
+      "narration": "Let's count them all. 1, 2, 3, 4, 5 circles total."
+    },
+    {
+      "visual": "Show the number sentence: 5 equals 2 plus 3",
+      "narration": "So 5 equals 2 plus 3. That's one way to make 5."
+    },
+    {
+      "visual": "Tree diagram showing 5 at top, 2 on left, question mark on right",
+      "narration": "But we can break up 5 in different ways! What if we use 2 and something else?"
+    },
+    {
+      "visual": "Tree diagram fills in: 5 at top, 3 on left, 2 on right",
+      "narration": "We can also make 5 with 3 plus 2! So 5 equals 3 plus 2."
+    },
+    {
+      "visual": "Two number sentences side by side: 5 = 2 + 3 and 5 = 3 + 2",
+      "narration": "Your turn! Can you find another way to make 5? Try 1 plus what?"
+    }
+  ],
+  "check_question": "1 plus what number makes 5?",
+  "answer": "4"
+}
+```

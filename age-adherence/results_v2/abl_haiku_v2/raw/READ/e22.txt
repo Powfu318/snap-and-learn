@@ -1,0 +1,34 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math, Lesson 1 Homework",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Students solve word problems with three addends by making ten first, then adding the remaining number.",
+  "strategy": "Make ten first, then add the remaining addend. Two of the three numbers make 10, which is written as an intermediate step before finding the total.",
+  "math_words": ["addends", "make ten"],
+  "problems": [
+    {
+      "id": "3",
+      "instruction": "Mary gets stickers at school for good work. She got 7 puffy stickers, 6 smelly stickers, and 3 flat stickers. How many stickers did Mary get at school altogether?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["7", "6", "3"],
+      "solution_steps": "7 + 3 = 10 (puffy and flat stickers make ten), 10 + 6 = 16 (add smelly stickers)",
+      "answer": "16"
+    },
+    {
+      "id": "4",
+      "instruction": "Jim sat at a table with 4 teachers and 9 children. How many people were at the table after Jim sat down?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["4", "9"],
+      "solution_steps": "4 + 9 = 13, then add Jim: 13 + 1 = 14. Alternatively: 1 + 9 = 10 (Jim and some children make ten), 10 + 4 = 14 (add remaining teachers)",
+      "answer": "14"
+    }
+  ],
+  "uncertain": [
+    "Problem 4 appears to have two equation templates provided. The first template has three blanks for addends and a sum (___+ ___ + ___ = ___), and the second has two blanks (___+ ___ = ___). The exact intended decomposition of the addends 4, 9, and 1 (Jim) into the templates is not explicitly shown, though the strategy suggests making 10 from two of the numbers."
+  ]
+}
+```

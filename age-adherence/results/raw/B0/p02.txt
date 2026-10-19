@@ -1,0 +1,11 @@
+This is a kindergarten math worksheet (Unit 2, Lesson 5) called "How Many Apples?"
+
+Learning goal: Students count up to 20 objects in a line and understand that the last number they say is the total. This idea is called cardinality.
+
+What the child is asked to do:
+1. Count the apples in the picture.
+2. Write the number in the blank: "There are ____ apples."
+
+The picture shows 7 red apples in a row, each with a brown stem and a green leaf, so the answer is 7.
+
+To work it out, the child can point to each apple once while saying one number per apple: 1, 2, 3, 4, 5, 6, 7. The last number said, 7, is how many apples there are in total. The child then writes 7 in the blank to finish the sentence: "There are 7 apples."

@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart 10 into smaller groups",
+  "scenes": [
+    {
+      "visual": "A ten-frame with 4 yellow circles filled, 1 empty space",
+      "narration": "Look at this frame. It holds 10 spots. Right now we see 4 filled in."
+    },
+    {
+      "visual": "Two hands shown, one with 8 fingers up, one with 2 fingers up",
+      "narration": "Here's another way to show 10. One hand has 8 fingers. The other has 2 fingers."
+    },
+    {
+      "visual": "The number sentence: 10 = 8 + 2",
+      "narration": "Watch: 8 plus 2 equals 10. We broke 10 into 8 and 2!"
+    },
+    {
+      "visual": "A ten-frame with 6 circles filled, 4 empty; two hands with 6 and 4 fingers",
+      "narration": "Here's your turn! How can we break 10 into 6 and 4?"
+    },
+    {
+      "visual": "The number sentence: 10 = 6 + 4, with checkmark",
+      "narration": "Yes! 6 plus 4 equals 10. You can break 10 many ways!"
+    }
+  ],
+  "check_question": "What plus 4 equals 10?",
+  "answer": "6"
+}
+```

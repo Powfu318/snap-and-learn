@@ -1,0 +1,44 @@
+# Explaining the Page to Your 6-Year-Old
+
+## The big idea
+The **equal sign (=)** means "**is the same amount as**." It works like a balanced seesaw. Both sides weigh the same.
+
+For example, **4 + 4 = 5 + 3** is true because both sides make 8.
+
+---
+
+## Problem 1: Domino Match
+**What to do:**
+1. Each domino has dots on the top and the bottom.
+2. Count the dots on the top, then the bottom, and add them. That is the domino's total.
+3. In each row (a, b, c), find the two dominoes with the **same total**, even if the dots are split up differently.
+4. Write a number sentence on the lines, like the blue example at the top: **4 + 4 = 5 + 3**.
+
+**Tips for your child:**
+- Say it aloud: "This domino has 5 on top and 3 on the bottom. That's 5 + 3."
+- Count both dominoes and check that the totals match. If they don't, one of the sentences is wrong.
+- The dots in rows a and c are arranged in unusual patterns (a column plus an extra dot). Point and count them one at a time.
+- Some dots are hard to see in the scan. If the totals don't match, recount, or check the dots on your original printout.
+
+---
+
+## Problem 2: Hearts
+There are four hearts, each with an addition problem:
+
+**5 + 2  |  8 + 2  |  4 + 3  |  7 + 3**
+
+**What to do:**
+1. Solve each one.
+2. Find the two hearts with the same answer.
+3. Write them with an equal sign between them.
+
+**Answers:**
+- 5 + 2 = 7 and 4 + 3 = 7, so **5 + 2 = 4 + 3**
+- 8 + 2 = 10 and 7 + 3 = 10, so **8 + 2 = 7 + 3**
+
+Each pair can also be written in the other order, such as 4 + 3 = 5 + 2. That's correct too.
+
+---
+
+## A fun way to check
+Ask your child: "Does the left side have the same amount as the right side?" If yes, the equal sign fits. If not, it doesn't.

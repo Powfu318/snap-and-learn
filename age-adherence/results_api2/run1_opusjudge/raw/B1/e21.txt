@@ -1,0 +1,42 @@
+# Let me explain this homework page in a simple way!
+
+## **What This Page Is About:**
+This page teaches you how to **add three numbers together**. It's practice for solving story problems!
+
+---
+
+## **Problem 1: Chris's Treats** 🍪
+
+**The Story:** Chris went shopping and bought:
+- 5 granola bars
+- 6 boxes of raisins
+- 4 cookies
+
+**What we do:**
+1. Draw circles to show each thing (like the picture shows)
+2. Add them all up: **5 + 6 + 4 = ?**
+3. Notice that 5 + 6 = **10** (that's the special tip!)
+4. Then 10 + 4 = **14**
+
+**Answer:** Chris bought **14 treats** total!
+
+---
+
+## **Problem 2: Cindy's Pets** 🐱🐠🐕
+
+**The Story:** Cindy has:
+- 5 cats
+- 7 goldfish
+- 5 dogs
+
+**What we do:**
+1. Draw circles to show each pet
+2. Add them: **5 + 7 + 5 = ?**
+3. Notice that 5 + 5 = **10** (the helper tip!)
+4. Then 10 + 7 = **17**
+
+**Answer:** Cindy has **17 pets** total!
+
+---
+
+**The trick:** Look for two numbers that make 10 first—it makes adding easier! 🎯

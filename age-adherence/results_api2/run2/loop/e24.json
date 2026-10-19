@@ -1,0 +1,60 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add bigger numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"35 and 5 shown with place value disks (3 tens, 5 ones) and (5 ones)\",\n      \"narration\": \"Look! We have 35 and we're adding 5. Let's use our ten-frame, which holds 10 things.\"\n    },\n    {\n      \"visual\": \"The 5 ones move to the 5 in 35, filling a ten frame to show 10\",\n      \"narration\": \"Watch! The 5 ones join the 5 ones. That makes 10. We made a ten!\"\n    },\n    {\n      \"visual\": \"4 tens now showing (the new ten plus the 3 tens from 35)\",\n      \"narration\": \"Now we have 4 tens. 35 plus 5 equals 40. Nice work!\"\n    },\n    {\n      \"visual\": \"35 and 6 shown with place value disks (3 tens, 5 ones) and (6 ones)\",\n      \"narration\": \"Now try this one. We have 35 and we add 6. Can we make a ten?\"\n    },\n    {\n      \"visual\": \"5 of the 6 ones join the 5 ones to make 10; 1 one is left\",\n      \"narration\": \"5 plus 5 makes 10. We made a ten! But we have 1 left over.\"\n    },\n    {\n      \"visual\": \"4 tens and 1 one displayed (40 plus 1)\",\n      \"narration\": \"35 plus 6 equals 41. Your turn! Try 26 plus 4. What do you get?\"\n    }\n  ],\n  \"check_question\": \"26 plus 4. What is the answer?\",\n  \"answer\": \"30\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.7,
+      "reading_ease": 116.55,
+      "gunning_fog": 2.24,
+      "dale_chall": 0.92,
+      "spache": 1.57,
+      "pct_unfamiliar": 4.4,
+      "words": 90,
+      "sentences": 20,
+      "avg_sentence_len": 4.5,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'the 5 ones join the 5 ones' and 'Now we have 4 tens' without explaining it is 3 tens plus the new ten; this could confuse the place value idea.",
+        "For 35 + 6, 'Can we make a ten? 5 plus 5 makes 10' is incorrect: the 6 has to be split into 5 and 1, which the narration does not say, so a child cannot tell where the second 5 comes from.",
+        "Mentions a ten-frame, but the page uses place value charts and place value disks."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Making a ten to add bigger numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"35 shown with place value disks (3 tens, 5 ones) and 5 more ones beside it\",\n      \"narration\": \"Look! We have 35 and we're adding 5. Let's use place value disks to see what happens.\"\n    },\n    {\n      \"visual\": \"The 5 loose ones move to join the 5 ones in 35, making 10 ones together\",\n      \"narration\": \"The 5 ones join the 5 ones from 35. That makes 10 ones. We made a ten!\"\n    },\n    {\n      \"visual\": \"The 10 ones become 1 ten disk; now showing 4 tens total (3 original tens plus 1 new ten)\",\n      \"narration\": \"We change 10 ones into 1 ten. Now look! We have 3 tens plus 1 new ten. That's 4 tens. 35 plus 5 equals 40.\"\n    },\n    {\n      \"visual\": \"35 shown with place value disks (3 tens, 5 ones) and 6 more ones beside it\",\n      \"narration\": \"Now we have 35 and we add 6. We need to make a ten again.\"\n    },\n    {\n      \"visual\": \"5 of the 6 ones move to join the 5 ones in 35, making 10; 1 one stays separate\",\n      \"narration\": \"We split the 6 into 5 and 1. The 5 joins the 5 ones from 35. That makes 10 ones!\"\n    },\n    {\n      \"visual\": \"10 ones become 1 ten; 4 tens total showing, plus 1 one remaining\",\n      \"narration\": \"We have 4 tens and 1 one left. 35 plus 6 equals 41. Now you try! What is 26 plus 4?\"\n    }\n  ],\n  \"check_question\": \"26 plus 4. What is the answer?\",\n  \"answer\": \"30\"\n}\n```",
+    "metrics": {
+      "fk_grade": -1.4,
+      "reading_ease": 115.74,
+      "gunning_fog": 2.56,
+      "dale_chall": 4.75,
+      "spache": 1.78,
+      "pct_unfamiliar": 5.2,
+      "words": 115,
+      "sentences": 20,
+      "avg_sentence_len": 5.75,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

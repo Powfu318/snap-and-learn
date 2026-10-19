@@ -1,0 +1,39 @@
+# NYS Common Core Mathematics Curriculum - Lesson 1 Problem Set
+
+## Overview
+This is a first-grade math worksheet focusing on **number decomposition and number bonds** using visual representations and finger counting.
+
+---
+
+## Problem 1-4: Circle 5 and Make a Number Bond
+
+Students are asked to:
+- **Circle a group of 5** objects in each problem
+- **Create a number bond** showing how the total is broken into 5 and another number
+
+**Examples:**
+1. **Soccer balls**: 5 circled + 3 remaining = 8 total
+2. **Butterflies**: 5 circled + 1 remaining = 6 total
+3. **Strawberries**: 5 circled + 2 remaining = 7 total
+4. **Pencils**: 5 circled + 4 remaining = 9 total
+
+The number bond diagram shows: **Total number at top, with 5 and the remaining amount as branches below**
+
+---
+
+## Problems 5-6: Fingernail Number Bonds
+
+Students paint nail polish on fingernails to show number combinations:
+
+**Problem 5:** Total = **8**
+- Students show 8 fingernails on two hands
+- Fill in how 8 breaks into two parts (e.g., 5 + 3)
+
+**Problem 6:** Total = **6**
+- Students show 6 fingernails on two hands
+- Fill in how 6 breaks into two parts (e.g., 3 + 3)
+
+---
+
+## Learning Objective
+Students learn to **recognize that numbers can be decomposed (broken apart) into smaller parts** using a visual number bond model, building foundational understanding of addition and subtraction.

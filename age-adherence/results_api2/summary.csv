@@ -1,0 +1,5 @@
+condition,name,n,fk_grade,fk_grade_sd,reading_ease,reading_ease_sd,gunning_fog,gunning_fog_sd,dale_chall,dale_chall_sd,spache,spache_sd,words,words_sd,avg_sentence_len,avg_sentence_len_sd,max_sentence_len,max_sentence_len_sd,pct_3plus_syllable,pct_3plus_syllable_sd,pct_unfamiliar,pct_unfamiliar_sd,pass_rate,answer_rate,age_fit,accuracy,focus,engagement,items_with_errors
+B0,Naive prompt,56,6.44,1.42,67.21,8.44,7.19,1.19,8.5,0.69,4.09,0.44,181.52,18.08,9.54,1.98,24.45,4.19,10.77,2.91,27.77,4.32,0,89,1.01,2.41,2.76,1,54
+B1,Age-told prompt,56,2.8,0.91,91.99,5.0,4.38,0.75,5.17,1.78,2.59,0.37,159.04,20.14,9.13,1.75,20.07,5.43,3.36,1.9,10.12,4.49,14,82,2.45,2.43,2.96,2.52,53
+S,Structured prompt,56,-0.12,1.01,105.79,6.78,2.58,0.44,3.51,2.34,1.85,0.38,71.73,11.66,5.08,0.52,9.21,1.44,2.12,3.01,7.04,4.45,96,86,4.32,2.99,3.55,3.83,41
+SL,Structured + rewrite loop,56,-0.17,0.84,106.2,5.65,2.56,0.42,3.92,2.24,1.91,0.36,80.38,20.12,5.24,0.57,9.46,1.66,1.79,2.9,7.56,4.46,96,98,4.51,4.42,4.48,3.97,23

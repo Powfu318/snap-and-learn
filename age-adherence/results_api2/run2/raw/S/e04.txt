@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart a group into two smaller groups",
+  "scenes": [
+    {
+      "visual": "5 cats sitting in grass, some sleeping with Z's, some awake",
+      "narration": "Look at all these cats! Let's count them. 1, 2, 3, 4, 5. There are 5 cats."
+    },
+    {
+      "visual": "Point to the 3 sleeping cats on the left with Z's above their heads",
+      "narration": "Some cats are sleeping. Zzz. Let's count: 1, 2, 3. There are 3 sleeping cats."
+    },
+    {
+      "visual": "Point to the 2 awake cats on the right with open eyes",
+      "narration": "Some cats are awake. Let's count: 1, 2. There are 2 awake cats."
+    },
+    {
+      "visual": "Show the number sentence: 3 sleeping cats and 2 awake cats make 5 cats",
+      "narration": "We broke apart 5 cats into 2 groups. 3 plus 2 equals 5."
+    },
+    {
+      "visual": "6 cats in grass, some with different poses or markings",
+      "narration": "Your turn! Here are 6 cats. Can you break them into 2 groups? How many in each group?"
+    }
+  ],
+  "check_question": "If you have 5 cats and break them into a group of 3 and a group of 2, how many cats altogether?",
+  "answer": "5 cats"
+}
+```

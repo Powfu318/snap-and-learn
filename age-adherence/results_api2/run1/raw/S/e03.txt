@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Putting groups of butterflies together to make a bigger group",
+  "scenes": [
+    {
+      "visual": "2 light butterflies in the top left circle",
+      "narration": "Look! We have 2 light butterflies here."
+    },
+    {
+      "visual": "4 dark butterflies in the top right circle",
+      "narration": "And we have 4 dark butterflies over here."
+    },
+    {
+      "visual": "All 6 butterflies moving into the bottom center circle",
+      "narration": "Now let's put them together. Watch them fly!"
+    },
+    {
+      "visual": "All 6 butterflies together in one group, with number sentence 2 + 4 = 6",
+      "narration": "2 plus 4 equals 6. We have 6 butterflies total!"
+    },
+    {
+      "visual": "1 light butterfly and 3 dark butterflies shown separately",
+      "narration": "Your turn! 1 light butterfly and 3 dark butterflies. Put them together!"
+    }
+  ],
+  "check_question": "1 light butterfly and 3 dark butterflies together. How many butterflies?",
+  "answer": "4"
+}
+```

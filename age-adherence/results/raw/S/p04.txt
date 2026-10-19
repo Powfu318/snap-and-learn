@@ -1,0 +1,12 @@
+{
+  "concept": "Make 5 by putting 2 and 3 together",
+  "scenes": [
+    {"visual": "A row of 5 empty boxes, a cartoon friend waves hello", "narration": "Hi friend! Let's find ways to make 5."},
+    {"visual": "2 yellow dots pop into the first 2 boxes, then 3 red dots fill the last 3 boxes", "narration": "Look! 2 yellow dots go in the first 2 boxes. Now 3 red dots go in the last 3 boxes."},
+    {"visual": "Count the 5 dots, 1 to 5, each dot lights up; then '2 yellow and 3 red make 5' appears", "narration": "Let's count them all. 1, 2, 3, 4, 5. 2 yellow and 3 red make 5."},
+    {"visual": "A tree: 5 at the top splits into 2 and 3 below, and 2 + 3 = 5 appears under it", "narration": "Break 5 apart. You get 2 and 3. 2 plus 3 equals 5. That's one way to make 5."},
+    {"visual": "5 = 3 + ___ written with 3 red dots, the blank glows and waits", "narration": "Your turn! Here is another way to make 5. 5 equals 3 plus how many?"}
+  ],
+  "check_question": "5 equals 3 plus what?",
+  "answer": "2"
+}

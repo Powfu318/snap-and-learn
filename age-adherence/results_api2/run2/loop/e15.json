@@ -1,0 +1,60 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Counting dots in two groups and writing the number sentence\",\n  \"scenes\": [\n    {\n      \"visual\": \"A domino with 4 dots on the left and 3 dots on the right\",\n      \"narration\": \"Look at this domino! There are 4 dots here and 3 dots here.\"\n    },\n    {\n      \"visual\": \"Count the left side: 1, 2, 3, 4 dots light up\",\n      \"narration\": \"Let's count the first group. 1, 2, 3, 4 dots.\"\n    },\n    {\n      \"visual\": \"Count the right side: 1, 2, 3 dots light up\",\n      \"narration\": \"Now count the second group. 1, 2, 3 dots.\"\n    },\n    {\n      \"visual\": \"The expression '4 + 3' appears below the domino\",\n      \"narration\": \"We write this as 4 plus 3. That's our number sentence!\"\n    },\n    {\n      \"visual\": \"Another domino with 5 dots on left, 5 dots on right\",\n      \"narration\": \"Your turn! Count both sides of this domino.\"\n    },\n    {\n      \"visual\": \"Blank line waiting for the child's answer\",\n      \"narration\": \"How many dots on the left? How many on the right?\"\n    }\n  ],\n  \"check_question\": \"This domino has 5 dots and 5 dots. What number sentence do we write?\",\n  \"answer\": \"5 plus 5\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.5,
+      "reading_ease": 108.09,
+      "gunning_fog": 2.24,
+      "dale_chall": 1.02,
+      "spache": 1.68,
+      "pct_unfamiliar": 4.8,
+      "words": 62,
+      "sentences": 12,
+      "avg_sentence_len": 5.17,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 4,
+      "errors": [
+        "Says 'number sentence' for 4 plus 3, but that is an expression (a number sentence needs an equal sign).",
+        "Does not cover the page's main idea of finding equal expressions and connecting them with =, such as 5 + 5 = 6 + 4 and 6 + 2 = 1 + 7.",
+        "Covers only one domino (5a, 4 + 3) and does not mention the example 2 + 5."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Finding two expressions that equal the same amount\",\n  \"scenes\": [\n    {\n      \"visual\": \"Domino at top showing 2 dots and 5 dots with '2+5' written below\",\n      \"narration\": \"Look! This domino shows 2 plus 5. That equals 7 dots.\"\n    },\n    {\n      \"visual\": \"Two dominoes side by side: left shows 5+5 (10 dots total), right shows 6+4 (10 dots total)\",\n      \"narration\": \"Here are two different dominoes. One shows 5 plus 5. The other shows 6 plus 4.\"\n    },\n    {\n      \"visual\": \"Count all dots on first domino, then all dots on second domino\",\n      \"narration\": \"Let's count both. 5 plus 5 equals 10. And 6 plus 4 equals 10!\"\n    },\n    {\n      \"visual\": \"Expression line showing '5 + 5 = 6 + 4' with equals sign between them\",\n      \"narration\": \"They both make 10! So we write 5 plus 5 equals 6 plus 4.\"\n    },\n    {\n      \"visual\": \"Two more dominoes: left shows 6+2 (8 dots), right shows 1+7 (8 dots)\",\n      \"narration\": \"Your turn! Look at these two dominoes. Count the dots on each one.\"\n    },\n    {\n      \"visual\": \"Blank line with equals sign ready for the child's answer\",\n      \"narration\": \"Do they both make the same number? Can you write the equals sentence?\"\n    }\n  ],\n  \"check_question\": \"Do 6 plus 2 and 1 plus 7 equal the same number?\",\n  \"answer\": \"Yes, they both equal 8\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 5.84,
+      "spache": 2.28,
+      "pct_unfamiliar": 12.3,
+      "words": 81,
+      "sentences": 16,
+      "avg_sentence_len": 5.06,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 1.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

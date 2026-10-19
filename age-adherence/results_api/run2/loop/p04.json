@@ -1,0 +1,61 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking 5 into two groups in different ways\",\n  \"scenes\": [\n    {\n      \"visual\": \"Ten-frame with 2 yellow circles and 3 red circles\",\n      \"narration\": \"Look at this frame. We have 2 yellow and 3 red circles.\"\n    },\n    {\n      \"visual\": \"Count all circles: 1, 2, 3, 4, 5\",\n      \"narration\": \"Let's count them all. 1, 2, 3, 4, 5 circles total.\"\n    },\n    {\n      \"visual\": \"Show the number sentence: 5 equals 2 plus 3\",\n      \"narration\": \"So 5 equals 2 plus 3. That's one way to make 5.\"\n    },\n    {\n      \"visual\": \"Tree diagram showing 5 at top, 2 on left, question mark on right\",\n      \"narration\": \"But we can break up 5 in different ways! What if we use 2 and something else?\"\n    },\n    {\n      \"visual\": \"Tree diagram fills in: 5 at top, 3 on left, 2 on right\",\n      \"narration\": \"We can also make 5 with 3 plus 2! So 5 equals 3 plus 2.\"\n    },\n    {\n      \"visual\": \"Two number sentences side by side: 5 = 2 + 3 and 5 = 3 + 2\",\n      \"narration\": \"Your turn! Can you find another way to make 5? Try 1 plus what?\"\n    }\n  ],\n  \"check_question\": \"1 plus what number makes 5?\",\n  \"answer\": \"4\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.0,
+      "reading_ease": 106.87,
+      "gunning_fog": 2.72,
+      "dale_chall": 4.92,
+      "spache": 1.92,
+      "pct_unfamiliar": 6.2,
+      "words": 81,
+      "sentences": 13,
+      "avg_sentence_len": 6.23,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 2.5,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Says 'What if we use 2 and something else?' and then immediately gives 3 plus 2 \u2014 this is a slightly confusing transition, but not a numerical error. 'Frame' is not explained as a ten frame."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking 5 into two groups in different ways\",\n  \"scenes\": [\n    {\n      \"visual\": \"Ten-frame with 2 yellow circles and 3 red circles\",\n      \"narration\": \"Look at this ten-frame. It holds 10 things. We have 2 yellow circles and 3 red circles.\"\n    },\n    {\n      \"visual\": \"Count all circles: 1, 2, 3, 4, 5\",\n      \"narration\": \"Let's count them all. 1, 2, 3, 4, 5 circles total.\"\n    },\n    {\n      \"visual\": \"Show the number sentence: 5 equals 2 plus 3\",\n      \"narration\": \"So 5 equals 2 plus 3. That's one way to make 5.\"\n    },\n    {\n      \"visual\": \"Tree diagram showing 5 at top, 2 on left, question mark on right\",\n      \"narration\": \"We can split up 5 in different ways. Here we have 2 and something else.\"\n    },\n    {\n      \"visual\": \"Tree diagram fills in: 5 at top, 2 on left, 3 on right\",\n      \"narration\": \"The other part is 3. So 2 and 3 make 5.\"\n    },\n    {\n      \"visual\": \"Blank ten-frame with empty circles\",\n      \"narration\": \"Your turn! Can you find another way to make 5?\"\n    }\n  ],\n  \"check_question\": \"What two numbers make 5?\",\n  \"answer\": \"1 and 4, or 3 and 2, or 4 and 1, or other ways\"\n}\n```",
+    "metrics": {
+      "fk_grade": 1.0,
+      "reading_ease": 98.92,
+      "gunning_fog": 2.52,
+      "dale_chall": 0.91,
+      "spache": 1.7,
+      "pct_unfamiliar": 3.9,
+      "words": 77,
+      "sentences": 13,
+      "avg_sentence_len": 5.92,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 2.6,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says the ten-frame holds 10 things, but the frame on the page has only 5 boxes in the top row and 5 in the bottom row; this is accurate for a ten-frame, but the narration does not point out that only the top row is filled, which could be confusing.",
+        "Says 'Look at this ten-frame. It holds 10 things' which is an unnecessary tangent from the main idea of making 5."
+      ]
+    },
+    "kept": false
+  }
+]

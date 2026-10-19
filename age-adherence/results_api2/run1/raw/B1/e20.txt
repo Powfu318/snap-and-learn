@@ -1,0 +1,26 @@
+# Let's Read This Math Story Together! 📖
+
+## Here's what the problem says:
+
+**Toby has some dimes (special coins) to buy ice cream!**
+
+- He **starts with 2 dimes**
+- He **finds 4 more dimes** in his jacket
+- He **finds 8 more dimes** on the table
+
+**The question is:** How many dimes does Toby have altogether?
+
+## How to Solve It:
+
+We need to **add all three groups together**:
+
+- **2** + **4** + **8** = ?
+
+First add 2 + 4 = **6**
+
+Then add 6 + 8 = **14**
+
+## The Answer:
+**Toby has 14 dimes!** 🪙
+
+That's a lot of money for ice cream! 🍦

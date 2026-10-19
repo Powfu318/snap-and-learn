@@ -1,0 +1,38 @@
+```json
+{
+  "concept": "Breaking numbers into parts with a number bond",
+  "strategy": "Look at a domino. Count the top part. Count the bottom part. Draw a number bond to show both parts.",
+  "problem_taught": "9",
+  "your_turn_problem": "11",
+  "scenes": [
+    {
+      "visual": "A domino with 5 dots on top (arranged in a 5-group: 4 corners and 1 center) and 6 dots on bottom (2 rows of 3)",
+      "on_screen_text": "5 and 6",
+      "narration": "Look at this domino. Let's count the dots. Top part has 5 dots. Bottom part has 6 dots."
+    },
+    {
+      "visual": "The domino with top and bottom parts highlighted, and a number bond structure below (three boxes: top box showing total, two lower boxes showing parts)",
+      "on_screen_text": "5 + 6 = 11",
+      "narration": "We make a number bond. It shows the parts. 5 and 6 are the parts."
+    },
+    {
+      "visual": "The number bond completed: top box shows 11, bottom left box shows 5, bottom right box shows 6, with lines connecting them",
+      "on_screen_text": "11",
+      "narration": "The whole is 11. A number bond shows how parts make a whole."
+    },
+    {
+      "visual": "A domino with 5 dots on top (arranged as a 5-group) and 2 dots on bottom",
+      "on_screen_text": "5 and 2",
+      "narration": "Your turn! Look at this domino. Count the top. Count the bottom. What are the two parts?"
+    }
+  ],
+  "check_question": "What are the parts of this domino? How many dots altogether?",
+  "answer": "5 and 2. Together they make 7.",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 11,
+    "notes": "Problem 9 has 11 dots (5+6=11) ✓. Problem 11 has 7 dots (5+2=7) ✓. Both are dominoes with clear 5-group arrangements on the page. Taught the strategy of counting parts and making a number bond. Your-turn problem leaves the answer for the child to complete."
+  }
+}
+```

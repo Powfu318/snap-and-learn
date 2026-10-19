@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart a number into two parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"6 cornstalks in a field, 5 in one row and 1 in another\",\n      \"narration\": \"Look at these cornstalks! There are 6 altogether.\"\n    },\n    {\n      \"visual\": \"Circle around the 5 cornstalks, then circle around the 1 cornstalk\",\n      \"narration\": \"We can split them into two groups. 5 cornstalks here. 1 cornstalk here.\"\n    },\n    {\n      \"visual\": \"Number bond showing 6 at top, 5 and 1 at bottom\",\n      \"narration\": \"A number bond shows how we break apart 6.\"\n    },\n    {\n      \"visual\": \"Empty boxes with equation: 6 = ___ plus ___\",\n      \"narration\": \"Now we write it as a number sentence. 6 equals 5 plus 1.\"\n    },\n    {\n      \"visual\": \"6 cars on road: 2 big cars and 4 small cars\",\n      \"narration\": \"Your turn! There are 6 cars. 2 are big and 4 are small. How would you break apart 6?\"\n    }\n  ],\n  \"check_question\": \"6 cars: 2 big and 4 small. What number sentence?\",\n  \"answer\": \"6 equals 2 plus 4\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.63,
+      "gunning_fog": 2.89,
+      "dale_chall": 5.68,
+      "spache": 2.21,
+      "pct_unfamiliar": 11.3,
+      "words": 62,
+      "sentences": 12,
+      "avg_sentence_len": 5.17,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.6,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

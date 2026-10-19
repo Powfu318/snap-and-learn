@@ -1,0 +1,63 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers into two parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 black dots in a row, then 1 black dot below\",\n      \"narration\": \"Look at these dots. We have 5 dots here and 1 dot here.\"\n    },\n    {\n      \"visual\": \"The 5 dots and 1 dot with boxes showing 5 and 1\",\n      \"narration\": \"We can break apart 6 into two parts. 5 is one part.\"\n    },\n    {\n      \"visual\": \"The number bond diagram showing 6 at top, 5 and 1 as parts\",\n      \"narration\": \"And 1 is the other part. Together they make 6.\"\n    },\n    {\n      \"visual\": \"Problem 7: 5 dots on top, 1 dot below, empty boxes\",\n      \"narration\": \"Here's problem 7. Count the dots. How many in the top part?\"\n    },\n    {\n      \"visual\": \"Problem 7 with boxes filled: 5 and 1\",\n      \"narration\": \"5 dots on top! And 1 dot on the bottom. What's the total?\"\n    },\n    {\n      \"visual\": \"Problem 8: 5 dots on top, 2 dots below, empty boxes\",\n      \"narration\": \"Now you try! Problem 8. How many dots on top? How many on bottom?\"\n    }\n  ],\n  \"check_question\": \"In problem 8, how many dots are on top and how many on bottom?\",\n  \"answer\": \"5 dots on top and 2 dots on bottom\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.8,
+      "reading_ease": 108.8,
+      "gunning_fog": 1.96,
+      "dale_chall": 0.87,
+      "spache": 1.55,
+      "pct_unfamiliar": 4.1,
+      "words": 74,
+      "sentences": 16,
+      "avg_sentence_len": 4.62,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 1.4,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "errors": [
+        "Says problem 7 has 5 dots on top and 1 on the bottom but never gives the total, which would be 6; this is incomplete, not wrong.",
+        "Covers only the example, 7 and 8, so it skips problems 9-12 including the 5 and 5 and 5 and 0 cases."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers with 5 as one part\",\n  \"scenes\": [\n    {\n      \"visual\": \"5 black dots in a row, then 1 black dot below, number bond showing 6 at top, 5 and 1 as parts\",\n      \"narration\": \"Look! 5 dots and 1 dot. That's 6 altogether. 5 and 1 make 6.\"\n    },\n    {\n      \"visual\": \"Problem 7: 5 dots on top, 1 dot below, number bond with empty boxes\",\n      \"narration\": \"Problem 7. We see 5 dots and 1 dot. 5 and 1 make 6.\"\n    },\n    {\n      \"visual\": \"Problem 8: 5 dots on top, 2 dots below, number bond with empty boxes\",\n      \"narration\": \"Problem 8. We see 5 dots and 2 dots. 5 and 2 make 7.\"\n    },\n    {\n      \"visual\": \"Problem 9: 5 dots top row, 5 dots bottom row, number bond with empty boxes\",\n      \"narration\": \"Problem 9. We see 5 dots and 5 dots. 5 and 5 make 10.\"\n    },\n    {\n      \"visual\": \"Problems 10, 11, 12 displayed: 5 and 3, 5 and 4, 5 and 0\",\n      \"narration\": \"Look at the rest. 5 and 3 make 8. 5 and 4 make 9. 5 and 0 make 5.\"\n    },\n    {\n      \"visual\": \"Problem 12: 5 dots on top, 0 dots below, number bond with empty boxes\",\n      \"narration\": \"Your turn! Problem 12. How many dots on top and how many on bottom?\"\n    }\n  ],\n  \"check_question\": \"In problem 12, what two numbers make up the total?\",\n  \"answer\": \"5 and 0\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.2,
+      "reading_ease": 107.28,
+      "gunning_fog": 3.01,
+      "dale_chall": 4.74,
+      "spache": 1.66,
+      "pct_unfamiliar": 5.6,
+      "words": 89,
+      "sentences": 20,
+      "avg_sentence_len": 4.45,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 1.1,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 3,
+      "errors": [
+        "Says 'Look at the rest' and lists 5 and 3, 5 and 4, 5 and 0 without tying them to problems 10, 11 and 12, so a child could be confused about which problem has which numbers.",
+        "Calls problem 12 'Your turn' but also states 5 and 0 make 5, which gives away the answer to 12.",
+        "Does not explain what a number bond is or where the answer goes (the boxes)."
+      ]
+    },
+    "kept": false
+  }
+]

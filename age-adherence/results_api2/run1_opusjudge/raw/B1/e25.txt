@@ -1,0 +1,38 @@
+# Let Me Explain This Math Page! 🧮
+
+## Problem 3 - Buttons in the Drawer
+
+**The story:** Sean has buttons in his drawer.
+- 47 blue buttons
+- 25 black buttons
+
+**What we need to find:** How many buttons does he have altogether?
+
+**How to solve it:** We put the numbers together (add them)
+- 47 + 25 = **72 buttons total** ✓
+
+---
+
+## Problem 4 - Hair Ribbons (For kids who finish early)
+
+**Leslie starts with:**
+- 24 blue ribbons
+- 24 pink ribbons
+
+**Then she buys more:**
+- 17 more blue ribbons
+- 13 more pink ribbons
+
+### Part a) Blue ribbons now:
+24 + 17 = **41 blue ribbons**
+
+### Part b) Pink ribbons now:
+24 + 13 = **37 pink ribbons**
+
+### Part c) Jada's pink ribbons:
+Jada has 29 MORE than Leslie's pink ribbons.
+37 + 29 = **66 pink ribbons** 🎀
+
+---
+
+**The main idea:** When we have things and get more, we add them together to find out how many we have now!

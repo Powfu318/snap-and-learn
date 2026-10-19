@@ -1,0 +1,16 @@
+{
+  "concept": "Count two lines, then say which has more",
+  "strategy": "count each line, write the number in the box, then fill in '___ is more than ___'",
+  "problem_taught": "1",
+  "your_turn_problem": "3",
+  "scenes": [
+    {"visual": "a top row of 3 raspberries above a bottom row of 5 strawberries, with two empty boxes at the right and the sentence '__ is more than __' below", "on_screen_text": "Which has more?", "narration": "Look at these two lines. Which line has more? Let's count and see!"},
+    {"visual": "a bouncing dot touches each of the 3 raspberries in turn; the top box fills with 3", "on_screen_text": "1, 2, 3", "narration": "Count the raspberries. 1, 2, 3. Write 3 in the box."},
+    {"visual": "a bouncing dot touches each of the 5 strawberries in turn; the bottom box fills with 5", "on_screen_text": "1, 2, 3, 4, 5", "narration": "Now count the strawberries. 1, 2, 3, 4, 5. Write 5 in the box."},
+    {"visual": "the blanks fill in: 5 on the first blank, 3 on the second; the 5 strawberries glow", "on_screen_text": "5 is more than 3", "narration": "Now fill in the blanks. 5 is more than 3. The strawberry line has more!"},
+    {"visual": "a top row of 8 blue whales above a bottom row of 10 gray seals, with two empty boxes at the right and the sentence '__ is more than __' below", "on_screen_text": "", "narration": "Other lines work the same way. Your turn! Count the whales. Count the seals. Which line has more?"}
+  ],
+  "check_question": "Count the whales and the seals. Which line has more?",
+  "answer": "10 is more than 8 (10 gray seals, 8 blue whales)",
+  "self_check": {"all_numbers_match_page": true, "all_math_true": true, "longest_sentence_words": 7, "notes": "Removed the matching-up step because the page does not show it. Taught problem 1 fully using counting, boxes and the page's sentence frame. Problem 3 is the your-turn, so its answer is not given; problem 2 (pandas 7, cats 8) is only mentioned as working the same way. Counts of 3, 5, 8 and 10 match the page reading; the whale and seal counts were less certain but counted twice."}
+}

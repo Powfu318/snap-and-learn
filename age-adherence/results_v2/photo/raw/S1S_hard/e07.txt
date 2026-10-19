@@ -1,0 +1,8 @@
+{"concept": "Breaking 6 into two smaller groups", "scenes": [
+{"visual": "6 green geckos in two rows of 3", "narration": "Look at the geckos! There are 6 geckos."},
+{"visual": "Top row 3 geckos have black spots, bottom row 3 have no spots, colored differently", "narration": "3 geckos have black spots. 3 geckos have no spots."},
+{"visual": "Number sentence 3 + 3 = 6 appears, the box fills with 6", "narration": "3 plus 3 equals 6. The 2 groups make 6 geckos."},
+{"visual": "6 monkeys: 4 swinging in a tree, 2 napping on the ground", "narration": "Now look at 6 monkeys. 4 are swinging in the tree. 2 are taking a nap."},
+{"visual": "4 + 2 = 6 appears with boxes filling in", "narration": "4 plus 2 equals 6. Same 6 monkeys, two groups!"},
+{"visual": "6 monkeys again, 5 swinging, 1 napping, with an empty box", "narration": "Your turn! 5 monkeys swing. 1 monkey naps. How many monkeys in all?"}
+], "check_question": "5 monkeys swing and 1 monkey naps. How many monkeys in all?", "answer": "6"}

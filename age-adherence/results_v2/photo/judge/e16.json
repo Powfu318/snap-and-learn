@@ -1,0 +1,76 @@
+{
+  "keys": [
+    {
+      "cand_1": "S1S_photo",
+      "cand_2": "S1S_hard",
+      "cand_3": "S1S"
+    }
+  ],
+  "runs": [
+    {
+      "S1S_photo": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Misreads the task: it shades the 4|4 domino because its two sides match, but the page asks for the two dominoes with equal totals (4 + 4 and 2 + 6, both 8).",
+          "Writes '4 equals 4' instead of the true number sentence 4 + 4 = 2 + 6.",
+          "Treats the 2|6 domino as not equal, though its total (8) equals the 4|4 domino's total (8)."
+        ]
+      },
+      "S1S_hard": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Misreads the task: it shades only the 4|4 domino for having matching sides, instead of finding the two dominoes with equal totals (4 + 4 and 2 + 6).",
+          "Writes '4 equals 4' as the number sentence instead of 4 + 4 = 2 + 6.",
+          "The 'your turn' question repeats the same example, so it gives no real practice."
+        ]
+      },
+      "S1S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S1S_photo": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Misreads the task: it shades the 4|4 domino because its two sides match, but the page asks for the two dominoes with equal totals (4 + 4 and 2 + 6, both 8).",
+        "Writes '4 equals 4' instead of the true number sentence 4 + 4 = 2 + 6.",
+        "Treats the 2|6 domino as not equal, though its total (8) equals the 4|4 domino's total (8)."
+      ]
+    },
+    "S1S_hard": {
+      "age_fit": 4,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Misreads the task: it shades only the 4|4 domino for having matching sides, instead of finding the two dominoes with equal totals (4 + 4 and 2 + 6).",
+        "Writes '4 equals 4' as the number sentence instead of 4 + 4 = 2 + 6.",
+        "The 'your turn' question repeats the same example, so it gives no real practice."
+      ]
+    },
+    "S1S": {
+      "age_fit": 4,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/1",
+      "errors": []
+    }
+  }
+}

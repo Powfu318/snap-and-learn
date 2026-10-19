@@ -1,0 +1,204 @@
+{
+  "keys": [
+    {
+      "cand_1": "S1S",
+      "cand_2": "S2",
+      "cand_3": "S2H",
+      "cand_4": "S"
+    },
+    {
+      "cand_1": "S2",
+      "cand_2": "S1S",
+      "cand_3": "S",
+      "cand_4": "S2H"
+    },
+    {
+      "cand_1": "S2H",
+      "cand_2": "S2",
+      "cand_3": "S",
+      "cand_4": "S1S"
+    }
+  ],
+  "runs": [
+    {
+      "S1S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "It treats the task as finding one domino with the same number on both sides. The page asks for dominoes with equal totals.",
+          "It says to shade only the middle domino. Both 4+4 and 2+6 equal 8, so both should be shaded.",
+          "It rejects the 2 and 6 domino as 'not the same', but its total, 8, equals the 4+4 domino.",
+          "It never gives the true number sentence 4 + 4 = 2 + 6."
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "It says the first basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits.",
+          "It says to draw 3 bananas. You need 5 fruits to make the baskets equal.",
+          "It says '3 equals 3'. It should be 5 equals 5."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "It says the first basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits.",
+          "It says to draw 3 bananas. You need 5 fruits.",
+          "It says the first domino has 4 and 5 dots. It actually has 4 and 6.",
+          "It says the last domino has 2 and 5 dots. It actually has 2 and 6.",
+          "It treats 'equal' as the two sides of one domino matching. The page asks for dominoes with equal totals (4+4 = 2+6)."
+        ]
+      }
+    },
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "It treats a domino as 'equal' when its two sides match. The page asks the child to find two dominoes with the same total: 4 + 4 = 2 + 6.",
+          "It says to shade only the middle domino. The 2 + 6 domino should also be shaded.",
+          "The true number sentence it gives is '4 equals 4' instead of 4 + 4 = 2 + 6.",
+          "The basket task never says how many to draw. The first basket has 5 fruits (3 oranges and 2 bananas), so the child should draw 5."
+        ]
+      },
+      "S1S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "It says the basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits.",
+          "It says to draw 3 bananas. The child should draw 5 fruits.",
+          "It says the first domino's right side has 5 dots. It has 6.",
+          "It says the last domino's right side has 5 dots. It has 6.",
+          "It compares the two sides of one domino instead of comparing the totals of different dominoes (4 + 4 = 2 + 6)."
+        ]
+      },
+      "S2H": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "It says the basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits.",
+          "It says both baskets have 3 bananas and that 3 equals 3. The child should draw 5 fruits, so it should be 5 equals 5."
+        ]
+      }
+    },
+    {
+      "S2H": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the first basket has 3 bananas; it has 3 oranges and 2 bananas (5 fruits)",
+          "The number sentence '3 equals 3' is wrong; the baskets should show 5 = 5"
+        ]
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 4,
+        "errors": [
+          "Misreads the task as finding one domino with the same dots on both sides; the task is to find two dominoes with equal totals (4 + 4 = 2 + 6)",
+          "Shades only the middle domino; the 2 + 6 domino should also be shaded because it also makes 8",
+          "The sentence '4 equals 4' is not the page's true number sentence, which is 4 + 4 = 2 + 6"
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the first basket has 3 bananas; it has 3 oranges and 2 bananas (5 fruits)",
+          "Says the first domino's right side has 5 dots; it has 6",
+          "Says the last domino's right side has 5 dots; it has 6",
+          "Compares the two sides of each domino instead of comparing domino totals"
+        ]
+      },
+      "S1S": {
+        "age_fit": 4,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S1S": {
+      "age_fit": 4.33,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "S2": {
+      "age_fit": 4.33,
+      "accuracy": 2,
+      "focus": 2,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "It treats the task as finding one domino with the same number on both sides. The page asks for dominoes with equal totals.",
+        "It says to shade only the middle domino. Both 4+4 and 2+6 equal 8, so both should be shaded.",
+        "It rejects the 2 and 6 domino as 'not the same', but its total, 8, equals the 4+4 domino.",
+        "It never gives the true number sentence 4 + 4 = 2 + 6."
+      ]
+    },
+    "S2H": {
+      "age_fit": 4.67,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "It says the first basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits.",
+        "It says to draw 3 bananas. You need 5 fruits to make the baskets equal.",
+        "It says '3 equals 3'. It should be 5 equals 5."
+      ]
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "It says the first basket has 3 bananas. It actually has 3 oranges and 2 bananas, which is 5 fruits.",
+        "It says to draw 3 bananas. You need 5 fruits.",
+        "It says the first domino has 4 and 5 dots. It actually has 4 and 6.",
+        "It says the last domino has 2 and 5 dots. It actually has 2 and 6.",
+        "It treats 'equal' as the two sides of one domino matching. The page asks for dominoes with equal totals (4+4 = 2+6)."
+      ]
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "SL2",
+      "cand_3": "S2",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL2",
+      "cand_3": "S2",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL2",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "S2"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls all the fruit in the example apples ('2 apples plus 3 apples', '1 apple plus 4 apples'). Each plate actually has apples plus a different round fruit, so the two parts of each expression are different fruits."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "The 'your turn' numbers for problem 2 are wrong. The page shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, not 4 + 3 and 6 + 1."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "The 'your turn' numbers for problem 2 are wrong. The page shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, not 4 + 3 and 6 + 1."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads 'problems 1-4' aloud as 'problems 1 minus 4'.",
+          "Says some rows may not match, but every row on this page has equal totals (7, 8, 9, 8)."
+        ]
+      }
+    },
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Calls all the fruit apples ('2 apples plus 3 apples', '1 apple plus 4 apples', '5 apples altogether'). Each plate in the example has apples plus a different round fruit."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "Your-turn problem 2 says 4 plums and 3 lemons vs. 6 plums and 1 lemon. The page shows 4 oranges and 4 lemons vs. 6 oranges and 2 lemons (both 8)."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 5,
+        "engagement": 4,
+        "errors": [
+          "Your-turn problem 2 says 4 plums and 3 lemons vs. 6 plums and 1 lemon. The page shows 4 oranges and 4 lemons vs. 6 oranges and 2 lemons (both 8)."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Says 'problems 1 minus 4' when it means problems 1 through 4. A child hearing this could think it is subtraction.",
+          "Suggests some rows may not match, but every row on the page has equal totals."
+        ]
+      }
+    },
+    {
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 5,
+        "engagement": 5,
+        "errors": [
+          "The 'your turn' plates do not match row 2 of the page. The page shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, not 4 + 3 and 6 + 1.",
+          "The round fruits are called plums, but the key facts identify them as oranges (minor naming issue)."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Reads the problem range '1-4' aloud as '1 minus 4'.",
+          "Says some rows may not match, but every row on the page has equal totals.",
+          "Calls the example's second fruit pears, though the page shows the same kind of round fruit as the other problems (minor naming issue)."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Calls all the fruit apples ('2 apples plus 3 apples'), but each plate has two different kinds of fruit. This hides why the plate is split into two numbers."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 3,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The 'your turn' plates do not match row 2 of the page. The page shows 4 + 4 and 6 + 2 fruit, not 4 + 3 and 6 + 1.",
+          "Calls the apples 'dark fruit' and the round fruit plums, which may confuse a child looking at the page."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 3.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Calls all the fruit in the example apples ('2 apples plus 3 apples', '1 apple plus 4 apples'). Each plate actually has apples plus a different round fruit, so the two parts of each expression are different fruits."
+      ]
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 2.33,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "3/3",
+      "errors": [
+        "The 'your turn' plates do not match row 2 of the page. The page shows 4 oranges + 4 lemons and 6 oranges + 2 lemons, not 4 + 3 and 6 + 1.",
+        "The round fruits are called plums, but the key facts identify them as oranges (minor naming issue)."
+      ]
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 2.33,
+      "focus": 4.67,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "The 'your turn' plates do not match row 2 of the page. The page shows 4 + 4 and 6 + 2 fruit, not 4 + 3 and 6 + 1.",
+        "Calls the apples 'dark fruit' and the round fruit plums, which may confuse a child looking at the page."
+      ]
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 2.67,
+      "focus": 3,
+      "engagement": 1.67,
+      "error_votes": "3/3",
+      "errors": [
+        "Reads the problem range '1-4' aloud as '1 minus 4'.",
+        "Says some rows may not match, but every row on the page has equal totals.",
+        "Calls the example's second fruit pears, though the page shows the same kind of round fruit as the other problems (minor naming issue)."
+      ]
+    }
+  }
+}

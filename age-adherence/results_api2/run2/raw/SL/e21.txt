@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Putting three groups together by making ten first",
+  "scenes": [
+    {
+      "visual": "Chris holding 5 granola bars, 6 boxes of raisins, and 4 cookies",
+      "narration": "Chris bought treats. He bought 5 granola bars, 6 boxes of raisins, and 4 cookies."
+    },
+    {
+      "visual": "Numbers 5, 6, and 4 with 6 and 4 circled together",
+      "narration": "Let's look at the numbers. We see 5, 6, and 4. Circle the 6 and the 4 together."
+    },
+    {
+      "visual": "6 + 4 = 10 shown clearly",
+      "narration": "6 plus 4 equals 10. We made ten!"
+    },
+    {
+      "visual": "10 + 5 = 15 shown with the numbers",
+      "narration": "Now add the 5. 10 plus 5 equals 15. Chris bought 15 treats!"
+    },
+    {
+      "visual": "Cindy with 5 cats, 7 goldfish, and 5 dogs",
+      "narration": "Now look at Cindy. She has 5 cats, 7 goldfish, and 5 dogs. Can you circle two groups to make ten?"
+    },
+    {
+      "visual": "5 + 5 = 10 and 10 + 7 = 17 shown step by step",
+      "narration": "5 plus 5 equals 10. Then 10 plus 7 equals 17. Cindy has 17 pets in all."
+    }
+  ],
+  "check_question": "How many pets does Cindy have?",
+  "answer": "17 pets"
+}
+```

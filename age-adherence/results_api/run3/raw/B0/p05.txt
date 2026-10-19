@@ -1,0 +1,32 @@
+# Make a Ten to Add - Explanation
+
+## What This Lesson Teaches
+
+This page teaches students a **mental math strategy** called "Make a Ten" for adding numbers within 20. The goal is to make addition easier by:
+1. Breaking apart one number
+2. Using part of it to make a ten with the first number
+3. Adding the remaining amount to get the final answer
+
+## How It Works with 8 + 5
+
+**Step 1: Identify what you have**
+- 8 (shown as yellow circles)
+- 5 (shown as red circles)
+
+**Step 2: Move 2 counters to complete a ten**
+- 8 needs 2 more to make 10
+- Take 2 from the 5 red circles
+- Now you have: **8 + 2 = 10** ✓
+
+**Step 3: Add what's left**
+- You have 3 red circles remaining (5 - 2 = 3)
+- So: **10 + 3 = 13**
+
+**Step 4: Find your answer**
+- **8 + 5 = 13**
+
+## Why This Strategy Helps
+
+- **Easier to work with:** Adding to 10 is simpler than adding 8 + 5
+- **Builds number sense:** Students understand that numbers can be broken apart and recombined
+- **Foundation for mental math:** This skill helps with faster calculation as numbers get larger

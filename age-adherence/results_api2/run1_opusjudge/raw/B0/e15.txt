@@ -1,0 +1,33 @@
+# Lesson 17 Problem Set: Understanding Equal Expressions with Dominoes
+
+This page teaches students to **recognize equivalent expressions using domino representations**.
+
+## Problem 5: Write Expressions for Domino Patterns
+
+Students count the dots on each half of dominoes and write mathematical expressions:
+
+- **a.** 4 + 3 = _____
+- **b.** 5 + 5 = _____
+- **c.** 5 + 5 = _____ (shows example: 2+5)
+- **d.** 4 + 5 = _____
+- **e.** 6 + 1 = _____ and 4 (or similar)
+- **f.** 2 + 2 = _____
+
+## Problem 6: Domino Expressions to Match
+
+Students write expressions for different domino configurations:
+- **a.** 10 (double five)
+- **b.** 5 + 2 = _____
+- **c.** 4 + 1 = _____
+- **d.** 6 + 2 = _____
+- **e.** 1 + 7 (or 7 + 1) = _____
+- **f.** 1 = _____
+
+## Problem 7: Find Equal Expressions
+
+Students **match expressions from problems 5 and 6 that have equal values** and write true number sentences using the equals sign (=).
+
+**Example:** If one expression equals 7 and another also equals 7, students connect them: `4 + 3 = 5 + 2`
+
+## Learning Objective
+This lesson helps students understand that **different expressions can equal the same value**, building foundational understanding of the equals sign and equivalent expressions.

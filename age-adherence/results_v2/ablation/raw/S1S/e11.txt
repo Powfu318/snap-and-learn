@@ -1,0 +1,8 @@
+{"concept": "A number bond with 5 as one part", "scenes": [
+{"visual": "5 footballs in a top row, 4 footballs in a bottom row", "narration": "Look at these footballs! 5 are in the top row. 4 are in the bottom row."},
+{"visual": "Empty number bond appears. Top box glows, then the two bottom boxes glow", "narration": "This is a number bond. The two small boxes are the parts. The top box is the whole."},
+{"visual": "Circle the top row of 5 footballs, and put 5 in a bottom box", "narration": "The top row is one part. It has 5 footballs. Let's write 5."},
+{"visual": "Circle the bottom row of 4 footballs, and put 4 in the other bottom box", "narration": "The bottom row is the other part. It has 4 footballs. Let's write 4."},
+{"visual": "Count all 9 footballs one by one, then put 9 in the top box. Show 5 and 4 making 9", "narration": "Now count them all. 1, 2, 3, 4, 5, 6, 7, 8, 9. The whole is 9."},
+{"visual": "5 cleats in a top row, 2 cleats in a bottom row, with an empty number bond. 5 and 2 are in the part boxes", "narration": "Your turn! Here are cleats. One part is 5. The other part is 2. What is the whole?"}
+], "check_question": "One part is 5 cleats. The other part is 2 cleats. What is the whole?", "answer": "7"}

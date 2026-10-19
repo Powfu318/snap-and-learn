@@ -1,0 +1,11 @@
+Key facts for this page: 6 + 7 = 13; 4 + 2 + 1 = 7 tens; 46 + 27 = 73
+
+Candidates:
+[cand_1]
+Let's add 46 plus 27. Are you ready? Let's go! Let's start with the ones. We have 6 ones and 7 ones. 6 plus 7 equals 13. That is 1 ten and 3 ones. A ten is 10 ones put together. Now let's add the tens. 4 tens, plus 2 tens, plus the 1 ten we made. That equals 7 tens! 7 tens and 3 ones. So 46 plus 27 equals 73. Great job! Your turn! What is 46 plus 27? Tap your answer. What is 46 plus 27?
+
+[cand_2]
+Let's figure out this page together! It's a math puzzle about adding two numbers: 46 plus 27. . Think of 46 as 4 bundles of ten and 6 single ones. 27 is 2 bundles of ten and 7 single ones. . Step 1: Add the ones first. 6 plus 7 equals 13. Thirteen is one bundle of ten and 3 ones. So we keep the 3 ones and move the bundle of ten over to join the other tens. . Step 2: Add the tens. We have 4 tens, plus 2 tens, plus the 1 ten we moved. That makes 7 tens. . Step 3: Put it together. 7 tens and 3 ones is 73. . So 46 plus 27 equals 73!
+
+[cand_3]
+This page teaches adding two-digit numbers using place value. The problem is 46 plus 27, and the method is to add the ones first, regroup if needed, then add the tens. Split each number into tens and ones. The table shows 46 as 4 tens and 6 ones, and 27 as 2 tens and 7 ones. Add the ones: 6 plus 7 equals 13. Thirteen is more than ten, so make one new ten and keep 3 ones. That gives 1 ten and 3 ones. Add the tens: 4 tens + 2 tens + the 1 new ten equals 7 tens. Put it together: 7 tens and 3 ones is 73, so 46 plus 27 equals 73. . The blanks at the bottom are for filling in. "4 tens + 2 tens + 1 ten equals tens" has the answer 7, and "46 plus 27 equals " has the answer 73. . The learning goal is adding within 100 using place value, and composing a ten when the ones add up to ten or more. Regrouping the 13 ones into a ten is the key step on this page.

@@ -1,0 +1,29 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Adding three groups of things together\",\n  \"scenes\": [\n    {\n      \"visual\": \"Maddy at a pond with 8 bugs flying around\",\n      \"narration\": \"Maddy goes to the pond. She catches 8 bugs. Look at all those bugs!\"\n    },\n    {\n      \"visual\": \"3 frogs hopping near the bugs\",\n      \"narration\": \"Then she catches 3 frogs. Ribbit! Now she has bugs and frogs.\"\n    },\n    {\n      \"visual\": \"2 tadpoles swimming, added to the group\",\n      \"narration\": \"She also catches 2 tadpoles. Now she has three groups!\"\n    },\n    {\n      \"visual\": \"Number sentence shown: 8 + 3 + 2 = 13, then 10 + 3 = 13\",\n      \"narration\": \"Let's add them. 8 plus 3 plus 2 equals 13. We can make a ten first! 10 plus 3 equals 13.\"\n    },\n    {\n      \"visual\": \"All the animals together, 13 total\",\n      \"narration\": \"Maddy caught 13 animals altogether!\"\n    },\n    {\n      \"visual\": \"4 red balloons, 2 green balloons, 6 blue balloons\",\n      \"narration\": \"Your turn! Molly brings 4 red balloons. Kenny brings 2 green. Dara brings 6 blue. How many balloons altogether?\"\n    }\n  ],\n  \"check_question\": \"4 plus 2 plus 6. How many balloons total?\",\n  \"answer\": \"12 balloons\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.6,
+      "reading_ease": 100.14,
+      "gunning_fog": 3.03,
+      "dale_chall": 6.2,
+      "spache": 2.42,
+      "pct_unfamiliar": 14.8,
+      "words": 81,
+      "sentences": 18,
+      "avg_sentence_len": 4.5,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 3.7,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 4,
+      "errors": []
+    },
+    "kept": true
+  }
+]

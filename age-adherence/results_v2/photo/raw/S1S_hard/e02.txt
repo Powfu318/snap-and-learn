@@ -1,0 +1,12 @@
+{
+  "concept": "Count two groups, then tell which number is more than the other",
+  "scenes": [
+    {"visual": "A row of shells above a row of clams on a sandy beach", "narration": "Look at the beach! There are shells and clams. Which row has more?"},
+    {"visual": "Shells light up one by one with numbers 1 to 5. A box fills in with 5", "narration": "Let's count the shells. 1, 2, 3, 4, 5. Write 5 in the box."},
+    {"visual": "Clams light up one by one with numbers 1 to 6. A box fills in with 6", "narration": "Now count the clams. 1, 2, 3, 4, 5, 6. Write 6 in the box."},
+    {"visual": "Shells and clams line up in pairs. One clam is left over and glows. Text: 6 is more than 5", "narration": "See the clam with no partner? The clams have more. 6 is more than 5."},
+    {"visual": "A row of 7 crabs above a row of 5 starfish", "narration": "Your turn! Here are 7 crabs and 5 starfish. Which number is more?"}
+  ],
+  "check_question": "There are 7 crabs and 5 starfish. Which number is more?",
+  "answer": "7 (the crabs)"
+}

@@ -1,0 +1,8 @@
+{"concept": "Add big numbers by trading 10 ones for 1 ten", "scenes": [
+{"visual": "Title card with 53 + 19 and a happy number sign", "narration": "Let's add big numbers today! Let's solve 53 plus 19."},
+{"visual": "Place value chart. 5 ten disks and 3 one disks for 53. 1 ten disk and 9 one disks for 19.", "narration": "53 is 5 tens and 3 ones. 19 is 1 ten and 9 ones."},
+{"visual": "Ones disks slide together: 3 + 9 = 12 ones. 10 of them circle and turn into 1 ten disk, leaving 2 ones.", "narration": "3 ones plus 9 ones is 12 ones. That is 10 ones and 2 ones. Let's trade 10 ones for 1 ten!"},
+{"visual": "The new ten disk jumps to the tens column. Tens counted: 5, 1, 1. Total 7 tens.", "narration": "Now count the tens. 5 tens, 1 ten, and 1 new ten. That makes 7 tens."},
+{"visual": "7 tens and 2 ones become 72. 53 + 19 = 72 appears.", "narration": "7 tens and 2 ones is 72. 53 plus 19 equals 72!"},
+{"visual": "44 + 27 with ten disks and one disks, question mark", "narration": "Your turn! Try 44 plus 27. Trade ones for a ten if you can."}
+], "check_question": "What is 44 plus 27?", "answer": "71"}

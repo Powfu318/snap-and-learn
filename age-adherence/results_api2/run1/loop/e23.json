@@ -1,0 +1,96 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking apart numbers into two groups\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two baskets of popcorn with loose popcorn pieces scattered between them\",\n      \"narration\": \"Look at these two baskets! Let's count all the popcorn together.\"\n    },\n    {\n      \"visual\": \"Count the popcorn in the left basket, then the right basket, then the loose pieces\",\n      \"narration\": \"We can count one group, then the other group. Let's break it apart!\"\n    },\n    {\n      \"visual\": \"A number bond tree with top box and two boxes below, showing how to split a number\",\n      \"narration\": \"A number bond shows us two groups that make one total. The top is how many altogether.\"\n    },\n    {\n      \"visual\": \"Fill in the number bond for popcorn: top box gets the total, two lower boxes get the two groups\",\n      \"narration\": \"One basket is one group. The loose popcorn is another group. Together they make the total!\"\n    },\n    {\n      \"visual\": \"Four bundles of corn stalks with empty number bond below\",\n      \"narration\": \"Your turn! Here are 4 bundles. Break them into 2 groups. How many in each?\"\n    }\n  ],\n  \"check_question\": \"Look at the 4 bundles. Can you split them into 2 equal groups?\",\n  \"answer\": \"2 bundles and 2 bundles\"\n}\n```",
+    "metrics": {
+      "fk_grade": 2.1,
+      "reading_ease": 90.77,
+      "gunning_fog": 2.96,
+      "dale_chall": 4.79,
+      "spache": 1.78,
+      "pct_unfamiliar": 5.6,
+      "words": 72,
+      "sentences": 13,
+      "avg_sentence_len": 5.54,
+      "max_sentence_len": 11,
+      "pct_3plus_syllable": 5.6,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 2,
+      "errors": [
+        "Calls the items popcorn and baskets, but the page shows strawberries in bowls.",
+        "Says 'one basket is one group' and 'the loose popcorn is another group', which misdescribes the page. Problem 1 has 2 bowls of 10 strawberries plus 8 loose ones, giving 28 = 20 + 8.",
+        "Never gives the actual numbers (28, 32, 40, 36) or the tens-and-ones breakdown that the page is about.",
+        "Says 'Here are 4 bundles. Break them into 2 groups.' Problem 3 is 4 bundles of 10 making 40, and the bundles are not described as tens. Splitting 4 bundles into 2 groups is also not the task shown.",
+        "Does not mention crayons or the cubes (3 sticks of 10 and 6 singles = 36)."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Breaking numbers into tens and ones\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two bowls of strawberries with 10 in each bowl, plus 8 loose strawberries\",\n      \"narration\": \"Look! 2 bowls with 10 strawberries each. Plus 8 more strawberries.\"\n    },\n    {\n      \"visual\": \"Count: 10 plus 10 equals 20, then add 8 more to get 28\",\n      \"narration\": \"10 plus 10 equals 20. Then 8 more. That's 28 altogether.\"\n    },\n    {\n      \"visual\": \"Number bond with 28 on top, 20 and 8 in the boxes below\",\n      \"narration\": \"28 breaks apart into 20 and 8. The number bond shows both groups!\"\n    },\n    {\n      \"visual\": \"3 sticks of 10 cubes and 6 single cubes with empty number bond\",\n      \"narration\": \"Here we have 3 tens and 6 ones. That makes 36 cubes total.\"\n    },\n    {\n      \"visual\": \"Fill in number bond: 36 on top, 30 and 6 in boxes below\",\n      \"narration\": \"36 breaks apart into 30 and 6. Can you see the tens and ones?\"\n    }\n  ],\n  \"check_question\": \"36 breaks into how many tens and how many ones?\",\n  \"answer\": \"3 tens and 6 ones (or 30 and 6)\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.8,
+      "reading_ease": 99.63,
+      "gunning_fog": 3.53,
+      "dale_chall": 5.17,
+      "spache": 1.95,
+      "pct_unfamiliar": 8.1,
+      "words": 62,
+      "sentences": 12,
+      "avg_sentence_len": 5.17,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 4.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Skips problems 2 and 3 (3 boxes of 10 crayons and 2 more = 32; 4 bundles of 10 = 40), so the page is only partly covered.",
+        "Jumps from the strawberries straight to the cubes without saying it is moving to problem 4.",
+        "Says 'Here we have 3 tens and 6 ones' with no setup, so a child will not know the cubes are a new picture."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Breaking numbers into tens and ones\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two bowls of strawberries with 10 in each bowl, plus 8 loose strawberries\",\n      \"narration\": \"Look! 2 bowls with 10 strawberries each. Plus 8 more strawberries.\"\n    },\n    {\n      \"visual\": \"Number bond with 28 on top, 20 and 8 in the boxes below\",\n      \"narration\": \"28 breaks apart into 20 and 8. Ten plus ten equals 20!\"\n    },\n    {\n      \"visual\": \"3 boxes of 10 crayons and 2 more loose crayons\",\n      \"narration\": \"Now look at crayons. 3 boxes with 10 crayons each. Plus 2 more.\"\n    },\n    {\n      \"visual\": \"Number bond with 32 on top, 30 and 2 in the boxes below\",\n      \"narration\": \"32 breaks apart into 30 and 2. That's 3 tens and 2 ones!\"\n    },\n    {\n      \"visual\": \"4 bundles of 10 cubes stacked, with empty number bond\",\n      \"narration\": \"Here are 4 bundles of 10 cubes. That's 40 cubes altogether.\"\n    },\n    {\n      \"visual\": \"3 sticks of 10 cubes and 6 single cubes with empty number bond\",\n      \"narration\": \"Your turn! 3 tens and 6 ones. What number does it make?\"\n    }\n  ],\n  \"check_question\": \"3 tens and 6 ones make what number?\",\n  \"answer\": \"36\"\n}\n```",
+    "metrics": {
+      "fk_grade": 0.7,
+      "reading_ease": 99.73,
+      "gunning_fog": 3.31,
+      "dale_chall": 5.19,
+      "spache": 1.92,
+      "pct_unfamiliar": 8.3,
+      "words": 72,
+      "sentences": 15,
+      "avg_sentence_len": 4.8,
+      "max_sentence_len": 7,
+      "pct_3plus_syllable": 4.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Calls the 4 bundles \"bundles of 10 cubes\". Problem 3 shows bundles of sticks. The cubes are in problem 4, so the objects are mixed up.",
+        "Never names number bonds, which is what the page asks the child to complete."
+      ]
+    },
+    "kept": true
+  }
+]

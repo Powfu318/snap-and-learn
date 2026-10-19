@@ -1,0 +1,8 @@
+{"concept": "Write a plus expression to match a domino", "scenes": [
+{"visual": "A domino with 4 dots on the left and 3 dots on the right", "narration": "Look at this domino! It has two sides with dots."},
+{"visual": "Highlight the left side, 4 dots glow and are counted 1 to 4", "narration": "The left side has 4 dots. Let's count them. 1, 2, 3, 4."},
+{"visual": "Highlight the right side, 3 dots glow and are counted 1 to 3", "narration": "The right side has 3 dots. 1, 2, 3."},
+{"visual": "4 + 3 appears under the domino, with the numbers sliding down from each side", "narration": "Now we write it. 4 plus 3. That is an expression. It tells about the domino."},
+{"visual": "All dots count together, 1 to 7, then 4 + 3 = 7 appears", "narration": "Let's count all the dots. 1, 2, 3, 4, 5, 6, 7. So 4 plus 3 equals 7."},
+{"visual": "A domino with 3 dots on each side and an empty line below", "narration": "Your turn! This domino has 3 dots and 3 dots. What expression matches it?"}
+], "check_question": "A domino has 3 dots on one side and 3 dots on the other. Which expression matches?", "answer": "3 + 3"}

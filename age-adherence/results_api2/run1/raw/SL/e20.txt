@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Making ten to add three numbers",
+  "scenes": [
+    {
+      "visual": "Toby holding 2 dimes in his hand",
+      "narration": "Toby has ice cream money. He starts with 2 dimes."
+    },
+    {
+      "visual": "4 more dimes appearing from Toby's jacket pocket, then 8 dimes on a table",
+      "narration": "He finds 4 more dimes in his jacket. He finds 8 more on the table."
+    },
+    {
+      "visual": "2 dimes and 8 dimes circled together, highlighted",
+      "narration": "Look! We can pair 2 and 8 together. Let's make 10."
+    },
+    {
+      "visual": "2 plus 8 equals 10 shown with the dimes",
+      "narration": "2 plus 8 equals 10. Great way to add!"
+    },
+    {
+      "visual": "10 dimes grouped, then 4 more dimes added beside them",
+      "narration": "Now we have 10. We still need to add the 4 dimes."
+    },
+    {
+      "visual": "10 plus 4 equals 14, all dimes shown together",
+      "narration": "10 plus 4 equals 14. Toby has 14 dimes! How many dimes would you have with 3, 5, and 2?"
+    }
+  ],
+  "check_question": "What is 2 plus 8 plus 4?",
+  "answer": "14"
+}
+```

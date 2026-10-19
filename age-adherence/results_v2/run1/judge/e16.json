@@ -1,0 +1,230 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "SL2",
+      "cand_3": "S2",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL2",
+      "cand_2": "S",
+      "cand_3": "B1",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S2",
+      "cand_2": "SL2",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the first basket has 3 bananas; it actually has 3 oranges and 2 bananas, 5 fruits in all.",
+          "Tells the child to draw 3 fruits instead of 5 and writes 3 equals 3.",
+          "Says the first domino's right side has 5 dots; it has 6.",
+          "Says the last domino's right side has 5 dots; it has 6.",
+          "Teaches that a domino is 'equal' only when its two halves match. The page means dominoes with equal totals (4 + 4 = 2 + 6), so the 4|4 and 2|6 dominoes should both be shaded."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Shades only the middle domino as 'equal'. The page wants the dominoes with equal totals: 4 + 4 and 2 + 6, both 8.",
+          "Writes 4 equals 4 instead of the true number sentence 4 + 4 = 2 + 6.",
+          "Never gives the fruit count (5) for the basket problem."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Shades only the middle domino as 'equal'. The page wants the dominoes with equal totals: 4 + 4 and 2 + 6, both 8.",
+          "Writes 4 equals 4 instead of the true number sentence 4 + 4 = 2 + 6.",
+          "Never gives the fruit count (5) for the basket problem."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Gives the example '4 equals 4' for the basket; the basket holds 5 fruits, so it should be 5 equals 5.",
+          "Shades only the middle domino. The page's equal dominoes are 4 + 4 and 2 + 6, both 8.",
+          "Says the number sentence is 4 equals 4 instead of 4 + 4 = 2 + 6.",
+          "Written for parents, with tables and adult language, not as narration for a child."
+        ]
+      }
+    },
+    {
+      "SL2": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Reads 'equal dominoes' as a domino whose two sides match. The task is to find dominoes with equal totals: 4 + 4 = 8 and 2 + 6 = 8.",
+          "Shades only the middle domino and says the last one is 'not the same', but 2 + 6 = 8 equals the middle domino's 4 + 4 = 8.",
+          "Gives the number sentence 4 = 4 instead of 4 + 4 = 2 + 6.",
+          "Never says the first basket has 5 fruits, so the child is not told to draw 5."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the basket has 3 bananas. It has 3 oranges and 2 bananas, 5 fruits in all.",
+          "Says to draw 3 bananas and write 3 = 3. The child should draw 5.",
+          "Says the first domino's right side has 5 dots. It has 6.",
+          "Says the last domino's right side has 5 dots. It has 6.",
+          "Treats 'equal' as matching sides on one domino instead of comparing domino totals (4 + 4 = 2 + 6)."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Reads 'equal dominoes' as a domino whose two sides match. It misses that 4 + 4 = 8 and 2 + 6 = 8 are equal.",
+          "Says the third domino is 'No' and shades only the middle domino.",
+          "Gives the number sentence 4 = 4 instead of 4 + 4 = 2 + 6.",
+          "Uses a made-up example of 4 things in the basket. There are 5 fruits."
+        ]
+      },
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Reads 'equal dominoes' as a domino whose two sides match. The task is to find dominoes with equal totals: 4 + 4 = 8 and 2 + 6 = 8.",
+          "Shades only the middle domino and says the last one is 'not the same', but 2 + 6 = 8 equals the middle domino's 4 + 4 = 8.",
+          "Gives the number sentence 4 = 4 instead of 4 + 4 = 2 + 6.",
+          "Never says the first basket has 5 fruits, so the child is not told to draw 5."
+        ]
+      }
+    },
+    {
+      "S2": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Misreads the task as finding a domino whose two sides match. The equal dominoes are the 4+4 domino and the 2+6 domino, since both make 8.",
+          "Shades only the middle domino. The 2-and-6 domino should also be shaded.",
+          "Gives the number sentence as 4 = 4 instead of 4 + 4 = 2 + 6.",
+          "Never counts the fruit in the basket (5 fruits: 3 oranges and 2 bananas)."
+        ]
+      },
+      "SL2": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Misreads the task as finding a domino whose two sides match. The equal dominoes are the 4+4 domino and the 2+6 domino, since both make 8.",
+          "Shades only the middle domino. The 2-and-6 domino should also be shaded.",
+          "Gives the number sentence as 4 = 4 instead of 4 + 4 = 2 + 6.",
+          "Never counts the fruit in the basket (5 fruits: 3 oranges and 2 bananas)."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 2,
+        "focus": 2,
+        "engagement": 2,
+        "errors": [
+          "Uses 4 things in the basket as its example. The basket actually has 5 fruits.",
+          "Misreads the domino task as matching sides and shades only the 4|4 domino. The 2|6 domino also equals 8.",
+          "Gives the number sentence as 4 = 4 instead of 4 + 4 = 2 + 6.",
+          "Is written for parents, not children, and includes a garbled table."
+        ]
+      },
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 3,
+        "engagement": 4,
+        "errors": [
+          "Says the basket has 3 bananas. It actually has 3 oranges and 2 bananas, 5 fruits in all.",
+          "Says to draw 3 in the empty basket. The answer should be 5.",
+          "Says the first domino is 4 and 5. It is actually 4 and 6.",
+          "Says the last domino is 2 and 5. It is actually 2 and 6.",
+          "Misses that 4 + 4 = 2 + 6, since both make 8."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4.33,
+      "accuracy": 1,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the first basket has 3 bananas; it actually has 3 oranges and 2 bananas, 5 fruits in all.",
+        "Tells the child to draw 3 fruits instead of 5 and writes 3 equals 3.",
+        "Says the first domino's right side has 5 dots; it has 6.",
+        "Says the last domino's right side has 5 dots; it has 6.",
+        "Teaches that a domino is 'equal' only when its two halves match. The page means dominoes with equal totals (4 + 4 = 2 + 6), so the 4|4 and 2|6 dominoes should both be shaded."
+      ]
+    },
+    "SL2": {
+      "age_fit": 4.33,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Reads 'equal dominoes' as a domino whose two sides match. The task is to find dominoes with equal totals: 4 + 4 = 8 and 2 + 6 = 8.",
+        "Shades only the middle domino and says the last one is 'not the same', but 2 + 6 = 8 equals the middle domino's 4 + 4 = 8.",
+        "Gives the number sentence 4 = 4 instead of 4 + 4 = 2 + 6.",
+        "Never says the first basket has 5 fruits, so the child is not told to draw 5."
+      ]
+    },
+    "S2": {
+      "age_fit": 4.33,
+      "accuracy": 2,
+      "focus": 3,
+      "engagement": 4,
+      "error_votes": "3/3",
+      "errors": [
+        "Reads 'equal dominoes' as a domino whose two sides match. The task is to find dominoes with equal totals: 4 + 4 = 8 and 2 + 6 = 8.",
+        "Shades only the middle domino and says the last one is 'not the same', but 2 + 6 = 8 equals the middle domino's 4 + 4 = 8.",
+        "Gives the number sentence 4 = 4 instead of 4 + 4 = 2 + 6.",
+        "Never says the first basket has 5 fruits, so the child is not told to draw 5."
+      ]
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 2,
+      "focus": 2.67,
+      "engagement": 2,
+      "error_votes": "3/3",
+      "errors": [
+        "Gives the example '4 equals 4' for the basket; the basket holds 5 fruits, so it should be 5 equals 5.",
+        "Shades only the middle domino. The page's equal dominoes are 4 + 4 and 2 + 6, both 8.",
+        "Says the number sentence is 4 equals 4 instead of 4 + 4 = 2 + 6.",
+        "Written for parents, with tables and adult language, not as narration for a child."
+      ]
+    }
+  }
+}

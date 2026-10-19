@@ -1,0 +1,7 @@
+{"concept": "A whole group can be split into two smaller groups", "scenes": [
+{"visual": "6 animals together: 4 tigers and 2 lions", "narration": "Look! There are 6 animals. Some are tigers. Some are lions."},
+{"visual": "Circle the 4 tigers, then the 2 lions, counting each", "narration": "Let's count. There are 4 tigers and 2 lions."},
+{"visual": "Number bond: 6 on top, 4 and 2 below, joined by lines", "narration": "This is a number bond. It shows a whole and its two parts. 6 is the whole. 4 and 2 are the parts."},
+{"visual": "Sentence appears: 6 is 4 and 2. Then 6 = 4 + 2", "narration": "We can say it too. 6 is 4 and 2. 6 equals 4 plus 2."},
+{"visual": "3 monkeys and 3 elephants, with an empty number bond", "narration": "Your turn! Here are 3 monkeys and 3 elephants. How many animals in all?"}
+], "check_question": "3 monkeys and 3 elephants. How many animals in all?", "answer": "6"}

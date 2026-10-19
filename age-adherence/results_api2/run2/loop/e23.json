@@ -1,0 +1,94 @@
+[
+  {
+    "round": 0,
+    "output": "```json\n{\n  \"concept\": \"Breaking numbers into two parts\",\n  \"scenes\": [\n    {\n      \"visual\": \"A bowl of popcorn with loose popcorn pieces beside it\",\n      \"narration\": \"Look at this popcorn! Some is in the bowl. Some is loose. How do we show all the popcorn?\"\n    },\n    {\n      \"visual\": \"The bowl popcorn and loose pieces with a number bond diagram below showing two empty boxes connected to a top box\",\n      \"narration\": \"We can break the total into two parts. One part goes here. The other part goes here.\"\n    },\n    {\n      \"visual\": \"Problem 1: two bowls with popcorn and loose pieces. The number bond shows the two parts connecting to the total\",\n      \"narration\": \"See? We count the popcorn in one bowl. We count the loose pieces. These two parts make the whole.\"\n    },\n    {\n      \"visual\": \"Problem 3: four bundles of sticks arranged in a square with a number bond below\",\n      \"narration\": \"Here are 4 bundles of sticks. We can split them into two groups. Maybe 2 bundles and 2 bundles.\"\n    },\n    {\n      \"visual\": \"The number bond completed: 4 at top, 2 and 2 in the bottom boxes\",\n      \"narration\": \"2 bundles plus 2 bundles equals 4. The number bond shows how we broke 4 into parts.\"\n    },\n    {\n      \"visual\": \"Problem 4: ten-frames with blocks showing 10 total, with an empty number bond\",\n      \"narration\": \"Your turn! Here are 10 blocks in these ten-frames. How would you break 10 into two parts?\"\n    }\n  ],\n  \"check_question\": \"How many blocks do you see? Can you split 10 into two parts?\",\n  \"answer\": \"10 blocks total. You can split it as 10 and 0, or 9 and 1, or 5 and 5, and more ways!\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.2,
+      "reading_ease": 107.28,
+      "gunning_fog": 2.56,
+      "dale_chall": 0.86,
+      "spache": 1.65,
+      "pct_unfamiliar": 3.7,
+      "words": 109,
+      "sentences": 19,
+      "avg_sentence_len": 5.74,
+      "max_sentence_len": 10,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 3,
+      "accuracy": 1,
+      "focus": 2,
+      "engagement": 3,
+      "errors": [
+        "Calls the strawberries popcorn; the page shows strawberries in bowls.",
+        "Never gives the page's totals or number bonds (28 = 20 + 8, 32 = 30 + 2, 40, 36 = 30 + 6).",
+        "Treats a bowl as one thing to count rather than a group of 10, so it misses the tens-and-ones idea.",
+        "Splits 4 bundles into 2 and 2 as if bundles were single objects; the page shows 4 bundles of 10 making 40.",
+        "Mentions 10 blocks in ten-frames, but the page has no ten-frames.",
+        "Omits the crayons and the cube sticks (problems 2 and 4).",
+        "Does not mention counting by tens versus ones, which is the lesson's focus."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "```json\n{\n  \"concept\": \"Tens and ones make bigger numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"Problem 1: Two bowls of strawberries and 8 loose strawberries with empty number bond\",\n      \"narration\": \"Look! Two bowls of strawberries. Each bowl has 10. That's 20 strawberries. Plus 8 more loose ones.\"\n    },\n    {\n      \"visual\": \"Number bond completed: 28 at top, 20 and 8 in bottom boxes\",\n      \"narration\": \"20 plus 8 equals 28. We counted by tens first. Then we added the ones.\"\n    },\n    {\n      \"visual\": \"Problem 2: Three boxes of crayons and 2 loose crayons with empty number bond\",\n      \"narration\": \"Here are 3 boxes of crayons. Each box has 10. That's 30 crayons. Plus 2 more loose ones.\"\n    },\n    {\n      \"visual\": \"Number bond completed: 32 at top, 30 and 2 in bottom boxes\",\n      \"narration\": \"30 plus 2 equals 32. Tens help us count faster!\"\n    },\n    {\n      \"visual\": \"Problem 3: Four bundles of sticks with empty number bond\",\n      \"narration\": \"Here are 4 bundles. Each bundle has 10 sticks. That's 40 sticks total. No loose ones.\"\n    },\n    {\n      \"visual\": \"Problem 4: Three sticks of 10 cubes and 6 single cubes with empty number bond\",\n      \"narration\": \"Your turn! Three sticks of 10 cubes and 6 single cubes. What's the total?\"\n    }\n  ],\n  \"check_question\": \"Three tens and 6 ones. What number is that?\",\n  \"answer\": \"36\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.9,
+      "reading_ease": 109.0,
+      "gunning_fog": 2.32,
+      "dale_chall": 5.25,
+      "spache": 1.91,
+      "pct_unfamiliar": 8.9,
+      "words": 90,
+      "sentences": 21,
+      "avg_sentence_len": 4.29,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 2.2,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Item 4 is described as 'Your turn!' with the answer left out; the key facts give 36 (30 and 6), so the child is not told the correct answer.",
+        "Bundle problem (item 3) is said to be 4 bundles with 'no loose ones', which is consistent with 40, but the number bond parts (e.g., 40 = 20 and 20 or 40 and 0) are not shown."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 2,
+    "output": "```json\n{\n  \"concept\": \"Tens and ones make bigger numbers\",\n  \"scenes\": [\n    {\n      \"visual\": \"Problem 1: Two bowls of strawberries and 8 loose strawberries with empty number bond\",\n      \"narration\": \"Look! Two bowls of strawberries. Each bowl has 10. That's 20 strawberries. Plus 8 more loose ones.\"\n    },\n    {\n      \"visual\": \"Number bond completed: 28 at top, 20 and 8 in bottom boxes\",\n      \"narration\": \"20 plus 8 equals 28. We counted by tens first. Then we added the ones.\"\n    },\n    {\n      \"visual\": \"Problem 2: Three boxes of crayons and 2 loose crayons with empty number bond\",\n      \"narration\": \"Here are 3 boxes of crayons. Each box has 10. That's 30 crayons. Plus 2 more loose ones.\"\n    },\n    {\n      \"visual\": \"Number bond completed: 32 at top, 30 and 2 in bottom boxes\",\n      \"narration\": \"30 plus 2 equals 32. Tens help us count faster!\"\n    },\n    {\n      \"visual\": \"Problem 3: Four bundles of sticks with empty number bond\",\n      \"narration\": \"Here are 4 bundles. Each bundle has 10 sticks. That's 40 altogether.\"\n    },\n    {\n      \"visual\": \"Number bond completed: 40 at top, 40 and 0 in bottom boxes\",\n      \"narration\": \"40 plus 0 equals 40. No extra loose sticks this time.\"\n    },\n    {\n      \"visual\": \"Problem 4: Three sticks of 10 cubes and 6 single cubes with empty number bond\",\n      \"narration\": \"Your turn! Three sticks of 10 cubes and 6 single cubes. What number do you get?\"\n    },\n    {\n      \"visual\": \"Number bond completed: 36 at top, 30 and 6 in bottom boxes\",\n      \"narration\": \"30 plus 6 equals 36. Great counting!\"\n    }\n  ],\n  \"check_question\": \"What is 30 plus 6?\",\n  \"answer\": \"36\"\n}\n```",
+    "metrics": {
+      "fk_grade": -0.8,
+      "reading_ease": 108.7,
+      "gunning_fog": 2.75,
+      "dale_chall": 5.2,
+      "spache": 1.89,
+      "pct_unfamiliar": 8.5,
+      "words": 106,
+      "sentences": 24,
+      "avg_sentence_len": 4.42,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 2.8,
+      "answer_mentioned": true,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "errors": []
+    },
+    "kept": true
+  }
+]

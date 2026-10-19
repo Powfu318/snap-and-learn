@@ -1,0 +1,39 @@
+# Let me explain these math problems in a simple way! 🐸🎈
+
+## Problem 3: Maddy's Pond Animals
+
+Maddy went to catch animals at the pond. She caught:
+- 8 **bugs** 🐛
+- 3 **frogs** 🐸
+- 2 **tadpoles** 🌊
+
+**The question:** How many animals altogether?
+
+**How to solve it:**
+- First, you write: **8 + 3 + 2 = ?**
+- Then break it into easier parts: **10 + 3 = 13**
+  - (8 + 2 = 10, then add the 3)
+
+**Answer: Maddy caught 13 animals!**
+
+---
+
+## Problem 4: Balloons at the Party 🎈
+
+Three friends brought balloons:
+- Molly brought 4 **red** balloons 🔴
+- Kenny brought 2 **green** balloons 💚
+- Dara brought 6 **blue** balloons 💙
+
+**The question:** How many balloons in total?
+
+**How to solve it:**
+- Write: **4 + 2 + 6 = ?**
+- Break it up: **10 + 2 = 12**
+  - (4 + 6 = 10, then add the 2)
+
+**Answer: There are 12 balloons!**
+
+---
+
+The trick is to look for **two numbers that add up to 10 first**—that makes the math easier! 😊

@@ -1,0 +1,8 @@
+{"concept": "Comparing two groups with 'is more than'", "scenes": [
+{"visual": "A row of 3 small strawberries above a row of 5 big strawberries", "narration": "Look at these strawberries! There are two rows. Which row has more?"},
+{"visual": "Count the small strawberries one by one, 1 to 3. A box shows 3.", "narration": "Let's count the small ones. 1, 2, 3. We write 3 in the box."},
+{"visual": "Count the big strawberries one by one, 1 to 5. A box shows 5.", "narration": "Now count the big ones. 1, 2, 3, 4, 5. We write 5 in the box."},
+{"visual": "Strawberries line up in pairs. 2 big ones have no partner and glow.", "narration": "Let's match them up. The big row has 2 extra. So it has more."},
+{"visual": "Sentence appears: 5 is more than 3, with the numbers lighting up", "narration": "We can say it with numbers. 5 is more than 3."},
+{"visual": "A row of 4 apples above a row of 2 apples, with a blank sentence ___ is more than ___", "narration": "Your turn! 4 apples and 2 apples. Which number is more?"}
+], "check_question": "There are 4 apples and 2 apples. Which number is more?", "answer": "4"}

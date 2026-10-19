@@ -1,0 +1,175 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "S",
+      "cand_4": "B1"
+    },
+    {
+      "cand_1": "SL",
+      "cand_2": "B0",
+      "cand_3": "B1",
+      "cand_4": "S"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says 'three word problems' but the page only shows problems 3, 4, and 5, which is fine, though the narration reads as a page description rather than teaching",
+          "The solutions are stated without any place value chart explanation, even though the page says to use one"
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the problems are 'addition and subtraction problems', but all three are addition",
+          "Says 'Add them together' for Melissa's problem, but the 'more than' wording is not explained and the page's place value chart method is skipped",
+          "Problem 3 says to add 49 and 36 without noting that the 36 is the extra amount, so Melissa's total is mixed up with the brother's"
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says the page has three problems and calls it a homework page, which is adult/teacher language but not a math error."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 3,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the problems are 'addition and subtraction problems', but all three are addition.",
+          "Never uses the place value chart the page asks for.",
+          "Says 'Add them together' for the Melissa problem, which could mislead since it is a 'more than' problem; it does not explain that."
+        ]
+      }
+    },
+    {
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Says 'three word problems' correctly, but is a written summary, not child narration",
+          "Calls it a 'Key Learning Objective' in adult teacher language"
+        ]
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 3,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Calls the problems 'addition and subtraction problems' when all three are addition",
+          "Does not use a place value chart as the page directs",
+          "Says Melissa has 36 more but treats it as 'add them together', fine, but its main idea 'some and get more' does not fit the 'more than' comparison in problem 3"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 4,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 3.67,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "3/3",
+      "errors": [
+        "Says 'three word problems' but the page only shows problems 3, 4, and 5, which is fine, though the narration reads as a page description rather than teaching",
+        "The solutions are stated without any place value chart explanation, even though the page says to use one"
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 3.67,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 3,
+      "focus": 2.67,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the problems are 'addition and subtraction problems', but all three are addition",
+        "Says 'Add them together' for Melissa's problem, but the 'more than' wording is not explained and the page's place value chart method is skipped",
+        "Problem 3 says to add 49 and 36 without noting that the 36 is the extra amount, so Melissa's total is mixed up with the brother's"
+      ]
+    }
+  }
+}

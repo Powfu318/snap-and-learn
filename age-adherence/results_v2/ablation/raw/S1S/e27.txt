@@ -1,0 +1,8 @@
+{"concept": "10 ones make a new ten", "scenes": [
+{"visual": "4 ones disks and 9 ones disks side by side", "narration": "Let's add 4 plus 9. Here are 4 ones and 9 ones."},
+{"visual": "6 disks slide from the 9 group to the 4 group, making a group of 10 that turns into 1 ten disk, 3 ones left, 4 + 9 = 13", "narration": "Slide 6 ones over. Now we have 10 ones! 10 ones make 1 ten. 3 ones are left. So 4 plus 9 equals 13."},
+{"visual": "Place value chart: 3 tens and 4 ones, with 9 ones waiting beside it, 34 + 9", "narration": "Now try 34 plus 9. 34 is 3 tens and 4 ones."},
+{"visual": "4 ones and 9 ones join, 13 ones circle, then trade into 1 ten and 3 ones", "narration": "4 ones and 9 ones make 13 ones. That is 1 ten and 3 ones."},
+{"visual": "3 tens plus the new ten make 4 tens, 3 ones, then 34 + 9 = 43", "narration": "3 tens and 1 more ten make 4 tens. 4 tens and 3 ones. 34 plus 9 equals 43!"},
+{"visual": "Place value chart: 2 tens and 8 ones, plus 2 ones coming in, 28 + 2", "narration": "Your turn! 28 plus 2. Do the ones make a new ten? What is the answer?"}
+], "check_question": "What is 28 plus 2?", "answer": "30"}

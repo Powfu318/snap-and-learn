@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart a group into two smaller groups",
+  "scenes": [
+    {
+      "visual": "5 cats sitting in grass, some sleeping with Z's, some awake",
+      "narration": "Look at all these cats! Let's count them. 1, 2, 3, 4, 5 cats."
+    },
+    {
+      "visual": "Circle around the 3 sleeping cats with Z's above them",
+      "narration": "Some cats are sleeping. Let's count the sleeping cats. 1, 2, 3 cats are sleeping."
+    },
+    {
+      "visual": "Circle around the 2 awake cats",
+      "narration": "Some cats are awake. Let's count the awake cats. 1, 2 cats are awake."
+    },
+    {
+      "visual": "Show 5 cats broken into two groups: 3 sleeping and 2 awake, with a diagram below",
+      "narration": "We took apart 5 cats into 2 groups. 3 sleeping cats and 2 awake cats."
+    },
+    {
+      "visual": "6 toys: some red, some blue - ready to sort",
+      "narration": "Your turn! Can you break apart 6 things into 2 groups? What groups will you make?"
+    }
+  ],
+  "check_question": "If you have 5 cats and split them into 3 sleeping and 2 awake, how many groups do you have?",
+  "answer": "2 groups"
+}
+```

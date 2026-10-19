@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Making equal groups to show the same amount",
+  "scenes": [
+    {
+      "visual": "One plate with 3 bananas, one empty plate",
+      "narration": "Look! This plate has 3 bananas. The other plate is empty."
+    },
+    {
+      "visual": "Animator draws 3 bananas on the empty plate",
+      "narration": "Now let's draw 3 bananas on this plate too."
+    },
+    {
+      "visual": "Both plates now show 3 bananas each, side by side",
+      "narration": "Both plates have the same amount. They are equal!"
+    },
+    {
+      "visual": "Two dominoes: left shows 4 and 5 dots (9 total), right shows 4 and 4 dots (8 total)",
+      "narration": "Look at these dominoes. Count the dots on the left. 4 plus 5 equals 9."
+    },
+    {
+      "visual": "The dominoes with number sentences: 4 plus 5 equals 9, and 4 plus 4 equals 8",
+      "narration": "And the right one: 4 plus 4 equals 8. They are not equal."
+    },
+    {
+      "visual": "Three dominoes: 4+6, 4+4, 2+5. Child highlights matching pair",
+      "narration": "Your turn! Which dominoes show equal amounts? Pick two that match!"
+    }
+  ],
+  "check_question": "Which number sentence equals 8?",
+  "answer": "4 plus 4 equals 8"
+}
+```

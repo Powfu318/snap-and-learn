@@ -1,0 +1,8 @@
+{"concept":"Two small groups put together make a bigger group","scenes":[
+{"visual":"Two fish bowls side by side, a small one and a blue one","narration":"Look! Here are two fish bowls. Let's see who lives inside."},
+{"visual":"First bowl: 1 blue fish. Number 1 appears in the top-left circle","narration":"This bowl has 1 blue fish. We write 1 in the first circle."},
+{"visual":"Second bowl: 2 orange fish. Number 2 appears in the top-right circle","narration":"This bowl has 2 orange fish. We write 2 in the next circle."},
+{"visual":"All 3 fish swim into one bowl. Count 1, 2, 3 above them. The bottom circle shows 3","narration":"Now all the fish swim together. Let's count. 1, 2, 3."},
+{"visual":"Sentence appears: 1 and 2 make 3, with the fish under each number","narration":"1 and 2 make 3. Two small groups make one big group!"},
+{"visual":"A bowl with 3 goldfish and 2 spiny fish, two circles on top and one below","narration":"Your turn! This bowl has 3 goldfish and 2 spiny fish. How many fish in all?"}
+],"check_question":"3 goldfish and 2 spiny fish. How many fish in all?","answer":"5"}

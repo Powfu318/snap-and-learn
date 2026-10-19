@@ -1,0 +1,38 @@
+```json
+{
+  "concept": "Make 10 first with three numbers",
+  "strategy": "Find two numbers that make 10, then add the third",
+  "problem_taught": "1",
+  "your_turn_problem": "1",
+  "scenes": [
+    {
+      "visual": "2 coins, 4 coins, 8 coins in three groups",
+      "on_screen_text": "2 + 4 + 8",
+      "narration": "Toby has 2 dimes. He finds 4 more in his jacket. And 8 more on the table. How many dimes does he have?"
+    },
+    {
+      "visual": "2 coins and 8 coins glow and move together into a ten-frame",
+      "on_screen_text": "2 + 8 = 10",
+      "narration": "Let's make 10 first. 2 plus 8 equals 10."
+    },
+    {
+      "visual": "Ten-frame with 10 coins, then 4 coins beside it",
+      "on_screen_text": "10 + 4 = 14",
+      "narration": "Now add the 4 more. 10 plus 4 equals 14."
+    },
+    {
+      "visual": "14 coins, counted by a bouncing dot",
+      "on_screen_text": "14 dimes",
+      "narration": "Toby has 14 dimes. Making 10 first makes it easy!"
+    }
+  ],
+  "check_question": "Toby has 2 dimes, finds 4 more in his jacket, and 8 more on the table. How many dimes does Toby have?",
+  "answer": "14 dimes",
+  "self_check": {
+    "all_numbers_match_page": true,
+    "all_math_true": true,
+    "longest_sentence_words": 12,
+    "notes": "Page reading shows only one problem. Used problem 1 for both taught and your-turn since no other problems exist on this exit ticket. All arithmetic verified: 2 + 8 = 10, and 10 + 4 = 14. Strategy matches page objective exactly."
+  }
+}
+```

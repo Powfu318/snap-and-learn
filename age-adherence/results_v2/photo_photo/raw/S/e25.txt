@@ -1,0 +1,7 @@
+{"concept": "When ones make 10 or more, they make a new ten", "scenes": [
+{"visual": "Sean's drawer with 47 blue buttons on one side and 25 black buttons on the other", "narration": "Sean has 47 blue buttons and 25 black buttons. How many buttons in all?"},
+{"visual": "47 shown as 4 ten-sticks and 7 single dots; 25 shown as 2 ten-sticks and 5 single dots", "narration": "Let's break the numbers apart. 47 is 4 tens and 7 ones. 25 is 2 tens and 5 ones."},
+{"visual": "7 dots and 5 dots join. 10 dots slide together into a new ten-stick, leaving 2 dots", "narration": "First, add the ones. 7 plus 5 equals 12. That is 10 ones and 2 more. 10 ones make a new ten!"},
+{"visual": "4 tens, 2 tens, and the new ten line up, making 7 tens. 2 ones sit beside them. 47 + 25 = 72 appears", "narration": "Now count the tens. 4 tens plus 2 tens plus 1 new ten is 7 tens. 7 tens and 2 ones is 72."},
+{"visual": "7 dots and 5 dots with a question mark", "narration": "Your turn! You have 7 ones and 5 ones. How many ones is that?"}
+], "check_question": "7 ones plus 5 ones. How many ones?", "answer": "12"}

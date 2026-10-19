@@ -1,0 +1,63 @@
+[
+  {
+    "round": 0,
+    "output": "{\n  \"concept\": \"Equal means the same amount on both sides\",\n  \"strategy\": \"Compare the two sides of each domino. Shade the one where both sides are the same, then write a true number sentence with =.\",\n  \"problem_taught\": \"2\",\n  \"your_turn_problem\": \"1\",\n  \"scenes\": [\n    {\n      \"visual\": \"3 dominoes in a row. Left domino: 4 dots on the left half, 6 dots on the right half. Middle domino: 4 dots and 4 dots. Right domino: 2 dots and 6 dots.\",\n      \"on_screen_text\": \"\",\n      \"narration\": \"Here are 3 dominoes. One of them has the same on both sides. Let's find it!\"\n    },\n    {\n      \"visual\": \"Left domino zooms in. A bouncing dot counts 4 dots on the left half, then 6 dots on the right half. A red X appears.\",\n      \"on_screen_text\": \"4  6\",\n      \"narration\": \"The first domino has 4 dots on one side. The other side has 6 dots. 4 and 6 are not the same.\"\n    },\n    {\n      \"visual\": \"Middle domino zooms in. 4 dots on the left half and 4 dots on the right half are linked by matching lines. A green check appears. Then the right domino (2 dots and 6 dots) gets a red X.\",\n      \"on_screen_text\": \"4 = 4\",\n      \"narration\": \"The middle domino has 4 and 4. They are the same! The last one has 2 and 6. Not the same.\"\n    },\n    {\n      \"visual\": \"The middle domino is shaded. Under it the equation 4 = 4 is written, with the equal sign glowing.\",\n      \"on_screen_text\": \"4 = 4\",\n      \"narration\": \"We shade the middle domino. This sign means equal, or the same as. 4 equals 4. That is a true number sentence!\"\n    },\n    {\n      \"visual\": \"Left basket with 3 round fruits and 1 banana. Right basket is empty, with a dotted outline where fruit can go.\",\n      \"on_screen_text\": \"= ?\",\n      \"narration\": \"Your turn! Look at the fruit in the first basket. Draw the same fruit in the empty basket. Then both baskets are equal!\"\n    }\n  ],\n  \"check_question\": \"Draw the same fruit in the empty basket. How many fruit are in each basket now?\",\n  \"answer\": \"The child draws a matching group in the right basket and writes a true sentence such as 4 = 4 (the count depends on how the left picture is read).\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 12,\n    \"notes\": \"I taught problem 2 because the fruit picture in problem 1 is small and unclear: 3 round fruits plus a banana, with a possible second banana or leaf. The narration does not say a fruit count for problem 1, so that doubt does not affect it. The domino counts match the image: 4 and 6, 4 and 4, 2 and 6.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.3,
+      "reading_ease": 107.58,
+      "gunning_fog": 2.44,
+      "dale_chall": 0.89,
+      "spache": 1.67,
+      "pct_unfamiliar": 3.8,
+      "words": 104,
+      "sentences": 18,
+      "avg_sentence_len": 5.78,
+      "max_sentence_len": 9,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "The narration says the first domino has 4 dots on one side and 6 on the other. On the page, the left half of that domino shows 4 dots and the right half shows 6, so this is correct. The \"Your turn!\" section reverses the page order, since problem 1 (the fruit baskets) comes before the dominoes. This is an ordering quirk, not a factual error.",
+        "It does not say that the child writes a number sentence under the baskets (for example 4 = 4). It only says to draw the same fruit."
+      ]
+    },
+    "kept": true
+  },
+  {
+    "round": 1,
+    "output": "{\n  \"concept\": \"Equal means the same amount on both sides\",\n  \"strategy\": \"Use a math drawing to make two groups the same, then connect them with = to write a true number sentence\",\n  \"problem_taught\": \"1\",\n  \"your_turn_problem\": \"2\",\n  \"scenes\": [\n    {\n      \"visual\": \"Two baskets side by side. Left basket has 3 round fruits and 1 banana. Right basket is empty.\",\n      \"on_screen_text\": \"\",\n      \"narration\": \"Look at these two baskets. This one has fruit. This one is empty.\"\n    },\n    {\n      \"visual\": \"A bouncing dot counts the left basket: 3 round fruits, numbered 1, 2, 3, then 1 banana, numbered 4. Equation 3 + 1 = 4 appears.\",\n      \"on_screen_text\": \"3 + 1 = 4\",\n      \"narration\": \"Let's count. 1, 2, 3 round fruits. Then 1 banana. 3 plus 1 equals 4 fruit.\"\n    },\n    {\n      \"visual\": \"3 round fruits and 1 banana are drawn one by one in the right basket. A bouncing dot counts 1, 2, 3, 4.\",\n      \"on_screen_text\": \"4\",\n      \"narration\": \"Now draw the same fruit in this basket. 3 round fruits and 1 banana. Count them. 4 fruit!\"\n    },\n    {\n      \"visual\": \"Under the left basket, the number 4. Under the right basket, the number 4. An equal sign glows between them.\",\n      \"on_screen_text\": \"4 = 4\",\n      \"narration\": \"Both baskets have 4. The equal sign means the same amount. 4 equals 4. That is a true number sentence!\"\n    },\n    {\n      \"visual\": \"3 dominoes in a row. Left domino: 4 dots and 6 dots. Middle domino: 4 dots and 4 dots. Right domino: 2 dots and 6 dots.\",\n      \"on_screen_text\": \"= ?\",\n      \"narration\": \"Your turn! Here are 3 dominoes. Count the dots on each side. Which domino has the same on both sides?\"\n    }\n  ],\n  \"check_question\": \"Which domino has the same number of dots on both sides? Shade it and write a true number sentence.\",\n  \"answer\": \"The middle domino. 4 = 4\",\n  \"self_check\": {\n    \"all_numbers_match_page\": true,\n    \"all_math_true\": true,\n    \"longest_sentence_words\": 9,\n    \"notes\": \"Taught problem 1 (the first problem, in page order) and gave problem 2 as the child's turn. The fruit picture is small. I used the page reading: 3 round fruits and 1 banana, which makes 4. The curved piece at the top right could be a leaf or a second banana, and I did not count it. If it is a second banana, the count would be 5. The domino counts are 4 and 6, 4 and 4, 2 and 6. The narration right before the your-turn question does not give the answer.\"\n  }\n}",
+    "metrics": {
+      "fk_grade": -0.4,
+      "reading_ease": 107.89,
+      "gunning_fog": 2.32,
+      "dale_chall": 0.77,
+      "spache": 1.5,
+      "pct_unfamiliar": 3.4,
+      "words": 87,
+      "sentences": 19,
+      "avg_sentence_len": 4.58,
+      "max_sentence_len": 8,
+      "pct_3plus_syllable": 0.0,
+      "answer_mentioned": false,
+      "passes": true
+    },
+    "judge": {
+      "age_fit": 4,
+      "accuracy": 3,
+      "focus": 4,
+      "engagement": 4,
+      "errors": [
+        "Treats the left basket as having exactly 1 banana and 4 fruit, but the picture is unclear (the curved pieces at top right could be 2 bananas or a banana and a leaf), so it states the count with more certainty than the page supports.",
+        "Says \"3 plus 1 equals 4\" as part of the count, which adds an extra expression the page does not ask for.",
+        "Does not shade the middle domino or write 4 = 4, so problem 2 is left unresolved. This is an omission, not an error."
+      ]
+    },
+    "kept": false
+  }
+]

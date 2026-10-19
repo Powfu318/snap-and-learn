@@ -1,0 +1,41 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends",
+  "page_type": "homework",
+  "grade": "2",
+  "main_idea": "Solve addition and word problems using a place value chart.",
+  "strategy": "place value chart",
+  "math_words": ["place value chart", "tens", "ones"],
+  "problems": [
+    {
+      "id": "3",
+      "instruction": "Melissa has 36 more crayons than her brother. Her brother has 49 crayons. How many crayons does Melissa have?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["36", "49"],
+      "solution_steps": "49 + 36 = 85",
+      "answer": "85 crayons"
+    },
+    {
+      "id": "4",
+      "instruction": "There were 67 candles on Grandma's birthday cake and 26 left in the box. How many candles were there in all?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["67", "26"],
+      "solution_steps": "67 + 26 = 93",
+      "answer": "93 candles"
+    },
+    {
+      "id": "5",
+      "instruction": "Frank's mother gave him $25 to save. If he already had $38 saved, how much money does Frank have saved now?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["25", "38"],
+      "solution_steps": "$38 + $25 = $63",
+      "answer": "$63"
+    }
+  ],
+  "uncertain": []
+}
+```

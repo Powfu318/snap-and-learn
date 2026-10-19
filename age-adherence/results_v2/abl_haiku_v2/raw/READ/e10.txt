@@ -1,0 +1,119 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Analyze and describe embedded numbers (to 10) using 5-groups and number bonds.",
+  "page_type": "problem set",
+  "grade": "1",
+  "main_idea": "Students create number bonds showing how numbers can be decomposed into parts, with 5 highlighted as a key part.",
+  "strategy": "number bond with 5-group structure",
+  "math_words": ["number bond", "part", "whole", "5-group"],
+  "problems": [
+    {
+      "id": "Example (top)",
+      "instruction": "Make a number bond that shows 5 as one part.",
+      "is_worked_example": true,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 6,
+          "arrangement": "5 circles in a row, 1 circle below"
+        }
+      ],
+      "printed_numbers": ["5", "1", "6"],
+      "solution_steps": "5 + 1 = 6. The number bond shows 6 as the whole, with 5 and 1 as the two parts.",
+      "answer": "6 decomposed as 5 and 1"
+    },
+    {
+      "id": "7",
+      "instruction": "Fill in the number bond with the circles shown.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 6,
+          "arrangement": "5 circles in a row on top, 1 circle below"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top row: 5 circles. Count bottom row: 1 circle. Total: 5 + 1 = 6. Parts are 5 and 1; whole is 6.",
+      "answer": "6 with parts 5 and 1"
+    },
+    {
+      "id": "8",
+      "instruction": "Fill in the number bond with the circles shown.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 7,
+          "arrangement": "5 circles in a row on top, 2 circles below"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top row: 5 circles. Count bottom row: 2 circles. Total: 5 + 2 = 7. Parts are 5 and 2; whole is 7.",
+      "answer": "7 with parts 5 and 2"
+    },
+    {
+      "id": "9",
+      "instruction": "Fill in the number bond with the circles shown.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 10,
+          "arrangement": "5 circles in a row on top, 5 circles in a row below"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top row: 5 circles. Count bottom row: 5 circles. Total: 5 + 5 = 10. Parts are 5 and 5; whole is 10.",
+      "answer": "10 with parts 5 and 5"
+    },
+    {
+      "id": "10",
+      "instruction": "Fill in the number bond with the circles shown.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 8,
+          "arrangement": "5 circles in a row on top, 3 circles below"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top row: 5 circles. Count bottom row: 3 circles. Total: 5 + 3 = 8. Parts are 5 and 3; whole is 8.",
+      "answer": "8 with parts 5 and 3"
+    },
+    {
+      "id": "11",
+      "instruction": "Fill in the number bond with the circles shown.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 9,
+          "arrangement": "5 circles in a row on top, 4 circles below"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top row: 5 circles. Count bottom row: 4 circles. Total: 5 + 4 = 9. Parts are 5 and 4; whole is 9.",
+      "answer": "9 with parts 5 and 4"
+    },
+    {
+      "id": "12",
+      "instruction": "Fill in the number bond with the circles shown.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "black circle",
+          "count": 5,
+          "arrangement": "5 circles in a row on top, 0 circles below"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Count top row: 5 circles. Count bottom row: 0 circles. Total: 5 + 0 = 5. Parts are 5 and 0; whole is 5.",
+      "answer": "5 with parts 5 and 0"
+    }
+  ],
+  "uncertain": []
+}
+```

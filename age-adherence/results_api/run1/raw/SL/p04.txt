@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Breaking 5 into two parts in different ways",
+  "scenes": [
+    {
+      "visual": "Ten-frame with 2 yellow circles and 3 red circles",
+      "narration": "Look at this ten-frame. We have 2 yellow and 3 red."
+    },
+    {
+      "visual": "Point to each group and count",
+      "narration": "Let's count. 1, 2 yellow. 1, 2, 3 red. That's 5 total!"
+    },
+    {
+      "visual": "Show the number sentence: 5 = 2 + 3",
+      "narration": "We can write this: 5 equals 2 plus 3."
+    },
+    {
+      "visual": "Diagram with 5 at top, 2 and ? at bottom branches",
+      "narration": "The number 5 breaks into 2 and how many more?"
+    },
+    {
+      "visual": "Show the answer: ? = 3, then write 5 = 2 + 3",
+      "narration": "2 plus 3 makes 5. That's one way!"
+    },
+    {
+      "visual": "Show a different split: 1 yellow and 4 red circles",
+      "narration": "But we can make 5 a different way! 1 plus 4 also equals 5."
+    }
+  ],
+  "check_question": "If 5 equals 2 plus something, what is the something?",
+  "answer": "3"
+}
+```

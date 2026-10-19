@@ -1,0 +1,164 @@
+{
+  "keys": [
+    {
+      "cand_1": "S2",
+      "cand_2": "B1",
+      "cand_3": "S",
+      "cand_4": "SL2"
+    },
+    {
+      "cand_1": "B1",
+      "cand_2": "S",
+      "cand_3": "SL2",
+      "cand_4": "S2"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "SL2",
+      "cand_3": "S2",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Several sentences end in blanks, such as 'equals .' and 'Maria received toys.', which would sound broken when read aloud."
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 3,
+        "errors": [
+          "Says Maria got '4 dollars' instead of '4 dolls', which changes the story and doesn't fit 'how many toys'."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Uses empty blanks such as 'equals .' and 'Maria received toys.', which are confusing when read aloud",
+          "Mixes 'plus' and '+' in the same equations (e.g., '1 plus 9 + 6'), which reads awkwardly aloud"
+        ]
+      },
+      "S": {
+        "age_fit": 5,
+        "accuracy": 2,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "Says Maria got '4 dollars' instead of 4 dolls, so a child could think dollars are toys"
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says Maria got '4 dollars' instead of '4 dolls', which changes the toy problem and could confuse a child about what is being counted."
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 2,
+      "error_votes": "2/3",
+      "errors": [
+        "Uses empty blanks such as 'equals .' and 'Maria received toys.', which are confusing when read aloud",
+        "Mixes 'plus' and '+' in the same equations (e.g., '1 plus 9 + 6'), which reads awkwardly aloud"
+      ]
+    },
+    "S": {
+      "age_fit": 4.67,
+      "accuracy": 2,
+      "focus": 3.67,
+      "engagement": 3.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Says Maria got '4 dollars' instead of '4 dolls', which changes the story and doesn't fit 'how many toys'."
+      ]
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4.33,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

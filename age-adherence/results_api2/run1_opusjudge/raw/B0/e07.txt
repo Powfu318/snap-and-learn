@@ -1,0 +1,28 @@
+# Lesson 13 Problem Set - K-4 Mathematics
+
+This page teaches **decomposition and composition of addition stories** using numbers to 6. Here's what each section covers:
+
+## Problem 1: Gecko Story
+**Concept:** Composing numbers
+- **Story:** 3 geckos with black spots + 3 geckos with no spots = 6 geckos total
+- **Task:** Students fill in the equations showing that:
+  - 3 + 3 = **6** (top equation)
+  - **6** = 3 + 3 (bottom equation - showing the reverse)
+
+## Problem 2: Monkey Story
+**Concept:** Decomposing numbers
+- **Story:** 6 total monkeys: 4 swinging in a tree + 2 taking a nap
+- **Task:** Students:
+  - Draw a picture representing the story
+  - Complete two equations:
+    - **6** = **4** + **2** (total = part + part)
+    - **4** + **2** = **6** (part + part = total)
+
+## Problem 3: Create Your Own Story
+**Concept:** Application and communication
+- Students create their own story involving decomposing or composing numbers to 6
+- Partner draws the picture based on the story
+- Partner writes a number sentence to match
+
+## Key Learning Goal
+Students learn that addition can be shown two ways (commutative property) and that any number can be broken into parts that add back together.

@@ -1,0 +1,8 @@
+{"concept": "Adding with tens and ones in a place value chart", "scenes": [
+{"visual": "Frank holding a piggy bank with 38 dollars. His mom hands him 25 more dollars.", "narration": "Frank has 38 dollars saved. His mom gives him 25 more. How much does he have now?"},
+{"visual": "A place value chart with two columns, tens and ones. 38 is shown as 3 tens and 8 ones. 25 is shown as 2 tens and 5 ones.", "narration": "Let's use a place value chart. Tens are groups of 10. Ones are single dollars."},
+{"visual": "The ones column highlights 8 + 5. Ten of the 13 ones circle up and fly to become 1 new ten.", "narration": "First, add the ones. 8 plus 5 equals 13. That is 1 ten and 3 ones."},
+{"visual": "The new ten moves to the tens column. The tens column shows 3 + 2 + 1 = 6.", "narration": "Now add the tens. 3 tens plus 2 tens plus 1 more ten equals 6 tens."},
+{"visual": "The chart shows 6 tens and 3 ones. The number 63 appears beside Frank and his bank.", "narration": "6 tens and 3 ones is 63. Frank has 63 dollars saved!"},
+{"visual": "A new chart with 27 + 15, and empty boxes for tens and ones.", "narration": "Your turn! Add 27 plus 15. What do you get?"}
+], "check_question": "What is 27 plus 15?", "answer": "42"}

@@ -1,0 +1,7 @@
+{"concept": "Count two groups. The bigger number is more.", "scenes": [
+{"visual": "Two lines of shells. Top line has 5 long shells. Bottom line has 6 round shells.", "narration": "Look at the beach! There are two lines of shells."},
+{"visual": "Count the 5 long shells one by one. Number 5 appears in the top box.", "narration": "Let's count the top line. 1, 2, 3, 4, 5. There are 5 shells."},
+{"visual": "Count the 6 round shells one by one. Number 6 appears in the bottom box.", "narration": "Now count the bottom line. 1, 2, 3, 4, 5, 6. There are 6 shells."},
+{"visual": "Shells line up in pairs. The 6th round shell has no partner and glows. Text: 6 is more than 5.", "narration": "Let's match them up. The bottom line has one left over. So 6 is more than 5."},
+{"visual": "7 crabs in one line, 5 starfish in another. Two number boxes are empty.", "narration": "Your turn! Count the crabs. Count the starfish. Which number is more?"}
+], "check_question": "There are 7 crabs and 5 starfish. Which number is more?", "answer": "7"}

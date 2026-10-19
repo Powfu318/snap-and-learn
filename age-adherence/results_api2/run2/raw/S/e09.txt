@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart numbers using 5 and a partner",
+  "scenes": [
+    {
+      "visual": "5 soccer balls circled together, then 3 more soccer balls below",
+      "narration": "Look at this group! We have 5 soccer balls circled here."
+    },
+    {
+      "visual": "Number bond showing 8 at top, 5 and 3 in boxes below",
+      "narration": "Below we have 3 more. Let's make a number bond to show this."
+    },
+    {
+      "visual": "Two hands shown, one hand has 5 fingers, other hand has 3 fingers",
+      "narration": "You have 5 fingers on one hand. That's your group of 5!"
+    },
+    {
+      "visual": "Two hands with 5 fingers highlighted on left, 3 fingers on right",
+      "narration": "Now count 3 more fingers on your other hand. 5 and 3 makes 8!"
+    },
+    {
+      "visual": "Number bond with 6 at top, empty boxes below, two hands visible",
+      "narration": "Your turn! You have 6 total. One hand has 5 fingers. How many on the other hand?"
+    }
+  ],
+  "check_question": "If one hand shows 5 fingers, how many fingers on the other hand to make 6?",
+  "answer": "1"
+}
+```

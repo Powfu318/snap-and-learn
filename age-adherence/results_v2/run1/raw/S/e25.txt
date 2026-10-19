@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Putting two groups together to find how many",
+  "scenes": [
+    {
+      "visual": "Sean's drawer with blue buttons and black buttons separated",
+      "narration": "Sean has buttons in his drawer. Let's count them together!"
+    },
+    {
+      "visual": "47 blue buttons shown in one group",
+      "narration": "He has 47 blue buttons. That's a lot!"
+    },
+    {
+      "visual": "25 black buttons shown in another group",
+      "narration": "He also has 25 black buttons. Now we put them together."
+    },
+    {
+      "visual": "All buttons combined, number sentence 47 plus 25 appears",
+      "narration": "47 plus 25. Let's add them up. 47 plus 25 equals 72."
+    },
+    {
+      "visual": "All 72 buttons together in the drawer",
+      "narration": "Sean has 72 buttons in all. That's the answer!"
+    },
+    {
+      "visual": "New drawer with 35 red buttons and 24 green buttons",
+      "narration": "Your turn! What if you have 35 red buttons and 24 green buttons?"
+    }
+  ],
+  "check_question": "35 red buttons plus 24 green buttons. How many altogether?",
+  "answer": "59 buttons"
+}
+```

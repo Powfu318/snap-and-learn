@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Adding three groups of coins together",
+  "scenes": [
+    {
+      "visual": "Toby holding 2 dimes",
+      "narration": "Toby has ice cream money. He starts with 2 dimes."
+    },
+    {
+      "visual": "4 more dimes appearing from Toby's jacket",
+      "narration": "He finds 4 more dimes in his jacket. Now he has more!"
+    },
+    {
+      "visual": "8 dimes on a table",
+      "narration": "He also finds 8 more dimes on the table. Wow!"
+    },
+    {
+      "visual": "All dimes grouped, showing 2 plus 4 plus 8",
+      "narration": "Let's count all his dimes. 2 plus 4 plus 8. We can make 10 first!"
+    },
+    {
+      "visual": "2 and 4 dimes combined into one group of 6, plus 8",
+      "narration": "2 plus 4 makes 10. Then 10 plus 4 more equals 14."
+    },
+    {
+      "visual": "Toby with 14 dimes circled",
+      "narration": "Your turn! If you had 3 plus 5 plus 2, how many would you have?"
+    }
+  ],
+  "check_question": "3 plus 5 plus 2. How many altogether?",
+  "answer": "10"
+}
+```

@@ -1,0 +1,7 @@
+{"concept": "Break 10 apart into 8 and 2", "scenes": [
+ {"visual": "Two hands held up with 10 fingers", "narration": "Hello, friend! Look at your 10 fingers. Let's break 10 apart into two parts."},
+ {"visual": "A ten-frame: 2 rows of 5 empty boxes, with the words 'ten-frame' on screen", "narration": "This is a ten-frame. It has 2 rows, with 5 boxes in each row. That makes 10 boxes to fill."},
+ {"visual": "Ten-frame with 8 dots placed in 8 boxes, counting 1 to 8 appears, last 2 boxes stay empty", "narration": "Let's fill 8 boxes with dots. Count them: 1, 2, 3, 4, 5, 6, 7, 8. The other 2 boxes stay empty."},
+ {"visual": "10 = 8 + 2 written on screen, with the 8 and the 2 lit up", "narration": "So 10 is 8 and 2. Say it with me: 10 equals 8 plus 2."},
+ {"visual": "10 = ? + 2 written on screen, the ? blank and glowing", "narration": "Your turn! 10 equals what plus 2? Tap your answer."}
+], "check_question": "10 equals what plus 2?", "answer": "8"}

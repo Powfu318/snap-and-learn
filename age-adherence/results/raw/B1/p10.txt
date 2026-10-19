@@ -1,0 +1,17 @@
+Hi there! This page is about money. People use coins to buy things, and this page has four kinds of coins:
+
+- The quarter is worth 25 cents. It is the biggest coin on the page.
+- The dime is worth 10 cents. Even though it is small, it is worth more than a nickel.
+- The nickel is worth 5 cents.
+- The penny is worth 1 cent. It is the copper-colored one.
+
+The little ¢ sign means "cents." So 25¢ means 25 cents.
+
+The page asks you to count the money. Start with the biggest coin and keep adding:
+
+- Start with the quarter: 25
+- Add a dime: 35
+- Add a nickel: 40
+- Add a penny: 41
+
+So there is 41 cents in all! On the line, you can write 41 and the ¢ sign is already there to show it is cents.

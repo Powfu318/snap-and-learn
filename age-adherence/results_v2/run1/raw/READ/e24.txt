@@ -1,0 +1,21 @@
+{
+  "source": "Eureka Math (NYS Common Core Mathematics Curriculum, EngageNY), Grade 2 Module 4, Lesson 6 Problem Set, page 81",
+  "lesson_objective": "Use manipulatives to represent the composition of 10 ones as 1 ten with two-digit addends.",
+  "page_type": "problem set",
+  "grade": "2",
+  "main_idea": "Add a two-digit number and a one- or two-digit number, composing 10 ones as 1 ten when the ones add up to 10 or more, and doing the easy ones mentally.",
+  "strategy": "Use a place value chart and place value disks to add tens and ones, composing a ten (10 ones make 1 ten) when needed. Solve mentally when you can.",
+  "math_words": ["mental math", "place value chart", "place value disks", "compose a ten", "ones", "tens", "two-digit addends"],
+  "problems": [
+    {"id": "1a", "instruction": "Solve using mental math, if you can. Use your place value chart and place value disks to solve those you cannot mentally.", "is_worked_example": false, "objects": [], "printed_numbers": ["6 + 8", "30 + 8", "36 + 8", "36 + 48"], "solution_steps": "6 + 8 = 14; 30 + 8 = 38; 36 + 8: 6 ones + 8 ones = 14 ones = 1 ten 4 ones, 3 tens + 1 ten = 4 tens, so 44; 36 + 48: 6 + 8 = 14 ones = 1 ten 4 ones, 3 tens + 4 tens + 1 ten = 8 tens, so 84", "answer": "14, 38, 44, 84"},
+    {"id": "1b", "instruction": "Solve using mental math, if you can. Use your place value chart and place value disks to solve those you cannot mentally.", "is_worked_example": false, "objects": [], "printed_numbers": ["5 + 7", "20 + 7", "25 + 7", "25 + 57"], "solution_steps": "5 + 7 = 12; 20 + 7 = 27; 25 + 7: 5 + 7 = 12 ones = 1 ten 2 ones, 2 tens + 1 ten = 3 tens, so 32; 25 + 57: 5 + 7 = 12 ones = 1 ten 2 ones, 2 tens + 5 tens + 1 ten = 8 tens, so 82", "answer": "12, 27, 32, 82"},
+    {"id": "2a", "instruction": "Solve the following problems using your place value chart and place value disks. Compose a ten, if needed. Think about which ones you can solve mentally, too!", "is_worked_example": false, "objects": [], "printed_numbers": ["35 + 5", "35 + 6"], "solution_steps": "35 + 5: 5 + 5 = 10 ones = 1 ten, 3 tens + 1 ten = 4 tens, so 40; 35 + 6: 5 + 6 = 11 ones = 1 ten 1 one, 4 tens 1 one = 41", "answer": "40, 41"},
+    {"id": "2b", "instruction": "(same as 2)", "is_worked_example": false, "objects": [], "printed_numbers": ["26 + 4", "26 + 5"], "solution_steps": "26 + 4: 6 + 4 = 10, 2 tens + 1 ten = 30; 26 + 5: 6 + 5 = 11 = 1 ten 1 one, 3 tens 1 one = 31", "answer": "30, 31"},
+    {"id": "2c", "instruction": "(same as 2)", "is_worked_example": false, "objects": [], "printed_numbers": ["54 + 15", "54 + 18"], "solution_steps": "54 + 15: 4 + 5 = 9 ones, 5 tens + 1 ten = 6 tens, so 69; 54 + 18: 4 + 8 = 12 = 1 ten 2 ones, 5 + 1 + 1 = 7 tens, so 72", "answer": "69, 72"},
+    {"id": "2d", "instruction": "(same as 2)", "is_worked_example": false, "objects": [], "printed_numbers": ["67 + 23", "67 + 25"], "solution_steps": "67 + 23: 7 + 3 = 10 ones = 1 ten, 6 + 2 + 1 = 9 tens, so 90; 67 + 25: 7 + 5 = 12 = 1 ten 2 ones, 6 + 2 + 1 = 9 tens, so 92", "answer": "90, 92"},
+    {"id": "2e", "instruction": "(same as 2)", "is_worked_example": false, "objects": [], "printed_numbers": ["45 + 26", "45 + 23"], "solution_steps": "45 + 26: 5 + 6 = 11 = 1 ten 1 one, 4 + 2 + 1 = 7 tens, so 71; 45 + 23: 5 + 3 = 8 ones, 4 + 2 = 6 tens, so 68", "answer": "71, 68"},
+    {"id": "2f", "instruction": "(same as 2)", "is_worked_example": false, "objects": [], "printed_numbers": ["58 + 23", "58 + 25"], "solution_steps": "58 + 23: 8 + 3 = 11 = 1 ten 1 one, 5 + 2 + 1 = 8 tens, so 81; 58 + 25: 8 + 5 = 13 = 1 ten 3 ones, 5 + 2 + 1 = 8 tens, so 83", "answer": "81, 83"},
+    {"id": "2g", "instruction": "(same as 2)", "is_worked_example": false, "objects": [], "printed_numbers": ["49 + 37", "52 + 36"], "solution_steps": "49 + 37: 9 + 7 = 16 = 1 ten 6 ones, 4 + 3 + 1 = 8 tens, so 86; 52 + 36: 2 + 6 = 8 ones, 5 + 3 = 8 tens, so 88", "answer": "86, 88"}
+  ],
+  "uncertain": ["The page has no pictures. The place value chart and disks are materials the child uses, not printed on the page.", "Problem 2 has a pair of equations in each lettered row (a to g). Each pair is listed together under one id."]
+}

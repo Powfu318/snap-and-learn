@@ -1,0 +1,7 @@
+{"concept": "Write a plus problem to match the dots on a domino", "scenes": [
+{"visual": "A domino with a line down the middle. Two sides glow.", "narration": "Look at this domino! It has two sides."},
+{"visual": "Left side: 2 dots. Each dot is counted with a number, 1 and 2.", "narration": "The left side has 2 dots. Let's count. 1, 2."},
+{"visual": "Right side: 5 dots. Each dot is counted, 1 to 5.", "narration": "The right side has 5 dots. 1, 2, 3, 4, 5."},
+{"visual": "2 + 5 appears under the domino. An arrow points from each side to its number.", "narration": "Now we write it. 2 plus 5. The 2 is for the left. The 5 is for the right."},
+{"visual": "A new domino with 4 dots on the left and 3 dots on the right. A blank ___ + ___ shows below.", "narration": "Your turn! This domino has 4 dots and 3 dots. What do we write?"}
+], "check_question": "A domino has 4 dots on one side and 3 dots on the other. Which one matches: 4 + 3 or 3 + 3?", "answer": "4 + 3"}

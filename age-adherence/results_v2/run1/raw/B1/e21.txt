@@ -1,0 +1,54 @@
+# Explaining This Page to a 6-Year-Old
+
+## The Big Idea
+Today's lesson is a **math trick**: when you add three numbers, look for two that make **10**. Add those two first, then add the last number. It's much easier!
+
+---
+
+## What the Directions Say
+> *"Read the math story. Make a simple math drawing with labels. Circle 10 and solve."*
+
+1. **Read** the story.
+2. **Draw** a quick picture (circles or dots are fine) and **label** it (write "granola," "raisins," etc.).
+3. **Circle** the two groups that make 10.
+4. **Solve** it.
+
+---
+
+## Problem 1: Chris's Treats
+*Chris bought 5 granola bars, 6 boxes of raisins, and 4 cookies.*
+
+**How to walk through it:**
+- Draw 5 dots for granola bars, 6 for raisins, and 4 for cookies.
+- Ask: *"Which two numbers make 10?"* → **6 and 4**! Circle those.
+- Now there's the circled 10 and the 5 left over.
+
+**The answer:**
+- 5 + 6 + 4 = **15**
+- 10 + 5 = **15**
+- Chris bought **15** treats.
+
+---
+
+## Problem 2: Cindy's Pets
+*Cindy has 5 cats, 7 goldfish, and 5 dogs.*
+
+**How to walk through it:**
+- Draw 5 cats, 7 goldfish, and 5 dogs.
+- Ask: *"Which two make 10?"* → **5 and 5** (cats and dogs). Circle those, even though they're not next to each other!
+- The goldfish (7) are left over.
+
+**The answer:**
+- 5 + 7 + 5 = **17**
+- 10 + 7 = **17**
+- Cindy has **17** pets.
+
+---
+
+## Tips for Helping
+- **Use real objects**, like coins, crackers, or LEGO bricks, to act out the story.
+- **Practice "make 10" pairs** first: 1+9, 2+8, 3+7, 4+6, 5+5.
+- **Tell your child:** *"The numbers don't have to be next to each other. Hunt for the pair that makes 10!"*
+- If they get stuck, have them count on from 10: *"10... 11, 12, 13, 14, 15."*
+
+You can also ask, *"Why is it easier to add 10 + 5 than 5 + 6 + 4?"* That helps them understand why the trick works. 🌟

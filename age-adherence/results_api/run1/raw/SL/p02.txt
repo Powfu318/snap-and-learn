@@ -1,0 +1,33 @@
+```json
+{
+  "concept": "Counting objects in a line to find how many",
+  "scenes": [
+    {
+      "visual": "7 red apples in a row on a white background",
+      "narration": "Look! Here are some apples in a line. Let's count them together."
+    },
+    {
+      "visual": "First apple lights up or highlights",
+      "narration": "Point to the first apple. Say 1."
+    },
+    {
+      "visual": "Each apple lights up one by one as we count",
+      "narration": "Keep pointing. 2, 3, 4, 5, 6, 7."
+    },
+    {
+      "visual": "All 7 apples shown, the last one glowing",
+      "narration": "The last number you say is 7. That means there are 7 apples in all."
+    },
+    {
+      "visual": "Text appears: 'There are 7 apples'",
+      "narration": "When you count to the last apple, you know how many!"
+    },
+    {
+      "visual": "5 apples in a line",
+      "narration": "Your turn! Point and count these apples. How many are there?"
+    }
+  ],
+  "check_question": "How many apples do you count?",
+  "answer": "5"
+}
+```

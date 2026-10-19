@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Breaking apart numbers using 5-groups and number bonds",
+  "scenes": [
+    {
+      "visual": "5 soccer balls circled together, then 3 more below",
+      "narration": "Look! Here are 5 soccer balls in a group. And 3 more down here."
+    },
+    {
+      "visual": "Number bond diagram shows 5 at top, then 5 and 3 below",
+      "narration": "We can show this with a number bond. 5 is one part. 3 is another part."
+    },
+    {
+      "visual": "5 strawberries circled, then 2 more strawberries below",
+      "narration": "Let's try again. 5 strawberries here. And 2 more strawberries here."
+    },
+    {
+      "visual": "Number bond shows 5 at top, then 5 and 2 branching below",
+      "narration": "The number bond shows: 5 and 2. That's how we break it apart!"
+    },
+    {
+      "visual": "Two hands shown with 8 total fingernails. Empty number bond above",
+      "narration": "Your turn! You have 8 fingernails. One hand has 5. How many on the other?"
+    }
+  ],
+  "check_question": "If one hand has 5 fingernails and there are 8 total, how many on the other hand?",
+  "answer": "3"
+}
+```

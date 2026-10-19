@@ -1,0 +1,36 @@
+{
+  "source": "Eureka Math (EngageNY), NYS Common Core Mathematics Curriculum, Grade 1 Module 2, Lesson 1 Homework (page 25)",
+  "lesson_objective": "Solve word problems with three addends, two of which make ten.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Add three numbers in a word problem by finding the two addends that make 10 and then adding the third.",
+  "strategy": "Three addends, two of which make 10: find the two numbers that make ten first, then add the third number (10 + ___). The second equation on problem 3 begins with 10, which shows the make-ten-first method.",
+  "math_words": ["altogether", "how many", "addends", "equation", "plus", "equals", "make ten"],
+  "problems": [
+    {
+      "id": "3",
+      "instruction": "Mary gets stickers at school for good work. She got 7 puffy stickers, 6 smelly stickers, and 3 flat stickers. How many stickers did Mary get at school altogether?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["7", "6", "3", "10"],
+      "solution_steps": "Find the two addends that make 10: 7 + 3 = 10. The leftover addend is 6. So 7 + 6 + 3 = 16 (written in the blanks as 7 + 3 + 6 = 16 works too). Then 10 + 6 = 16.",
+      "answer": "16. Blanks: ___ + ___ + ___ = ___ filled with 7 + 3 + 6 = 16 (or 7 + 6 + 3 = 16); 10 + ___ = ___ filled with 10 + 6 = 16; Mary got 16 stickers at school."
+    },
+    {
+      "id": "4",
+      "instruction": "Jim sat at a table with 4 teachers and 9 children. How many people were at the table after Jim sat down?",
+      "is_worked_example": false,
+      "objects": [],
+      "printed_numbers": ["4", "9"],
+      "solution_steps": "The three addends are Jim (1), 4 teachers, and 9 children. 9 + 1 = 10, then 10 + 4 = 14. So 9 + 1 + 4 = 14.",
+      "answer": "14. Blanks: ___ + ___ + ___ = ___ filled with 9 + 1 + 4 = 14 (or 1 + 9 + 4 = 14); second line 10 + 4 = 14; There were 14 people at the table after Jim sat down."
+    }
+  ],
+  "uncertain": [
+    "The page has no pictures; both problems are word problems with blank equations and blank work space.",
+    "The page starts at problem 3; problems 1 and 2 are not on this page.",
+    "In problem 4 the second equation line has only two blanks and no printed 10. The 10 + 4 = 14 answer is inferred from the make-ten strategy.",
+    "Problem 4 does not say that Jim counts as a person; the third addend of 1 (Jim) is inferred from 'after Jim sat down'.",
+    "The order of the addends in the first equation is not fixed. Different orders are fine as long as the sum is correct."
+  ]
+}

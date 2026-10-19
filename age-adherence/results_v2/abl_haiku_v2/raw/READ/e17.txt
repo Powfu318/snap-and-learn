@@ -1,0 +1,115 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math, Lesson 17 Homework",
+  "lesson_objective": "Understand the meaning of the equal sign by pairing equivalent expressions and constructing true number sentences.",
+  "page_type": "homework",
+  "grade": "1",
+  "main_idea": "Match domino or dot cards with equal values and write true number sentences using the equal sign.",
+  "strategy": "pairing equivalent expressions, decomposing numbers into parts to show equal totals",
+  "math_words": ["equal", "equal sign", "true number sentences", "expressions"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Match the equal dominoes. Then, write true number sentences.",
+      "is_worked_example": false,
+      "parts": [
+        {
+          "part_id": "a",
+          "dominoes": [
+            {
+              "name": "domino",
+              "top_dots": 4,
+              "bottom_dots": 3,
+              "arrangement": "vertically split with 4 dots on top half, 3 dots on bottom half"
+            },
+            {
+              "name": "domino",
+              "top_dots": 4,
+              "bottom_dots": 3,
+              "arrangement": "vertically split with 4 dots on top half, 3 dots on bottom half"
+            }
+          ],
+          "blanks_for_sentences": 2
+        },
+        {
+          "part_id": "b",
+          "dominoes": [
+            {
+              "name": "domino",
+              "top_dots": 5,
+              "bottom_dots": 5,
+              "arrangement": "vertically split with 5 dots on top half, 5 dots on bottom half"
+            },
+            {
+              "name": "domino",
+              "top_dots": 6,
+              "bottom_dots": 4,
+              "arrangement": "vertically split with 6 dots on top half, 4 dots on bottom half"
+            }
+          ],
+          "blanks_for_sentences": 2
+        },
+        {
+          "part_id": "c",
+          "dominoes": [
+            {
+              "name": "domino",
+              "top_dots": 6,
+              "bottom_dots": 5,
+              "arrangement": "vertically split with 6 dots on top half, 5 dots on bottom half"
+            },
+            {
+              "name": "domino",
+              "top_dots": 5,
+              "bottom_dots": 6,
+              "arrangement": "vertically split with 5 dots on top half, 6 dots on bottom half"
+            }
+          ],
+          "blanks_for_sentences": 2
+        }
+      ],
+      "printed_numbers": ["4", "3", "5", "5", "6", "4", "6", "5", "5", "6"]
+    },
+    {
+      "id": "2",
+      "instruction": "Find the expressions that are equal. Use the equal expressions to write true number sentences.",
+      "is_worked_example": false,
+      "expressions": [
+        {
+          "shape": "heart",
+          "expression": "5 + 2"
+        },
+        {
+          "shape": "heart",
+          "expression": "8 + 2"
+        },
+        {
+          "shape": "heart",
+          "expression": "4 + 3"
+        },
+        {
+          "shape": "heart",
+          "expression": "7 + 3"
+        }
+      ],
+      "parts": [
+        {
+          "part_id": "a",
+          "blanks_for_matching": 2,
+          "blanks_for_sentence": 2
+        },
+        {
+          "part_id": "b",
+          "blanks_for_matching": 2,
+          "blanks_for_sentence": 2
+        }
+      ],
+      "printed_numbers": ["5", "2", "8", "2", "4", "3", "7", "3"]
+    }
+  ],
+  "uncertain": [
+    "The child's handwritten marks at the top of problem 1 appear to show '4+1=5+3' but this is difficult to read with certainty as it may be student work or annotations",
+    "Whether dominoes showing 4+3 and 4+3 in part a are actually identical or if there is a difference I cannot see clearly"
+  ]
+}
+```

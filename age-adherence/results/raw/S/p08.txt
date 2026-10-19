@@ -1,0 +1,8 @@
+{"concept": "Telling time: o'clock and half past", "scenes": [
+ {"visual": "Title 'Tell Time' over a clock face with a short hand and a long hand", "narration": "Hi! Let's learn to tell time. A clock has two hands."},
+ {"visual": "Clock with the long black hand pointing up at 12", "narration": "Look at the long hand. It points up to 12."},
+ {"visual": "Short red hand pointing at 3, text '3 o'clock' appears", "narration": "The short hand points to 3. So it is 3 o'clock."},
+ {"visual": "Clock with the long hand pointing down at 6, text 'half past' appears", "narration": "The long hand points down to 6. That is halfway around. We say half past."},
+ {"visual": "Short hand halfway between 7 and 8, text 'half past 7' appears", "narration": "The short hand is halfway between 7 and 8. So it is half past 7."},
+ {"visual": "Clock with short hand on 7 and long hand on 12, with a question mark", "narration": "Your turn! The long hand is on 12. The short hand is on 7. What time is it?"}
+], "check_question": "Long hand on 12, short hand on 7. What time is it?", "answer": "7 o'clock"}

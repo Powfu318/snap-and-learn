@@ -1,0 +1,56 @@
+```json
+{
+  "source": "NYS Common Core Mathematics Curriculum, Eureka Math",
+  "lesson_objective": "Model composition and decomposition of numbers to 5 using actions, objects, and drawings.",
+  "page_type": "problem set",
+  "grade": "K",
+  "main_idea": "Use number bonds to show how light butterflies and dark butterflies combine to make a total.",
+  "strategy": "number bond",
+  "math_words": ["number bond", "put together"],
+  "problems": [
+    {
+      "id": "1",
+      "instruction": "Draw the light butterflies in the number bond. Then, draw the dark butterflies. Show what happens when you put the butterflies together.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "light butterfly",
+          "count": 2,
+          "arrangement": "two light butterflies shown above the top left circle"
+        },
+        {
+          "name": "dark butterfly",
+          "count": 4,
+          "arrangement": "four dark butterflies shown above the top right circle"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Student draws 2 light butterflies in the top left circle and 4 dark butterflies in the top right circle. Student then draws 2 + 4 = 6 butterflies total in the bottom circle.",
+      "answer": "6"
+    },
+    {
+      "id": "2",
+      "instruction": "Draw the light butterflies in the number bond. Then, draw the dark butterflies. Show what happens when you put the butterflies together.",
+      "is_worked_example": false,
+      "objects": [
+        {
+          "name": "light butterfly",
+          "count": 1,
+          "arrangement": "one light butterfly shown above the bottom left circle"
+        },
+        {
+          "name": "dark butterfly",
+          "count": 4,
+          "arrangement": "four dark butterflies shown above the bottom right circle"
+        }
+      ],
+      "printed_numbers": [],
+      "solution_steps": "Student draws 1 light butterfly in the bottom left circle and 4 dark butterflies in the bottom right circle. Student then draws 1 + 4 = 5 butterflies total in the middle circle.",
+      "answer": "5"
+    }
+  ],
+  "uncertain": [
+    "Whether the student is expected to draw butterflies inside the circles or if the pictured butterflies already show the count to be used"
+  ]
+}
+```

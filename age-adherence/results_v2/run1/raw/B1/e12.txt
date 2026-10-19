@@ -1,0 +1,47 @@
+# Explaining This Page to Your 6-Year-Old
+
+## The big idea
+This page is about **number bonds**. A number bond shows that a big number (the **whole**) is made of two smaller numbers (the **parts**).
+
+You can tell your child: *"A number bond is like a family. The two small numbers are the parts. When you put them together, you get the big number."*
+
+The lesson also teaches **5-groups**. Kids learn to spot a group of 5 quickly, then count the extras. The pictures are arranged to help with this, with 5 in a row and the rest underneath.
+
+---
+
+## Top half: "Circle 5, and then make a number bond."
+
+**Steps for each box:**
+1. Circle a group of 5.
+2. Count how many are left over.
+3. Write the numbers in the bond. The two small boxes get the parts (5 and the leftovers). The big box on top gets the total.
+
+| # | Picture | Parts | Whole (total) |
+|---|---|---|---|
+| 1 | 5 circled squirrels + 4 more (already circled as an example) | 5 and 4 | **9** |
+| 2 | 5 bones + 2 bones | 5 and 2 | **7** |
+| 3 | 5 bowls on top + 5 bowls on the bottom | 5 and 5 | **10** |
+| 4 | 5 paw prints | 5 and 0 | **5** |
+
+For #4, ask: *"If we circle all 5, how many are left?"* Nothing is left, so the other part is **0**.
+
+---
+
+## Bottom half: "Make a number bond that shows 5 as one part."
+
+Here the **big box is on the right** (the whole), and the **two small boxes are on the left** (the parts). Each picture has a row of 5 dots plus some extra dots. Write 5 in one small box and the extras in the other. Then add them to find the whole.
+
+| # | Dots | Parts | Whole |
+|---|---|---|---|
+| 5 | 5 + 3 | 5 and 3 | **8** |
+| 6 | 5 + 1 | 5 and 1 | **6** |
+| 7 | 5 + 2 | 5 and 2 | **7** |
+| 8 | 5 + 5 | 5 and 5 | **10** |
+
+---
+
+## Tips for helping
+- **Don't count one by one.** Encourage your child to say, "I see 5 right away!" and then count on: "5... 6, 7, 8."
+- **Use your fingers.** One hand is 5, so 5 and 3 is one full hand plus 3 fingers.
+- **Ask questions** like "What are the two parts?" and "What's the whole?"
+- **Praise the thinking.** The goal is seeing 5 inside bigger numbers, not just getting the answers.

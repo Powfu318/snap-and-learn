@@ -1,0 +1,44 @@
+# Let me explain this homework page in a simple way! 📚
+
+## What is this page about?
+
+This page has **two math stories** where we need to **add numbers together** to find the answer.
+
+---
+
+## **Problem 1: Chris's Treats** 🍪
+
+**The story:**
+Chris went shopping and bought:
+- 5 granola bars
+- 6 boxes of raisins
+- 4 cookies
+
+**What we need to find:** How many treats did he buy altogether?
+
+**How to solve it:**
+- First, we write: **5 + 6 + 4 = ?**
+- We can make it easier: **10 + 4 = 14**
+- **Answer: Chris bought 14 treats**
+
+---
+
+## **Problem 2: Cindy's Pets** 🐱🐠🐕
+
+**The story:**
+Cindy has:
+- 5 cats
+- 7 goldfish
+- 5 dogs
+
+**What we need to find:** How many pets does she have in total?
+
+**How to solve it:**
+- First, we write: **5 + 7 + 5 = ?**
+- We can make it easier: **10 + 7 = 17**
+- **Answer: Cindy has 17 pets**
+
+---
+
+## **The trick:** 
+Notice how **5 + 5 = 10** in both problems? That makes the math easier! 😊

@@ -1,0 +1,26 @@
+# Lesson 1 Exit Ticket Explanation
+
+This is a **math word problem worksheet** from the NYS Common Core Mathematics Curriculum designed to teach students how to solve addition problems with multiple addends.
+
+## The Problem
+
+**Story:** Toby has ice cream money. He has 2 dimes, finds 4 more dimes in his jacket, and finds 8 more on the table. How many dimes does Toby have total?
+
+## What Students Must Do
+
+1. **Make a simple math drawing** with labels and circle 10
+2. **Fill in the equation** with three addends:
+   - `___ + ___ + ___ = ___`
+3. **Simplify using a ten:**
+   - `10 + ___ = ___`
+4. **Write the answer:** "Toby has ___ dimes"
+
+## The Solution
+
+- 2 + 4 + 8 = 14
+- 10 + 4 = 14
+- **Toby has 14 dimes**
+
+## Teaching Focus
+
+This lesson emphasizes **decomposing numbers to make 10** — a foundational Common Core strategy that helps students develop number sense and mental math skills. By recognizing that 2 + 8 = 10, students can solve the problem more efficiently: 10 + 4 = 14.

@@ -1,0 +1,170 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B1",
+      "cand_3": "S2",
+      "cand_4": "SL2"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S2",
+      "cand_3": "B1",
+      "cand_4": "SL2"
+    },
+    {
+      "cand_1": "S",
+      "cand_2": "S2",
+      "cand_3": "B1",
+      "cand_4": "SL2"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 1,
+        "focus": 2,
+        "engagement": 3,
+        "errors": [
+          "Says the domino has 4 dots and 3 dots; no domino on the page shows 4 and 3 (problem 9 is 5 and 3).",
+          "Says 7 breaks into 4 and 3, which does not match any domino; the 7 domino is 5 and 2.",
+          "Contradicts itself by then counting 5 and 3 more for the same domino."
+        ]
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the problem ranges '9-12' and '13-16' aloud as '9 minus 12' and '13 minus 16', which is mathematically confusing for a child."
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says a domino has 4 dots and 3 dots making 7, but no domino on the page shows 4 and 3; the 7 domino is 5 and 2",
+          "Inconsistent: it first describes 4 and 3, then counts 5 and 3 more, and then asks about 8"
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "The problem ranges read aloud as '9 minus 12' and '13 minus 16', which sounds like subtraction when it means problems 9 to 12 and 13 to 16"
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    },
+    {
+      "S": {
+        "age_fit": 4,
+        "accuracy": 2,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says a domino has 4 dots and 3 dots making 7, but no domino on the page shows 4 and 3; the first domino is 5 and 3 making 8",
+          "Contradicts itself by switching from 4 and 3 to counting 5 and 3"
+        ]
+      },
+      "S2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 1,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 2,
+        "errors": [
+          "Reads the problem ranges '9-12' and '13-16' aloud as '9 minus 12' and '13 minus 16', which could suggest subtraction to a child"
+        ]
+      },
+      "SL2": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 4,
+        "errors": []
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 4,
+      "accuracy": 1.67,
+      "focus": 2.67,
+      "engagement": 3,
+      "error_votes": "3/3",
+      "errors": [
+        "Says the domino has 4 dots and 3 dots; no domino on the page shows 4 and 3 (problem 9 is 5 and 3).",
+        "Says 7 breaks into 4 and 3, which does not match any domino; the 7 domino is 5 and 2.",
+        "Contradicts itself by then counting 5 and 3 more for the same domino."
+      ]
+    },
+    "B1": {
+      "age_fit": 1,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 1.33,
+      "error_votes": "3/3",
+      "errors": [
+        "Reads the problem ranges '9-12' and '13-16' aloud as '9 minus 12' and '13 minus 16', which is mathematically confusing for a child."
+      ]
+    },
+    "S2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    },
+    "SL2": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 4,
+      "error_votes": "0/3",
+      "errors": []
+    }
+  }
+}

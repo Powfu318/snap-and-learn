@@ -1,0 +1,29 @@
+```json
+{
+  "concept": "Number bonds show parts that make a whole",
+  "scenes": [
+    {
+      "visual": "9 dogs: 5 circled together, 4 not circled below, with number bond showing 5 and 4 pointing to 9",
+      "narration": "Look at these 9 dogs! We can split them into 2 parts. 5 dogs and 4 dogs. The number bond shows this."
+    },
+    {
+      "visual": "7 bones: 5 on top, 2 on bottom, with number bond showing 5 and 2 pointing to 7",
+      "narration": "Here are 7 bones. We split them: 5 and 2. The number bond shows 5 plus 2 equals 7."
+    },
+    {
+      "visual": "10 bowls: 5 on top, 5 on bottom, with number bond showing 5 and 5 pointing to 10",
+      "narration": "Now we have 10 bowls. Split them: 5 and 5. The whole is 10."
+    },
+    {
+      "visual": "5 paw prints: 5 on top, 0 on bottom, with number bond showing 5 and 0 pointing to 5",
+      "narration": "Here are 5 paw prints. We split them: 5 and 0. That makes 5."
+    },
+    {
+      "visual": "4 number bonds with black dots: (5 and 3), (5 and 1), (5 and 2), (5 and 5), all empty",
+      "narration": "Now it is your turn! Look at these dot groups. Fill in the number bonds. What whole numbers do they make?"
+    }
+  ],
+  "check_question": "When you split dots into 5 and 3, what is the whole?",
+  "answer": "8"
+}
+```

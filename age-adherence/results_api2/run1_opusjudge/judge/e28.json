@@ -1,0 +1,90 @@
+{
+  "keys": [
+    {
+      "cand_1": "S",
+      "cand_2": "B0",
+      "cand_3": "SL",
+      "cand_4": "B1"
+    }
+  ],
+  "runs": [
+    {
+      "S": {
+        "age_fit": 5,
+        "accuracy": 4,
+        "focus": 4,
+        "engagement": 4,
+        "errors": [
+          "The 'your turn' problem is 38 plus 24, but the page's Frank problem is $38 + $25, so it doesn't match the page."
+        ]
+      },
+      "B0": {
+        "age_fit": 1,
+        "accuracy": 3,
+        "focus": 3,
+        "engagement": 1,
+        "errors": [
+          "Reads the header '2\u20224' as '2 minus 4'. It is a grade/module label, not subtraction.",
+          "Says the page has 'two-digit addition/subtraction problems', but all three problems are addition."
+        ]
+      },
+      "SL": {
+        "age_fit": 5,
+        "accuracy": 5,
+        "focus": 5,
+        "engagement": 5,
+        "errors": []
+      },
+      "B1": {
+        "age_fit": 3,
+        "accuracy": 4,
+        "focus": 3,
+        "engagement": 3,
+        "errors": [
+          "Says the tip to use a chart is 'at the bottom', but 'Solve using a place value chart' is at the top of the page."
+        ]
+      }
+    }
+  ],
+  "scores": {
+    "S": {
+      "age_fit": 5,
+      "accuracy": 4,
+      "focus": 4,
+      "engagement": 4,
+      "error_votes": "1/1",
+      "errors": [
+        "The 'your turn' problem is 38 plus 24, but the page's Frank problem is $38 + $25, so it doesn't match the page."
+      ]
+    },
+    "B0": {
+      "age_fit": 1,
+      "accuracy": 3,
+      "focus": 3,
+      "engagement": 1,
+      "error_votes": "1/1",
+      "errors": [
+        "Reads the header '2\u20224' as '2 minus 4'. It is a grade/module label, not subtraction.",
+        "Says the page has 'two-digit addition/subtraction problems', but all three problems are addition."
+      ]
+    },
+    "SL": {
+      "age_fit": 5,
+      "accuracy": 5,
+      "focus": 5,
+      "engagement": 5,
+      "error_votes": "0/1",
+      "errors": []
+    },
+    "B1": {
+      "age_fit": 3,
+      "accuracy": 4,
+      "focus": 3,
+      "engagement": 3,
+      "error_votes": "1/1",
+      "errors": [
+        "Says the tip to use a chart is 'at the bottom', but 'Solve using a place value chart' is at the top of the page."
+      ]
+    }
+  }
+}

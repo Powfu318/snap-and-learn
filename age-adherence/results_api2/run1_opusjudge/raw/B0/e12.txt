@@ -1,0 +1,31 @@
+# Lesson 1 Homework: Number Bonds Explanation
+
+This is a **NYS Common Core Mathematics** worksheet focused on number bonds, which show how numbers can be broken into parts.
+
+## Top Section (Problems 1-4): Circle 5 and Make a Number Bond
+
+Students must:
+1. **Circle 5 objects** in each group
+2. **Create a number bond** showing how the total breaks into two parts (one part being 5)
+
+**Examples:**
+- **Problem 1:** 5 cats + 4 cats = 9 cats total
+- **Problem 2:** 5 bones + 2 bones = 7 bones total
+- **Problem 3:** 5 drums + 5 drums = 10 drums total
+- **Problem 4:** 5 paw prints + ? = total
+
+## Bottom Section (Problems 5-8): 5 as One Part
+
+Students create number bonds where **5 is always one of the parts**, showing different ways to make different totals:
+
+- **Problem 5:** 5 + 3 = 8
+- **Problem 6:** 5 + 1 = 6
+- **Problem 7:** 5 + 2 = 7
+- **Problem 8:** 5 + 5 = 10
+
+## Learning Goal
+
+This worksheet teaches students to:
+- Understand **part-whole relationships**
+- Decompose numbers using 5 as a reference point
+- Recognize number combinations and fact families
