@@ -1,6 +1,6 @@
-# Snap & Learn
+# Snap & Learn: Reimagining How Young Children Learn with Personalized, Age-Adaptive AI Tutoring
 
-UChicago MS in Applied Data Science capstone. A parent takes a photo of a K-2 textbook page, and the app turns it into a short, age-appropriate explainer video for the child, plus a summary for the parent. Target market: US, English only.
+UChicago MS in Applied Data Science capstone. Snap & Learn turns what a child is learning into a short explanation pitched at that child's age, with a summary for the parent. The first use case: a parent takes a photo of a K-2 textbook page and the child gets an age-appropriate explainer video. Target market: US, English first.
 
 ## Lanes
 
