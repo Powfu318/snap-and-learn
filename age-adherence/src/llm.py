@@ -29,6 +29,12 @@ class LLM:
             # Keys that are not scoped to a workspace need the workspace id on every request.
             ws = os.environ.get("ANTHROPIC_WORKSPACE_ID")
             self.client = anthropic.Anthropic(default_headers={"anthropic-workspace-id": ws} if ws else None)
+        elif provider == "vertex":
+            # Claude on Google Cloud (Vertex AI / Agent Platform), billed to the GCP project.
+            # Auth: `gcloud auth application-default login` locally, or the service account on Cloud Run.
+            from anthropic import AnthropicVertex
+            self.client = AnthropicVertex(project_id=os.environ["GOOGLE_CLOUD_PROJECT"],
+                                          region=os.environ.get("CLOUD_ML_REGION", "global"))
         elif provider == "openai":
             from openai import OpenAI
             self.client = OpenAI(base_url=os.environ.get("OPENAI_BASE_URL"))
@@ -47,7 +53,7 @@ class LLM:
                 print(f"  retry after error: {e}")
 
     def _chat(self, turns, image, system):
-        if self.provider == "anthropic":
+        if self.provider in ("anthropic", "vertex"):
             msgs = []
             for i, (role, text) in enumerate(turns):
                 content = [{"type": "text", "text": text}]

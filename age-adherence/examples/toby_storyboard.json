@@ -1,0 +1,215 @@
+{
+  "format_version": "1.0",
+  "page": {
+    "id": "e20",
+    "grade": "1",
+    "source": "EngageNY Grade 1 Module 2 Lesson 1 Exit Ticket (CC BY-NC-SA 3.0)"
+  },
+  "concept": "Find two numbers that make 10, then add the last number",
+  "answer": "14",
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "Meet Toby. He has 2 dimes for ice cream.",
+      "visual": {
+        "objects": [
+          {
+            "id": "start",
+            "kind": "dime",
+            "count": 2,
+            "label": "Toby"
+          }
+        ],
+        "equation": null,
+        "actions": [
+          {
+            "type": "appear",
+            "target": "start"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "narration": "He finds 4 more dimes in his jacket. Then he finds 8 more on the table.",
+      "visual": {
+        "objects": [
+          {
+            "id": "start",
+            "kind": "dime",
+            "count": 2,
+            "label": "Toby"
+          },
+          {
+            "id": "jacket",
+            "kind": "dime",
+            "count": 4,
+            "label": "jacket"
+          },
+          {
+            "id": "table",
+            "kind": "dime",
+            "count": 8,
+            "label": "table"
+          }
+        ],
+        "equation": null,
+        "actions": [
+          {
+            "type": "appear",
+            "target": "jacket"
+          },
+          {
+            "type": "appear",
+            "target": "table"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "narration": "Let's look for two numbers that make 10. 2 and 8 make 10! Let's circle them.",
+      "visual": {
+        "objects": [
+          {
+            "id": "start",
+            "kind": "dime",
+            "count": 2
+          },
+          {
+            "id": "jacket",
+            "kind": "dime",
+            "count": 4
+          },
+          {
+            "id": "table",
+            "kind": "dime",
+            "count": 8
+          }
+        ],
+        "equation": "2 + 4 + 8",
+        "actions": [
+          {
+            "type": "show_equation"
+          },
+          {
+            "type": "circle",
+            "targets": [
+              "start",
+              "table"
+            ]
+          }
+        ],
+        "goal": 10
+      }
+    },
+    {
+      "id": 4,
+      "narration": "2 plus 8 equals 10. Now we have a group of 10 dimes.",
+      "visual": {
+        "objects": [
+          {
+            "id": "ten",
+            "kind": "dime",
+            "count": 10,
+            "layout": "ten_frame"
+          },
+          {
+            "id": "jacket",
+            "kind": "dime",
+            "count": 4
+          }
+        ],
+        "equation": "2 + 8 = 10",
+        "actions": [
+          {
+            "type": "move_together",
+            "targets": [
+              "start",
+              "table"
+            ],
+            "into": "ten"
+          },
+          {
+            "type": "show_equation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "narration": "Now add the 4 dimes. 10 plus 4 equals 14. Toby has 14 dimes!",
+      "visual": {
+        "objects": [
+          {
+            "id": "ten",
+            "kind": "dime",
+            "count": 10,
+            "layout": "ten_frame"
+          },
+          {
+            "id": "jacket",
+            "kind": "dime",
+            "count": 4
+          },
+          {
+            "id": "total",
+            "kind": "dime",
+            "count": 14,
+            "label": "Toby"
+          }
+        ],
+        "equation": "10 + 4 = 14",
+        "actions": [
+          {
+            "type": "move_together",
+            "targets": [
+              "ten",
+              "jacket"
+            ],
+            "into": "total"
+          },
+          {
+            "type": "show_equation"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "narration": "Your turn! 10 plus 4 equals what?",
+      "visual": {
+        "objects": [
+          {
+            "id": "ten",
+            "kind": "dime",
+            "count": 10,
+            "layout": "ten_frame"
+          },
+          {
+            "id": "jacket",
+            "kind": "dime",
+            "count": 4
+          }
+        ],
+        "equation": "10 + 4 = ?",
+        "actions": [
+          {
+            "type": "question"
+          }
+        ]
+      }
+    }
+  ],
+  "check_question": {
+    "text": "10 plus 4 equals what?",
+    "answer": "14"
+  },
+  "quality": {
+    "k2_rule": "pass",
+    "spache_grade": 1.85,
+    "fk_grade": -0.3,
+    "longest_sentence_words": 8,
+    "math_check": "pass"
+  }
+}
