@@ -198,3 +198,32 @@ Page reading from a careful reader (check it against the image):
 Write the video narration JSON for this page."""
 
 GRADE_AGE = {"K": "5 to 6", "1": "6 to 7", "2": "7 to 8"}
+
+
+# Age-adaptive variant of the structured prompt: same page, a target age chosen per child.
+AGE_RULES = {
+    5: dict(sent="6 words or fewer in most sentences, never more than 10",
+            words="Only the simplest words a 5-year-old uses at home. No math words at all; say \"all together\", \"take away\", \"the same\".",
+            length="40 to 90 words", extra="Count objects out loud one by one. Repeat the key idea twice."),
+    7: dict(sent="8 words or fewer in most sentences, never more than 12",
+            words="Only words a 7-year-old says every day. If the page needs a math word (like \"tens\"), say it, then say what it means.",
+            length="70 to 150 words", extra="Show the page's own strategy step by step."),
+    9: dict(sent="about 12 words per sentence, never more than 18",
+            words="Words a 9-year-old reads in class. Use the real math words (addend, equation, number bond) with a short reminder of what they mean.",
+            length="100 to 200 words", extra="Say WHY the strategy works, and connect it to a bigger idea they will use later."),
+}
+
+
+def age_system(age):
+    r = AGE_RULES[age]
+    s = STRUCTURED_SYSTEM
+    s = s.replace("for children in kindergarten to 2nd grade (ages 5-8)", f"for one child who is {age} years old")
+    s = s.replace("1. Short sentences: 8 words or fewer in most sentences, never more than 12.", f"1. Sentences: {r['sent']}.")
+    start = s.index("2. Only words a 6-year-old")
+    end = s.index("3. Use the exact numbers")
+    s = s[:start] + f"2. {r['words']}\n" + s[end:]
+    s = s.replace("4. Teach ONE idea. Show it step by step with the page's own example.",
+                  f"4. Teach ONE idea with the page's own example. {r['extra']}")
+    s = s.replace("7. Total narration: 70 to 150 words.", f"7. Total narration: {r['length']}.")
+    s = s.replace("would confuse a 6-year-old", f"would confuse a {age}-year-old")
+    return s

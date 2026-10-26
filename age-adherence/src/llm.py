@@ -35,6 +35,16 @@ class LLM:
             from anthropic import AnthropicVertex
             self.client = AnthropicVertex(project_id=os.environ["GOOGLE_CLOUD_PROJECT"],
                                           region=os.environ.get("CLOUD_ML_REGION", "global"))
+        elif provider == "gemini":
+            # Gemini on Vertex AI through the REST API with Google credentials (no API key: our
+            # org policy blocks keys). In Colab: google.colab.auth.authenticate_user() first.
+            import google.auth
+            from google.auth.transport.requests import Request
+            self._creds, _ = google.auth.default(scopes=["https://www.googleapis.com/auth/cloud-platform"])
+            self._Request = Request
+            self.project = os.environ["GOOGLE_CLOUD_PROJECT"]
+            self.location = os.environ.get("GOOGLE_CLOUD_LOCATION", "global")
+            self.client = None
         elif provider == "openai":
             from openai import OpenAI
             self.client = OpenAI(base_url=os.environ.get("OPENAI_BASE_URL"))
@@ -53,6 +63,8 @@ class LLM:
                 print(f"  retry after error: {e}")
 
     def _chat(self, turns, image, system):
+        if self.provider == "gemini":
+            return self._gemini(turns, image, system)
         if self.provider in ("anthropic", "vertex"):
             msgs = []
             for i, (role, text) in enumerate(turns):
@@ -86,3 +98,29 @@ class LLM:
             self.usage["calls"] += 1
             self.usage["input_tokens"] += inp
             self.usage["output_tokens"] += out
+
+    def _gemini(self, turns, image, system):
+        import requests
+        if not self._creds.valid:
+            self._creds.refresh(self._Request())
+        host = "aiplatform.googleapis.com" if self.location == "global" else f"{self.location}-aiplatform.googleapis.com"
+        url = (f"https://{host}/v1/projects/{self.project}/locations/{self.location}"
+               f"/publishers/google/models/{self.model}:generateContent")
+        contents = []
+        for i, (role, text) in enumerate(turns):
+            parts = [{"text": text}]
+            if i == 0 and image:
+                mime, data = _image_b64(image)
+                parts.insert(0, {"inline_data": {"mime_type": mime, "data": data}})
+            contents.append({"role": "model" if role == "assistant" else "user", "parts": parts})
+        body = {"contents": contents, "generationConfig": {"maxOutputTokens": max(self.max_tokens, 8000)}}
+        if system:
+            body["systemInstruction"] = {"parts": [{"text": system}]}
+        r = requests.post(url, json=body, headers={"Authorization": f"Bearer {self._creds.token}"}, timeout=300)
+        if r.status_code != 200:
+            raise RuntimeError(f"Gemini {r.status_code}: {r.text[:300]}")
+        d = r.json()
+        u = d.get("usageMetadata", {})
+        self._count(u.get("promptTokenCount", 0), u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0))
+        cand = (d.get("candidates") or [{}])[0]
+        return "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought"))
