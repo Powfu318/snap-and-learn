@@ -74,8 +74,16 @@ def run(args):
                 "mistake": sum(flagged) * 2 > len(flagged),          # majority of judge runs
                 "errors": [e for r in runs for e in (r.get("errors") or [])]}
 
-    with ThreadPoolExecutor(args.workers) as ex:
-        rows = list(ex.map(one, jobs))
+    if args.redo:                                  # re-score only these level/page rows, keep the rest
+        old = {(r["level"], r["page"]): r for r in json.loads((out / "items.json").read_text())}
+        redo = [tuple(x.split("/")) for x in args.redo]
+        with ThreadPoolExecutor(args.workers) as ex:
+            for r in ex.map(one, redo):
+                old[(r["level"], r["page"])] = r
+        rows = [old[j] for j in jobs if j in old]
+    else:
+        with ThreadPoolExecutor(args.workers) as ex:
+            rows = list(ex.map(one, jobs))
     (out / "items.json").write_text(json.dumps(rows, indent=1))
     (out / "usage.json").write_text(json.dumps({"writer": writer.usage, "judge": judge.usage}, indent=1))
     write_summary(rows, out, args)
@@ -120,4 +128,5 @@ if __name__ == "__main__":
     ap.add_argument("--repeats", type=int, default=3)
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--out", default="results_v2/real_photos")
+    ap.add_argument("--redo", nargs="*", help="only re-score these rows, e.g. poor/e14 poor/e16")
     run(ap.parse_args())

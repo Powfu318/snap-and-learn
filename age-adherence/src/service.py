@@ -1,7 +1,8 @@
 """The age-adherence lane as one web service: photo in, checked storyboard out.
 
 POST /explain  (multipart: photo, grade=K|1|2)
-  1. photo-quality gate      blurry or tiny photo -> 422 with a retake message, no model call
+  1. photo-quality gate      very blurry or tiny photo -> 422 with a retake message, no model call;
+                             a little blurry -> continue, with a warning in the response
   2. explanation             Claude (Vertex AI or Anthropic API) with the structured prompt
   3. quality gate            K-2 readability rule + rule-based math check; if either fails,
                              one rewrite with the specific feedback, keep the better version
@@ -93,7 +94,7 @@ async def explain(photo: UploadFile = File(...), grade: str = Form("1")):
             "scores": {"passes_k2_rule": m["passes"], "spache": m["spache"], "fk_grade": m["fk_grade"],
                        "words": m["words"], "longest_sentence": m["max_sentence_len"],
                        "false_sums": false, "rewrites": rewrites},
-            "photo": {"sharpness": round(q["sharpness"], 1)},
+            "photo": {"sharpness": round(q["sharpness"], 1), "warnings": q["warnings"]},
         }
     finally:
         os.unlink(path)

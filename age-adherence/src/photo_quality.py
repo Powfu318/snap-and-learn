@@ -24,13 +24,15 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 import os
-# Retake if sharpness (variance of Laplacian at 1000 px width) is below this.
-# 100 is set on 30 real iPhone photos (Oct 26): catches 6/10 poor shots, rejects 0/20 normal or casual.
-# The first value, 12, was set on simulated photos and caught 0/10 real poor shots
-# (simulated renders score far lower than phone photos of the same sharpness).
-# evaluate() on the simulated set uses SIM_MIN_SHARPNESS.
+# Two levels, on sharpness = variance of Laplacian at 1000 px width:
+# - below HARD_MIN_SHARPNESS: ask for a retake, no model call. 12 separates the simulated poor photos
+#   (2-7, which tripled mistakes) from typical ones (19+).
+# - below MIN_SHARPNESS: go ahead, but tell the parent a retake may help. 100 flags 6/10 real poor iPhone
+#   shots and 0/20 normal or casual ones; Gemini 4 Argon made no mistake on those 6 (results_v2/real_photos),
+#   so a hard stop there would only cost parents extra photos.
 MIN_SHARPNESS = float(os.environ.get("MIN_SHARPNESS", 100.0))
-SIM_MIN_SHARPNESS = 12.0
+HARD_MIN_SHARPNESS = float(os.environ.get("HARD_MIN_SHARPNESS", 12.0))
+SIM_MIN_SHARPNESS = 12.0   # evaluate() on the simulated set
 MIN_SIDE = 500         # px; below this, small print is unreadable
 
 
@@ -50,14 +52,17 @@ def measure(path):
 
 
 def check(path, min_sharpness=None):
-    """Return {"ok": bool, "reasons": [...], **measurements}."""
+    """Return {"ok": bool, "reasons": [...], "warnings": [...], **measurements}.
+    ok is False (retake) below the hard limit; between the limits ok is True with a warning."""
     m = measure(path)
-    reasons = []
-    if m["sharpness"] < (MIN_SHARPNESS if min_sharpness is None else min_sharpness):
+    reasons, warnings = [], []
+    if m["sharpness"] < (HARD_MIN_SHARPNESS if min_sharpness is None else min_sharpness):
         reasons.append("too blurry: hold the phone steady and tap to focus")
+    elif min_sharpness is None and m["sharpness"] < MIN_SHARPNESS:
+        warnings.append("a little blurry: a steadier photo may give a better explanation")
     if m["min_side"] < MIN_SIDE:
         reasons.append("too small: move closer so the page fills the frame")
-    return {"ok": not reasons, "reasons": reasons, **m}
+    return {"ok": not reasons, "reasons": reasons, "warnings": warnings, **m}
 
 
 def evaluate(out):
