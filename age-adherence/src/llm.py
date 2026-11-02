@@ -12,10 +12,28 @@ import threading
 import time
 
 
+MAX_IMAGE_SIDE = 2000  # phone photos are ~4000 px and 3-5 MB; Claude's API refuses images over 5 MB
+
+
 def _image_b64(path):
+    """Read an image for the model. Large photos are turned upright (EXIF) and shrunk to
+    MAX_IMAGE_SIDE on the long side, which keeps print readable and the request small."""
     mime = mimetypes.guess_type(str(path))[0] or "image/png"
     with open(path, "rb") as f:
-        return mime, base64.b64encode(f.read()).decode()
+        raw = f.read()
+    try:
+        from PIL import Image, ImageOps
+        import io
+        im = Image.open(io.BytesIO(raw))
+        if max(im.size) > MAX_IMAGE_SIDE or len(raw) > 4_000_000:
+            im = ImageOps.exif_transpose(im).convert("RGB")
+            im.thumbnail((MAX_IMAGE_SIDE, MAX_IMAGE_SIDE))
+            buf = io.BytesIO()
+            im.save(buf, "JPEG", quality=90)
+            mime, raw = "image/jpeg", buf.getvalue()
+    except ImportError:
+        pass
+    return mime, base64.b64encode(raw).decode()
 
 
 class LLM:

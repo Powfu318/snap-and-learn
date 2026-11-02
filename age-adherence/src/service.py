@@ -8,8 +8,10 @@ POST /explain  (multipart: photo, grade=K|1|2)
   4. response                storyboard JSON + scores, ready for the video lane
 
 Run locally:   uvicorn service:app --app-dir src --port 8080
-Configure:     LLM_PROVIDER=vertex GOOGLE_CLOUD_PROJECT=spring-2026-truecomp MODEL=claude-sonnet-5-5
-               (or LLM_PROVIDER=anthropic with ANTHROPIC_API_KEY)
+Configure:     default is Gemini 4 Argon on Vertex AI (school project; sign in with gcloud, no API key):
+               GOOGLE_CLOUD_PROJECT=spring-2026-truecomp GOOGLE_CLOUD_LOCATION=global
+               Claude: LLM_PROVIDER=vertex MODEL=claude-sonnet-5-5 (once access is approved),
+               or LLM_PROVIDER=anthropic with ANTHROPIC_API_KEY
 Offline demo:  LLM_PROVIDER=replay REPLAY_FILE=<saved model output>  (no model call, no cost)
 """
 import os
@@ -38,10 +40,10 @@ class Replay:
 
 
 def get_llm():
-    provider = os.environ.get("LLM_PROVIDER", "vertex")
+    provider = os.environ.get("LLM_PROVIDER", "gemini")
     if provider == "replay":
         return Replay(os.environ["REPLAY_FILE"])
-    return LLM(provider, os.environ.get("MODEL", "claude-sonnet-5-5"), max_tokens=2000)
+    return LLM(provider, os.environ.get("MODEL", "gemini-4-argon"), max_tokens=2000)
 
 
 def check(raw):

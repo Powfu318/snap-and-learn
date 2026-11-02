@@ -23,7 +23,14 @@ import cv2
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_SHARPNESS = 12.0   # between the sharpest poor photo (7.2) and the blurriest typical photo (18.6)
+import os
+# Retake if sharpness (variance of Laplacian at 1000 px width) is below this.
+# 100 is set on 30 real iPhone photos (Oct 26): catches 6/10 poor shots, rejects 0/20 normal or casual.
+# The first value, 12, was set on simulated photos and caught 0/10 real poor shots
+# (simulated renders score far lower than phone photos of the same sharpness).
+# evaluate() on the simulated set uses SIM_MIN_SHARPNESS.
+MIN_SHARPNESS = float(os.environ.get("MIN_SHARPNESS", 100.0))
+SIM_MIN_SHARPNESS = 12.0
 MIN_SIDE = 500         # px; below this, small print is unreadable
 
 
@@ -42,11 +49,11 @@ def measure(path):
     }
 
 
-def check(path):
+def check(path, min_sharpness=None):
     """Return {"ok": bool, "reasons": [...], **measurements}."""
     m = measure(path)
     reasons = []
-    if m["sharpness"] < MIN_SHARPNESS:
+    if m["sharpness"] < (MIN_SHARPNESS if min_sharpness is None else min_sharpness):
         reasons.append("too blurry: hold the phone steady and tap to focus")
     if m["min_side"] < MIN_SIDE:
         reasons.append("too small: move closer so the page fills the frame")
@@ -60,7 +67,7 @@ def evaluate(out):
     for p in pages:
         judge = json.loads((ROOT / "results_v2/photo/judge" / f"{p['id']}.json").read_text())["scores"]
         for level, (folder, cond) in levels.items():
-            r = check(ROOT / folder / p["file"])
+            r = check(ROOT / folder / p["file"], SIM_MIN_SHARPNESS)
             rows.append({"page": p["id"], "level": level, "retake": not r["ok"],
                          "sharpness": round(r["sharpness"], 1), "min_side": r["min_side"],
                          "lighting_spread": round(r["lighting_spread"], 1),
@@ -72,7 +79,7 @@ def evaluate(out):
         w.writeheader()
         w.writerows(rows)
     lines = ["# Photo-quality gate on 28 EngageNY pages", "",
-             f"Rule: retake if sharpness < {MIN_SHARPNESS} or shorter side < {MIN_SIDE} px.", "",
+             f"Rule: retake if sharpness < {SIM_MIN_SHARPNESS} or shorter side < {MIN_SIDE} px.", "",
              "| Photo level | Sharpness (median, range) | Asked to retake | Pages with a mistake | Mistakes on accepted photos |",
              "|---|---|---|---|---|"]
     for level in levels:
