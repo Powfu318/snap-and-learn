@@ -31,12 +31,23 @@ LEVELS = ["normal", "casual", "poor"]
 OLD_CUT, NEW_CUT = 12.0, 100.0
 
 
+def original_sharpness():
+    """Sharpness of the full-size originals (results_v2/photo_quality/real_items.csv). Used when it
+    exists, so a run on shrunken copies (e.g. a small zip for Colab) keeps the same retake decisions."""
+    import csv
+    f = ROOT / "results_v2/photo_quality/real_items.csv"
+    if not f.exists():
+        return {}
+    return {(r["level"], r["page"]): float(r["sharpness"]) for r in csv.DictReader(open(f))}
+
+
 def run(args):
     from llm import LLM
     out = ROOT / args.out
     writer = LLM(args.provider, args.model, max_tokens=2000)
     judge = LLM(args.provider, args.judge_model, temperature=0, max_tokens=3000)
     by_id = {p["id"]: p for p in PAGES}
+    sharp = original_sharpness()
     jobs = [(lv, f.stem) for lv in LEVELS for f in sorted((ROOT / "pages/real" / lv).glob("*.jpg"))]
 
     def one(job):
@@ -49,7 +60,7 @@ def run(args):
             text = writer.chat([("user", prompts.STRUCTURED_USER)], image=photo, system=prompts.STRUCTURED_SYSTEM)
             raw_path.parent.mkdir(parents=True, exist_ok=True)
             raw_path.write_text(text)
-        q = photo_quality.measure(photo)
+        q = {"sharpness": sharp.get((level, pid)) or photo_quality.measure(photo)["sharpness"]}
         m = metrics.score(text, page["answer_numbers"])
         sums = math_check.claims(metrics.extract_narration(text))
         runs = [judge_one(judge, page, text) for _ in range(args.repeats)]
