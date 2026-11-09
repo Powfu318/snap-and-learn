@@ -21,6 +21,7 @@ import tempfile
 from pathlib import Path
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi.responses import HTMLResponse
 
 import math_check
 import metrics
@@ -65,7 +66,7 @@ def parse(raw):
 
 
 @app.post("/explain")
-async def explain(photo: UploadFile = File(...), grade: str = Form("1")):
+async def explain(photo: UploadFile = File(...), grade: str = Form("1"), age: int = Form(0)):
     with tempfile.NamedTemporaryFile(suffix=Path(photo.filename or "p.jpg").suffix or ".jpg", delete=False) as f:
         f.write(await photo.read())
         path = f.name
@@ -74,7 +75,8 @@ async def explain(photo: UploadFile = File(...), grade: str = Form("1")):
         if not q["ok"]:
             raise HTTPException(422, {"retake": True, "reasons": q["reasons"], "sharpness": round(q["sharpness"], 1)})
         llm = get_llm()
-        raw = llm.chat([("user", prompts.STRUCTURED_USER)], image=path, system=prompts.STRUCTURED_SYSTEM)
+        system = prompts.age_system(age) if age in prompts.AGE_RULES else prompts.STRUCTURED_SYSTEM
+        raw = llm.chat([("user", prompts.STRUCTURED_USER)], image=path, system=system)
         m, false = check(raw)
         rewrites = 0
         if not m["passes"] or false:
@@ -83,13 +85,13 @@ async def explain(photo: UploadFile = File(...), grade: str = Form("1")):
                 problems += "\nThese sums are wrong; fix them: " + "; ".join(false)
             cand = llm.chat([("user", prompts.STRUCTURED_USER), ("assistant", raw),
                              ("user", prompts.REWRITE_USER.format(feedback=problems, previous=raw))],
-                            image=path, system=prompts.STRUCTURED_SYSTEM)
+                            image=path, system=system)
             cm, cfalse = check(cand)
             rewrites = 1
             if (cm["passes"], -len(cfalse)) >= (m["passes"], -len(false)):
                 raw, m, false = cand, cm, cfalse
         return {
-            "grade": grade,
+            "grade": grade, "age": age or None,
             "storyboard": parse(raw),
             "scores": {"passes_k2_rule": m["passes"], "spache": m["spache"], "fk_grade": m["fk_grade"],
                        "words": m["words"], "longest_sentence": m["max_sentence_len"],
@@ -98,6 +100,45 @@ async def explain(photo: UploadFile = File(...), grade: str = Form("1")):
         }
     finally:
         os.unlink(path)
+
+
+DEMO_PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Snap &amp; Learn demo</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#FBF8F2;color:#1F2A44;margin:0;padding:16px;max-width:760px;margin:auto}
+h1{font-size:26px}label{font-weight:700;display:block;margin:12px 0 4px}
+button{background:#C8692A;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:17px;margin-top:14px}
+.card{background:#F3EEE4;border-radius:12px;padding:12px 16px;margin:10px 0}
+.warn{background:#F9ECE7;border-left:5px solid #B4531F}.eq{font-family:monospace;font-weight:700}
+small{color:#4A5568}img{max-width:100%;border-radius:10px;margin-top:8px}
+</style></head><body>
+<h1>Snap &amp; Learn: photo &rarr; kid-level storyboard</h1>
+<form id="f"><label>Photo of a K-2 math page</label>
+<input type="file" name="photo" accept="image/*" capture="environment" required>
+<label>Child's age</label><select name="age"><option value="0">K-2 default</option>
+<option value="5">5</option><option value="7">7</option><option value="9">9</option></select><br>
+<button>Explain it</button></form><img id="pv" hidden><div id="out"></div>
+<script>
+const f=document.getElementById('f'),out=document.getElementById('out'),pv=document.getElementById('pv');
+f.photo.onchange=()=>{pv.src=URL.createObjectURL(f.photo.files[0]);pv.hidden=false};
+const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+f.onsubmit=async e=>{e.preventDefault();out.innerHTML='<p>Working&hellip; (about 20 seconds)</p>';const t0=Date.now();
+ const r=await fetch('explain',{method:'POST',body:new FormData(f)});const j=await r.json();
+ if(r.status===422){out.innerHTML='<div class="card warn"><b>Please retake the photo.</b> '+esc((j.detail.reasons||[]).join('; '))+'</div>';return}
+ if(!r.ok){out.innerHTML='<div class="card warn">Error: '+esc(JSON.stringify(j))+'</div>';return}
+ let h='';(j.photo.warnings||[]).forEach(w=>h+='<div class="card warn">'+esc(w)+'</div>');
+ const s=j.scores;h+='<div class="card"><b>Checks:</b> K-2 reading rule '+(s.passes_k2_rule?'passed':'not passed')+
+  ' &middot; false sums: '+(s.false_sums.length||'none')+' &middot; rewrites: '+s.rewrites+' &middot; '+s.words+' words &middot; '+((Date.now()-t0)/1000).toFixed(1)+' s</div>';
+ const scenes=(j.storyboard&&j.storyboard.scenes)||[];
+ scenes.forEach((c,i)=>{const v=c.visual||{};h+='<div class="card"><small>Scene '+(i+1)+'</small><p>'+esc(c.narration)+'</p>'+
+  (v.equation?'<p class="eq">'+esc(v.equation)+'</p>':'')+'<small>'+esc((v.objects||[]).map(o=>(o.count??'')+' '+(o.kind||o.id)).join(' &middot; '))+'</small></div>'});
+ if(!scenes.length)h+='<pre>'+esc(JSON.stringify(j.storyboard,null,1))+'</pre>';out.innerHTML=h};
+</script></body></html>"""
+
+
+@app.get("/", response_class=HTMLResponse)
+def demo():
+    return DEMO_PAGE
 
 
 @app.get("/health")
