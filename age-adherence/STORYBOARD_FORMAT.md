@@ -1,7 +1,7 @@
 # Storyboard format v1.0 (hand-off to the video lane)
 
 The explain service returns this as `video_storyboard` (POST /explain with `video=true`).
-Full example: [examples/toby_storyboard.json](examples/toby_storyboard.json) (Toby's dimes, EngageNY G1 M2 L1).
+Full examples: [examples/toby_storyboard.json](examples/toby_storyboard.json) (hand-checked) and [examples/toby_live_storyboard.json](examples/toby_live_storyboard.json) (made live by the Cloud Run service from a phone photo, Nov 9; passes every check).
 
 ```json
 {
