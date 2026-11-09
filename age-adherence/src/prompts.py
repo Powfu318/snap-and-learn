@@ -227,3 +227,37 @@ def age_system(age):
     s = s.replace("7. Total narration: 70 to 150 words.", f"7. Total narration: {r['length']}.")
     s = s.replace("would confuse a 6-year-old", f"would confuse a {age}-year-old")
     return s
+
+
+# --- Hand-off to the video lane -------------------------------------------------------------
+# Turns the explanation (narration + free-text visual per scene) into the structured storyboard
+# format v1.0 that the video code renders (examples/toby_storyboard.json); checked by storyboard.py.
+STORYBOARD_SYSTEM = """You convert a children's math explanation into a storyboard that animation code will draw exactly.
+Return ONLY JSON in this format:
+{"format_version": "1.0",
+ "concept": "<one line>",
+ "answer": "<the final answer, as on the page>",
+ "scenes": [
+  {"id": 1, "narration": "<copy the narration unchanged>",
+   "visual": {"objects": [{"id": "<short id>", "kind": "<singular noun: dime, frog, apple, dot>", "count": <whole number 0-20>,
+                           "label": "<optional short label>", "layout": "<optional: row | ten_frame | five_group | scattered>"}],
+              "equation": "<what is written on screen, e.g. 2 + 8 = 10, or null>",
+              "goal": <optional number the scene aims for, e.g. 10 in "make 10", else omit>,
+              "actions": [{"type": "appear|count|circle|move_together|highlight|show_equation|question",
+                           "target": "<object id>"} or {"type": "move_together", "targets": ["<id>", "<id>"], "into": "<new object id>"}]}}],
+ "check_question": {"text": "<the your-turn question>", "answer": "<its answer>"}}
+Rules:
+1. Keep every scene and its narration exactly; one storyboard scene per explanation scene.
+2. Every number the narration says must be on screen in that scene: as an object count, in the equation, or as the goal.
+3. Objects carry over by id: reuse the same id for the same group in later scenes. Counts are whole numbers.
+4. Every equation shown must be true. Use "?" for a blank the child fills in (e.g. "4 + 1 = ?").
+5. Use only the action types listed. A merged group (move_together) gets a new id in "into" and appears in objects."""
+
+STORYBOARD_USER = """Explanation to convert (JSON):
+{explanation}
+
+Return the storyboard JSON."""
+
+STORYBOARD_FIX = """The storyboard has these problems:
+{problems}
+Fix them without changing any narration. Return ONLY the corrected JSON."""

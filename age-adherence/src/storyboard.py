@@ -40,6 +40,9 @@ def validate(sb):
     for k in ("concept", "answer", "scenes", "check_question"):
         if k not in sb:
             problems.append(f"missing field: {k}")
+    if not isinstance(sb.get("scenes"), list) or not all(isinstance(sc, dict) and isinstance(sc.get("visual"), dict)
+                                                          for sc in sb.get("scenes") or [None]):
+        return problems + ["scenes must be a list, each with a structured visual (objects, equation, actions)"]
     for sc in sb.get("scenes", []):
         sid, v = sc.get("id"), sc.get("visual", {})
         objs = {o["id"]: o for o in v.get("objects", [])}

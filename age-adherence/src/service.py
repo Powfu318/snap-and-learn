@@ -27,6 +27,7 @@ import math_check
 import metrics
 import photo_quality
 import prompts
+import storyboard as sbv
 from llm import LLM
 
 app = FastAPI(title="Snap & Learn: age-adherence service")
@@ -54,6 +55,23 @@ def check(raw):
     return m, false
 
 
+def to_video_storyboard(llm, raw):
+    """Explanation -> structured storyboard for the video lane, validated; one fix round if needed."""
+    import json
+    turns = [("user", prompts.STORYBOARD_USER.format(explanation=raw))]
+    out = llm.chat(turns, system=prompts.STORYBOARD_SYSTEM)
+    sb = parse(out)
+    problems = sbv.validate(sb) if sb else ["not valid JSON"]
+    if problems:
+        turns += [("assistant", out), ("user", prompts.STORYBOARD_FIX.format(problems="\n".join(problems)))]
+        out2 = llm.chat(turns, system=prompts.STORYBOARD_SYSTEM)
+        sb2 = parse(out2)
+        p2 = sbv.validate(sb2) if sb2 else ["not valid JSON"]
+        if len(p2) <= len(problems):
+            sb, problems = sb2, p2
+    return sb, problems
+
+
 def parse(raw):
     match = re.search(r"\{.*\}", raw, re.S)
     if not match:
@@ -66,7 +84,8 @@ def parse(raw):
 
 
 @app.post("/explain")
-async def explain(photo: UploadFile = File(...), grade: str = Form("1"), age: int = Form(0)):
+async def explain(photo: UploadFile = File(...), grade: str = Form("1"), age: int = Form(0),
+                  video: bool = Form(False)):
     with tempfile.NamedTemporaryFile(suffix=Path(photo.filename or "p.jpg").suffix or ".jpg", delete=False) as f:
         f.write(await photo.read())
         path = f.name
@@ -90,8 +109,10 @@ async def explain(photo: UploadFile = File(...), grade: str = Form("1"), age: in
             rewrites = 1
             if (cm["passes"], -len(cfalse)) >= (m["passes"], -len(false)):
                 raw, m, false = cand, cm, cfalse
+        video_sb, video_problems = (to_video_storyboard(llm, raw) if video else (None, None))
         return {
             "grade": grade, "age": age or None,
+            "video_storyboard": video_sb, "video_storyboard_problems": video_problems,
             "storyboard": parse(raw),
             "scores": {"passes_k2_rule": m["passes"], "spache": m["spache"], "fk_grade": m["fk_grade"],
                        "words": m["words"], "longest_sentence": m["max_sentence_len"],
@@ -116,7 +137,8 @@ small{color:#4A5568}img{max-width:100%;border-radius:10px;margin-top:8px}
 <form id="f"><label>Photo of a K-2 math page</label>
 <input type="file" name="photo" accept="image/*" capture="environment" required>
 <label>Child's age</label><select name="age"><option value="0">K-2 default</option>
-<option value="5">5</option><option value="7">7</option><option value="9">9</option></select><br>
+<option value="5">5</option><option value="7">7</option><option value="9">9</option></select>
+<label><input type="checkbox" name="video" value="true" checked> Also make the storyboard for the video team</label>
 <button>Explain it</button></form><img id="pv" hidden><div id="out"></div>
 <script>
 const f=document.getElementById('f'),out=document.getElementById('out'),pv=document.getElementById('pv');
@@ -132,7 +154,12 @@ f.onsubmit=async e=>{e.preventDefault();out.innerHTML='<p>Working&hellip; (about
  const scenes=(j.storyboard&&j.storyboard.scenes)||[];
  scenes.forEach((c,i)=>{const v=c.visual||{};h+='<div class="card"><small>Scene '+(i+1)+'</small><p>'+esc(c.narration)+'</p>'+
   (v.equation?'<p class="eq">'+esc(v.equation)+'</p>':'')+'<small>'+esc((v.objects||[]).map(o=>(o.count??'')+' '+(o.kind||o.id)).join(' &middot; '))+'</small></div>'});
- if(!scenes.length)h+='<pre>'+esc(JSON.stringify(j.storyboard,null,1))+'</pre>';out.innerHTML=h};
+ if(!scenes.length)h+='<pre>'+esc(JSON.stringify(j.storyboard,null,1))+'</pre>';
+ if(j.video_storyboard){const p=j.video_storyboard_problems||[];
+  const url=URL.createObjectURL(new Blob([JSON.stringify(j.video_storyboard,null,2)],{type:'application/json'}));
+  h+='<div class="card"><b>Video storyboard:</b> '+(p.length?'problems: '+esc(p.join('; ')):'passed every check')+
+   ' &middot; <a href="'+url+'" download="storyboard.json">download JSON</a></div>'}
+ out.innerHTML=h};
 </script></body></html>"""
 
 
