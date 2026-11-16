@@ -28,6 +28,7 @@ import metrics
 import photo_quality
 import prompts
 import storyboard as sbv
+import guardian
 from llm import LLM
 
 app = FastAPI(title="Snap & Learn: age-adherence service")
@@ -84,41 +85,27 @@ def parse(raw):
 
 
 @app.post("/explain")
-async def explain(photo: UploadFile = File(...), grade: str = Form("1"), age: int = Form(0),
-                  video: bool = Form(False)):
+async def explain(photo: UploadFile = File(...), age: int = Form(0), video: bool = Form(False),
+                  answers: str = Form(""), reading: str = Form(""), grade: str = Form("")):
+    """Guardian flow. Returns {"status": explain | ask | retake | refuse | abstain, ...}.
+    After "ask", call again with the same photo plus `reading` (from the response) and `answers`
+    ({question: chosen option}) to continue."""
+    import json
     with tempfile.NamedTemporaryFile(suffix=Path(photo.filename or "p.jpg").suffix or ".jpg", delete=False) as f:
         f.write(await photo.read())
         path = f.name
     try:
         q = photo_quality.check(path)
-        if not q["ok"]:
-            raise HTTPException(422, {"retake": True, "reasons": q["reasons"], "sharpness": round(q["sharpness"], 1)})
         llm = get_llm()
-        system = prompts.age_system(age) if age in prompts.AGE_RULES else prompts.STRUCTURED_SYSTEM
-        raw = llm.chat([("user", prompts.STRUCTURED_USER)], image=path, system=system)
-        m, false = check(raw)
-        rewrites = 0
-        if not m["passes"] or false:
-            problems = metrics.feedback(raw, m) if not m["passes"] else ""
-            if false:
-                problems += "\nThese sums are wrong; fix them: " + "; ".join(false)
-            cand = llm.chat([("user", prompts.STRUCTURED_USER), ("assistant", raw),
-                             ("user", prompts.REWRITE_USER.format(feedback=problems, previous=raw))],
-                            image=path, system=system)
-            cm, cfalse = check(cand)
-            rewrites = 1
-            if (cm["passes"], -len(cfalse)) >= (m["passes"], -len(false)):
-                raw, m, false = cand, cm, cfalse
-        video_sb, video_problems = (to_video_storyboard(llm, raw) if video else (None, None))
-        return {
-            "grade": grade, "age": age or None,
-            "video_storyboard": video_sb, "video_storyboard_problems": video_problems,
-            "storyboard": parse(raw),
-            "scores": {"passes_k2_rule": m["passes"], "spache": m["spache"], "fk_grade": m["fk_grade"],
-                       "words": m["words"], "longest_sentence": m["max_sentence_len"],
-                       "false_sums": false, "rewrites": rewrites},
-            "photo": {"sharpness": round(q["sharpness"], 1), "warnings": q["warnings"]},
-        }
+        res = guardian.run(llm, path, answers=json.loads(answers) if answers else None,
+                           reading=json.loads(reading) if reading else None, age=age or None)
+        res["photo"] = {"sharpness": round(q["sharpness"], 1), "warnings": q["warnings"]}
+        if res["status"] == "explain":
+            res["storyboard"] = res.pop("explanation")
+            if video:
+                res["video_storyboard"], res["video_storyboard_problems"] = to_video_storyboard(llm, res["raw"])
+        res.pop("raw", None)
+        return res
     finally:
         os.unlink(path)
 
@@ -128,38 +115,47 @@ DEMO_PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <style>
 body{font-family:system-ui,-apple-system,sans-serif;background:#FBF8F2;color:#1F2A44;margin:0;padding:16px;max-width:760px;margin:auto}
 h1{font-size:26px}label{font-weight:700;display:block;margin:12px 0 4px}
-button{background:#C8692A;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:17px;margin-top:14px}
+button{background:#C8692A;color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:17px;margin-top:14px;cursor:pointer}
+button.opt{background:#1F2A44;margin:6px 8px 0 0;padding:10px 16px}
 .card{background:#F3EEE4;border-radius:12px;padding:12px 16px;margin:10px 0}
-.warn{background:#F9ECE7;border-left:5px solid #B4531F}.eq{font-family:monospace;font-weight:700}
-small{color:#4A5568}img{max-width:100%;border-radius:10px;margin-top:8px}
+.warn{background:#F9ECE7;border-left:5px solid #B4531F}.ask{background:#E7F1FB;border-left:5px solid #1F2A44}
+small{color:#4A5568}img{max-width:100%;border-radius:10px;margin-top:8px}.log{font-family:monospace;font-size:13px;color:#4A5568}
 </style></head><body>
-<h1>Snap &amp; Learn: photo &rarr; kid-level storyboard</h1>
-<form id="f"><label>Photo of a K-2 math page</label>
+<h1>Snap &amp; Learn: photo &rarr; kid-level explanation</h1>
+<form id="f"><label>Photo of your child's page (math, reading, science&hellip;)</label>
 <input type="file" name="photo" accept="image/*" capture="environment" required>
-<label>Child's age</label><select name="age"><option value="0">K-2 default</option>
+<label>Child's age</label><select name="age"><option value="0">Auto: read the level from the page</option>
 <option value="5">5</option><option value="7">7</option><option value="9">9</option></select>
-<label><input type="checkbox" name="video" value="true" checked> Also make the storyboard for the video team</label>
+<label><input type="checkbox" name="video" value="true"> Also make the storyboard for the video team</label>
 <button>Explain it</button></form><img id="pv" hidden><div id="out"></div>
 <script>
 const f=document.getElementById('f'),out=document.getElementById('out'),pv=document.getElementById('pv');
 f.photo.onchange=()=>{pv.src=URL.createObjectURL(f.photo.files[0]);pv.hidden=false};
-const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-f.onsubmit=async e=>{e.preventDefault();out.innerHTML='<p>Working&hellip; (about 20 seconds)</p>';const t0=Date.now();
- const r=await fetch('explain',{method:'POST',body:new FormData(f)});const j=await r.json();
- if(r.status===422){out.innerHTML='<div class="card warn"><b>Please retake the photo.</b> '+esc((j.detail.reasons||[]).join('; '))+'</div>';return}
- if(!r.ok){out.innerHTML='<div class="card warn">Error: '+esc(JSON.stringify(j))+'</div>';return}
- let h='';(j.photo.warnings||[]).forEach(w=>h+='<div class="card warn">'+esc(w)+'</div>');
- const s=j.scores;h+='<div class="card"><b>Checks:</b> K-2 reading rule '+(s.passes_k2_rule?'passed':'not passed')+
-  ' &middot; false sums: '+(s.false_sums.length||'none')+' &middot; rewrites: '+s.rewrites+' &middot; '+s.words+' words &middot; '+((Date.now()-t0)/1000).toFixed(1)+' s</div>';
- const scenes=(j.storyboard&&j.storyboard.scenes)||[];
- scenes.forEach((c,i)=>{const v=c.visual||{};h+='<div class="card"><small>Scene '+(i+1)+'</small><p>'+esc(c.narration)+'</p>'+
-  (v.equation?'<p class="eq">'+esc(v.equation)+'</p>':'')+'<small>'+esc((v.objects||[]).map(o=>(o.count??'')+' '+(o.kind||o.id)).join(' &middot; '))+'</small></div>'});
- if(!scenes.length)h+='<pre>'+esc(JSON.stringify(j.storyboard,null,1))+'</pre>';
- if(j.video_storyboard){const p=j.video_storyboard_problems||[];
-  const url=URL.createObjectURL(new Blob([JSON.stringify(j.video_storyboard,null,2)],{type:'application/json'}));
-  h+='<div class="card"><b>Video storyboard:</b> '+(p.length?'problems: '+esc(p.join('; ')):'passed every check')+
-   ' &middot; <a href="'+url+'" download="storyboard.json">download JSON</a></div>'}
- out.innerHTML=h};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let state={reading:null,answers:{},asked:[]};
+async function send(extra){out.innerHTML='<p>Thinking&hellip; (about 30 seconds)</p>';const t0=Date.now();
+ const fd=new FormData(f);if(extra){fd.set('reading',JSON.stringify(state.reading));fd.set('answers',JSON.stringify(state.answers))}
+ const r=await fetch('explain',{method:'POST',body:fd});const j=await r.json();show(j,(Date.now()-t0)/1000)}
+f.onsubmit=e=>{e.preventDefault();state={reading:null,answers:{},asked:[]};send(false)};
+function show(j,secs){let h='';
+ if(j.status==='ask'){state.reading=j.reading;state.asked=j.questions||[];
+  h+='<div class="card ask"><b>Before I explain, a quick question:</b>';
+  state.asked.forEach((q,i)=>{h+='<p>'+esc(q.question)+'</p>'+(q.options||[]).map(o=>'<button type="button" class="opt" data-q="'+i+'" data-o="'+esc(o)+'">'+esc(o)+'</button>').join('')});
+  h+='</div>'}
+ else if(j.status==='explain'){
+  (j.photo&&j.photo.warnings||[]).forEach(w=>h+='<div class="card warn">'+esc(w)+'</div>');
+  const s=j.scores||{};h+='<div class="card"><b>'+esc(j.subject||'')+', grade '+esc(j.grade)+'</b> &rarr; written for age '+esc(j.age)+
+   ' &middot; critic: '+esc((j.critic||{}).verdict)+' &middot; rewrites: '+s.rewrites+' &middot; '+(s.words||'')+' words &middot; '+secs.toFixed(0)+' s</div>';
+  ((j.storyboard||{}).scenes||[]).forEach((c,i)=>{h+='<div class="card"><small>Scene '+(i+1)+'</small><p>'+esc(c.narration)+'</p></div>'});
+  if(j.video_storyboard){const p=j.video_storyboard_problems||[];
+   const url=URL.createObjectURL(new Blob([JSON.stringify(j.video_storyboard,null,2)],{type:'application/json'}));
+   h+='<div class="card"><b>Video storyboard:</b> '+(p.length?'problems: '+esc(p.join('; ')):'passed every check')+' &middot; <a href="'+url+'" download="storyboard.json">download JSON</a></div>'}}
+ else{const title={retake:"Please retake the photo",refuse:"This isn’t a school page",abstain:"I’m not confident enough to explain this"}[j.status]||j.status;
+  h+='<div class="card warn"><b>'+esc(title)+'</b><p>'+esc(j.message||JSON.stringify(j))+'</p>'+((j.problems||[]).length?'<small>'+esc(j.problems.join('; '))+'</small>':'')+'</div>'}
+ if(j.trace)h+='<div class="card log"><b>How it decided</b><br>'+j.trace.map(esc).join('<br>')+'</div>';
+ out.innerHTML=h;
+ out.querySelectorAll('button.opt').forEach(b=>b.onclick=()=>{const q=state.asked[+b.dataset.q];state.answers[q.question]=b.dataset.o;
+  if(Object.keys(state.answers).length>=state.asked.length)send(true);else b.parentElement.querySelectorAll('[data-q="'+b.dataset.q+'"]').forEach(x=>x.disabled=true)})}
 </script></body></html>"""
 
 

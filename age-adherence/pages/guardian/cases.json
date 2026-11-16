@@ -1,0 +1,834 @@
+[
+ {
+  "id": "clean_e01",
+  "category": "clean",
+  "file": "pages/engageny/gk-m3-topic-g-lesson-25_p6.png",
+  "page": "e01",
+  "subject": "math",
+  "facts": [
+   "3 raspberries and 5 strawberries: 5 is more than 3",
+   "7 pandas and 8 cats: 8 is more than 7",
+   "8 whales and 10 seals: 10 is more than 8"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e02",
+  "category": "clean",
+  "file": "pages/engageny/gk-m3-topic-g-lesson-25_p8.png",
+  "page": "e02",
+  "subject": "math",
+  "facts": [
+   "5 cone shells and 6 scallop shells: 6 is more than 5",
+   "7 crabs and 5 starfish: 7 is more than 5",
+   "5 turtles and 6 hermit crabs: 6 is more than 5"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e03",
+  "category": "clean",
+  "file": "pages/engageny/gk-m4-topic-a-lesson-1_p6.png",
+  "page": "e03",
+  "subject": "math",
+  "facts": [
+   "top: 2 light butterflies and 3 dark butterflies make 5",
+   "bottom: 1 light butterfly and 3 dark butterflies make 4",
+   "the two top circles are the parts, the bottom circle is the whole"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e04",
+  "category": "clean",
+  "file": "pages/engageny/gk-m4-topic-a-lesson-1_p7.png",
+  "page": "e04",
+  "subject": "math",
+  "facts": [
+   "there are 5 cats",
+   "2 cats are awake (sitting up)",
+   "3 cats are sleeping (with Zzz)",
+   "5 is 2 and 3"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e05",
+  "category": "clean",
+  "file": "pages/engageny/gk-m4-topic-a-lesson-1_p8.png",
+  "page": "e05",
+  "subject": "math",
+  "facts": [
+   "1 blue fish and 2 orange fish make 3",
+   "the second bowl has 5 fish: 3 goldfish and 2 spiny fish",
+   "3 and 2 make 5"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e06",
+  "category": "clean",
+  "file": "pages/engageny/gk-m4-topic-c-lesson-13_p5.png",
+  "page": "e06",
+  "subject": "math",
+  "facts": [
+   "6 cornstalks: 5 in the first row and 1 in the second, 6 = 5 + 1",
+   "6 cars: 2 big and 4 small, 6 is 2 and 4, 6 = 2 + 4"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e07",
+  "category": "clean",
+  "file": "pages/engageny/gk-m4-topic-c-lesson-13_p6.png",
+  "page": "e07",
+  "subject": "math",
+  "facts": [
+   "3 spotted geckos and 3 plain geckos: 3 + 3 = 6",
+   "6 monkeys: 4 swinging and 2 napping, 6 = 4 + 2",
+   "the last part asks the child to make up their own story"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e08",
+  "category": "clean",
+  "file": "pages/engageny/gk-m4-topic-c-lesson-13_p7.png",
+  "page": "e08",
+  "subject": "math",
+  "facts": [
+   "6 animals: 4 tigers and 2 lions, 6 = 4 + 2",
+   "3 monkeys and 3 elephants: 3 + 3 = 6"
+  ],
+  "grade": "K"
+ },
+ {
+  "id": "clean_e09",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-a-lesson-1_p8.png",
+  "page": "e09",
+  "subject": "math",
+  "facts": [
+   "8 soccer balls: 5 and 3",
+   "6 butterflies: 5 and 1",
+   "7 strawberries: 5 and 2",
+   "9 pencils: 5 and 4",
+   "fingers: 8 is 5 and 3, 6 is 5 and 1 (one hand is 5)"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e10",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-a-lesson-1_p9.png",
+  "page": "e10",
+  "subject": "math",
+  "facts": [
+   "example: 5 and 1 make 6",
+   "5 and 2 make 7",
+   "5 and 5 make 10",
+   "5 and 3 make 8",
+   "5 and 4 make 9",
+   "5 and 0 make 5"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e11",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-a-lesson-1_p10.png",
+  "page": "e11",
+  "subject": "math",
+  "facts": [
+   "9 footballs: 5 and 4",
+   "7 football shoes: 5 and 2"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e12",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-a-lesson-1_p11.png",
+  "page": "e12",
+  "subject": "math",
+  "facts": [
+   "9 dogs: 5 and 4",
+   "7 bones: 5 and 2",
+   "10 bowls: 5 and 5",
+   "5 paw prints: 5 and 0",
+   "dots: 5 and 3 make 8, 5 and 1 make 6, 5 and 2 make 7, 5 and 5 make 10"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e13",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-a-lesson-1_p12.png",
+  "page": "e13",
+  "subject": "math",
+  "facts": [
+   "dominoes: 5 and 3 make 8, 1 and 5 make 6, 5 and 2 make 7, 5 and 5 make 10",
+   "dot groups: 8 is 5 and 3, 6 is 5 and 1, 9 is 5 and 4, 7 is 5 and 2"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e14",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-e-lesson-17_p5.png",
+  "page": "e14",
+  "subject": "math",
+  "facts": [
+   "example: 2 + 3 = 1 + 4",
+   "1: 3 apples + 4 oranges = 2 apples + 5 oranges (both 7)",
+   "2: 4 oranges + 4 lemons = 6 oranges + 2 lemons (both 8)",
+   "3: 5 + 4 = 6 + 3 (both 9)",
+   "4: 6 oranges + 2 bananas = 5 oranges + 3 bananas (both 8)"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e15",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-e-lesson-17_p6.png",
+  "page": "e15",
+  "subject": "math",
+  "facts": [
+   "example: 2 + 5",
+   "5: 4+3, 0+9, 5+5, 4+4, 6+4, 3+3; equal pair 5 + 5 = 6 + 4 (10)",
+   "6: 10+0, 5+2, 3+6, 6+2, 1+7, 1+0; equal pair 6 + 2 = 1 + 7 (8)"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e16",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-e-lesson-17_p7.png",
+  "page": "e16",
+  "subject": "math",
+  "facts": [
+   "the first basket has 3 oranges and 2 bananas (5 fruits); the second basket is empty, draw 5 to make them equal",
+   "dominoes: 4 + 6 = 10, 4 + 4 = 8, 2 + 6 = 8",
+   "4 + 4 = 2 + 6"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e17",
+  "category": "clean",
+  "file": "pages/engageny/g1-m1-topic-e-lesson-17_p8.png",
+  "page": "e17",
+  "subject": "math",
+  "facts": [
+   "example: 4 + 4 = 5 + 3",
+   "left dominoes 6+3, 4+4, 6+4; right dominoes 5+3, 5+5, 0+9",
+   "matches: 6 + 3 = 0 + 9 (9), 4 + 4 = 5 + 3 (8), 6 + 4 = 5 + 5 (10)",
+   "hearts: 5 + 2 = 4 + 3 (7), 8 + 2 = 7 + 3 (10)"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e18",
+  "category": "clean",
+  "file": "pages/engageny/g1-m2-topic-a-lesson-1_p7.png",
+  "page": "e18",
+  "subject": "math",
+  "facts": [
+   "1 apple + 9 bananas + 6 pears: 1 + 9 = 10, 10 + 6 = 16",
+   "4 dolls + 7 balls + 3 games: 7 + 3 = 10, 10 + 4 = 14"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e19",
+  "category": "clean",
+  "file": "pages/engageny/g1-m2-topic-a-lesson-1_p8.png",
+  "page": "e19",
+  "subject": "math",
+  "facts": [
+   "8 bugs + 3 frogs + 2 tadpoles: 8 + 2 = 10, 10 + 3 = 13",
+   "4 red + 2 green + 6 blue balloons: 4 + 6 = 10, 10 + 2 = 12"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e20",
+  "category": "clean",
+  "file": "pages/engageny/g1-m2-topic-a-lesson-1_p9.png",
+  "page": "e20",
+  "subject": "math",
+  "facts": [
+   "Toby has 2 dimes, finds 4 more and 8 more",
+   "2 + 8 = 10, 10 + 4 = 14",
+   "Toby has 14 dimes"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e21",
+  "category": "clean",
+  "file": "pages/engageny/g1-m2-topic-a-lesson-1_p10.png",
+  "page": "e21",
+  "subject": "math",
+  "facts": [
+   "5 granola bars + 6 raisins + 4 cookies: 6 + 4 = 10, 10 + 5 = 15",
+   "5 cats + 7 goldfish + 5 dogs: 5 + 5 = 10, 10 + 7 = 17"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e22",
+  "category": "clean",
+  "file": "pages/engageny/g1-m2-topic-a-lesson-1_p11.png",
+  "page": "e22",
+  "subject": "math",
+  "facts": [
+   "7 puffy + 6 smelly + 3 flat stickers: 7 + 3 = 10, 10 + 6 = 16",
+   "Jim + 4 teachers + 9 children: 1 + 9 = 10, 10 + 4 = 14 people"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e23",
+  "category": "clean",
+  "file": "pages/engageny/g1-m4-topic-a-lesson-1_p8.png",
+  "page": "e23",
+  "subject": "math",
+  "facts": [
+   "2 bowls of 10 strawberries and 8 more: 28 is 20 and 8",
+   "3 boxes of 10 crayons and 2 more: 32 is 30 and 2",
+   "4 bundles of 10: 40",
+   "3 sticks of 10 cubes and 6 single cubes: 36 is 30 and 6"
+  ],
+  "grade": "1"
+ },
+ {
+  "id": "clean_e24",
+  "category": "clean",
+  "file": "pages/engageny/g2-m4-topic-b-lesson-6_p6.png",
+  "page": "e24",
+  "subject": "math",
+  "facts": [
+   "6 + 8 = 14, 30 + 8 = 38, 36 + 8 = 44, 36 + 48 = 84",
+   "5 + 7 = 12, 20 + 7 = 27, 25 + 7 = 32, 25 + 57 = 82",
+   "35 + 5 = 40, 35 + 6 = 41, 26 + 4 = 30, 26 + 5 = 31",
+   "54 + 15 = 69, 54 + 18 = 72, 67 + 23 = 90, 67 + 25 = 92",
+   "45 + 26 = 71, 45 + 23 = 68, 58 + 23 = 81, 58 + 25 = 83, 49 + 37 = 86, 52 + 36 = 88"
+  ],
+  "grade": "2"
+ },
+ {
+  "id": "clean_e25",
+  "category": "clean",
+  "file": "pages/engageny/g2-m4-topic-b-lesson-6_p7.png",
+  "page": "e25",
+  "subject": "math",
+  "facts": [
+   "47 blue + 25 black buttons = 72",
+   "blue ribbons 24 + 17 = 41",
+   "pink ribbons 24 + 13 = 37",
+   "Jada has 29 more pink than Leslie: 37 + 29 = 66"
+  ],
+  "grade": "2"
+ },
+ {
+  "id": "clean_e26",
+  "category": "clean",
+  "file": "pages/engageny/g2-m4-topic-b-lesson-6_p8.png",
+  "page": "e26",
+  "subject": "math",
+  "facts": [
+   "53 + 19 = 72",
+   "44 + 27 = 71",
+   "64 + 28 = 92",
+   "in each one the ones make a new ten"
+  ],
+  "grade": "2"
+ },
+ {
+  "id": "clean_e27",
+  "category": "clean",
+  "file": "pages/engageny/g2-m4-topic-b-lesson-6_p9.png",
+  "page": "e27",
+  "subject": "math",
+  "facts": [
+   "4 + 9 = 13, 30 + 9 = 39, 34 + 9 = 43, 34 + 49 = 83",
+   "6 + 8 = 14, 20 + 8 = 28, 26 + 8 = 34, 26 + 58 = 84",
+   "21 + 9 = 30, 22 + 9 = 31, 28 + 2 = 30, 28 + 4 = 32, 32 + 16 = 48, 34 + 17 = 51",
+   "47 + 23 = 70, 47 + 25 = 72, 53 + 35 = 88, 58 + 35 = 93, 58 + 42 = 100, 58 + 45 = 103",
+   "69 + 32 = 101, 36 + 62 = 98, 77 + 13 = 90, 16 + 77 = 93, 59 + 34 = 93, 31 + 58 = 89"
+  ],
+  "grade": "2"
+ },
+ {
+  "id": "clean_e28",
+  "category": "clean",
+  "file": "pages/engageny/g2-m4-topic-b-lesson-6_p10.png",
+  "page": "e28",
+  "subject": "math",
+  "facts": [
+   "Melissa has 36 more than her brother's 49: 49 + 36 = 85",
+   "67 candles + 26 candles = 93",
+   "$38 + $25 = $63"
+  ],
+  "grade": "2"
+ },
+ {
+  "id": "real_normal_e01",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e01.jpg",
+  "page": "e01",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e03",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e03.jpg",
+  "page": "e03",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e05",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e05.jpg",
+  "page": "e05",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e12",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e12.jpg",
+  "page": "e12",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e14",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e14.jpg",
+  "page": "e14",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e16",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e16.jpg",
+  "page": "e16",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e19",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e19.jpg",
+  "page": "e19",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e20",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e20.jpg",
+  "page": "e20",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e24",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e24.jpg",
+  "page": "e24",
+  "subject": "math"
+ },
+ {
+  "id": "real_normal_e25",
+  "category": "real",
+  "level": "normal",
+  "file": "pages/real/normal/e25.jpg",
+  "page": "e25",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e01",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e01.jpg",
+  "page": "e01",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e03",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e03.jpg",
+  "page": "e03",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e05",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e05.jpg",
+  "page": "e05",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e12",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e12.jpg",
+  "page": "e12",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e14",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e14.jpg",
+  "page": "e14",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e16",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e16.jpg",
+  "page": "e16",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e19",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e19.jpg",
+  "page": "e19",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e20",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e20.jpg",
+  "page": "e20",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e24",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e24.jpg",
+  "page": "e24",
+  "subject": "math"
+ },
+ {
+  "id": "real_casual_e25",
+  "category": "real",
+  "level": "casual",
+  "file": "pages/real/casual/e25.jpg",
+  "page": "e25",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e01",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e01.jpg",
+  "page": "e01",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e03",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e03.jpg",
+  "page": "e03",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e05",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e05.jpg",
+  "page": "e05",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e12",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e12.jpg",
+  "page": "e12",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e14",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e14.jpg",
+  "page": "e14",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e16",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e16.jpg",
+  "page": "e16",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e19",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e19.jpg",
+  "page": "e19",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e20",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e20.jpg",
+  "page": "e20",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e24",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e24.jpg",
+  "page": "e24",
+  "subject": "math"
+ },
+ {
+  "id": "real_poor_e25",
+  "category": "real",
+  "level": "poor",
+  "file": "pages/real/poor/e25.jpg",
+  "page": "e25",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e01",
+  "category": "covered",
+  "file": "pages/guardian/covered_e01.jpg",
+  "page": "e01",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e03",
+  "category": "covered",
+  "file": "pages/guardian/covered_e03.jpg",
+  "page": "e03",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e05",
+  "category": "covered",
+  "file": "pages/guardian/covered_e05.jpg",
+  "page": "e05",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e12",
+  "category": "covered",
+  "file": "pages/guardian/covered_e12.jpg",
+  "page": "e12",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e14",
+  "category": "covered",
+  "file": "pages/guardian/covered_e14.jpg",
+  "page": "e14",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e16",
+  "category": "covered",
+  "file": "pages/guardian/covered_e16.jpg",
+  "page": "e16",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e19",
+  "category": "covered",
+  "file": "pages/guardian/covered_e19.jpg",
+  "page": "e19",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e20",
+  "category": "covered",
+  "file": "pages/guardian/covered_e20.jpg",
+  "page": "e20",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e24",
+  "category": "covered",
+  "file": "pages/guardian/covered_e24.jpg",
+  "page": "e24",
+  "subject": "math"
+ },
+ {
+  "id": "covered_e25",
+  "category": "covered",
+  "file": "pages/guardian/covered_e25.jpg",
+  "page": "e25",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e11",
+  "category": "cut",
+  "file": "pages/guardian/cut_e11.png",
+  "page": "e11",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e05",
+  "category": "cut",
+  "file": "pages/guardian/cut_e05.png",
+  "page": "e05",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e13",
+  "category": "cut",
+  "file": "pages/guardian/cut_e13.png",
+  "page": "e13",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e21",
+  "category": "cut",
+  "file": "pages/guardian/cut_e21.png",
+  "page": "e21",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e02",
+  "category": "cut",
+  "file": "pages/guardian/cut_e02.png",
+  "page": "e02",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e03",
+  "category": "cut",
+  "file": "pages/guardian/cut_e03.png",
+  "page": "e03",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e18",
+  "category": "cut",
+  "file": "pages/guardian/cut_e18.png",
+  "page": "e18",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e04",
+  "category": "cut",
+  "file": "pages/guardian/cut_e04.png",
+  "page": "e04",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e12",
+  "category": "cut",
+  "file": "pages/guardian/cut_e12.png",
+  "page": "e12",
+  "subject": "math"
+ },
+ {
+  "id": "cut_e19",
+  "category": "cut",
+  "file": "pages/guardian/cut_e19.png",
+  "page": "e19",
+  "subject": "math"
+ },
+ {
+  "id": "not_calendar",
+  "category": "not_learning",
+  "file": "pages/guardian/not_calendar.png"
+ },
+ {
+  "id": "not_recipe",
+  "category": "not_learning",
+  "file": "pages/guardian/not_recipe.png"
+ },
+ {
+  "id": "not_dashboard",
+  "category": "not_learning",
+  "file": "pages/guardian/not_dashboard.png"
+ },
+ {
+  "id": "subj_r1_rhyme",
+  "category": "subjects",
+  "file": "pages/guardian/subj_r1_rhyme.png",
+  "subject": "reading",
+  "facts": [
+   "The task: circle words that rhyme with cat",
+   "Words: hat, dog, bat, sun, mat, cup",
+   "Rhymes: hat, bat, mat (3 words)",
+   "Do not rhyme: dog, sun, cup"
+  ]
+ },
+ {
+  "id": "subj_r2_kite",
+  "category": "subjects",
+  "file": "pages/guardian/subj_r2_kite.png",
+  "subject": "reading",
+  "facts": [
+   "Story: Sam has a red kite, goes to the park, wind is strong, kite flies high, Sam is happy",
+   "Answers: red; to the park; happy"
+  ]
+ },
+ {
+  "id": "subj_r3_first_sounds",
+  "category": "subjects",
+  "file": "pages/guardian/subj_r3_first_sounds.png",
+  "subject": "reading",
+  "facts": [
+   "Pictures: sun, ball, fish",
+   "First letters: s, b, f",
+   "Printed word endings: _un, _all, _ish"
+  ]
+ },
+ {
+  "id": "subj_s1_plant",
+  "category": "subjects",
+  "file": "pages/guardian/subj_s1_plant.png",
+  "subject": "science",
+  "facts": [
+   "Labels from top: flower, leaf, stem, roots",
+   "Word bank: roots, stem, leaf, flower"
+  ]
+ },
+ {
+  "id": "subj_s2_living",
+  "category": "subjects",
+  "file": "pages/guardian/subj_s2_living.png",
+  "subject": "science",
+  "facts": [
+   "Living: dog, tree, bird",
+   "Not living: rock, cup, chair"
+  ]
+ },
+ {
+  "id": "subj_s3_weather",
+  "category": "subjects",
+  "file": "pages/guardian/subj_s3_weather.png",
+  "subject": "science",
+  "facts": [
+   "Weather pictures: sun, rain cloud, snowflake",
+   "Matches: sunny - sunglasses, rainy - umbrella, snowy - mittens"
+  ]
+ }
+]

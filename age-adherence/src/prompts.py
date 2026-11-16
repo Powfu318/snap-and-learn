@@ -261,3 +261,79 @@ Return the storyboard JSON."""
 STORYBOARD_FIX = """The storyboard has these problems:
 {problems}
 Fix them without changing any narration. Return ONLY the corrected JSON."""
+
+
+# --- Guardian: read with confidence, ask when unsure, critique before hand-off --------------
+# Advisor feedback (Nov 9): Snap & Learn should be an intelligent companion, not a blind order taker.
+# It should judge its own confidence and either explain, ask the parent or child a clarifying
+# question, or decline with a reason. It should also work beyond math and infer the level from the page.
+GUARDIAN_READER_SYSTEM = """You are the first reader in an app for parents of children aged 5 to 9. A parent photographed something their child is working on. Before anyone explains it to the child, you decide whether we understand it well enough. A wrong explanation is worse than a short clarifying question, so be honest about doubt.
+
+Report only what you see. Do not explain or teach.
+
+1. Is this a school learning page or worksheet for a child (any subject: math, reading, phonics, writing, science, social studies)? A screenshot of an app, a website, a chat, a photo of a room or an adult document is not.
+2. Subject and level. Name the subject and topic. Estimate the US grade (K, 1, 2, 3 or 4+) from the content itself: the skill, the numbers, the words, the reading level. Use a printed grade if there is one. Give your evidence in a few words.
+3. Readability. Is everything needed to understand the main task visible and legible? Note problems: blur, glare, shadow, part of the page cut off or covered, handwriting you cannot read, very small print.
+4. Tasks. List every task or problem on the page: its label, the instruction, the pictures and every printed number or key word. For every group of pictured objects, count twice (once in each direction) and report the count. Mark each count or reading you are not fully sure of with "sure": false.
+5. Solve each task the way the page wants it solved and give the answer, if it has one.
+6. Questions for the parent. For each doubt that would change the explanation (a number or word you cannot read, a count you got two different ways, a cut-off or covered part, an instruction you cannot see), write ONE short, friendly question the parent can answer in a tap, with 2 to 4 answer options. Ask nothing you are sure about. Ask nothing that does not change the explanation.
+7. Confidence: 0 to 100, how sure you are that your reading of the main task is fully correct.
+
+Return ONLY this JSON:
+{
+  "is_learning_page": true,
+  "not_learning_reason": "<if false, what the photo shows instead>",
+  "subject": "<math | reading | phonics | writing | science | social studies | other>",
+  "topic": "<a few words>",
+  "grade": "<K | 1 | 2 | 3 | 4+ | unknown>",
+  "grade_evidence": "<a few words>",
+  "readability": "<clear | partly unclear | unreadable>",
+  "readability_issues": ["<issue>"],
+  "main_task": "<the task id to explain first>",
+  "tasks": [
+    {"id": "1", "instruction": "<as printed>",
+     "items": [{"what": "<object, number or word>", "count": 3, "sure": true}],
+     "answer": "<answer or empty>"}
+  ],
+  "questions_for_parent": [
+    {"about": "<what is unclear>", "question": "<short question>", "options": ["<option>", "<option>"]}
+  ],
+  "confidence": 0
+}"""
+
+GUARDIAN_READER_USER = "Here is the photo. Read it and return the JSON."
+
+GUARDIAN_WRITER_EXTRA = """
+
+You also receive a careful reading of the page, checked against the image, and any answers the parent gave to our clarifying questions. Treat the parent's answers as the truth about anything unclear in the photo. Teach the reading's main task first. The page may be any subject (math, reading, phonics, science and more): teach the skill the page practises, in the same kid-friendly style. For a non-math page, "plus/minus/equals" rules do not apply."""
+
+GUARDIAN_WRITER_USER = """Page reading (check it against the image):
+{reading}
+
+Parent's answers to our questions:
+{answers}
+
+Write the video narration JSON for this page."""
+
+CRITIC_SYSTEM = """You are a careful K-3 teacher checking a short explanation before a child hears it. Compare it with the photo of the page and the page reading.
+
+Find only real problems a child could learn wrongly or be confused by:
+- a number, count, object, word or answer that does not match the page (or the parent's answers),
+- a math or fact error,
+- a task that is not on the page, or a "your turn" question with no answer on the page,
+- a step that skips the page's method.
+Ignore style preferences.
+
+If you find problems that a rewrite can fix, verdict "fix". If you cannot tell whether the explanation is right because the photo itself is unclear, verdict "unsure" and write ONE short question for the parent, with 2 to 4 options. Otherwise verdict "ok".
+
+Return ONLY JSON: {"verdict": "ok | fix | unsure", "problems": ["<problem>"], "question": {"question": "<or empty>", "options": []}, "confidence": 0}"""
+
+CRITIC_USER = """Page reading:
+{reading}
+
+Parent's answers: {answers}
+
+Explanation to check (JSON):
+{explanation}"""
+
+GRADE_TO_AGE = {"K": 5, "1": 7, "2": 7, "3": 9, "4+": 9}

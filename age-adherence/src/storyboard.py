@@ -65,6 +65,11 @@ def validate(sb):
         if eq and not equation_true(eq):
             problems.append(f"scene {sid}: equation is false: {eq}")
         shown = {o["count"] for o in objs.values()} | numbers(eq) | ({v["goal"]} if v.get("goal") is not None else set())
+        # counting out loud ("1, 2, 3 ... 10") is fine when the scene counts a group of that size
+        counted = [objs[a["target"]]["count"] for a in v.get("actions", [])
+                   if a.get("type") == "count" and a.get("target") in objs and isinstance(objs[a["target"]].get("count"), int)]
+        if counted:
+            shown |= set(range(1, max(counted) + 1))
         missing = numbers(sc.get("narration", "")) - shown
         if missing:
             problems.append(f"scene {sid}: narration says {sorted(missing)} but the screen does not show it")
