@@ -1,59 +1,39 @@
-# Snap & Learn: Reimagining How Young Children Learn with Personalized, Age-Adaptive AI Tutoring
+# Snap and Learn Math Videos
 
-UChicago MS in Applied Data Science capstone. Snap & Learn turns what a child is learning into a short explanation pitched at that child's age, with a summary for the parent. The first use case: a parent takes a photo of a K-2 textbook page and the child gets an age-appropriate explainer video. Target market: US, English first.
+Generate 30-second math lesson videos from a question, an example, or a storyboard JSON. Each MP4 has a companion storyboard with the spoken lines, objects, equations, actions, and actual scene timing.
 
-## Lanes
+## Run locally or in Colab
 
-| Folder | What it does | Owner |
-|---|---|---|
-| `age-adherence/` | Photo → kid-level explainer storyboard → scoring of age fit and accuracy against regular LLM calls | Shengbo Qian |
-| _(add your lane)_ | e.g. video generation (Manim), parent summary, app | |
+Use Python 3.10 or newer and install FFmpeg with FFprobe. In Colab, clone the repository, change into its directory, and install the same dependencies. The four supplied themes are included in `assets/math_video/`.
 
-Each lane keeps its own README, code and results in its folder.
-
-## How the age-adherence lane works
-
-```
-photo ──► 1. photo check ──► 2. write explanation ──► 3. checks ──► 4. video storyboard ──► video lane
-          (sharpness;          (Gemini 4 Argon,         (K-2 reading   (exact counts, equations,
-           retake if very       structured prompt,       rule + math    actions; validator checks
-           blurry)              child's age)             check; 1 fix)  every number is on screen)
+```bash
+python -m pip install -r requirements-math-video.txt
+python -m math_video --example toby --no-speech
+python -m math_video --problem "42 - 18" --answer 23 --output output/correction.mp4
+python -m math_video --example fraction_calculation --output output/fractions.mp4
 ```
 
-Live as one service on Cloud Run in the school project (`snap-learn-explain`, sign-in required).
-Format of the hand-off: [`age-adherence/STORYBOARD_FORMAT.md`](age-adherence/STORYBOARD_FORMAT.md);
-a storyboard made live from a phone photo: [`age-adherence/examples/toby_live_storyboard.json`](age-adherence/examples/toby_live_storyboard.json).
+The default voice uses Edge TTS and needs internet access. Use `--no-speech` for a silent preview, or install eSpeak and pass `--voice espeak` for offline narration. Use `python -m math_video --help` for example names, themes, and other options.
 
-## Current results (age-adherence)
+### Lesson behavior
 
-- **Model choice:** a stronger model cut mistakes far more than a longer prompt (Haiku 17/28 pages with a mistake vs Sonnet 2/28, judged by Claude Opus).
-  On the school GCP project, Gemini 4 Argon has a mistake on 3/28 pages vs 5/28 for Claude Sonnet 5.5 (blind, Gemini judge). Default: Gemini 4 Argon.
-- **Real phone photos:** 30 photos (10 pages x normal, casual, poor): 1 page with a mistake per shooting style, 0 false sums. Results: `age-adherence/results_v2/real_photos/`.
-- **Age-adaptive:** the same page for ages 5, 7, 9 grows from 49 to 82 to 119 words on average, with correct math. Results: `age-adherence/results_v2/age_adaptive/`.
-- **Scoring:** K-2 readability rule, rule-based math check, blind AI judge (3 runs, majority), human check of the judge.
+For addition and subtraction with operands from 0 to 99, the planner shows carrying, borrowing, or negative results as appropriate. Omit the answer for teaching, submit a wrong answer for correction, or submit the correct answer for verification. Other numeric expressions use exact rational arithmetic and a shorter explanation.
 
-## Where things are (age-adherence/)
+The example library also covers multiplication, division, fractions, coins, number lines, geometry, and a word problem with a supplied solution. Bring your own verified answer and explanation when authoring a new word problem. Toby’s Dimes asks for the value in cents. Two dimes plus three dimes equals 50 cents.
 
-| Path | What |
-|---|---|
-| `src/service.py` | The web service: `POST /explain` and a demo page at `/` |
-| `src/prompts.py` | All prompts: structured writer, age rules, storyboard, judge |
-| `src/photo_quality.py` | Photo sharpness check (retake / warning) |
-| `src/metrics.py`, `src/math_check.py` | Reading-level rule and math check |
-| `src/storyboard.py` | Validator for the video storyboard |
-| `src/pipeline.py`, `src/real_photos.py`, `src/age_adaptive.py` | Experiments: generate, judge, real photos, ages |
-| `pages/` | Test pages: 28 EngageNY K-2 pages and 30 real phone photos |
-| `results_v2/` | Experiment results (each folder has a `summary.md`) |
-| `notebooks/run_on_school_gcp.ipynb` | Runs the experiments in Colab on the school project |
-| `Dockerfile` | Container for Cloud Run |
+### Video team handoff
 
-Details and how to run: [`age-adherence/README.md`](age-adherence/README.md).
+Supply a storyboard with `--storyboard path/to/storyboard.json`. See `examples/toby_dimes.json` for the exact-count schema. Each scene includes `narration`, `objects`, `equation`, and `actions`. The renderer also accepts the original lesson schema with `title`, `narration`, and object groups such as fractions and shapes. In that schema, visual objects appear progressively. For exact-count scenes, use the supported preset actions shown in the example.
 
-## Keys
+## Modules
 
-Never commit API keys. On the school project, Gemini runs on Vertex AI with your Google sign-in (no key).
-Other providers read `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` from the environment. `.env` files are ignored.
-
-## Data license
-
-Test pages in `age-adherence/pages/engageny/` and `age-adherence/sources/engageny/` are from EngageNY / Eureka Math, CC BY-NC-SA 3.0.
+| File | Responsibility |
+| --- | --- |
+| `math_video/assets.py` | Theme config and asset loading |
+| `math_video/storyboard.py` | Arithmetic, storyboard validation, and exact-count lesson plans |
+| `math_video/lessons.py` | Multiplication, division, fractions, coins, shape, and word-problem builders |
+| `math_video/drawing.py` | Drawing helpers for the original lesson visuals |
+| `math_video/renderer.py` | Shared themed frame renderer |
+| `math_video/audio.py` | Narration and scene timing |
+| `math_video/video.py` | Shared MP4 encoder and storyboard export |
+| `math_video/__main__.py` | Command-line entry point |
