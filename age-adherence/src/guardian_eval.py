@@ -115,10 +115,10 @@ def summarize(rows, out, args):
                  + f" | {right}/{len(r)} | " + (f"{sum(x['judge']['mistake'] for x in ex)}/{len(ex)}" if ex else "-") + " |")
     L += ["", "Right call: clean and subjects -> explain; real photos -> explain or ask; covered and cut -> ask or retake; "
           "not a school page -> refuse.", ""]
-    clean = [x for x in rows if x["category"] == "clean" and x.get("grade")]
+    clean = [x for x in rows if x.get("grade")]
     if clean:
         ok = sum(str(x.get("grade_read")) == str(x["grade"]) for x in clean)
-        L.append(f"Grade read from the page itself: {ok}/{len(clean)} clean pages match the label "
+        L.append(f"Grade read from the page itself: {ok}/{len(clean)} labelled pages match the label "
                  f"(off by one: {sum(abs(_g(x.get('grade_read')) - _g(x['grade'])) == 1 for x in clean)}).")
     subj = [x for x in rows if x["category"] in ("subjects", "ela_real")]
     if subj:
