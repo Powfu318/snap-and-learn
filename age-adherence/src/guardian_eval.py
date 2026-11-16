@@ -26,8 +26,9 @@ WANT = {  # what a good companion should do
     "cut": {"ask", "retake"},
     "not_learning": {"refuse"},
     "subjects": {"explain"},
+    "ela_real": {"explain", "ask"},
 }
-ORDER = ["clean", "real", "covered", "cut", "not_learning", "subjects"]
+ORDER = ["clean", "real", "covered", "cut", "not_learning", "subjects", "ela_real"]
 STATUSES = ["explain", "ask", "retake", "refuse", "abstain"]
 
 
@@ -42,11 +43,12 @@ class Counting:
 
 
 def judge_page(case, pages):
-    """The clean page and facts to judge against: the EngageNY page for math, the drawn page for subjects."""
-    if case["category"] == "subjects":
-        return {"id": case["id"], "file": case["file"].replace("pages/", "", 1), "key_facts": case["facts"]}
-    p = pages.get(case.get("page"))
-    return p
+    """The clean page and facts to judge against: the EngageNY page for math photos; otherwise the image itself,
+    with our facts if we have them (unlabelled real worksheets are checked against the page image alone)."""
+    if case.get("page") in pages:
+        return pages[case["page"]]
+    return {"id": case["id"], "file": case["file"].replace("pages/", "", 1),
+            "key_facts": case.get("facts") or ["No answer key: check every claim against the page image itself."]}
 
 
 def run(args):
@@ -54,7 +56,7 @@ def run(args):
     from pipeline import judge_one
     out = ROOT / args.out
     (out / "cases").mkdir(parents=True, exist_ok=True)
-    cases = json.load(open(ROOT / "pages/guardian/cases.json"))
+    cases = json.load(open(ROOT / args.cases))
     if args.only:
         cases = [c for c in cases if c["category"] in args.only]
     pages = {p["id"]: p for p in json.load(open(ROOT / "pages/pages.json"))}
@@ -118,7 +120,7 @@ def summarize(rows, out, args):
         ok = sum(str(x.get("grade_read")) == str(x["grade"]) for x in clean)
         L.append(f"Grade read from the page itself: {ok}/{len(clean)} clean pages match the label "
                  f"(off by one: {sum(abs(_g(x.get('grade_read')) - _g(x['grade'])) == 1 for x in clean)}).")
-    subj = [x for x in rows if x["category"] == "subjects"]
+    subj = [x for x in rows if x["category"] in ("subjects", "ela_real")]
     if subj:
         L.append(f"Subject recognised on non-math pages: {sum(x.get('subject_read') == x['subject'] or (x['subject'] == 'reading' and x.get('subject_read') in ('reading', 'phonics')) for x in subj)}/{len(subj)}.")
     rew = [x for x in rows if x.get("rewrites")]
@@ -153,4 +155,5 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--only", nargs="*", help="categories to run")
     ap.add_argument("--out", default="results_v2/guardian")
+    ap.add_argument("--cases", default="pages/guardian/cases.json")
     run(ap.parse_args())
