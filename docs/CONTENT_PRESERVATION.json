@@ -41582,10 +41582,10 @@
         },
         {
           "source": "assets.py",
-          "destination": "math-video/math_video/assets.py",
+          "destination": "docs/source-snapshots/math-video-generation/assets.py",
           "mode": "100644",
           "blob": "26a30d10d6d0339327cbf6cc51134c92f880e580",
-          "preservation": "mapped_path"
+          "preservation": "historical_variant_archive"
         },
         {
           "source": "audio.py",
@@ -41610,10 +41610,10 @@
         },
         {
           "source": "renderer.py",
-          "destination": "math-video/math_video/renderer.py",
+          "destination": "docs/source-snapshots/math-video-generation/renderer.py",
           "mode": "100644",
           "blob": "a0c6086077e3629bf852c765f59fbf78a441dc09",
-          "preservation": "mapped_path"
+          "preservation": "historical_variant_archive"
         },
         {
           "source": "requirements-math-video.txt",
@@ -65228,10 +65228,10 @@
         },
         {
           "source": "science-video/README.md",
-          "destination": "science-video/README.md",
+          "destination": "docs/source-snapshots/science-video/science-video/README.md",
           "mode": "100644",
           "blob": "ef817c1b3832f5f52f881489da21b014cf225cc0",
-          "preservation": "original_path"
+          "preservation": "historical_variant_archive"
         },
         {
           "source": "science-video/requirements.txt",
@@ -65249,17 +65249,17 @@
         },
         {
           "source": "science-video/science_video/__main__.py",
-          "destination": "science-video/science_video/__main__.py",
+          "destination": "docs/source-snapshots/science-video/science-video/science_video/__main__.py",
           "mode": "100644",
           "blob": "db9bc76c5497d57664ca4ec796ecc6651a8b6bfb",
-          "preservation": "original_path"
+          "preservation": "historical_variant_archive"
         },
         {
           "source": "science-video/science_video/assets.py",
-          "destination": "science-video/science_video/assets.py",
+          "destination": "docs/source-snapshots/science-video/science-video/science_video/assets.py",
           "mode": "100644",
           "blob": "ca3cfec022b08006462555d0ae139982b02bee52",
-          "preservation": "original_path"
+          "preservation": "historical_variant_archive"
         },
         {
           "source": "science-video/science_video/audio.py",
@@ -65284,10 +65284,10 @@
         },
         {
           "source": "science-video/science_video/renderer.py",
-          "destination": "science-video/science_video/renderer.py",
+          "destination": "docs/source-snapshots/science-video/science-video/science_video/renderer.py",
           "mode": "100644",
           "blob": "6afe9250c806cb7a13ee5e3cee065a8e13e09ce2",
-          "preservation": "original_path"
+          "preservation": "historical_variant_archive"
         },
         {
           "source": "science-video/science_video/video.py",
@@ -65300,6 +65300,12 @@
     }
   ],
   "historical_variant_archives": [
-    "docs/source-snapshots/math-video-generation/age-adherence/src/guardian_eval.py"
+    "docs/source-snapshots/math-video-generation/age-adherence/src/guardian_eval.py",
+    "docs/source-snapshots/math-video-generation/assets.py",
+    "docs/source-snapshots/math-video-generation/renderer.py",
+    "docs/source-snapshots/science-video/science-video/README.md",
+    "docs/source-snapshots/science-video/science-video/science_video/__main__.py",
+    "docs/source-snapshots/science-video/science-video/science_video/assets.py",
+    "docs/source-snapshots/science-video/science-video/science_video/renderer.py"
   ]
 }

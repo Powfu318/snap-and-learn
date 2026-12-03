@@ -12,11 +12,11 @@ Run the commands from the `science-video/` directory. Use Python 3.10 or later. 
 python -m pip install -r requirements.txt
 python -m science_video --list
 python -m science_video --lesson 2-PS1-1 --script-only
-python -m science_video --lesson 2-PS1-1 --assets-zip /path/to/assets.zip --voice silent
-python -m science_video --grade 1 --assets-zip /path/to/assets.zip
+python -m science_video --lesson 2-PS1-1 --voice silent
+python -m science_video --grade 1 --voice silent
 ```
 
-Use the original `assets.zip` from Math Adventure. The asset loader accepts the full ZIP or four split ZIPs using repeated `--assets-zip` flags. You can also use `--asset-dir` and point it at the directory containing the four theme folders. When the math and science folders are siblings in Snap and Learn, the science module looks for the existing assets in `../snap-and-learn-math-video/assets/math_video`. This keeps one copy of the images in the repository.
+No external image pack is required. The module draws four built-in backgrounds and animal poses locally with Pillow. These are new code-drawn fallback illustrations, not recovered originals. Valid optional PNGs can override them. An explicit `--assets-zip` accepts the original full ZIP or four split ZIPs, and `--asset-dir` selects a complete existing pack; both remain strictly validated. The default optional folder is the sibling `math-video/assets/math_video/`, resolved from the source location. See [current verification](TEAM_STATUS.md).
 
 Leave the background unset to use the lesson's suggested theme, or pass `--background dino_space` to use the space background and matching dinosaur. Use `--character` to override the animal, `--response incorrect` for a sample correction, and `--texture-focus 'Glass marble'` to change the sample in the texture lesson. See `python -m science_video --help` for the complete list.
 
@@ -27,7 +27,7 @@ Use `--all` for all 31 topics. Batch output is grouped by lesson code and a run 
 | Module | Responsibility |
 | --- | --- |
 | `lessons.py` | Topic catalog, scripts, scene data, and response modes |
-| `assets.py` | Load and validate the original four asset themes |
+| `assets.py` | Load optional PNG packs and validate supplied images; missing default art uses built-in drawings |
 | `renderer.py` | Background and character composition, sample sorting, and diagram animation |
 | `audio.py` | Narration generation and scene timing |
 | `video.py` | MP4 encoding and script/storyboard export |

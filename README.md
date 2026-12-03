@@ -6,7 +6,7 @@ UChicago MS in Applied Data Science capstone · Shengbo Qian, Ryan Zhang, Kassym
 
 Our project explores a familiar moment in K–2 learning: a child has a worksheet but needs a clearer, more inviting way to understand it. We approach that challenge through four complementary product areas—understanding the question, creating a learning buddy, making mathematics visible, and bringing science concepts to life.
 
-[Watch the demos](demos/README.md) · [Run a part](docs/SETUP.md) · [Technical architecture](docs/ARCHITECTURE.md)
+[Watch the demos](demos/README.md) · [Two-minute written walkthrough](docs/TWO_MINUTE_WALKTHROUGH.md) · [Run a part](docs/SETUP.md) · [Technical architecture](docs/ARCHITECTURE.md)
 
 ## The four parts
 
@@ -55,9 +55,11 @@ This part turns quantities, operations and explanations into visible actions. We
 | **Programmatic 2D/3D lessons** · Kassymzhan | Validated JSON lesson specifications, Manim scenes, narrated counting/actions, subtitle timing, API/CLI and tests. | [Manim guide](math-video-manim/README.md) · [3D addition](math-video-manim/output/add_3_2_3d_voiced.mp4) · [Make ten: 7 + 5](math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4) |
 | **Themed teaching and feedback** · Yicong | Short lessons with animal/background choices and different explanations for teaching, correct answers and corrections. | [Themed math guide](math-video/README.md) · [Exact-count example storyboard](math-video/examples/toby_dimes.json) |
 
+A [fresh narrated Manim example](demos/verification/fresh_manim_3_plus_2.mp4) and [207 passing fast-test results](math-video-manim/VERIFICATION.md) are included for reproducibility.
+
 Additional recorded examples include [2D addition](demos/videos/math_2d_3_plus_2.mp4), [Mia's apples](math-video-manim/output/mia_apples_showtime-v2.mp4), and [pizza halves and fourths](math-video-manim/showtime-out/pizza-halves-20261102-183627/final.mp4).
 
-The themed renderer requires the original background/pose artwork, which must be supplied separately. Its guide identifies the expected asset folder and setup.
+The themed renderer now includes built-in backgrounds and animal poses, so no external image pack is required. Optional PNG packs can override the drawings. [Fresh asset-free math render](demos/verification/fresh_themed_math.mp4) · [Verification and logic-preservation checks](docs/ASSET_FREE_THEMES.md).
 
 ## Part 4: Explore science through stories
 
@@ -71,7 +73,7 @@ The texture-sorting example, for instance, presents rough and smooth samples wit
 - **Setup:** [Current folder and artwork instructions](science-video/TEAM_STATUS.md) and [original module guide](science-video/README.md).
 - **Watch:** [Original 30-second texture-sorting animation](demos/videos/science_texture_sorting.mp4).
 
-Science rendering uses the same separately supplied themed artwork. Script-only catalog exports can be inspected without those images or a video render.
+Science rendering also works with the built-in themes. [Fresh asset-free science render](demos/verification/fresh_science_texture.mp4) is included alongside the original presentation example. Script-only catalog export remains available.
 
 ## Explore the repository
 

@@ -1,6 +1,6 @@
 # Themed math videos — Yicong Li
 
-This module preserves `math-video-generation`. Its nine Python files now form a valid `math_video/` package, and Toby's original JSON is at `examples/toby_dimes.json`. Source bytes are unchanged; the [original README](../docs/source-readmes/math-video-generation.README.md) is retained verbatim.
+This module preserves `math-video-generation`. Its nine Python files now form a valid `math_video/` package, and Toby's original JSON is at `examples/toby_dimes.json`. Original source is preserved in the audit; the asset-loading layer now supports built-in artwork while lesson, answer, narration and timing logic remain unchanged. The [original README](../docs/source-readmes/math-video-generation.README.md) is retained verbatim.
 
 ## Included behavior
 
@@ -17,25 +17,17 @@ python -m pip install -r requirements-math-video.txt
 python -m math_video --help
 ```
 
-The original four themes were **not uploaded in the source branch**. Supply the original image files, retaining their source/use rights:
-
-```text
-assets/math_video/
-  dino_space/      background.png idle.png thinking.png pointing.png celebrating.png
-  rabbit_forest/  background.png idle.png thinking.png pointing.png celebrating.png
-  dog_stadium/    background.png idle.png thinking.png pointing.png celebrating.png
-  fox_ocean/      background.png idle.png thinking.png pointing.png celebrating.png
-```
-
-With the art, FFmpeg/FFprobe and a supported font available:
+No image pack is required. Four backgrounds and animal poses are drawn locally with Pillow. With FFmpeg/FFprobe and a supported font available:
 
 ```sh
 python -m math_video --example toby --no-speech
-python -m math_video --problem "42 - 18" --answer 23 --output output/correction.mp4
+python -m math_video --problem "21 + 35" --no-speech --output output/addition.mp4
 python -m math_video --storyboard examples/toby_dimes.json --no-speech
 ```
 
-Default Edge TTS needs internet. `--voice espeak` needs a separate eSpeak installation. Silent mode still needs image assets. [Shared setup index](../docs/SETUP.md).
+These built-in illustrations are new code-drawn fallback art, not recovered originals or AI-generated images. Valid optional PNGs under `assets/math_video/<theme>/` override the corresponding drawings. Supported themes are `dino_space`, `rabbit_forest`, `dog_stadium`, and `fox_ocean`, with `background.png` and the four poses `idle`, `thinking`, `pointing`, and `celebrating`. Explicit ZIP imports retain strict validation; corrupt supplied images are rejected.
+
+Default Edge TTS needs internet. `--voice espeak` needs a separate eSpeak installation. `--no-speech` provides a fully local silent render. [Fresh example](../demos/verification/fresh_themed_math.mp4) · [Artwork and unchanged-logic evidence](../docs/ASSET_FREE_THEMES.md) · [Setup index](../docs/SETUP.md).
 
 ## Handoff status
 

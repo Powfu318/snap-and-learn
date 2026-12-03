@@ -1,5 +1,7 @@
 # Team demonstration guide
 
+[Two-minute written walkthrough](../docs/TWO_MINUTE_WALKTHROUGH.md) for presenting the four parts.
+
 These are separate development demonstrations. No video below shows the complete team pipeline. Download an MP4 if GitHub does not play it inline.
 
 | Lane / example | Link | Provenance and limit |
@@ -10,11 +12,13 @@ These are separate development demonstrations. No video below shows the complete
 | Character acting in a lesson | [Completed example](../character-studio/demo/lesson-with-ai-buddy.mp4) | Within Ryan's independent engine; drawing/cartoon artwork moves intact. |
 | Math 2D addition | [Original presentation example](videos/math_2d_3_plus_2.mp4) | 49.433-second 3+2 apple animation preserved from the team's math presentation. Renderer provenance beyond the presentation is not inferred. |
 | Math 3D addition | [3D balls, 3+2](../math-video-manim/output/add_3_2_3d_voiced.mp4) | Existing Manim output; payload also matches the math presentation example. |
+| Fresh Manim verification | [New narrated 3 + 2 example](verification/fresh_manim_3_plus_2.mp4) · [test/render report](../math-video-manim/VERIFICATION.md) | Fresh 24.8-second local render; H.264/AAC, 1080p, 30 fps, Samantha narration. All 207 fast tests passed separately. |
 | Make ten | [7+5 lesson](../math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4) | Existing Manim output; payload matches the presentation. |
 | Math story | [Mia's apples](../math-video-manim/output/mia_apples_showtime-v2.mp4) | Existing Manim output; payload matches the presentation. |
 | Fractions | [Pizza halves/fourths](../math-video-manim/showtime-out/pizza-halves-20261102-183627/final.mp4) | Existing Manim output; payload matches the presentation. |
 | Science | [Texture sorting](videos/science_texture_sorting.mp4) | Original 30-second science presentation animation. It does not prove automatic topic inference or Character Studio integration. |
-| Themed math renderer | [Code and setup](../math-video/README.md) | No separate current 30-second themed-math MP4 was found in its source branch. Art assets must be supplied before a new render. |
+| Fresh themed math verification | [21 + 35](verification/fresh_themed_math.mp4) · [code and setup](../math-video/README.md) | Fresh 30-second silent render with built-in dinosaur/space artwork; no external image files. |
+| Fresh science verification | [Texture sorting](verification/fresh_science_texture.mp4) · [artwork checks](../docs/ASSET_FREE_THEMES.md) | Fresh 30-second silent render with built-in rabbit/forest artwork; no external image files. Eleven artwork regression tests pass across the two renderers. |
 
 The two supplemental videos here were copied from already-extracted original lesson payloads, with current hashes matching the earlier source-to-deck preservation manifest. Their sampled frames contain lesson animation, not presenter recordings. [Supplemental video provenance](provenance.json).
 

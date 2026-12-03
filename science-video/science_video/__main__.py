@@ -48,7 +48,7 @@ def main():
     selector.add_argument('--all', action='store_true')
     asset = parser.add_mutually_exclusive_group()
     asset.add_argument('--assets-zip', type=Path, action='append', metavar='ZIP',
-                       help='Original assets.zip, or repeat this flag for split theme ZIPs.')
+                       help='Optional original assets.zip, or repeat this flag for split theme ZIPs.')
     asset.add_argument('--asset-dir', type=Path, help='Directory containing the four theme folders.')
     parser.add_argument('--script-only', action='store_true', help='Export draft JSON and narration without assets or FFmpeg.')
     parser.add_argument('--texture-focus', choices=SAMPLES, default='Sandpaper')
@@ -86,8 +86,8 @@ def main():
                 asset_root = Path(stack.enter_context(tempfile.TemporaryDirectory(prefix='science-assets-')))
                 warnings = import_assets({str(path): path.read_bytes() for path in args.assets_zip}, asset_root)
             else:
-                asset_root = args.asset_dir or Path('../snap-and-learn-math-video/assets/math_video')
-                warnings = validate_assets(asset_root)
+                asset_root = args.asset_dir or Path(__file__).resolve().parents[2] / 'math-video' / 'assets' / 'math_video'
+                warnings = validate_assets(asset_root, strict=bool(args.asset_dir))
         except (OSError, ValueError) as error:
             parser.error(str(error))
         for warning in warnings:

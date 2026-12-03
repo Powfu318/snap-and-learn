@@ -1,0 +1,43 @@
+{
+  "check": "Bounded offline Manim fast/pure test readiness",
+  "checked_at_utc": "2026-12-03T03:58:00.992584+00:00",
+  "repository": ".",
+  "module": "math-video-manim",
+  "python_executable": "Existing local lesson environment (Python 3.13.9)",
+  "python_version": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
+  "requested_tests": [
+    "tests/test_validate.py",
+    "tests/test_lessons.py",
+    "tests/test_timing_layout_narration.py"
+  ],
+  "dependency_availability": {
+    "pytest": false,
+    "pydantic": true,
+    "manimlib": false
+  },
+  "installed_package_versions": {
+    "pytest": null,
+    "pydantic": "2.14.1",
+    "manimgl": null
+  },
+  "status": "not_run_missing_dependencies",
+  "tests_executed": false,
+  "passed": null,
+  "failed": null,
+  "boundary": "The requested root .venv Python cannot discover pytest or manimlib. The selected pytest tests were not run; this is not evidence of failed math, lesson-generation, validation, timing, layout, or narration logic.",
+  "constraints_observed": {
+    "offline": true,
+    "packages_installed": false,
+    "api_calls": false,
+    "video_renders": false,
+    "teammate_source_modified": false
+  },
+  "read_only_files_inspected": [
+    "pytest.ini",
+    "requirements.txt",
+    "tests/conftest.py",
+    "tests/test_validate.py",
+    "tests/test_lessons.py",
+    "tests/test_timing_layout_narration.py"
+  ]
+}

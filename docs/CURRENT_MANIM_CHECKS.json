@@ -1,43 +1,85 @@
 {
-  "check": "Bounded offline Manim fast/pure test readiness",
-  "checked_at_utc": "2026-12-03T03:58:00.992584+00:00",
-  "repository": ".",
-  "module": "math-video-manim",
-  "python_executable": "Existing local lesson environment (Python 3.13.9)",
-  "python_version": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
-  "requested_tests": [
-    "tests/test_validate.py",
-    "tests/test_lessons.py",
-    "tests/test_timing_layout_narration.py"
+  "checked_on": "2026-12-02",
+  "status": "passed",
+  "runtime": {
+    "platform": "macOS Apple Silicon",
+    "python": "3.12.13",
+    "manimgl": "1.7.2",
+    "setuptools": "80.10.2",
+    "lockfile": "math-video-manim/requirements-verified-macos-py312.lock.txt",
+    "environment_isolated": true
+  },
+  "tests": {
+    "command": "PYTEST_ADDOPTS='--junitxml=../docs/verification/manim/fast-tests.xml' python -m pytest -q",
+    "working_directory": "math-video-manim",
+    "passed": 207,
+    "failed": 0,
+    "errors": 0,
+    "deselected_slow_render_tests": 2,
+    "junit": "docs/verification/manim/fast-tests.xml"
+  },
+  "fresh_render": {
+    "command": "python -m kidsmath render --topic addition --grade 0 --numbers 3 2 --voice Samantha --out ../demos/verification/fresh_manim_3_plus_2.mp4",
+    "working_directory": "math-video-manim",
+    "video": "demos/verification/fresh_manim_3_plus_2.mp4",
+    "sha256": "6add89814a149c9ece3ae1e2560034b7b99a7a5fce9a4374048b8d9702728fa3",
+    "subtitles": "demos/verification/fresh_manim_3_plus_2.srt",
+    "subtitle_sha256": "0091b6d6ca6f0501383531b1381d6ef170f520008171e1383108ab3c92bb14a8",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "22050",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "24.800000",
+        "size": "915521"
+      }
+    },
+    "decode_check": "ffmpeg -v error -i <video> -f null - passed",
+    "audio_mean_db": -17.7,
+    "audio_sample_peak_db": -2.1,
+    "sampled_visual_check": "The counting frame shows three red objects and two yellow objects, five numbered items, and 3 + 2 = 5.",
+    "contact_sheet": "docs/verification/manim/contact-sheet.jpg",
+    "narration": "Local macOS Samantha voice; no paid API."
+  },
+  "compatibility_notes": [
+    "ManimGL imports pkg_resources; the original dependency list did not install it. Added setuptools<81 to the isolated environment and locked the resulting versions.",
+    "ManimGL also parses process CLI arguments during import. Place pytest report arguments in PYTEST_ADDOPTS; passing --junitxml directly caused three import-time SystemExit failures. No teammate runtime source or assertions changed."
   ],
-  "dependency_availability": {
-    "pytest": false,
-    "pydantic": true,
-    "manimlib": false
-  },
-  "installed_package_versions": {
-    "pytest": null,
-    "pydantic": "2.14.1",
-    "manimgl": null
-  },
-  "status": "not_run_missing_dependencies",
-  "tests_executed": false,
-  "passed": null,
-  "failed": null,
-  "boundary": "The requested root .venv Python cannot discover pytest or manimlib. The selected pytest tests were not run; this is not evidence of failed math, lesson-generation, validation, timing, layout, or narration logic.",
-  "constraints_observed": {
-    "offline": true,
-    "packages_installed": false,
-    "api_calls": false,
-    "video_renders": false,
-    "teammate_source_modified": false
-  },
-  "read_only_files_inspected": [
-    "pytest.ini",
-    "requirements.txt",
-    "tests/conftest.py",
-    "tests/test_validate.py",
-    "tests/test_lessons.py",
-    "tests/test_timing_layout_narration.py"
+  "attempt_history": [
+    {
+      "result": "204 passed, 3 failed, 2 deselected",
+      "cause": "Missing pkg_resources",
+      "report": "docs/verification/manim/fast-tests-initial.xml"
+    },
+    {
+      "result": "204 passed, 3 failed, 2 deselected",
+      "cause": "ManimGL parsed pytest --junitxml flag",
+      "report": "docs/verification/manim/fast-tests-report-argument-attempt.xml"
+    },
+    {
+      "result": "207 passed, 2 deselected",
+      "report": "docs/verification/manim/fast-tests.xml"
+    }
+  ],
+  "scope": [
+    "Fast source tests and one fresh narrated 2D render were verified.",
+    "The two slow pytest render tests were not run; the direct narrated render was checked separately.",
+    "No cross-module integration, cloud LLM call, model download or child learning evaluation was tested.",
+    "No teammate implementation files were modified for the Manim verification."
   ]
 }

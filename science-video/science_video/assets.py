@@ -48,20 +48,24 @@ def _import_assets(uploaded, staging, asset_root):
                 count += 1
     if not count:
         raise ValueError('No assets found. Upload the complete asset ZIP or all four theme ZIPs.')
+    validate_assets(staging, strict=True)
     for source in staging.glob('*/*.png'):
         target = asset_root / source.parent.name / source.name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, target)
-    return validate_assets(asset_root)
+    return validate_assets(asset_root, strict=True)
 
 
-def validate_assets(asset_root):
+def validate_assets(asset_root, *, strict=False):
+    asset_root = Path(asset_root)
     missing, warnings = [], []
     for theme in THEMES:
         for name in ('background', *POSES):
             p = asset_root / theme / (name + '.png')
             if not p.is_file():
                 missing.append(f'{theme}/{name}.png')
+            else:
+                load_image(p)
         idle = asset_root / theme / 'idle.png'
         if idle.exists():
             digest = hashlib.sha256(idle.read_bytes()).digest()
@@ -70,5 +74,19 @@ def validate_assets(asset_root):
                 if p.exists() and hashlib.sha256(p.read_bytes()).digest() == digest:
                     warnings.append(f'{THEMES[theme]["label"]}: {pose} is identical to idle (placeholder asset).')
     if missing:
-        raise ValueError('Please upload the missing theme assets:\n' + '\n'.join(missing))
+        if strict:
+            raise ValueError('Please upload the missing theme assets:\n' + '\n'.join(missing))
+        warnings.append(f'Using built-in drawn theme artwork for {len(missing)} missing optional images.')
     return warnings
+
+
+def load_image(path):
+    """Load a bounded optional PNG; reject invalid supplied files explicitly."""
+    path = Path(path)
+    if path.stat().st_size > 50_000_000:
+        raise ValueError(f'An image asset exceeds the size limit: {path.name}')
+    with Image.open(path) as im:
+        if im.format != 'PNG' or im.width * im.height > 40_000_000:
+            raise ValueError(f'Expected a PNG no larger than 40 million pixels: {path.name}')
+        im.load()
+        return im.convert('RGBA')

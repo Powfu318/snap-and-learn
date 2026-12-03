@@ -1,0 +1,157 @@
+{
+  "title": "Toby Sorts Materials",
+  "grade": 2,
+  "topic": "Surface texture",
+  "standard": "2-PS1-1",
+  "mode": "teaching",
+  "sample": "Sandpaper",
+  "student_answer": null,
+  "correct_category": "Rough",
+  "scenes": [
+    {
+      "heading": "LOOK CLOSELY",
+      "narration": "Let us sort four samples by how their surfaces feel.",
+      "on_screen": "What do you notice?",
+      "kind": "observe",
+      "objects": [
+        {
+          "name": "Sandpaper",
+          "count": 1,
+          "texture": "Rough"
+        },
+        {
+          "name": "Rough rock",
+          "count": 1,
+          "texture": "Rough"
+        },
+        {
+          "name": "Glass marble",
+          "count": 1,
+          "texture": "Smooth"
+        },
+        {
+          "name": "Smooth plastic",
+          "count": 1,
+          "texture": "Smooth"
+        }
+      ],
+      "actions": [
+        {
+          "type": "observe"
+        }
+      ],
+      "duration": 5,
+      "start_seconds": 0,
+      "end_seconds": 5
+    },
+    {
+      "heading": "COMPARE TWO SURFACES",
+      "narration": "Sandpaper has tiny grains. This glass marble has an even surface.",
+      "on_screen": "Grainy surface | Even surface",
+      "kind": "compare",
+      "objects": [
+        {
+          "name": "Sandpaper",
+          "count": 1,
+          "texture": "Rough"
+        },
+        {
+          "name": "Glass marble",
+          "count": 1,
+          "texture": "Smooth"
+        }
+      ],
+      "actions": [
+        {
+          "type": "compare"
+        }
+      ],
+      "duration": 6,
+      "start_seconds": 5,
+      "end_seconds": 11
+    },
+    {
+      "heading": "SORT THE SAMPLES",
+      "narration": "Sandpaper and the bumpy rock are rough. The marble and this plastic are smooth.",
+      "on_screen": "Rough | Smooth",
+      "kind": "sort",
+      "objects": [
+        {
+          "name": "Sandpaper",
+          "count": 1,
+          "texture": "Rough"
+        },
+        {
+          "name": "Rough rock",
+          "count": 1,
+          "texture": "Rough"
+        },
+        {
+          "name": "Glass marble",
+          "count": 1,
+          "texture": "Smooth"
+        },
+        {
+          "name": "Smooth plastic",
+          "count": 1,
+          "texture": "Smooth"
+        }
+      ],
+      "actions": [
+        {
+          "type": "sort"
+        }
+      ],
+      "duration": 7,
+      "start_seconds": 11,
+      "end_seconds": 18
+    },
+    {
+      "heading": "CHECK YOUR THINKING",
+      "narration": "Where does this sandpaper belong? Think about its surface.",
+      "on_screen": "Where does this sandpaper belong?",
+      "kind": "question",
+      "objects": [
+        {
+          "name": "Sandpaper",
+          "count": 1,
+          "texture": "Rough"
+        }
+      ],
+      "actions": [
+        {
+          "type": "question"
+        }
+      ],
+      "duration": 6,
+      "start_seconds": 18,
+      "end_seconds": 24
+    },
+    {
+      "heading": "LOOK AT THE EVIDENCE",
+      "narration": "This sandpaper is rough because it has many tiny grains.",
+      "on_screen": "Sandpaper: rough",
+      "kind": "feedback",
+      "objects": [
+        {
+          "name": "Sandpaper",
+          "count": 1,
+          "texture": "Rough"
+        }
+      ],
+      "actions": [
+        {
+          "type": "feedback"
+        }
+      ],
+      "duration": 6,
+      "start_seconds": 24,
+      "end_seconds": 30
+    }
+  ],
+  "background": "rabbit_forest",
+  "character": "rabbit_forest",
+  "voice": "silent",
+  "narration_enabled": false,
+  "audio_report": []
+}

@@ -1,0 +1,212 @@
+{
+  "purpose": "Make theme image packs optional with local Pillow artwork while preserving lesson logic.",
+  "test_command": "python scripts/test_builtin_theme_art.py",
+  "test_result": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 1.108
+  },
+  "artwork": {
+    "origin": "New deterministic code-drawn Pillow illustrations; not recovered original PNGs and not AI generated.",
+    "themes": [
+      "dino_space",
+      "rabbit_forest",
+      "dog_stadium",
+      "fox_ocean"
+    ],
+    "poses": [
+      "idle",
+      "thinking",
+      "pointing",
+      "celebrating"
+    ],
+    "external_theme_files_used_for_verification": 0,
+    "identical_standalone_art_modules": true,
+    "builtin_art_sha256": "f0483f30abb10a9d1e617baa5f8f690b74570950dad9788e71165843ab6c55b2"
+  },
+  "preserved_logic_sources": {
+    "math-video/math_video/storyboard.py": {
+      "before": "a5ff7f03956059db9d2d7cc115f395e885914094d623a1eb97192d01a5b3502f",
+      "after": "a5ff7f03956059db9d2d7cc115f395e885914094d623a1eb97192d01a5b3502f"
+    },
+    "math-video/math_video/lessons.py": {
+      "before": "035aa301d96695082733c3bce26de15c13b20db3dbeb8f4922c52fb34a07693a",
+      "after": "035aa301d96695082733c3bce26de15c13b20db3dbeb8f4922c52fb34a07693a"
+    },
+    "math-video/math_video/audio.py": {
+      "before": "d892de019ae309a463f56d1259d189d7279c7951ad4a33c0cc89d83e7145a987",
+      "after": "d892de019ae309a463f56d1259d189d7279c7951ad4a33c0cc89d83e7145a987"
+    },
+    "math-video/math_video/video.py": {
+      "before": "27844608b24e9440758bb344be94d5815ff1ef74522e01b319867e7186c8ff33",
+      "after": "27844608b24e9440758bb344be94d5815ff1ef74522e01b319867e7186c8ff33"
+    },
+    "science-video/science_video/lessons.py": {
+      "before": "c7b531437b5b6ce0caecf5d52449d15831adab9eb24ddd9f3adaa12e80837f2c",
+      "after": "c7b531437b5b6ce0caecf5d52449d15831adab9eb24ddd9f3adaa12e80837f2c"
+    },
+    "science-video/science_video/audio.py": {
+      "before": "a878084060fcd9582003c71eaf07ce9f0a264411808b7be795a76f77c60fd987",
+      "after": "a878084060fcd9582003c71eaf07ce9f0a264411808b7be795a76f77c60fd987"
+    },
+    "science-video/science_video/video.py": {
+      "before": "2345bbe0fcecc940fa5faea7824150238130b5f02cbe4d9589f85d27b6d3b666",
+      "after": "2345bbe0fcecc940fa5faea7824150238130b5f02cbe4d9589f85d27b6d3b666"
+    }
+  },
+  "prechange_lesson_fixture_sha256": {
+    "21+35:": "102c964e9ae3aa6bc1b7da7e4eeea8966ebd2589c086d9e116bdb0cad4e9a0d3",
+    "21+35:55": "15be0a05054c29a7ac2c4b7bd1664517ac6e9c11ed1882d057fd6bde619d425d",
+    "21+35:56": "f299adda2c3161f366bfed5709a0663ef7b9bcb3eb2ffca85e7cb79807038846",
+    "42-16:": "6768ea26d6d08af5a517f384b7278c29c753bbc83bb701cdd796b24664980be4",
+    "science:Teaching": "29dd25cf09cf560227b2f6c34863e14fe1e23bf04447b3e13cb31fabfdfbc690",
+    "science:Correct answer": "600255b4e621b1f342b73e3c7de362b8382370d31436e6131b4ada247c2718ce",
+    "science:Incorrect answer": "9a30a1e403bc796213c2930834bd7633c4a7f2b625d4280fabafebb8d1fd45c7"
+  },
+  "compatibility": {
+    "provided_valid_png_overrides": true,
+    "corrupt_provided_png_rejected": true,
+    "incomplete_or_invalid_zip_rejected_before_persistent_copy": true,
+    "zip_path_traversal_and_50mb_limits_retained": true,
+    "science_missing_default_art_note": "Using built-in drawn theme artwork for 20 missing optional images.",
+    "zip_fixture_note": "A synthetic complete 20-PNG fixture verifies the original ZIP layout; the missing original artwork was not tested.",
+    "complete_compatible_zip_fixture_import_retained": true
+  },
+  "render_commands": [
+    {
+      "name": "math",
+      "command": [
+        "-m",
+        "math_video",
+        "--problem",
+        "21+35",
+        "--theme",
+        "dino_space",
+        "--no-speech",
+        "--output",
+        "demos/verification/fresh_themed_math.mp4"
+      ],
+      "pythonpath": "math-video",
+      "exit_code": 0,
+      "elapsed_seconds": 1.738
+    },
+    {
+      "name": "science",
+      "command": [
+        "-m",
+        "science_video",
+        "--lesson",
+        "2-PS1-1",
+        "--voice",
+        "silent",
+        "--background",
+        "rabbit_forest",
+        "--character",
+        "rabbit_forest",
+        "--output",
+        "/private/tmp/theme_science_render"
+      ],
+      "pythonpath": "science-video",
+      "exit_code": 0,
+      "elapsed_seconds": 1.921
+    }
+  ],
+  "fresh_videos": [
+    {
+      "path": "demos/verification/fresh_themed_math.mp4",
+      "sha256": "e741e8dfe488fc8f05cf6295d5af21302f103390186ea143217f3de187fef9ce",
+      "bytes": 245621,
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "r_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "decode_stderr": "",
+      "inspected_frame_seconds": [
+        1,
+        8,
+        15,
+        22,
+        28
+      ]
+    },
+    {
+      "path": "demos/verification/fresh_science_texture.mp4",
+      "sha256": "e498f3532adefe750ac5a8fa4d4f3fc1c28f962ea92fa4a4c32c77a74f5ce887",
+      "bytes": 264691,
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "r_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "decode_stderr": "",
+      "inspected_frame_seconds": [
+        1,
+        8,
+        15,
+        22,
+        28
+      ]
+    }
+  ],
+  "visual_review": "Passed: inspected all four themed math layouts and a science sorting frame, then decoded frames at 1, 8, 15, 22, and 28 seconds from each final video. Mascots, lesson panels, captions, texture sample labels, and result frames are visible.",
+  "modified_or_added_source_files": [
+    "math-video/math_video/assets.py",
+    "math-video/math_video/renderer.py",
+    "math-video/math_video/builtin_art.py",
+    "science-video/science_video/assets.py",
+    "science-video/science_video/renderer.py",
+    "science-video/science_video/__main__.py",
+    "science-video/science_video/builtin_art.py",
+    "scripts/test_builtin_theme_art.py"
+  ],
+  "test_coverage": [
+    "All four themes and all four poses: deterministic nonempty RGBA, transparent mascot margins, distinct gestures",
+    "All 16 background/character choices in both math and science renderers with an empty asset directory",
+    "Existing PNG overrides preserve colors and crop/scale behavior",
+    "Missing optional images warn; explicit incomplete packs remain strict",
+    "Complete compatible synthetic 20-PNG fixture imports; original ZIP layout retained",
+    "ZIP traversal and 50 MB entry bounds reject before read/copy",
+    "Corrupt or mislabeled supplied images reject instead of silent fallback",
+    "Seven prechange lesson plan fixtures unchanged: addition teaching/correction/verification, subtraction, and science teaching/correct/incorrect"
+  ]
+}

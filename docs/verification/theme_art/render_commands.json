@@ -1,0 +1,39 @@
+[
+  {
+    "name": "math",
+    "command": [
+      "-m",
+      "math_video",
+      "--problem",
+      "21+35",
+      "--theme",
+      "dino_space",
+      "--no-speech",
+      "--output",
+      "demos/verification/fresh_themed_math.mp4"
+    ],
+    "pythonpath": "math-video",
+    "exit_code": 0,
+    "elapsed_seconds": 1.738
+  },
+  {
+    "name": "science",
+    "command": [
+      "-m",
+      "science_video",
+      "--lesson",
+      "2-PS1-1",
+      "--voice",
+      "silent",
+      "--background",
+      "rabbit_forest",
+      "--character",
+      "rabbit_forest",
+      "--output",
+      "/private/tmp/theme_science_render"
+    ],
+    "pythonpath": "science-video",
+    "exit_code": 0,
+    "elapsed_seconds": 1.921
+  }
+]

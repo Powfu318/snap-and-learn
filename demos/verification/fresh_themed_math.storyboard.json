@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0",
+  "title": "Two Digit Math Adventure",
+  "question": "21 + 35",
+  "a": 21,
+  "operator": "+",
+  "b": 35,
+  "result": 56,
+  "submitted_answer": null,
+  "mode": "teaching",
+  "duration_target": 30,
+  "scenes": [
+    {
+      "kind": "intro",
+      "heading": "YOUR MATH MISSION",
+      "narration": "Let us solve 21 plus 35 together.",
+      "compact_narration": "Let us solve 21 plus 35 together.",
+      "equation": "21 + 35 = ?",
+      "objects": [],
+      "actions": [
+        {
+          "type": "reveal"
+        }
+      ],
+      "caption": "Collect energy for our spaceship!",
+      "pose": "idle",
+      "duration": 4,
+      "speech": "Let us solve 21 plus 35 together.",
+      "compact": "Let us solve 21 plus 35 together.",
+      "submitted_answer": null,
+      "start_seconds": 0,
+      "end_seconds": 4
+    },
+    {
+      "kind": "setup",
+      "heading": "BUILD BOTH NUMBERS",
+      "narration": "Build 21 and 35 using tens and ones.",
+      "compact_narration": "Build 21 and 35 using tens and ones.",
+      "equation": "21 + 35 = ?",
+      "objects": [
+        {
+          "id": "a",
+          "kind": "base_ten",
+          "count": 21,
+          "unit_value": 1,
+          "parts": [
+            0,
+            2,
+            1
+          ],
+          "label": "First number: 21",
+          "x": 375,
+          "y": 200,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "base_ten",
+          "count": 35,
+          "unit_value": 1,
+          "parts": [
+            0,
+            3,
+            5
+          ],
+          "label": "Second number: 35",
+          "x": 675,
+          "y": 200,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": "reveal"
+        }
+      ],
+      "caption": "21 + 35 = ?",
+      "pose": "pointing",
+      "duration": 5,
+      "speech": "Build 21 and 35 using tens and ones.",
+      "compact": "Build 21 and 35 using tens and ones.",
+      "submitted_answer": null,
+      "start_seconds": 4,
+      "end_seconds": 9
+    },
+    {
+      "kind": "ones",
+      "heading": "COMBINE THE ONES",
+      "narration": "1 ones plus 5 ones makes 6 ones.",
+      "compact_narration": "1 ones plus 5 ones makes 6 ones.",
+      "equation": "1 + 5 = 6",
+      "objects": [
+        {
+          "id": "ones_a",
+          "kind": "base_ten",
+          "count": 1,
+          "unit_value": 1,
+          "parts": [
+            0,
+            0,
+            1
+          ],
+          "label": "First ones",
+          "x": 395,
+          "y": 210,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "ones_b",
+          "kind": "base_ten",
+          "count": 5,
+          "unit_value": 1,
+          "parts": [
+            0,
+            0,
+            5
+          ],
+          "label": "Second ones",
+          "x": 705,
+          "y": 210,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": "merge"
+        }
+      ],
+      "caption": "1 + 5 = 6",
+      "pose": "pointing",
+      "duration": 6,
+      "after_objects": [
+        {
+          "id": "merged_ones",
+          "kind": "base_ten",
+          "count": 6,
+          "unit_value": 1,
+          "parts": [
+            0,
+            0,
+            6
+          ],
+          "label": "6 ones combined",
+          "x": 430,
+          "y": 210,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "speech": "1 ones plus 5 ones makes 6 ones.",
+      "compact": "1 ones plus 5 ones makes 6 ones.",
+      "submitted_answer": null,
+      "start_seconds": 9,
+      "end_seconds": 15
+    },
+    {
+      "kind": "exchange",
+      "heading": "KEEP THE ONES",
+      "narration": "Fewer than ten ones. Keep 6 ones.",
+      "compact_narration": "Fewer than ten ones. Keep 6 ones.",
+      "equation": "0 + 6 = 6",
+      "objects": [
+        {
+          "id": "before_trade",
+          "kind": "base_ten",
+          "count": 6,
+          "unit_value": 1,
+          "parts": [
+            0,
+            0,
+            6
+          ],
+          "label": "Before the trade",
+          "x": 395,
+          "y": 205,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "after_trade",
+          "kind": "base_ten",
+          "count": 6,
+          "unit_value": 1,
+          "parts": [
+            0,
+            0,
+            6
+          ],
+          "label": "Same value after",
+          "x": 700,
+          "y": 205,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": "reveal"
+        }
+      ],
+      "caption": "No trade is needed.",
+      "pose": "pointing",
+      "duration": 6,
+      "speech": "Fewer than ten ones. Keep 6 ones.",
+      "compact": "Fewer than ten ones. Keep 6 ones.",
+      "submitted_answer": null,
+      "start_seconds": 15,
+      "end_seconds": 21
+    },
+    {
+      "kind": "tens",
+      "heading": "COMBINE THE TENS",
+      "narration": "2 tens plus 3 tens makes 5 tens.",
+      "compact_narration": "2 tens plus 3 tens makes 5 tens.",
+      "equation": "20 + 30 = 50",
+      "objects": [
+        {
+          "id": "all_tens",
+          "kind": "base_ten",
+          "count": 50,
+          "unit_value": 1,
+          "parts": [
+            0,
+            5,
+            0
+          ],
+          "label": "Before grouping",
+          "x": 375,
+          "y": 205,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "grouped_tens",
+          "kind": "base_ten",
+          "count": 50,
+          "unit_value": 1,
+          "parts": [
+            0,
+            5,
+            0
+          ],
+          "label": "Same value grouped",
+          "x": 675,
+          "y": 205,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": "reveal"
+        }
+      ],
+      "caption": "5 tens and 6 ones.",
+      "pose": "pointing",
+      "duration": 5,
+      "speech": "2 tens plus 3 tens makes 5 tens.",
+      "compact": "2 tens plus 3 tens makes 5 tens.",
+      "submitted_answer": null,
+      "start_seconds": 21,
+      "end_seconds": 26
+    },
+    {
+      "kind": "result",
+      "heading": "MISSION COMPLETE",
+      "narration": "21 plus 35 equals 56. Great work!",
+      "compact_narration": "21 plus 35 equals 56. Great work!",
+      "equation": "21 + 35 = 56",
+      "objects": [
+        {
+          "id": "result",
+          "kind": "base_ten",
+          "count": 56,
+          "unit_value": 1,
+          "parts": [
+            0,
+            5,
+            6
+          ],
+          "label": "Total: 56",
+          "x": 450,
+          "y": 205,
+          "removed": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": "celebrate"
+        }
+      ],
+      "caption": "21 + 35 = 56",
+      "pose": "celebrating",
+      "duration": 4,
+      "speech": "21 plus 35 equals 56. Great work!",
+      "compact": "21 plus 35 equals 56. Great work!",
+      "submitted_answer": null,
+      "start_seconds": 26,
+      "end_seconds": 30
+    }
+  ],
+  "audio_report": []
+}

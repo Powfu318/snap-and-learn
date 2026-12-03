@@ -2,7 +2,7 @@
 
 The repository contains independent runtimes. There is no universal installer or root application launcher. Start with [the repository overview](../README.md), [integration status](INTEGRATION_STATUS.md), and [recorded demonstrations](../demos/README.md). Check [SUBMISSION_CHECKS.md](SUBMISSION_CHECKS.md) for commands actually verified during consolidation; the commands below are module setup instructions.
 
-Each section starts from the repository root. Use a separate Python environment for each module; installing every requirements file into one environment is not a supported setup. Model weights, credentials, and the themed math/science artwork are not included.
+Each section starts from the repository root. Use a separate Python environment for each module; installing every requirements file into one environment is not a supported setup. Model weights and credentials are not included. Themed math/science now have built-in artwork; original PNG packs are optional.
 
 ## Age-adherence — Shengbo Qian
 
@@ -50,19 +50,19 @@ This requires `uv`, the browser build above, and about 3.5 GB of explicitly down
 
 ## ManimGL math — Kassym
 
-Use [`math-video-manim/README.md`](../math-video-manim/README.md). This module pins ManimGL 1.7.2 (`manimlib`), which differs from Manim Community. Rendering needs its graphics/text dependencies and FFmpeg; narration uses macOS `say` when available, or the silent backend. The source README distinguishes the TeX requirements of its sample scene from the plain-text lesson scenes.
+Use the [fresh verification and tested Mac environment](../math-video-manim/VERIFICATION.md), together with the [original module guide](../math-video-manim/README.md). This module pins ManimGL 1.7.2 (`manimlib`), which differs from Manim Community. Rendering needs its graphics/text dependencies and FFmpeg; narration uses macOS `say` when available, or the silent backend. The source README distinguishes the TeX requirements of its sample scene from the plain-text lesson scenes.
 
 ```sh
 cd math-video-manim
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-verified-macos-py312.lock.txt
 python -m kidsmath spec --topic addition --grade 0 --numbers 3 2 > lesson.json
 python -m kidsmath validate lesson.json
 python -m kidsmath render-spec lesson.json --silent --out output/review_addition.mp4
 ```
 
-The last command requires the rendering runtime; successful JSON validation alone does not verify rendering. See the module guide for `--style 3d`, topic restrictions, its API, and existing sample videos. The setup above does not connect it to the other modules.
+The lockfile records a successful macOS Apple Silicon / Python 3.12.13 environment, including legacy setuptools compatibility. A fresh narrated render and all 207 fast tests passed; the two slow pytest render tests were not run. Other platforms still need their own graphics/text prerequisites. See the module guide for `--style 3d`, topic restrictions, its API, and existing sample videos. The setup above does not connect it to the other modules.
 
 ## Themed math — Yicong
 
@@ -76,19 +76,17 @@ python -m pip install -r requirements-math-video.txt
 python -m math_video --help
 ```
 
-Video rendering additionally needs FFmpeg/FFprobe and all 20 missing theme PNGs. Supply the original artwork under `math-video/assets/math_video/`: four folders named `dino_space`, `rabbit_forest`, `dog_stadium`, and `fox_ocean`, each with `background.png`, `idle.png`, `thinking.png`, `pointing.png`, and `celebrating.png`. The original asset ZIP is not included either.
-
-Only after supplying those assets, a native-plan render command is:
+Video rendering needs FFmpeg/FFprobe; the four background/mascot themes are drawn locally and require no image download.
 
 ```sh
 python -m math_video --storyboard examples/toby_dimes.json --no-speech --output output/toby_dimes.mp4
 ```
 
-`--no-speech` avoids online narration; it still requires artwork and the video tools. Shengbo's `visual` storyboard is not a supported visual handoff to the legacy importer. See [the exact mismatch](INTEGRATION_STATUS.md#confirmed-storyboard-mismatch).
+`--no-speech` avoids online narration. Valid optional PNGs under `math-video/assets/math_video/` can replace built-in drawings; explicit ZIP imports stay strict. [Fallback verification](ASSET_FREE_THEMES.md). Shengbo's `visual` storyboard still requires an adapter; see [the contract mismatch](INTEGRATION_STATUS.md#confirmed-storyboard-mismatch).
 
 ## Science — Yicong
 
-Use [`science-video/README.md`](../science-video/README.md) together with [`TEAM_STATUS.md`](../science-video/TEAM_STATUS.md), which clarifies the collected layout and missing assets. Python 3.10 or later is required by the module guide.
+Use [`science-video/README.md`](../science-video/README.md) together with [`TEAM_STATUS.md`](../science-video/TEAM_STATUS.md), which describes built-in artwork and optional supplied packs. Python 3.10 or later is required by the module guide.
 
 ```sh
 cd science-video
@@ -99,16 +97,10 @@ python -m science_video --list
 python -m science_video --lesson 2-PS1-1 --script-only
 ```
 
-Listing the 31 topics and exporting draft JSON/narration text do not require the theme artwork or FFmpeg. For full video, supply the same 20 PNGs described above and install FFmpeg/FFprobe. Then use the explicit sibling path:
+Listing topics and exporting scripts need no renderer. To create a fully local video with the built-in theme, install FFmpeg/FFprobe and run:
 
 ```sh
-python -m science_video --lesson 2-PS1-1 --asset-dir ../math-video/assets/math_video --voice silent
+python -m science_video --lesson 2-PS1-1 --voice silent
 ```
 
-The preserved source's implicit default is `../snap-and-learn-math-video/assets/math_video`, which does not match this repository's `math-video/` folder. Passing `--asset-dir` corrects the path; the files must still be supplied. Alternatively, use `--assets-zip /path/to/original-assets.zip` with an actual asset archive.
-
-Default science narration uses online Edge TTS. `--voice silent` avoids that request; `--voice espeak` requires a locally installed eSpeak. See the module guide for batch selection, quality, response modes, and output manifests.
-
-## Verification boundaries
-
-Keep module checks separate from integration acceptance. Installing dependencies, listing topics, validating JSON, replaying stored outputs, or watching included MP4s does not prove that the complete team pipeline runs. Current consolidation checks and remaining limitations belong in [SUBMISSION_CHECKS.md](SUBMISSION_CHECKS.md); original branch documentation remains under [`source-readmes/`](source-readmes/).
+Optional `--asset-dir` and `--assets-zip` packs are strictly validated. Without them, the source-relative sibling art folder is checked, and missing files use built-in drawings. Default Edge narration needs internet; `--voice espeak` uses an installed eSpeak. See [the fresh asset-free checks](ASSET_FREE_THEMES.md).

@@ -34,14 +34,14 @@ flowchart TB
   end
   subgraph D[Yicong: math-video]
     D1[Arithmetic, native plan, or legacy storyboard] --> D2[Themed math renderer]
-    D3[External theme artwork] --> D2
+    D3[Built-in drawings or optional PNG art] --> D2
     D2 --> D4[Timed storyboard and MP4]
   end
   subgraph E[Yicong: science-video]
     E1[Topic and response mode] --> E2[Science script and diagram scenes]
     E2 --> E3[Draft JSON and narration text]
     E2 --> E4[Themed science renderer]
-    E5[External theme artwork] --> E4
+    E5[Built-in drawings or optional PNG art] --> E4
     E4 --> E6[Timed storyboard and MP4]
   end
 ```
@@ -56,7 +56,7 @@ flowchart TB
 
 **Themed math plan.** Yicong's native plan uses `schema_version: "1.0"`, arithmetic operands, scene objects/actions, character poses, and initial scene durations totaling 30 seconds. A separate legacy normalizer accepts broader scene JSON. Neither path constitutes a complete adapter from the age-adherence format.
 
-**Science lesson.** The topic catalog builds its own scene data for diagram-based teaching and feedback. Script-only export can operate without theme images. Video rendering requires those images, FFmpeg/FFprobe, and a selected narration backend.
+**Science lesson.** The topic catalog builds its own scene data for diagram-based teaching and feedback. Script-only export can operate without theme images. Video rendering uses built-in drawings or optional PNG overrides, FFmpeg/FFprobe, and a selected narration backend.
 
 ## Confirmed interface gaps
 
@@ -64,7 +64,7 @@ The age-adherence format uses singular `visual`. The themed math legacy importer
 
 Character Studio's reviewed lesson specification is independent of both team math formats. Reusing its approved PNG in a team renderer requires package validation, a frozen selected version, sizing and coordinate mapping, and a supported animation contract. It does not supply automatic limbs or theme-specific character poses.
 
-The themed math and science renderers expect the same four theme families. All 20 required PNGs are absent from the captured branches. The science source also retains its old implicit sibling path; the collected layout requires an explicit asset-directory argument. See [integration status](INTEGRATION_STATUS.md) and [setup](SETUP.md).
+The themed math and science renderers retain four theme families. New code-drawn defaults make the 20 original PNGs optional; explicit custom packs remain validated. Science now resolves the optional sibling art folder from its source location. This artwork fallback does not add a reader or personalized-character adapter. See [integration status](INTEGRATION_STATUS.md) and [setup](SETUP.md).
 
 ## Execution and evidence
 

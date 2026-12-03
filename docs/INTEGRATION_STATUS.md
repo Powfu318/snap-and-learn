@@ -8,8 +8,8 @@ This main-branch submission brings the team's source and demonstrations into an 
 | --- | --- | --- | --- |
 | Shengbo Qian | [`age-adherence/`](../age-adherence/README.md) | Photo/explanation checks, age-adaptive prompting, storyboard contract, saved examples, and evaluation results. | Produces its own storyboard response. No complete adapter into the collected character or video modules. Cloud deployment and live model calls were not freshly verified for this consolidation. |
 | Ryan Zhang | [`character-studio/`](../character-studio/README.md) | Editable characters, drawing/import, browser-local Qwen and Swin workflows, local diffusion source, portable packages, recorded demos, and prior verification report. | Character selection connects to Ryan's own bounded browser lesson engine. Shengbo's response and the separate team renderers are not connected automatically. |
-| Kassym | [`math-video-manim/`](../math-video-manim/README.md) | Lesson JSON validation, ManimGL 2D/3D source, API/CLI, tests, and sample videos. | Accepts its own `LessonSpec`; no shared team storyboard or Character Studio importer is established. Included videos are recorded evidence, not a new full rendering run. |
-| Yicong | [`math-video/`](../math-video/README.md), [`science-video/`](../science-video/README.md) | Native arithmetic plans, legacy storyboard importer, themed rendering source, and a 31-topic science catalog. Math source is organized as `math-video/math_video/`. | All 20 theme PNGs are missing. Science needs an explicit asset path in this layout. The age-adherence visual schema is not handled by the legacy math importer. |
+| Kassym | [`math-video-manim/`](../math-video-manim/README.md) | Lesson JSON validation, ManimGL 2D/3D source, API/CLI, tests, and sample videos. | Accepts its own `LessonSpec`; no shared team storyboard or Character Studio importer is established. A fresh narrated render and 207 fast tests now pass; team handoff is still separate. See [verification](../math-video-manim/VERIFICATION.md). |
+| Yicong | [`math-video/`](../math-video/README.md), [`science-video/`](../science-video/README.md) | Native arithmetic plans, legacy storyboard importer, themed rendering source, and a 31-topic science catalog. Math source is organized as `math-video/math_video/`. | Built-in drawings now make original image packs optional; fresh math/science renders pass without PNGs. The age-adherence visual schema is not handled by the legacy math importer. |
 
 ## Confirmed storyboard mismatch
 
@@ -29,21 +29,11 @@ The outer service response also needs deliberate extraction and error handling. 
 
 The saved native [`toby_dimes.json`](../math-video/examples/toby_dimes.json) exercises Yicong's own plan format. It is distinct from Shengbo's [hand-checked](../age-adherence/examples/toby_storyboard.json) and [live-recorded](../age-adherence/examples/toby_live_storyboard.json) Toby storyboards. A shared character name does not establish schema compatibility or identical lesson content.
 
-## Missing theme artwork and path boundary
+## Built-in artwork and optional image packs
 
-The captured branches contain none of these 20 required PNGs:
+The original 20 theme images were not recovered. Default math and science renders now generate new deterministic background and mascot drawings from code. Original PNGs remain optional overrides; explicit packs retain strict validation. Both fresh 30-second examples rendered with zero external theme files. Teaching, storyboard, narration and encoding logic are unchanged. [Tests and source hashes](ASSET_FREE_THEMES.md).
 
-```text
-math-video/assets/math_video/
-  dino_space/      background.png idle.png thinking.png pointing.png celebrating.png
-  rabbit_forest/   background.png idle.png thinking.png pointing.png celebrating.png
-  dog_stadium/     background.png idle.png thinking.png pointing.png celebrating.png
-  fox_ocean/       background.png idle.png thinking.png pointing.png celebrating.png
-```
-
-Full themed math/science video rendering requires the original artwork or an explicitly supplied compatible asset set. No replacement images were invented during collection. Science topic listing and script-only export do not need the artwork.
-
-Science retains the original implicit default `../snap-and-learn-math-video/assets/math_video`. From `science-video/`, use `--asset-dir ../math-video/assets/math_video` after supplying the assets, or use its `--assets-zip` input. The explicit path resolves the collected layout; it does not resolve the missing files. See [setup](SETUP.md) and [science team status](../science-video/TEAM_STATUS.md).
+Science's default optional art directory is resolved to the sibling `math-video/assets/math_video/` from its source location. No manual asset path is needed for the default built-in render. [Setup](SETUP.md).
 
 ## Character and timing adapters still required
 

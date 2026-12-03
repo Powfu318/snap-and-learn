@@ -3,7 +3,8 @@ import subprocess
 from pathlib import Path
 from functools import lru_cache
 from PIL import Image, ImageDraw, ImageFont
-from .assets import ASSETS, THEMES, POSES
+from .assets import ASSETS, THEMES, POSES, load_image
+from .builtin_art import draw_background, draw_mascot
 def run(command):
     result = subprocess.run([str(x) for x in command], capture_output=True, text=True)
     if result.returncode:
@@ -46,16 +47,18 @@ class Renderer:
     def __init__(self,background,character,width=1280,height=720,language='en'):
         self.width,self.height,self.s=width,height,width/960
         self.cfg=THEMES[background]
-        with Image.open(ASSETS/background/'background.png') as im:
-            im=im.convert('RGBA');ratio=max(width/im.width,height/im.height)
-            im=im.resize((math.ceil(im.width*ratio),math.ceil(im.height*ratio)),Image.Resampling.LANCZOS)
-            x,y=(im.width-width)//2,(im.height-height)//2
-            self.bg=im.crop((x,y,x+width,y+height))
+        background_path=Path(ASSETS)/background/'background.png'
+        im=load_image(background_path) if background_path.is_file() else draw_background(background,width,height)
+        ratio=max(width/im.width,height/im.height)
+        im=im.resize((math.ceil(im.width*ratio),math.ceil(im.height*ratio)),Image.Resampling.LANCZOS)
+        x,y=(im.width-width)//2,(im.height-height)//2
+        self.bg=im.crop((x,y,x+width,y+height))
         images={}
         for pose in POSES:
-            with Image.open(ASSETS/character/(pose+'.png')) as im:
-                im=im.convert('RGBA');bbox=im.getchannel('A').getbbox()
-                images[pose]=im.crop(bbox) if bbox else im.copy()
+            pose_path=Path(ASSETS)/character/(pose+'.png')
+            im=load_image(pose_path) if pose_path.is_file() else draw_mascot(character,pose)
+            bbox=im.getchannel('A').getbbox()
+            images[pose]=im.crop(bbox) if bbox else im.copy()
         factor=min(287*self.s/max(im.width for im in images.values()),335*self.s/max(im.height for im in images.values()))
         self.poses={p:im.resize((max(1,round(im.width*factor)),max(1,round(im.height*factor))),Image.Resampling.LANCZOS) for p,im in images.items()}
 
