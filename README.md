@@ -8,14 +8,22 @@ When a child gets stuck on a worksheet, a caregiver may need a clearer way to ex
 
 [Watch the demos](demos/README.md) · [Two-minute written walkthrough](docs/TWO_MINUTE_WALKTHROUGH.md) · [Set up a component](docs/SETUP.md) · [Technical architecture](docs/ARCHITECTURE.md)
 
+## Why we chose this problem
+
+We want to make early practice more understandable and give children a role in shaping the explanation. National results provide context: **24% of U.S. fourth-graders scored below NAEP Basic in mathematics in 2024**. [Official NAEP results](https://www.nationsreportcard.gov/reports/mathematics/2024/g4_8/).
+
+These are grade-four results, not a K–2 estimate or evidence of our product’s impact. They motivate our interest in earlier support; our solution focuses on checked explanations, a child’s chosen character, and visible actions that illustrate the idea.
+
 ## The four parts
 
-| Part | The question we address | What we built | Contributors |
+| Part | The question we address | What distinguishes the implementation | Contributors |
 | --- | --- | --- | --- |
-| **1. Understand the worksheet** | What is the page asking, and what level of explanation fits? | Photo intake, grade inference, checked explanations and structured storyboards. | Shengbo Qian |
-| **2. Create a learning buddy** | Who would the child like to learn with? | Editable character parts, drawing tools, local AI description and drawing makeover, and character-led lessons. | Ryan Zhang |
-| **3. Make math visible** | How can children see what a calculation means? | Two approaches to narrated math animation: programmatic 2D/3D scenes and themed teaching/feedback videos. | Kassymzhan Assimov and Yicong Li |
-| **4. Explore science through stories** | How can a concept become something children can observe and discuss? | A 31-topic K–2 catalog with animated examples, questions and feedback. | Yicong Li |
+| **1. Understand the worksheet** | What is the page asking, and what level of explanation fits? | Photo intake and grade inference connect to explanation checks, clarification decisions and structured storyboards with validation findings. | Shengbo Qian |
+| **2. Create a learning buddy** | Who would the child like to learn with? | Build, draw or describe a buddy; keep the original and choose the final version. The selected character carries, shares and counts objects in Studio’s own lessons. | Ryan Zhang |
+| **3. Make math visible** | How can children see what a calculation means? | Two complementary approaches: validated 2D/3D lesson specifications with timed narration, and themed lessons with explicit feedback modes for supported inputs. | Kassymzhan Assimov and Yicong Li |
+| **4. Explore science through stories** | How can a concept become something children can observe and discuss? | 31 topics indexed by science and engineering standard codes, with authored diagrams, teaching/feedback branches and inspectable scripts and storyboards. | Yicong Li |
+
+These are **implemented engineering differentiators**. Longer-term defensibility would need to be earned through broader tested coverage, reviewed content and a reliable shared experience. [Rationale, evidence and future defensibility](docs/PROJECT_RATIONALE.md).
 
 ## Part 1: Understand the worksheet
 
