@@ -1,0 +1,74 @@
+"""Load and validate the four existing Math Adventure themes."""
+
+import hashlib
+import io
+import shutil
+import tempfile
+import zipfile
+from pathlib import Path
+
+from PIL import Image
+
+
+THEMES = {'dino_space': {'label': 'Dinosaur · Space', 'en': 'energy units', 'color': '#2864bd', 'mission_en': 'Collect energy for our spaceship!', 'end_en': 'Energy collected. Ready for launch!'}, 'rabbit_forest': {'label': 'Rabbit · Forest', 'en': 'crystals', 'color': '#27845c', 'mission_en': 'Collect crystals to light the forest!', 'end_en': 'Crystals collected. The forest glows!'}, 'dog_stadium': {'label': 'Puppy · Stadium', 'en': 'training balls', 'color': '#2274b5', 'mission_en': 'Count the balls before our game!', 'end_en': 'Balls counted. Let the game begin!'}, 'fox_ocean': {'label': 'Fox · Ocean', 'en': 'pearls', 'color': '#087f9c', 'mission_en': 'Count pearls on our ocean quest!', 'end_en': 'Pearls counted. Quest complete!'}}
+
+
+POSES = ('idle', 'thinking', 'pointing', 'celebrating')
+
+
+def import_assets(uploaded, asset_root):
+    """Accept the complete ZIP or all four small ZIPs. Copy only known image assets."""
+    with tempfile.TemporaryDirectory(prefix='math-assets-') as folder:
+        return _import_assets(uploaded, Path(folder), asset_root)
+
+
+def _import_assets(uploaded, staging, asset_root):
+    count = 0
+    for filename, payload in uploaded.items():
+        if not filename.lower().endswith('.zip'):
+            continue
+        with zipfile.ZipFile(io.BytesIO(payload)) as archive:
+            for entry in archive.infolist():
+                parts = Path(entry.filename.replace('\\', '/')).parts
+                if '..' in parts or entry.filename.startswith('/'):
+                    raise ValueError('Unsafe ZIP path.')
+                if entry.is_dir() or len(parts) < 2:
+                    continue
+                theme, name = parts[-2:]
+                if theme not in THEMES or name not in ('background.png', *(p + '.png' for p in POSES)):
+                    continue
+                if entry.file_size > 50_000_000:
+                    raise ValueError('An image asset exceeds the size limit.')
+                data = archive.read(entry)
+                with Image.open(io.BytesIO(data)) as im:
+                    im.verify()
+                target = staging / theme / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(data)
+                count += 1
+    if not count:
+        raise ValueError('No assets found. Upload the complete asset ZIP or all four theme ZIPs.')
+    for source in staging.glob('*/*.png'):
+        target = asset_root / source.parent.name / source.name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+    return validate_assets(asset_root)
+
+
+def validate_assets(asset_root):
+    missing, warnings = [], []
+    for theme in THEMES:
+        for name in ('background', *POSES):
+            p = asset_root / theme / (name + '.png')
+            if not p.is_file():
+                missing.append(f'{theme}/{name}.png')
+        idle = asset_root / theme / 'idle.png'
+        if idle.exists():
+            digest = hashlib.sha256(idle.read_bytes()).digest()
+            for pose in POSES[1:]:
+                p = asset_root / theme / (pose + '.png')
+                if p.exists() and hashlib.sha256(p.read_bytes()).digest() == digest:
+                    warnings.append(f'{THEMES[theme]["label"]}: {pose} is identical to idle (placeholder asset).')
+    if missing:
+        raise ValueError('Please upload the missing theme assets:\n' + '\n'.join(missing))
+    return warnings
