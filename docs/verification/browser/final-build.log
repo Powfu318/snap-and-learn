@@ -1,0 +1,5 @@
+
+> my-lesson-buddy-site@1.0.0 build
+> node scripts/build.mjs
+
+Built browser AI and package libraries; verified 317 narration assets.

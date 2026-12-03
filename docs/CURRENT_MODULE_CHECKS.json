@@ -100,5 +100,11 @@
     }
   ],
   "overall_status": "passed",
-  "interpretation": "All executed checks met the stated bounded expectations. Science export verification passed after correcting the check to compare JSON-normalized data; the initial verifier failure is retained. The outer saved age-adherence response reports five expected issues when passed directly; its extracted video_storyboard passes. No render or complete module handoff was tested."
+  "interpretation": "All executed checks met the stated bounded expectations. Science export verification passed after correcting the check to compare JSON-normalized data; the initial verifier failure is retained. The outer saved age-adherence response reports five expected issues when passed directly; its extracted video_storyboard passes. No render or complete module handoff was tested.",
+  "report_context": "Earlier planner-only verification snapshot from 2026-12-02. Its recorded limits describe that run; the missing-artwork limitation was subsequently resolved by built-in artwork. See the follow-up evidence for later tests and fresh renders.",
+  "follow_up_evidence": {
+    "asset_free_themes": "verification/theme_art/asset-free-verification.json",
+    "manim_tests_and_render": "CURRENT_MANIM_CHECKS.json",
+    "current_summary": "SUBMISSION_CHECKS.md"
+  }
 }

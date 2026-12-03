@@ -1,0 +1,269 @@
+{
+  "checked_on": "2026-12-02",
+  "videos_checked": 12,
+  "scope": "All unique MP4s linked in demos/README.md; full decode and provenance/sidecar checks completed in independent review; metadata recorded here.",
+  "entries": [
+    {
+      "path": "character-studio/demo/Character_Drawing_AI_Demo_42s.mp4",
+      "duration_seconds": 42.0,
+      "bytes": 1751560,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "character-studio/demo/Character_Drawing_AI_Demo_42s_Silent.mp4",
+      "duration_seconds": 42.0,
+      "bytes": 978769,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "character-studio/demo/lesson-with-ai-buddy.mp4",
+      "duration_seconds": 46.539867,
+      "bytes": 7913860,
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "33510000/1392919"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "demos/videos/math_2d_3_plus_2.mp4",
+      "duration_seconds": 49.433333,
+      "bytes": 4460464,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "math-video-manim/output/add_3_2_3d_voiced.mp4",
+      "duration_seconds": 22.166667,
+      "bytes": 2321599,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "24000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "demos/verification/fresh_manim_3_plus_2.mp4",
+      "duration_seconds": 24.8,
+      "bytes": 915521,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "22050",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4",
+      "duration_seconds": 54.0,
+      "bytes": 6862275,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "math-video-manim/output/mia_apples_showtime-v2.mp4",
+      "duration_seconds": 24.733333,
+      "bytes": 2379465,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "math-video-manim/showtime-out/pizza-halves-20261102-183627/final.mp4",
+      "duration_seconds": 33.2,
+      "bytes": 3859500,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "demos/videos/science_texture_sorting.mp4",
+      "duration_seconds": 30.0,
+      "bytes": 1148933,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "demos/verification/fresh_themed_math.mp4",
+      "duration_seconds": 30.0,
+      "bytes": 245621,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    },
+    {
+      "path": "demos/verification/fresh_science_texture.mp4",
+      "duration_seconds": 30.0,
+      "bytes": 264691,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "full_decode": "Passed in independent final media review; FFmpeg returned zero with empty error output."
+    }
+  ],
+  "visual_review": "Sampled five newly added videos at 5/25/50/75/95 percent; animations only, with no presenter recordings in sampled frames. This is a sampled visual review, not every frame.",
+  "provenance_entries_checked": 6,
+  "provenance_status": "All six source hashes and byte counts match.",
+  "sidecars": "Frame images open; reported video/subtitle hashes match; both fresh theme videos are 30 seconds; their sidecars end at 30 seconds; fresh Manim SRT ends at 23.580 within a 24.8-second video.",
+  "silent_audio": "Both fresh themed video audio tracks decode to silent PCM in independent review."
+}

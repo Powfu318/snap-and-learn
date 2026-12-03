@@ -1,0 +1,45 @@
+{
+  "checked_on": "2026-12-02",
+  "scope": "Clean browser dependency install, build and tests after compatible tar patch. No model inference or paid APIs.",
+  "node": "v25.9.0",
+  "npm": "11.12.1",
+  "clean_install": {
+    "command": "npm ci --no-fund --no-audit",
+    "exit_code": 0,
+    "packages_installed": 60
+  },
+  "patch": {
+    "package": "tar",
+    "before": "7.5.22",
+    "after": "7.5.24",
+    "change": "Only package-lock.json tar version, tarball URL and integrity changed; package.json and runtime source unchanged.",
+    "remaining_advisories": "Known advisories requiring tar 8.0.2+ remain outside the pinned onnxruntime-node tar ^7.0.1 range. This is not a clean dependency audit.",
+    "audit_report": "docs/verification/browser/final-dependency-audit.json"
+  },
+  "runs": [
+    {
+      "name": "build",
+      "command": "npm run build",
+      "exit_code": 0,
+      "elapsed_seconds": 0.283,
+      "narration_assets_verified": 317,
+      "log": "docs/verification/browser/final-build.log"
+    },
+    {
+      "name": "tests",
+      "command": "npm test",
+      "exit_code": 0,
+      "elapsed_seconds": 1.09,
+      "counts": {
+        "tests": 165,
+        "pass": 165,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "log": "docs/verification/browser/final-tests.log"
+    }
+  ],
+  "reporting_note": "The initial report collector expected TAP summary prefixes while Node emitted spec-style prefixes. The collector was corrected and this passing suite rerun."
+}

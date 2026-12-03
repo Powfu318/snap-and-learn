@@ -29892,10 +29892,10 @@
         },
         {
           "source": "character-studio/web_site/package-lock.json",
-          "destination": "character-studio/web_site/package-lock.json",
+          "destination": "docs/source-snapshots/character-studio/character-studio/web_site/package-lock.json",
           "mode": "100644",
           "blob": "baa6162766b8d5cb22fc6d49b22b075b08debfbf",
-          "preservation": "original_path"
+          "preservation": "historical_variant_archive"
         },
         {
           "source": "character-studio/web_site/package.json",
@@ -65300,6 +65300,7 @@
     }
   ],
   "historical_variant_archives": [
+    "docs/source-snapshots/character-studio/character-studio/web_site/package-lock.json",
     "docs/source-snapshots/math-video-generation/age-adherence/src/guardian_eval.py",
     "docs/source-snapshots/math-video-generation/assets.py",
     "docs/source-snapshots/math-video-generation/renderer.py",

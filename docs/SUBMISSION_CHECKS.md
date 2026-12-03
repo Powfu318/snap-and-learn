@@ -2,10 +2,12 @@
 
 Organization date: **2026-12-02**. These checks establish source preservation, corrected packaging, inspectable demos and limited offline behavior. They do not establish a running whole-team pipeline.
 
+[Final submission review](FINAL_REVIEW.md) records the later full demo check, anonymous page availability, browser dependency patch and fresh browser build/tests.
+
 | Check | Result | Scope |
 | --- | --- | --- |
 | Source snapshots | All 9,323 entries across five captured heads retain identical blobs and file modes, either active or archived. | Includes shared entries repeated across branches, mapped package paths, original READMEs, one older file variant and originals of the authorized artwork-layer adaptations. [Audit](CONTENT_PRESERVATION.json). |
-| Python syntax | 103 implementation files parsed without syntax errors. | Photo source, characters/local lessons, Manim package, themed math and science. No runtime/model compatibility claim. |
+| Python syntax | 105 implementation files parsed without syntax errors. | Photo source, characters/local lessons, Manim package, themed math and science. No runtime/model compatibility claim. |
 | Themed math package | CLI help passes; Toby strict validation matches `plan_toby()`. | Confirms corrected package placement and example path, without image assets or a render. |
 | Themed math modes | Nine plans pass checks for teaching, verification and correction, including carrying/borrowing/negative results. | These are planner checks, not claims about K–2 suitability or narrated image output. |
 | Science catalog | 31 topics list; 93 plans build across three response modes. | Structure/build behavior only; not expert content review. |
@@ -17,6 +19,7 @@ Organization date: **2026-12-02**. These checks establish source preservation, c
 | Fresh themed math/science renders | Both examples render for **30 seconds at 960 × 540 / 18 fps**. | 21 + 35 and texture sorting; built-in artwork, silent audio, full FFmpeg decode and sampled-frame review. [Examples and commands](ASSET_FREE_THEMES.md). |
 | Demo payloads | Source hashes retained; two supplemental original animations added, four existing Manim payloads match presentation videos. | [Provenance](../demos/provenance.json). Existing Character Studio source/provenance remains intact. |
 | Active team links | Team entry/setup/status/demo/preservation links checked against the collected tree. | Archived original documents retain their original relative links and wording. |
+| Final browser build and tests | Clean install/build and **165 browser tests passed** after the compatible `tar` lockfile patch; **317 narration assets** verified. | Runtime source unchanged. An upstream installation dependency warning remains documented; this is not a clean dependency audit. [Final review](FINAL_REVIEW.md). |
 
 [Detailed offline module checks](CURRENT_MODULE_CHECKS.json) include commands, verification code, outputs, the corrected tuple/list check, and the expected rejection of the response wrapper.
 

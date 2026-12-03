@@ -88,13 +88,13 @@ docs/               Setup, architecture, checks and source preservation
 ```
 
 ```sh
-git clone https://github.com/Powfu318/snap-and-learn.git
+git clone https://github.com/snap-and-learn-team/snap-and-learn.git
 cd snap-and-learn
 ```
 
 Each part has its own runtime and setup instructions. Start with [the setup index](docs/SETUP.md) or [the demo guide](demos/README.md); GitHub may require downloading an MP4 to play it.
 
-Technical readers can inspect [architecture](docs/ARCHITECTURE.md), [current collection checks](docs/SUBMISSION_CHECKS.md), and the lane-specific results. Recorded module results are distinct from whole-project evaluation.
+Technical readers can inspect [architecture](docs/ARCHITECTURE.md), [current collection checks](docs/SUBMISSION_CHECKS.md), the [final submission review](docs/FINAL_REVIEW.md), and the lane-specific results. Recorded module results are distinct from whole-project evaluation.
 
 Original contributor branches and histories remain. [Original overview documents](docs/source-readmes/) and a [file-by-file preservation audit](docs/CONTENT_PRESERVATION.md) retain the source contributions. Keep the lane-specific data/model terms and [Character Studio notices](character-studio/THIRD_PARTY_NOTICES.md); public source visibility does not relicense third-party material.
 
