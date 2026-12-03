@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-12-02",
+  "repo_source_revision": "84906e44ac85ca6bcf952180b837bec87728089b",
+  "presentation": {
+    "edition": "Current 16-slide Drive edition of Snap & Learn_Capstone_Presentation",
+    "slides": 16,
+    "inspection": "Read-only browser export and XML text/notes inspection; no deck or notes edits. Export was used for text/notes, not to certify media preservation.",
+    "export_sha256": "d700fa883e6f5e795647f238d367d92cbd6991105d797c9a33f109f7f90c375e",
+    "text_and_notes_sha256": "6afebbb1f86d67236fe53d096e95a63337e5c7c36421dd9c93f2118774ac97e6",
+    "local_earlier_copy_slides": 15,
+    "local_earlier_copy_sha256": "bf184ab573b07c60d120503ac8be118d2fd6006b82050b02fd36807afcde5ab0"
+  },
+  "supported_groups": {
+    "motivation": "Primary-source context with population and study limitations.",
+    "reader": "Recorded summaries and independently recounted retained CSV rows, with 87-case aggregate limitation.",
+    "character": "Creation/makeover/choice and participation in own browser engine.",
+    "math": "Verified core templates and preserved Showtime artifacts with separate runtime/voice/QA boundaries.",
+    "science": "Prepared lessons, categorical texture answer helper, response presets and 31 recorded teaching videos."
+  },
+  "remaining_boundaries": [
+    "Complete shared reader/character/team-renderer workflow is not verified.",
+    "Five Guardian case records exist only as a CSV comment; original headline remains a reported aggregate.",
+    "Approximate 15s timing is for returning a question; recorded median explanation is 29s.",
+    "External st_manim runtime installation is not identified; core tests do not verify fresh Showtime reproduction.",
+    "Research effect sizes do not measure this project\u2019s learning outcomes."
+  ],
+  "presentation_mutations_performed": 0
+}

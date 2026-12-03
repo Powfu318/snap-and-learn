@@ -54,6 +54,8 @@ flowchart TB
 
 **Manim lesson.** Kassymzhan’s `LessonSpec` contains topic, grade, difficulty, mathematical facts, and steps with a fixed action vocabulary. Validation precedes rendering. Its JSON format is different from Shengbo's storyboard and Ryan's internal browser lesson specification. 3D support covers a subset of the 2D topics. See [the module guide](../math-video-manim/README.md).
 
+**Showtime examples.** The math contribution also preserves Python scenes, narration, word-timestamp files and rendered story examples. Their external `st_manim` runtime is not included in the verified core installation. The core JSON path uses a fixed action vocabulary; Showtime scene Python has a separate execution boundary. Voice and QA evidence differ by path. See [Showtime evidence and requirements](../math-video-manim/SHOWTIME_EVIDENCE.md).
+
 **Themed math plan.** Yicong's native plan uses `schema_version: "1.0"`, arithmetic operands, scene objects/actions, character poses, and initial scene durations totaling 30 seconds. A separate legacy normalizer accepts broader scene JSON. Neither path constitutes a complete adapter from the age-adherence format.
 
 **Science lesson.** The topic catalog builds its own scene data for diagram-based teaching and feedback. Script-only export can operate without theme images. Video rendering uses built-in drawings or optional PNG overrides, FFmpeg/FFprobe, and a selected narration backend.

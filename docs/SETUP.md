@@ -64,6 +64,8 @@ python -m kidsmath render-spec lesson.json --silent --out output/review_addition
 
 The lockfile records a successful macOS Apple Silicon / Python 3.12.13 environment, including legacy setuptools compatibility. A narrated verification render and all 207 fast tests passed; the two slow pytest render tests were not run. Other platforms still need their own graphics/text prerequisites. See the module guide for `--style 3d`, topic restrictions, its API, and existing sample videos. The setup above does not connect it to the other modules.
 
+The commands above cover the core JSON renderer. The [preserved Showtime examples](../math-video-manim/SHOWTIME_EVIDENCE.md) include Kokoro-related word timings and videos, but their external `st_manim` runtime and installation source are not packaged here. Review those saved outputs directly; fresh reproduction requires the original contributor’s Showtime setup.
+
 ## Themed math — Yicong
 
 See [`math-video/README.md`](../math-video/README.md). Its source package is `math-video/math_video/`; run commands from `math-video/`.

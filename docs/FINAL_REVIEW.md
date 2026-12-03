@@ -32,3 +32,9 @@ The patch resolves [one upstream advisory](https://github.com/isaacs/node-tar/se
 The next implementation phase is to connect the photo reader, selected character package and team renderers through shared adapters, then verify one complete journey through a common app. Cloud model calls, fresh local image-model inference and a classroom learning study were outside this final review. Existing saved AI outputs remain labelled as prior development evidence. The reader’s critic-output handling also needs hardening before stronger acceptance guarantees are appropriate; the [project rationale](PROJECT_RATIONALE.md) records the current limits and evidence behind each contribution.
 
 For judges, use the [two-minute written walkthrough](TWO_MINUTE_WALKTHROUGH.md) to present the four contributions, show the linked demonstrations, and close with the shared experience the team plans to build next.
+
+## Presentation support
+
+The current 16-slide Drive presentation was compared read-only with the repository. Its character, core math and science demonstrations have source or saved-output support. [The evidence map](PRESENTATION_ALIGNMENT.md) links the slide groups to that support and distinguishes the intended shared workflow, preserved Showtime extensions and current core verification. [Primary-source notes](PRESENTATION_SOURCES.md) define the motivation figures and study populations.
+
+The reader’s clean-page, clarification, refusal and grade-matching counts were independently recounted from retained CSV rows. The 87-input aggregate remains attributed to the contributor’s summary: 82 complete case rows are retained, with five further cases recorded only as a comment. [Retained-row audit](verification/presentation-reader-evidence.json). No presentation or original evaluation file was changed.

@@ -24,6 +24,10 @@ Organization date: **2026-12-02**. These checks establish source preservation, c
 
 [Detailed offline module checks](CURRENT_MODULE_CHECKS.json) include commands, verification code, outputs, the corrected tuple/list check, and the expected rejection of the response wrapper.
 
+## Presentation comparison
+
+The [slide evidence map](PRESENTATION_ALIGNMENT.md) follows the current 16-slide Drive edition. The comparison was read-only. [Recorded reader figures and retained-row recount](verification/presentation-reader-evidence.json) separate directly recounted subgroups from the contributor’s 87-input aggregate; [source notes](PRESENTATION_SOURCES.md) qualify national statistics and published learning studies. Showtime and science answer-mode boundaries are documented in the corresponding component guides.
+
 ## Previously recorded Character Studio checks
 
 The unchanged character subtree retains its [submission report](../character-studio/SUBMISSION_CHECK.json): 165 browser tests, a broader Python run with 264 passes and 6 optional skips, and a targeted cartoon run with 20 passes. These runs overlap and must not be added into a unique-test total. Cartoon checks cover two tests skipped in the broader environment; four optional neural-voice checks remain outside those runs. The report records a transitive Node dependency advisory.

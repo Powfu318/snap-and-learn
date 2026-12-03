@@ -10,6 +10,8 @@ The assessment took place in January–March 2024, with results released on Janu
 
 Our design response is to support explanation and guided early practice. We want children to follow what happens to the objects in a problem and choose a character they recognize as their own. Whether this improves engagement, caregiver experience or learning outcomes requires evaluation with families and teachers. National assessment results do not establish those benefits.
 
+The presentation uses additional national figures and published video-learning research. Their populations, definitions and limitations are recorded in [presentation source notes](PRESENTATION_SOURCES.md); the [slide evidence map](PRESENTATION_ALIGNMENT.md) connects those claims to the implementation.
+
 ## What makes each contribution distinctive
 
 ### 1. Worksheet understanding — Shengbo Qian

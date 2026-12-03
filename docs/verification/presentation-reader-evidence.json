@@ -1,0 +1,97 @@
+{
+  "checked_on": "2026-12-02",
+  "source_revision": "84906e44ac85ca6bcf952180b837bec87728089b",
+  "method": "Read tracked CSV and summary blobs without changing originals or contacting models. Recount retained rows; keep historical summary claims separate.",
+  "guardian": {
+    "csv": "age-adherence/results_v2/guardian/items.csv",
+    "csv_blob": "03b9b5062bf3fbc6f8d00011efb3108e5c1ac871",
+    "parsed_records_including_comment": 83,
+    "valid_case_rows": 82,
+    "category_counts": {
+      "clean": 28,
+      "real": 25,
+      "covered": 10,
+      "cut": 10,
+      "not_learning": 3,
+      "subjects": 6
+    },
+    "status_counts": {
+      "explain": 59,
+      "ask": 20,
+      "refuse": 3
+    },
+    "explanations_with_mistake_flag": 1,
+    "clean_inputs": 28,
+    "clean_explanations": 27,
+    "clean_clarifications": 1,
+    "clean_explanations_with_mistake_flag": 0,
+    "clean_grade_matches": 28,
+    "covered_inputs": 10,
+    "covered_asked": 10,
+    "non_school_inputs": 3,
+    "non_school_refused": 3,
+    "noncase_rows": [
+      "# real_normal e01, e03, e05, e12, e14: explain, no mistake (rows scrolled off the Cloud Shell screen; counted in summary.md)"
+    ],
+    "recorded_summary": {
+      "path": "age-adherence/results_v2/guardian/summary.md",
+      "blob": "c74318788dd9def8c4b644b825e9d08b5b47698d",
+      "inputs": 87,
+      "explain": 64,
+      "ask": 20,
+      "refuse": 3,
+      "minor_mistakes": 1,
+      "median_explanation_seconds": 29,
+      "question_seconds_approx": 15
+    },
+    "missing_case_records": [
+      "real_normal_e01",
+      "real_normal_e03",
+      "real_normal_e05",
+      "real_normal_e12",
+      "real_normal_e14"
+    ],
+    "limit": "The CSV comment asserts five additional explain/no-mistake cases, but complete per-case records are not retained. The 87-input headline is the contributor-recorded aggregate, not a fully independently recounted 87-case result. Original full per-case JSON was retained in the original Cloud Shell environment according to the summary."
+  },
+  "ela": {
+    "csv": "age-adherence/results_v2/guardian_ela/items.csv",
+    "csv_blob": "d00019b942e4c11ef03626b38c3e43af8d12c3ae",
+    "retained_rows": 18,
+    "grade_matches": 15,
+    "grade_mismatches": [
+      {
+        "id": "ela_ckla_g1u1_p113",
+        "grade_label": "1",
+        "grade_read": "K"
+      },
+      {
+        "id": "ela_ckla_g1u1_p179",
+        "grade_label": "1",
+        "grade_read": "K"
+      },
+      {
+        "id": "ela_ckla_g2u2_p123",
+        "grade_label": "2",
+        "grade_read": "1"
+      }
+    ],
+    "status_counts": {
+      "explain": 17,
+      "ask": 1
+    }
+  },
+  "baseline": {
+    "path": "age-adherence/results_v2/gemini_vs_claude/summary.md",
+    "blob": "ff6292a67f66528ff998f7cceabfb0f108948b5d",
+    "recorded_gemini_mistakes": 3,
+    "pages": 28,
+    "scope": "Historical reported model-judged baseline; no new model evaluation."
+  },
+  "interpretation": [
+    "0/27 counts generated clean-page explanations, while 28/28 grade matching counts all clean input pages.",
+    "The baseline 3/28 and guardian 0/27 denominators differ because the guardian asks on one page.",
+    "Reader/writer/critic and blind judge use the same recorded model family in separate calls; three judge runs and majority vote do not establish independent human ground truth.",
+    "Covered and cut cases are simulated; these are development checks, not a child-learning study.",
+    "About 15 seconds refers to returning a question. The saved median explanation time is 29 seconds; neither is a general service guarantee."
+  ]
+}

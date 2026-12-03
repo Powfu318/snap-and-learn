@@ -6,13 +6,13 @@ UChicago MS in Applied Data Science capstone · Shengbo Qian, Ryan Zhang, Kassym
 
 When a child gets stuck on a worksheet, a caregiver may need a clearer way to explain the idea. Snap & Learn explores four complementary contributions to K–2 learning: understanding the question, creating a learning buddy, making mathematics visible, and bringing science concepts to life.
 
-[Watch the demos](demos/README.md) · [Two-minute written walkthrough](docs/TWO_MINUTE_WALKTHROUGH.md) · [Set up a component](docs/SETUP.md) · [Technical architecture](docs/ARCHITECTURE.md)
+[Watch the demos](demos/README.md) · [Presentation evidence](docs/PRESENTATION_ALIGNMENT.md) · [Two-minute written walkthrough](docs/TWO_MINUTE_WALKTHROUGH.md) · [Set up a component](docs/SETUP.md) · [Technical architecture](docs/ARCHITECTURE.md)
 
 ## Why we chose this problem
 
 We want to make early practice more understandable and give children a role in shaping the explanation. National results provide context: **24% of U.S. fourth-graders scored below NAEP Basic in mathematics in 2024**. [Official NAEP results](https://www.nationsreportcard.gov/reports/mathematics/2024/g4_8/).
 
-These are grade-four results, not a K–2 estimate or evidence of our product’s impact. They motivate our interest in earlier support; our solution focuses on checked explanations, a child’s chosen character, and visible actions that illustrate the idea.
+These are grade-four results, not a K–2 estimate or evidence of our product’s impact. They motivate our interest in earlier support; our solution focuses on checked explanations, a child’s chosen character, and visible actions that illustrate the idea. [Source notes for the presentation’s additional figures and studies](docs/PRESENTATION_SOURCES.md).
 
 ## The four parts
 
@@ -64,6 +64,8 @@ Kassymzhan and Yicong make mathematics visible in two complementary ways. Each e
 | **Themed teaching and feedback** · Yicong | Short lessons with animal and background choices, plus different explanations for introducing an idea, confirming a correct answer or correcting a mistake. | [Themed math guide](math-video/README.md) · [Exact-count example storyboard](math-video/examples/toby_dimes.json) |
 
 A [narrated Manim verification example](demos/verification/fresh_manim_3_plus_2.mp4) and [207 passing fast-test results](math-video-manim/VERIFICATION.md) document the checked rendering environment.
+
+Kassymzhan’s contribution also preserves [Showtime scenes and Kokoro timing examples](math-video-manim/SHOWTIME_EVIDENCE.md), with scene code, narration, word timings and rendered videos. These examples use a separate external runtime; their setup and saved QA results are distinct from the verified core CLI.
 
 Additional recorded examples include [2D addition](demos/videos/math_2d_3_plus_2.mp4), [Mia's apples](math-video-manim/output/mia_apples_showtime-v2.mp4), and [pizza halves and fourths](math-video-manim/showtime-out/pizza-halves-20261102-183627/final.mp4).
 
