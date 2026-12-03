@@ -1,65 +1,100 @@
 # Snap & Learn
 
-**From a worksheet photo to a checked explanation, with a learning buddy a child can create.**
+**Helping children understand difficult ideas through checked explanations, personal characters, and visual stories.**
 
 UChicago MS in Applied Data Science capstone · Shengbo Qian, Ryan Zhang, Kassymzhan Assimov, and Yicong Li.
 
-Snap & Learn explores caregiver-supported K–2 practice: understand the page, check the explanation, and make its ideas visible through short lessons and personalized characters.
+Our project explores a familiar moment in K–2 learning: a child has a worksheet but needs a clearer, more inviting way to understand it. We approach that challenge through four complementary product areas—understanding the question, creating a learning buddy, making mathematics visible, and bringing science concepts to life.
 
-**This main branch collects the team's independently developed modules. The complete photo → checked storyboard → personalized character → math/science video pipeline is not yet connected or verified.** Each module keeps its own setup and evidence.
+[Watch the demos](demos/README.md) · [Run a part](docs/SETUP.md) · [Technical architecture](docs/ARCHITECTURE.md)
 
-[Demo guide](demos/README.md) · [Integration status](docs/INTEGRATION_STATUS.md) · [Architecture](docs/ARCHITECTURE.md) · [Run a module](docs/SETUP.md) · [Source preservation](docs/CONTENT_PRESERVATION.md)
+## The four parts
 
-## Team contributions
-
-| Contributor | Module | Included work | Start here |
+| Part | The question we address | What we built | Contributors |
 | --- | --- | --- | --- |
-| **Shengbo Qian** · `Powfu318` | [Photo understanding and checked storyboards](age-adherence/) | Photo intake/quality, grade inference, age-adaptive explanations, math/readability checks, storyboard validation, service, experiments and results. | [Original guide](age-adherence/README.md) · [Saved live storyboard](age-adherence/examples/toby_live_storyboard.json) |
-| **Ryan Zhang** · `zryan0201` | [Character Studio](character-studio/) | Builder/drawing, local text-to-parts AI, detail restoration, sketch-to-cartoon generation, portable characters, and its own reviewed browser lesson engine. | [Feature guide](character-studio/README.md) · [42-second demo](character-studio/demo/Character_Drawing_AI_Demo_42s.mp4) · [Public browser studio](https://my-lesson-buddy-studio.leftcloak4.chatgpt.site) |
-| **Kassymzhan Assimov** · `kasimjan` | [Manim math](math-video-manim/) | Validated JSON lesson specs, 2D/3D animation, narration/subtitles, API/CLI, tests and rendered examples. | [Original guide](math-video-manim/README.md) · [3D example](math-video-manim/output/add_3_2_3d_voiced.mp4) · [Make ten](math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4) |
-| **Yicong Li** · `yicongli722` | [Themed math](math-video/) and [science](science-video/) | Teaching/verification/correction math, themed rendering, exact-count storyboard input and 31 K–2 science topics. Theme artwork must still be supplied. | [Math guide](math-video/README.md) · [Science setup/status](science-video/TEAM_STATUS.md) · [Science demo](demos/videos/science_texture_sorting.mp4) |
+| **1. Understand the worksheet** | What is the page asking, and what level of explanation fits? | Photo intake, grade inference, checked explanations and structured storyboards. | Shengbo Qian |
+| **2. Create a learning buddy** | Who would the child like to learn with? | Editable character parts, drawing tools, local AI description and drawing makeover, and character-led lessons. | Ryan Zhang |
+| **3. Make math visible** | How can children see what a calculation means? | Two approaches to narrated math animation: programmatic 2D/3D scenes and themed teaching/feedback videos. | Kassymzhan Assimov and Yicong Li |
+| **4. Explore science through stories** | How can a concept become something children can observe and discuss? | A 31-topic K–2 catalog with animated examples, questions and feedback. | Yicong Li |
 
-The two math engines are complementary prototypes: **Manim** provides programmatic 2D/3D scenes; **themed math** provides short teaching/feedback videos with animal/background choices. Both retain separate requirements and input formats.
+## Part 1: Understand the worksheet
 
-## Watch before installing
+**Shengbo Qian · `Powfu318`**
 
-| Demonstration | What it establishes |
-| --- | --- |
-| [Draw → AI makeover → select](character-studio/demo/Character_Drawing_AI_Demo_42s.mp4) · [silent version](character-studio/demo/Character_Drawing_AI_Demo_42s_Silent.mp4) | Recorded local character workflow; drawing/processing time condensed. It predates the later rough-sketch selector. |
-| [Latest rough-sketch comparison](character-studio/demo/latest-rough-sketch/before_after.png) | Actual saved drawing and accepted local-service proposal, with original, character package and evidence. |
-| [Lesson starring an AI buddy](character-studio/demo/lesson-with-ai-buddy.mp4) | Completed output in Ryan's engine; raster artwork moves intact. |
-| [Manim 3D addition](math-video-manim/output/add_3_2_3d_voiced.mp4) · [make ten](math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4) | Existing standalone math-renderer outputs. |
-| [Science texture sorting](demos/videos/science_texture_sorting.mp4) | Original 30-second science presentation animation; automatic topic recognition is not shown. |
-| [Photo → checked storyboard artifact](age-adherence/examples/toby_live_storyboard.json) | Saved service output. The school Cloud Run service requires sign-in and was not rechecked during this collection. |
+This part starts with a photograph of the learning material. It checks photo quality, infers the grade level, develops an age-appropriate explanation, and checks its mathematical and reading-level content. Its intake policy can ask a caregiver for clarification, request a clearer photo, or decline unsuitable material. A structured storyboard records the explanation's objects, equations and intended actions.
 
-GitHub may require downloading an MP4 to play it. [Demo provenance and limits](demos/README.md). The public browser studio is Ryan's standalone prototype, with its own reader and teaching range; it is not a deployment of every teammate's backend.
+- **Code and experiments:** [`age-adherence/`](age-adherence/).
+- **Technical guide:** [Photo, explanation and storyboard service](age-adherence/README.md).
+- **Example:** [Saved live response](age-adherence/examples/toby_live_response.json) and [checked storyboard](age-adherence/examples/toby_live_storyboard.json).
 
-## What is connected today
+The example is a saved service artifact. The school Cloud Run service uses separate sign-in; the repository includes its source and recorded research results.
 
-- Shengbo's lane has its own photo intake, explanation checking and storyboard service, with saved experiments.
-- Ryan's lane connects character creation, reviewed questions, narrated actions and video export inside its browser engine. Full diffusion requires a separately started local service.
-- Each video lane connects its own lesson planning/validation and rendering using that engine's schemas, timing and assets.
+## Part 2: Create a learning buddy
 
-**Still outstanding:** reader-to-renderer adapters; personalized characters inside the Manim/themed/science engines; shared action/coordinate/narration contracts; a common app/job service; and a whole-team test using the same photo, approved character and final video. The original themed math/science artwork is absent from the source branches.
+**Ryan Zhang · `zryan0201`**
 
-The reader's `visual` field is not the themed renderer's `visuals`/`objects` contract. A legacy parse can drop visual instructions, so successful parsing is not evidence of a working visual handoff. [Detailed status and acceptance checks](docs/INTEGRATION_STATUS.md).
+Children can build a character from editable parts, draw or import their own artwork, or describe an idea to a local language model. Optional AI tools refine details or develop a rough drawing into a cartoon proposal. The original remains available, and the child chooses the version to keep.
 
-## Run and review
+Inside the included browser lesson engine, that chosen buddy carries, shares, counts and explores objects during a reviewed explanation. Parts characters use authored joints; drawings and AI cartoons move as whole artwork.
+
+- **Code and setup:** [`character-studio/`](character-studio/README.md).
+- **Try it:** [Public browser studio](https://my-lesson-buddy-studio.leftcloak4.chatgpt.site). The larger diffusion makeover runs in the separately started local studio.
+- **Watch:** [42-second drawing and AI demo](character-studio/demo/Character_Drawing_AI_Demo_42s.mp4), [silent version](character-studio/demo/Character_Drawing_AI_Demo_42s_Silent.mp4), and [a completed lesson with an AI buddy](character-studio/demo/lesson-with-ai-buddy.mp4).
+- **Latest update:** [Rough-sketch before/after](character-studio/demo/latest-rough-sketch/before_after.png), with [original, character package and service evidence](character-studio/demo/latest-rough-sketch/).
+
+The recorded workflow condenses drawing and processing time and predates the later rough-sketch selector. [Demo details](character-studio/demo/README.md).
+
+## Part 3: Make math visible
+
+**Kassymzhan Assimov · `kasimjan` · Yicong Li · `yicongli722`**
+
+This part turns quantities, operations and explanations into visible actions. We retain two complementary engines, each with its own strengths and input format:
+
+| Approach | Contribution | Code and examples |
+| --- | --- | --- |
+| **Programmatic 2D/3D lessons** · Kassymzhan | Validated JSON lesson specifications, Manim scenes, narrated counting/actions, subtitle timing, API/CLI and tests. | [Manim guide](math-video-manim/README.md) · [3D addition](math-video-manim/output/add_3_2_3d_voiced.mp4) · [Make ten: 7 + 5](math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4) |
+| **Themed teaching and feedback** · Yicong | Short lessons with animal/background choices and different explanations for teaching, correct answers and corrections. | [Themed math guide](math-video/README.md) · [Exact-count example storyboard](math-video/examples/toby_dimes.json) |
+
+Additional recorded examples include [2D addition](demos/videos/math_2d_3_plus_2.mp4), [Mia's apples](math-video-manim/output/mia_apples_showtime-v2.mp4), and [pizza halves and fourths](math-video-manim/showtime-out/pizza-halves-20261102-183627/final.mp4).
+
+The themed renderer requires the original background/pose artwork, which must be supplied separately. Its guide identifies the expected asset folder and setup.
+
+## Part 4: Explore science through stories
+
+**Yicong Li · `yicongli722`**
+
+The science component expands visual explanation beyond arithmetic. Its catalog covers 31 topics across kindergarten, Grades 1–2 and shared engineering activities. Authored diagrams, animated examples, questions and response-specific feedback give children ways to inspect and discuss a concept.
+
+The texture-sorting example, for instance, presents rough and smooth samples with moving sorting cards. The catalog selects lessons explicitly; automatic worksheet-topic selection is a future development step.
+
+- **Code and catalog:** [`science-video/`](science-video/).
+- **Setup:** [Current folder and artwork instructions](science-video/TEAM_STATUS.md) and [original module guide](science-video/README.md).
+- **Watch:** [Original 30-second texture-sorting animation](demos/videos/science_texture_sorting.mp4).
+
+Science rendering uses the same separately supplied themed artwork. Script-only catalog exports can be inspected without those images or a video render.
+
+## Explore the repository
+
+```text
+age-adherence/       Worksheet understanding and checked storyboards
+character-studio/   Personalized characters and their browser lesson experience
+math-video-manim/   Programmatic 2D/3D math animation
+math-video/         Themed math teaching and feedback
+science-video/      K–2 science lessons
+demos/              Team video guide and original demonstration assets
+docs/               Setup, architecture, checks and source preservation
+```
 
 ```sh
 git clone https://github.com/Powfu318/snap-and-learn.git
 cd snap-and-learn
 ```
 
-Choose one module from [the setup index](docs/SETUP.md). There is no universal installer or verified whole-team launch command yet. Keep environments separate; cloud access and local model downloads are explicit setup steps.
+Each part has its own runtime and setup instructions. Start with [the setup index](docs/SETUP.md) or [the demo guide](demos/README.md); GitHub may require downloading an MP4 to play it.
 
-Original contributor branches and commit histories remain. [Source overview documents](docs/source-readmes/) are archived verbatim. A [blob-by-blob audit](docs/CONTENT_PRESERVATION.json) maps source files to their final locations. The themed math files were relocated into a valid package without editing their Python source bytes. No source branch is deleted or force-pushed.
+Technical readers can inspect [architecture](docs/ARCHITECTURE.md), [current collection checks](docs/SUBMISSION_CHECKS.md), and the lane-specific results. Recorded module results are distinct from whole-project evaluation.
 
-## Evidence and boundaries
-
-Module results are not a new whole-team evaluation. [Current collection checks](docs/SUBMISSION_CHECKS.md) distinguish checks run now, prior records, and prerequisites still missing.
-
-This is a supervised capstone prototype. Adult review, content screening, visual fidelity, compatibility and learning outcomes need further evaluation. Retain lane-specific data/model/license notices: [reader data terms](docs/source-readmes/main.README.md#data-license), [Character Studio notices](character-studio/THIRD_PARTY_NOTICES.md), and the original documentation. Source publication does not relicense third-party data or model weights.
+Original contributor branches and histories remain. [Original overview documents](docs/source-readmes/) and a [file-by-file preservation audit](docs/CONTENT_PRESERVATION.md) retain the source contributions. Keep the lane-specific data/model terms and [Character Studio notices](character-studio/THIRD_PARTY_NOTICES.md); public source visibility does not relicense third-party material.
 
 ## Future direction
 
