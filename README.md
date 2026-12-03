@@ -60,3 +60,11 @@ Original contributor branches and commit histories remain. [Source overview docu
 Module results are not a new whole-team evaluation. [Current collection checks](docs/SUBMISSION_CHECKS.md) distinguish checks run now, prior records, and prerequisites still missing.
 
 This is a supervised capstone prototype. Adult review, content screening, visual fidelity, compatibility and learning outcomes need further evaluation. Retain lane-specific data/model/license notices: [reader data terms](docs/source-readmes/main.README.md#data-license), [Character Studio notices](character-studio/THIRD_PARTY_NOTICES.md), and the original documentation. Source publication does not relicense third-party data or model weights.
+
+## Future direction
+
+This capstone brings together the building blocks for a more personal learning experience: understanding a worksheet, checking an explanation, letting children create their own learning buddy, and turning ideas into animated lessons. Full integration extends beyond the current capstone timeline, but the work establishes a concrete foundation for the next phase.
+
+The next phase would connect these modules through shared lesson and character contracts, first verify one complete photo-to-video journey, then expand supported topics and evaluate safety, usability, and learning outcomes with children, caregivers, and teachers. The integration work is an opportunity to turn the team's individual technical strengths into one coherent experience.
+
+Our long-term vision is for children to encounter difficult ideas through characters they create and stories they can recognize as their own—with a trusted grown-up involved throughout the learning journey.
