@@ -1,10 +1,10 @@
 # Recorded science lesson catalog
 
-Yicong's latest science contribution includes **31 recorded lesson videos**, each with a narration script and storyboard. The original archive is preserved byte-for-byte from the `science-video` branch at commit `ee664a9`.
+Yicong’s recorded science catalog includes **31 recorded lesson videos**, each with a narration script and storyboard. The original archive is preserved byte-for-byte from the `science-video` branch at commit `ee664a9`.
 
 [Download the complete archive](science_videos.zip) (25.9 MB). Extract it, open a topic folder, and play `science_lesson.mp4`. The matching `science_script.txt` and `science_storyboard.json` are beside it. Viewing these saved outputs needs no model, API key or renderer installation.
 
-All 31 videos are 30 seconds at 960 × 540 / 18 fps, with non-silent narration. [Archive verification](../docs/verification/science-archive-final-review.json) checks full decoding, CRC, scripts and storyboards; it is not a full science pedagogy review.
+Each topic includes one teaching-mode recording, with eSpeak listed as the narration backend in its storyboard. All 31 videos are 30 seconds at 960 × 540 / 18 fps. [Archive verification](../docs/verification/science-archive-final-review.json) confirms full decoding, archive integrity, sidecar consistency and non-silent audio. Speech intelligibility and science pedagogy were outside that review.
 
 The archive manifest supplies the titles below. These are recorded examples; they do not establish automatic worksheet-topic selection or a shared Character Studio pipeline.
 

@@ -1,15 +1,15 @@
-# Integration status
+# Shared workflow: contracts and next steps
 
-This main-branch submission brings the team's source and demonstrations into an organized repository. The five module folders remain independent implementations. A complete photo → checked storyboard → selected character → math/science video workflow has not been connected or verified across the team modules.
+The four contributions establish a foundation for a shared learning experience: photo → checked storyboard → selected character → math or science video. The current submission demonstrates each component independently. This document defines the contracts and verification needed to connect them; the complete shared workflow remains future work.
 
-## Contribution matrix
+## Current component capabilities
 
-| Owner | Folder | Included implementation and evidence | Integration status |
+| Owner | Folder | Implementation and evidence | Connection to the shared workflow |
 | --- | --- | --- | --- |
 | Shengbo Qian | [`age-adherence/`](../age-adherence/README.md) | Photo/explanation checks, age-adaptive prompting, storyboard contract, saved examples, and evaluation results. | Produces its own storyboard response. No complete adapter into the collected character or video modules. Cloud deployment and live model calls were not freshly verified for this consolidation. |
 | Ryan Zhang | [`character-studio/`](../character-studio/README.md) | Editable characters, drawing/import, browser-local Qwen and Swin workflows, local diffusion source, portable packages, recorded demos, and prior verification report. | Character selection connects to Ryan's own bounded browser lesson engine. Shengbo's response and the separate team renderers are not connected automatically. |
-| Kassym | [`math-video-manim/`](../math-video-manim/README.md) | Lesson JSON validation, ManimGL 2D/3D source, API/CLI, tests, and sample videos. | Accepts its own `LessonSpec`; no shared team storyboard or Character Studio importer is established. A fresh narrated render and 207 fast tests now pass; team handoff is still separate. See [verification](../math-video-manim/VERIFICATION.md). |
-| Yicong | [`math-video/`](../math-video/README.md), [`science-video/`](../science-video/README.md) | Native arithmetic plans, legacy storyboard importer, themed rendering source, and a 31-topic science catalog. Math source is organized as `math-video/math_video/`. | Built-in drawings now make original image packs optional; fresh math/science renders pass without PNGs. The age-adherence visual schema is not handled by the legacy math importer. |
+| Kassymzhan Assimov | [`math-video-manim/`](../math-video-manim/README.md) | Lesson JSON validation, ManimGL 2D/3D source, API/CLI, tests, and sample videos. | Accepts its own `LessonSpec`; no shared team storyboard or Character Studio importer is established. Verification records 207 passing fast tests and one narrated render; a shared handoff still requires an adapter. See [verification](../math-video-manim/VERIFICATION.md). |
+| Yicong Li | [`math-video/`](../math-video/README.md), [`science-video/`](../science-video/README.md) | Native arithmetic plans, a legacy storyboard importer, themed rendering and a [31-topic recorded science catalog](../science-video/VIDEO_CATALOG.md). | Built-in drawings make the original image packs optional; both math and science verification examples render without external PNGs. The age-adherence visual schema is not handled by the legacy math importer. |
 
 ## Confirmed storyboard mismatch
 
@@ -31,7 +31,7 @@ The saved native [`toby_dimes.json`](../math-video/examples/toby_dimes.json) exe
 
 ## Built-in artwork and optional image packs
 
-The original 20 theme images were not recovered. Default math and science renders now generate new deterministic background and mascot drawings from code. Original PNGs remain optional overrides; explicit packs retain strict validation. Both fresh 30-second examples rendered with zero external theme files. Teaching, storyboard, narration and encoding logic are unchanged. [Tests and source hashes](ASSET_FREE_THEMES.md).
+The original 20 theme images were not recovered. Default math and science renders now generate new deterministic background and mascot drawings from code. Original PNGs remain optional overrides; explicit packs retain strict validation. Both 30-second verification examples rendered with zero external theme files. Teaching, storyboard, narration and encoding logic are unchanged. [Tests and source hashes](ASSET_FREE_THEMES.md).
 
 Science's default optional art directory is resolved to the sibling `math-video/assets/math_video/` from its source location. No manual asset path is needed for the default built-in render. [Setup](SETUP.md).
 
@@ -43,12 +43,12 @@ Science's default optional art directory is resolved to the sibling `math-video/
 - Define a versioned handoff and a supported lesson subset; preserve arithmetic object identities and values through every mapped action.
 - Add an actual cross-module example with expected objects/actions, then verify the rendered result and rejected unsupported inputs.
 
-These are remaining integration tasks, not features claimed by this submission.
+These tasks define the next implementation phase and its acceptance criteria.
 
 ## What the evidence establishes
 
-Source inclusion, a recorded demo, an offline validation check, a new render, and a live cloud/model call are separate claims. [Submission checks](SUBMISSION_CHECKS.md) record the consolidation checks and their limits. Historical results remain attributed to their module and source snapshot.
+Evidence is reported by scope: preserved source, recorded demonstrations, offline validation, verified renders and live model calls are distinct forms of verification. [Submission checks](SUBMISSION_CHECKS.md) record the consolidation checks and their limits. Historical results remain attributed to their module and source snapshot.
 
 [The demo index](../demos/README.md) links the included recordings without treating them as an integrated team demo. Character Studio's 42-second workflow is condensed presentation footage; separate lesson playback is included. Its [verification report](../character-studio/SUBMISSION_CHECK.json) describes offline tests and previously recorded local inference evidence, not fresh model inference during packaging.
 
-There is no universal installation, shared authentication flow, common job queue, or verified complete pipeline in this collected submission. Use [the module-specific setup guide](SETUP.md) and each module's README for its own runtime.
+A shared deployment would also need a common installation path, authentication flow and job queue. Until that work is complete, use the [component setup guide](SETUP.md) and each module’s README for its own runtime.

@@ -1,10 +1,10 @@
 # Themed math videos — Yicong Li
 
-This module preserves `math-video-generation`. Its nine Python files now form a valid `math_video/` package, and Toby's original JSON is at `examples/toby_dimes.json`. Original source is preserved in the audit; the asset-loading layer now supports built-in artwork while lesson, answer, narration and timing logic remain unchanged. The [original README](../docs/source-readmes/math-video-generation.README.md) is retained verbatim.
+Yicong’s renderer creates short themed lessons with animal, background and voice choices. Toby’s coin example and addition or subtraction using two whole numbers from 0 to 99 support three modes: teaching with a blank student answer, confirmation of a correct answer, and correction of an incorrect answer.
 
 ## Included behavior
 
-The planner supports teaching, verification and correction for supported problems/answers, predefined examples and its own storyboard contract. Examples cover arithmetic, fractions, coins, number lines, geometry and an authored word problem. This is not arbitrary worksheet understanding or evidence that every example fits K–2.
+The planner accepts supported text problems, predefined examples and its own storyboard format. Examples cover arithmetic, fractions, coins, number lines, geometry and an authored word problem. This defines the module’s technical coverage; some examples extend beyond K–2, and arbitrary worksheet reading requires a separate component.
 
 ## Setup
 
@@ -27,10 +27,14 @@ python -m math_video --storyboard examples/toby_dimes.json --no-speech
 
 These built-in illustrations are new code-drawn fallback art, not recovered originals or AI-generated images. Valid optional PNGs under `assets/math_video/<theme>/` override the corresponding drawings. Supported themes are `dino_space`, `rabbit_forest`, `dog_stadium`, and `fox_ocean`, with `background.png` and the four poses `idle`, `thinking`, `pointing`, and `celebrating`. Explicit ZIP imports retain strict validation; corrupt supplied images are rejected.
 
-Default Edge TTS needs internet. `--voice espeak` needs a separate eSpeak installation. `--no-speech` provides a fully local silent render. [Fresh example](../demos/verification/fresh_themed_math.mp4) · [Artwork and unchanged-logic evidence](../docs/ASSET_FREE_THEMES.md) · [Setup index](../docs/SETUP.md).
+Default Edge TTS needs internet. `--voice espeak` needs a separate eSpeak installation. `--no-speech` provides a fully local silent render. [Verified example](../demos/verification/fresh_themed_math.mp4) · [Artwork and unchanged-logic evidence](../docs/ASSET_FREE_THEMES.md) · [Setup index](../docs/SETUP.md).
 
-## Handoff status
+## Connection to the shared workflow
 
-Toby's sample matches this module's exact-count contract. Photo-lane scenes use `visual`; the themed legacy importer reads `visuals` or `objects`. An adapter must preserve and validate all visual instructions. Direct handoff is **not integrated**; parsing can silently lose visual content.
+Toby’s sample matches this module’s exact-count contract. The photo reader uses `visual`; the legacy importer here reads `visuals` or `objects`. Direct transfer can silently lose visual content. An adapter must preserve and validate the objects, equations and intended actions before the components can work together.
 
-Character Studio buddies are not yet imported here. The existing animal themes and their poses are a separate representation. [Remaining architecture work](../docs/ARCHITECTURE.md) · [source preservation](../docs/CONTENT_PRESERVATION.json).
+Character Studio’s selected artwork also needs an import and animation adapter; the animal themes use a separate pose representation. [Technical contracts](../docs/ARCHITECTURE.md).
+
+## Source preservation
+
+The original nine Python files from `math-video-generation` are organized as the `math_video/` package, with Toby’s JSON at `examples/toby_dimes.json`. The artwork-loading layer supports built-in illustrations; lesson, answer, narration and timing logic remain unchanged. Exact original source versions are preserved in the [audit](../docs/CONTENT_PRESERVATION.json), and the [original README](../docs/source-readmes/math-video-generation.README.md) is retained verbatim.

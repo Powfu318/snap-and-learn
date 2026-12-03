@@ -1,6 +1,6 @@
 # Final submission review
 
-Reviewed **December 2, 2026**. The repository presents four complementary capstone components, with contributor ownership, runnable module guides, recorded examples and a future shared workflow. The checks below support that submission scope; they do not establish a fully connected product or learning-outcome results.
+Reviewed **December 2, 2026**. The repository presents four complementary capstone components, with clear contributor ownership, component setup guides, recorded examples and a defined next phase. The checks below support that submission scope; they do not establish a fully connected product or learning-outcome results.
 
 ## Source preservation and setup
 
@@ -14,12 +14,12 @@ Reviewed **December 2, 2026**. The repository presents four complementary capsto
 
 | Area | Final review result | Evidence |
 | --- | --- | --- |
-| Team demos | All **12 linked MP4s** fully decode; six provenance entries match their source hashes/byte counts. Durations, sidecars and linked frame images check out. Five newly added videos were visually sampled without presenter recordings appearing. | [Demo guide](../demos/README.md) · [media review](verification/final-media-review.json) |
+| Team demos | All **12 MP4s directly linked from the demo guide** fully decode; six provenance entries match their source hashes/byte counts. Durations, sidecars and linked frame images check out. Five videos added during consolidation were visually sampled, with no presenter recordings visible in the sampled frames. | [Demo guide](../demos/README.md) · [media review](verification/final-media-review.json) |
 | Latest science archive | The final branch check found and included Yicong’s newer contribution: **31 narrated 30-second videos**, 31 scripts and 31 storyboards. All videos fully decode; archive CRC, topic completeness and 155 scenes pass consistency checks. The archive is unchanged. | [Topic catalog](../science-video/VIDEO_CATALOG.md) · [archive verification](verification/science-archive-final-review.json) · [sampled frames](verification/science-archive-samples.png) |
 | Character Studio browser | After a clean dependency install, the build succeeds, verifies **317 narration assets**, and all **165 browser tests pass** with no skips. | [Build/test report](verification/browser/final-browser-checks.json) · [test log](verification/browser/final-tests.log) |
 | Character Studio Python | Earlier recorded evidence covers **266 distinct tests passing across two environments**, with four optional real neural-voice checks unverified. These Python tests were not rerun for a browser lockfile patch. | [Original submission report](../character-studio/SUBMISSION_CHECK.json) |
-| Manim | Earlier fresh verification records **207 fast tests passed**, with two slow render tests deselected, plus a separate **24.8-second narrated 1080p example**. Reported video/subtitle hashes match the current files. | [Verified environment and example](../math-video-manim/VERIFICATION.md) |
-| Themed math/science | **11 artwork regression tests** pass in the recorded verification; seven teaching, storyboard, audio and encoding source hashes remain unchanged. Both fresh examples render for **30 seconds** without external theme files. | [Artwork and render evidence](ASSET_FREE_THEMES.md) |
+| Manim | Recorded renderer verification shows **207 passing fast tests**, with two slow render tests deselected, plus a separate **24.8-second narrated 1080p example**. Reported video/subtitle hashes match the current files. | [Verified environment and example](../math-video-manim/VERIFICATION.md) |
+| Themed math/science | **11 artwork regression tests** pass in the recorded verification; seven teaching, storyboard, audio and encoding source hashes remain unchanged. Both verification examples render for **30 seconds** without external theme files. | [Artwork and render evidence](ASSET_FREE_THEMES.md) |
 
 ## Compatible dependency patch
 
@@ -29,6 +29,6 @@ The patch resolves [one upstream advisory](https://github.com/isaacs/node-tar/se
 
 ## What remains future work
 
-The photo reader, personalized character package and team renderers still need shared adapters and one validated journey through a common app. Cloud model calls, fresh local image-model inference and a classroom learning study were outside this final review. Existing saved AI outputs remain labelled as prior development evidence.
+The next implementation phase is to connect the photo reader, selected character package and team renderers through shared adapters, then verify one complete journey through a common app. Cloud model calls, fresh local image-model inference and a classroom learning study were outside this final review. Existing saved AI outputs remain labelled as prior development evidence.
 
 For judges, use the [two-minute written walkthrough](TWO_MINUTE_WALKTHROUGH.md) to present the four contributions, show the linked demonstrations, and close with the shared experience the team plans to build next.

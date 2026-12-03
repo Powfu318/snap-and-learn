@@ -1,8 +1,8 @@
-# Set up and review individual modules
+# Component setup guide
 
-The repository contains independent runtimes. There is no universal installer or root application launcher. Start with [the repository overview](../README.md), [integration status](INTEGRATION_STATUS.md), and [recorded demonstrations](../demos/README.md). Check [SUBMISSION_CHECKS.md](SUBMISSION_CHECKS.md) for commands actually verified during consolidation; the commands below are module setup instructions.
+Choose the component you want to run, then follow its setup instructions below. For an overview, start with the [four contributions](../README.md); to review saved outputs without installing a renderer, open the [demo guide](../demos/README.md). The [verification summary](SUBMISSION_CHECKS.md) records which checks were performed, and the [shared workflow plan](INTEGRATION_STATUS.md) explains the connections still to build.
 
-Each section starts from the repository root. Use a separate Python environment for each module; installing every requirements file into one environment is not a supported setup. Model weights and credentials are not included. Themed math/science now have built-in artwork; original PNG packs are optional.
+Each section starts from the repository root. Use a separate environment for each component and install only its requirements. Model weights and credentials are configured separately. Themed math and science include built-in artwork, with optional PNG packs for custom illustrations.
 
 ## Age-adherence — Shengbo Qian
 
@@ -48,9 +48,9 @@ uv pip install --python .venv-cartoon/bin/python -r requirements-cartoon.lock.tx
 
 This requires `uv`, the browser build above, and about 3.5 GB of explicitly downloaded model files. Open `http://127.0.0.1:8613/` on the computer running the service. Apple silicon is the recorded development path. Read [local cartoon setup and limitations](../character-studio/docs/LOCAL_CARTOON.md) and [the team handoff](../character-studio/TEAM_HANDOFF.md).
 
-## ManimGL math — Kassym
+## ManimGL math — Kassymzhan Assimov
 
-Use the [fresh verification and tested Mac environment](../math-video-manim/VERIFICATION.md), together with the [original module guide](../math-video-manim/README.md). This module pins ManimGL 1.7.2 (`manimlib`), which differs from Manim Community. Rendering needs its graphics/text dependencies and FFmpeg; narration uses macOS `say` when available, or the silent backend. The source README distinguishes the TeX requirements of its sample scene from the plain-text lesson scenes.
+Use the [verified Mac rendering environment](../math-video-manim/VERIFICATION.md), together with the [original module guide](../math-video-manim/README.md). This module pins ManimGL 1.7.2 (`manimlib`), which differs from Manim Community. Rendering needs its graphics/text dependencies and FFmpeg; narration uses macOS `say` when available, or the silent backend. The source README distinguishes the TeX requirements of its sample scene from the plain-text lesson scenes.
 
 ```sh
 cd math-video-manim
@@ -62,7 +62,7 @@ python -m kidsmath validate lesson.json
 python -m kidsmath render-spec lesson.json --silent --out output/review_addition.mp4
 ```
 
-The lockfile records a successful macOS Apple Silicon / Python 3.12.13 environment, including legacy setuptools compatibility. A fresh narrated render and all 207 fast tests passed; the two slow pytest render tests were not run. Other platforms still need their own graphics/text prerequisites. See the module guide for `--style 3d`, topic restrictions, its API, and existing sample videos. The setup above does not connect it to the other modules.
+The lockfile records a successful macOS Apple Silicon / Python 3.12.13 environment, including legacy setuptools compatibility. A narrated verification render and all 207 fast tests passed; the two slow pytest render tests were not run. Other platforms still need their own graphics/text prerequisites. See the module guide for `--style 3d`, topic restrictions, its API, and existing sample videos. The setup above does not connect it to the other modules.
 
 ## Themed math — Yicong
 
@@ -82,7 +82,7 @@ Video rendering needs FFmpeg/FFprobe; the four background/mascot themes are draw
 python -m math_video --storyboard examples/toby_dimes.json --no-speech --output output/toby_dimes.mp4
 ```
 
-`--no-speech` avoids online narration. Valid optional PNGs under `math-video/assets/math_video/` can replace built-in drawings; explicit ZIP imports stay strict. [Fallback verification](ASSET_FREE_THEMES.md). Shengbo's `visual` storyboard still requires an adapter; see [the contract mismatch](INTEGRATION_STATUS.md#confirmed-storyboard-mismatch).
+`--no-speech` avoids online narration. Within `math-video/`, optional PNGs belong under `assets/math_video/<theme>/` and can replace the built-in drawings; explicit ZIP imports stay strict. [Fallback verification](ASSET_FREE_THEMES.md). The photo reader’s `visual` storyboard requires an adapter; see [the contract mismatch](INTEGRATION_STATUS.md#confirmed-storyboard-mismatch).
 
 ## Science — Yicong
 
@@ -103,4 +103,4 @@ Listing topics and exporting scripts need no renderer. To create a fully local v
 python -m science_video --lesson 2-PS1-1 --voice silent
 ```
 
-Optional `--asset-dir` and `--assets-zip` packs are strictly validated. Without them, the source-relative sibling art folder is checked, and missing files use built-in drawings. Default Edge narration needs internet; `--voice espeak` uses an installed eSpeak. See [the fresh asset-free checks](ASSET_FREE_THEMES.md).
+Optional `--asset-dir` and `--assets-zip` packs are strictly validated. Without them, the source-relative sibling art folder is checked, and missing files use built-in drawings. Default Edge narration needs internet; `--voice espeak` uses an installed eSpeak. See [the artwork and render checks](ASSET_FREE_THEMES.md).
