@@ -1,0 +1,7 @@
+A child starts with a simple drawing: a teal robot with a purple body.
+
+In the local cartoon studio, we describe the features to keep and choose a style.
+
+The AI uses the sketch to create a more polished cartoon proposal. The original stays available, so the child can compare both versions and choose their favorite.
+
+The child stays in charge at every step. Then they save that buddy to use in a lesson.

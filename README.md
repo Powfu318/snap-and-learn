@@ -7,6 +7,7 @@ UChicago MS in Applied Data Science capstone. Snap & Learn turns what a child is
 | Folder | What it does | Owner |
 |---|---|---|
 | `age-adherence/` | Photo → kid-level explainer storyboard → scoring of age fit and accuracy against regular LLM calls | Shengbo Qian |
+| [`character-studio/`](character-studio/README.md) | Personalized character builder/drawing, local AI description and cartoon makeover, demos, and lesson-video integration | Ryan Zhang (`zryan0201`) |
 | _(add your lane)_ | e.g. video generation (Manim), parent summary, app | |
 
 Each lane keeps its own README, code and results in its folder.

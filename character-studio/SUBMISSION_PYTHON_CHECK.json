@@ -1,0 +1,66 @@
+{
+  "checked_on": "2026-12-02",
+  "scope": "Packaged character-studio snapshot; commands run from this directory using existing workspace environments.",
+  "network_policy": "No model downloads or live API calls; HF_HUB_OFFLINE=1 and TRANSFORMERS_OFFLINE=1.",
+  "runs": [
+    {
+      "environment": "workspace .venv (Python 3.13.9)",
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "status": "passed_with_optional_skips",
+      "tests_run": 270,
+      "tests_passed": 264,
+      "tests_skipped": 6,
+      "tests_with_errors": 0,
+      "error_events": 0,
+      "assertion_failures": 0,
+      "duration_seconds": 12.728,
+      "errors": [],
+      "skips": [
+        {
+          "test_class": "test_neural_audio.RealNeuralAudio",
+          "count": 4,
+          "reason": "Optional pinned local voice assets and requirements-speech.txt are needed."
+        },
+        {
+          "tests": [
+            "test_cartoon_makeover.CartoonCoreTests.test_missing_safety_results_fail_closed_and_release_the_worker",
+            "test_cartoon_makeover.CartoonCoreTests.test_safety_rejection_and_cancellation_never_return_an_image"
+          ],
+          "count": 2,
+          "reason": "Install requirements-cartoon.lock.txt for mocked diffusion runtime checks.",
+          "follow_up": "Both tests passed in the separate cartoon environment."
+        }
+      ]
+    },
+    {
+      "environment": "workspace .venv-cartoon (Python 3.12.14)",
+      "command": "python -m unittest tests.test_cartoon_makeover -v",
+      "exit_code": 0,
+      "status": "passed",
+      "tests_run": 20,
+      "tests_passed": 20,
+      "tests_skipped": 0,
+      "tests_with_errors": 0,
+      "error_events": 0,
+      "assertion_failures": 0,
+      "duration_seconds": 1.229
+    }
+  ],
+  "combined_coverage": {
+    "distinct_tests": 270,
+    "distinct_tests_passed_in_at_least_one_environment": 266,
+    "distinct_tests_skipped": 4,
+    "unresolved_test_failures": 0,
+    "limitation": "Cartoon runtime checks use the separate cartoon environment. Real neural voice inference was not verified."
+  },
+  "test_fixture_fix": "The initial full run reported four missing-torch error events across two mocked diffusion tests. Those two tests now explicitly skip when the optional torch dependency is absent, and both pass under the installed cartoon runtime. Only the dependency import and skip decorators changed in source and packaged test_cartoon_makeover.py.",
+  "portability_notes": [
+    "No developer-specific absolute paths found in Python source or tests. Module and fixture paths derive from the packaged project location.",
+    "Saved audio comparison and normalized benchmark provenance JSON retain original developer paths; these are historical metadata, not required by the tested runtime.",
+    "Corpus checks require packaged benchmarks/worksheet_v1 manifests and images; all corpus integrity checks passed.",
+    "Local-vision and illustration checks use packaged examples/worksheets/user_popsicle_addition.png and examples/vision_eval/case_04.png; both were present and the checks passed.",
+    "Live local cartoon and vision inference require separately cached model weights. This run used offline contracts and mocks, not real-model generation.",
+    "The Python OCR/narration workflow depends on macOS Apple Vision, Swift compiler, installed system voices, and FFmpeg/ffprobe as documented."
+  ]
+}
