@@ -1,0 +1,61 @@
+{
+  "evidence": {
+    "checks": {
+      "bbox_iou": 0.863,
+      "border_ink_pixels": 0,
+      "candidate_alignment": 0.756,
+      "centroid_shift": 0.047,
+      "envelope_alignment": 0.987,
+      "foreground_occupancy": 0.362,
+      "ink_ratio": 1.555,
+      "largest_component": 0.91,
+      "passed": true,
+      "shape_change": 0.457,
+      "size_ratio": 1.159,
+      "sketch_mode": "develop",
+      "source_coverage": 0.959,
+      "visible_change": 0.408
+    },
+    "device": "mps",
+    "generation_settings": {
+      "control_guidance_end": 0.8,
+      "controlnet_conditioning_scale": 0.5,
+      "strength": 0.9
+    },
+    "models": [
+      [
+        "Lykon/dreamshaper-8",
+        "a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917"
+      ],
+      [
+        "lllyasviel/control_v11p_sd15_canny",
+        "115a470d547982438f70198e353a921996e2e819"
+      ]
+    ],
+    "palette": [],
+    "requested_sketch_mode": "auto",
+    "safety_checker_passed": true,
+    "seconds": 13.58,
+    "seed": 24,
+    "sketch_mode": "develop",
+    "sketch_profile": {
+      "filled_density": 0.6778,
+      "ink_density": 0.2697,
+      "line_art": true,
+      "sparse": false
+    }
+  },
+  "id": "45592654b52792285685c2cd50e9e6bc",
+  "progress": 100,
+  "source_sha256": "9e41a06342d9c274a4f082ded84da2a5a03183b761afd7a8a7b86fc14b03420f",
+  "stage": "ready",
+  "state": "ready",
+  "options": {
+    "idea": "friendly red and blue superhero, square head, smiling face, outstretched arms",
+    "style": "soft3d",
+    "strength": "balanced",
+    "sketch_mode": "auto",
+    "seed": 24
+  },
+  "wall_seconds": 14.06
+}

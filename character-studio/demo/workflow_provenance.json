@@ -1,0 +1,12 @@
+{
+  "duration_seconds": 42,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "source": "Actual local studio UI captures and fresh local AI result",
+  "editing": "Drawing steps and AI processing condensed; cropped screenshots and captions",
+  "narration": "Local Kokoro af_heart; no paid API",
+  "output": "Character_Drawing_AI_Demo_42s.mp4"
+}
