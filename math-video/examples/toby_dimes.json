@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "title": "Toby's Dimes",
+  "question": "20 + 30",
+  "a": 20,
+  "operator": "+",
+  "b": 30,
+  "result": 50,
+  "submitted_answer": null,
+  "mode": "teaching",
+  "duration_target": 30,
+  "scenes": [
+    {
+      "kind": "intro",
+      "heading": "TOBY HAS TWO DIMES",
+      "narration": "Toby has two dimes. Each dime is worth ten cents.",
+      "compact_narration": "Toby has two dimes. Each dime is worth ten cents.",
+      "equation": "10 + 10 = 20",
+      "objects": [
+        {
+          "id": "toby_start",
+          "kind": "dime",
+          "count": 2,
+          "unit_value": 10,
+          "label": "Toby has 2 dimes",
+          "x": 470,
+          "y": 220
+        }
+      ],
+      "actions": [
+        {
+          "type": "reveal"
+        }
+      ],
+      "caption": "10 + 10 = 20",
+      "pose": "idle",
+      "duration": 4,
+      "speech": "Toby has two dimes. Each dime is worth ten cents.",
+      "compact": "Toby has two dimes. Each dime is worth ten cents.",
+      "submitted_answer": null
+    },
+    {
+      "kind": "setup",
+      "heading": "THREE MORE DIMES",
+      "narration": "His friend gives him three more dimes. That is thirty cents.",
+      "compact_narration": "His friend gives him three more dimes. That is thirty cents.",
+      "equation": "10 + 20 = 30",
+      "objects": [
+        {
+          "id": "friend",
+          "kind": "dime",
+          "count": 3,
+          "unit_value": 10,
+          "label": "Friend gives 3 dimes",
+          "x": 440,
+          "y": 220
+        }
+      ],
+      "actions": [
+        {
+          "type": "reveal"
+        }
+      ],
+      "caption": "10 + 20 = 30",
+      "pose": "pointing",
+      "duration": 5,
+      "speech": "His friend gives him three more dimes. That is thirty cents.",
+      "compact": "His friend gives him three more dimes. That is thirty cents.",
+      "submitted_answer": null
+    },
+    {
+      "kind": "merge",
+      "heading": "BRING THE DIMES TOGETHER",
+      "narration": "Bring the two dimes and three dimes together.",
+      "compact_narration": "Bring the two dimes and three dimes together.",
+      "equation": "2 + 3 = 5",
+      "objects": [
+        {
+          "id": "first",
+          "kind": "dime",
+          "count": 2,
+          "unit_value": 10,
+          "label": "2 dimes",
+          "x": 390,
+          "y": 220
+        },
+        {
+          "id": "more",
+          "kind": "dime",
+          "count": 3,
+          "unit_value": 10,
+          "label": "3 dimes",
+          "x": 700,
+          "y": 220
+        }
+      ],
+      "actions": [
+        {
+          "type": "merge"
+        }
+      ],
+      "caption": "2 + 3 = 5",
+      "pose": "pointing",
+      "duration": 6,
+      "after_objects": [
+        {
+          "id": "all",
+          "kind": "dime",
+          "count": 5,
+          "unit_value": 10,
+          "label": "5 dimes together",
+          "x": 430,
+          "y": 220
+        }
+      ],
+      "speech": "Bring the two dimes and three dimes together.",
+      "compact": "Bring the two dimes and three dimes together.",
+      "submitted_answer": null
+    },
+    {
+      "kind": "count",
+      "heading": "COUNT THE VALUE",
+      "narration": "Count by tens: ten, twenty, thirty, forty, fifty cents.",
+      "compact_narration": "Count by tens: ten, twenty, thirty, forty, fifty cents.",
+      "equation": "20 + 30 = 50",
+      "objects": [
+        {
+          "id": "counted",
+          "kind": "dime",
+          "count": 5,
+          "unit_value": 10,
+          "label": "Each dime is worth 10 cents",
+          "x": 430,
+          "y": 220
+        }
+      ],
+      "actions": [
+        {
+          "type": "count"
+        }
+      ],
+      "caption": "20 + 30 = 50",
+      "pose": "pointing",
+      "duration": 6,
+      "speech": "Count by tens: ten, twenty, thirty, forty, fifty cents.",
+      "compact": "Count by tens: ten, twenty, thirty, forty, fifty cents.",
+      "submitted_answer": null
+    },
+    {
+      "kind": "compare",
+      "heading": "CHECK THE TOTAL",
+      "narration": "Five dimes are worth fifty cents.",
+      "compact_narration": "Five dimes are worth fifty cents.",
+      "equation": "20 + 30 = 50",
+      "objects": [
+        {
+          "id": "verified",
+          "kind": "dime",
+          "count": 5,
+          "unit_value": 10,
+          "label": "5 dimes = 50 cents",
+          "x": 430,
+          "y": 220
+        }
+      ],
+      "actions": [
+        {
+          "type": "reveal"
+        }
+      ],
+      "caption": "20 + 30 = 50",
+      "pose": "pointing",
+      "duration": 5,
+      "speech": "Five dimes are worth fifty cents.",
+      "compact": "Five dimes are worth fifty cents.",
+      "submitted_answer": null
+    },
+    {
+      "kind": "result",
+      "heading": "TOBY KNOWS HIS TOTAL",
+      "narration": "Toby has fifty cents altogether. Great counting!",
+      "compact_narration": "Toby has fifty cents altogether. Great counting!",
+      "equation": "20 + 30 = 50",
+      "objects": [
+        {
+          "id": "final",
+          "kind": "dime",
+          "count": 5,
+          "unit_value": 10,
+          "label": "50 cents altogether",
+          "x": 430,
+          "y": 220
+        }
+      ],
+      "actions": [
+        {
+          "type": "celebrate"
+        }
+      ],
+      "caption": "20 + 30 = 50",
+      "pose": "celebrating",
+      "duration": 4,
+      "speech": "Toby has fifty cents altogether. Great counting!",
+      "compact": "Toby has fifty cents altogether. Great counting!",
+      "submitted_answer": null
+    }
+  ]
+}

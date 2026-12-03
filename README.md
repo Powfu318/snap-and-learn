@@ -1,60 +1,62 @@
-# Snap & Learn: Reimagining How Young Children Learn with Personalized, Age-Adaptive AI Tutoring
+# Snap & Learn
 
-UChicago MS in Applied Data Science capstone. Snap & Learn turns what a child is learning into a short explanation pitched at that child's age, with a summary for the parent. The first use case: a parent takes a photo of a K-2 textbook page and the child gets an age-appropriate explainer video. Target market: US, English first.
+**From a worksheet photo to a checked explanation, with a learning buddy a child can create.**
 
-## Lanes
+UChicago MS in Applied Data Science capstone · Shengbo Qian, Ryan Zhang, Kassymzhan Assimov, and Yicong Li.
 
-| Folder | What it does | Owner |
-|---|---|---|
-| `age-adherence/` | Photo → kid-level explainer storyboard → scoring of age fit and accuracy against regular LLM calls | Shengbo Qian |
-| [`character-studio/`](character-studio/README.md) | Personalized character builder/drawing, local AI description and cartoon makeover, demos, and lesson-video integration | Ryan Zhang (`zryan0201`) |
-| _(add your lane)_ | e.g. video generation (Manim), parent summary, app | |
+Snap & Learn explores caregiver-supported K–2 practice: understand the page, check the explanation, and make its ideas visible through short lessons and personalized characters.
 
-Each lane keeps its own README, code and results in its folder.
+**This main branch collects the team's independently developed modules. The complete photo → checked storyboard → personalized character → math/science video pipeline is not yet connected or verified.** Each module keeps its own setup and evidence.
 
-## How the age-adherence lane works
+[Demo guide](demos/README.md) · [Integration status](docs/INTEGRATION_STATUS.md) · [Architecture](docs/ARCHITECTURE.md) · [Run a module](docs/SETUP.md) · [Source preservation](docs/CONTENT_PRESERVATION.md)
 
+## Team contributions
+
+| Contributor | Module | Included work | Start here |
+| --- | --- | --- | --- |
+| **Shengbo Qian** · `Powfu318` | [Photo understanding and checked storyboards](age-adherence/) | Photo intake/quality, grade inference, age-adaptive explanations, math/readability checks, storyboard validation, service, experiments and results. | [Original guide](age-adherence/README.md) · [Saved live storyboard](age-adherence/examples/toby_live_storyboard.json) |
+| **Ryan Zhang** · `zryan0201` | [Character Studio](character-studio/) | Builder/drawing, local text-to-parts AI, detail restoration, sketch-to-cartoon generation, portable characters, and its own reviewed browser lesson engine. | [Feature guide](character-studio/README.md) · [42-second demo](character-studio/demo/Character_Drawing_AI_Demo_42s.mp4) · [Public browser studio](https://my-lesson-buddy-studio.leftcloak4.chatgpt.site) |
+| **Kassymzhan Assimov** · `kasimjan` | [Manim math](math-video-manim/) | Validated JSON lesson specs, 2D/3D animation, narration/subtitles, API/CLI, tests and rendered examples. | [Original guide](math-video-manim/README.md) · [3D example](math-video-manim/output/add_3_2_3d_voiced.mp4) · [Make ten](math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4) |
+| **Yicong Li** · `yicongli722` | [Themed math](math-video/) and [science](science-video/) | Teaching/verification/correction math, themed rendering, exact-count storyboard input and 31 K–2 science topics. Theme artwork must still be supplied. | [Math guide](math-video/README.md) · [Science setup/status](science-video/TEAM_STATUS.md) · [Science demo](demos/videos/science_texture_sorting.mp4) |
+
+The two math engines are complementary prototypes: **Manim** provides programmatic 2D/3D scenes; **themed math** provides short teaching/feedback videos with animal/background choices. Both retain separate requirements and input formats.
+
+## Watch before installing
+
+| Demonstration | What it establishes |
+| --- | --- |
+| [Draw → AI makeover → select](character-studio/demo/Character_Drawing_AI_Demo_42s.mp4) · [silent version](character-studio/demo/Character_Drawing_AI_Demo_42s_Silent.mp4) | Recorded local character workflow; drawing/processing time condensed. It predates the later rough-sketch selector. |
+| [Latest rough-sketch comparison](character-studio/demo/latest-rough-sketch/before_after.png) | Actual saved drawing and accepted local-service proposal, with original, character package and evidence. |
+| [Lesson starring an AI buddy](character-studio/demo/lesson-with-ai-buddy.mp4) | Completed output in Ryan's engine; raster artwork moves intact. |
+| [Manim 3D addition](math-video-manim/output/add_3_2_3d_voiced.mp4) · [make ten](math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4) | Existing standalone math-renderer outputs. |
+| [Science texture sorting](demos/videos/science_texture_sorting.mp4) | Original 30-second science presentation animation; automatic topic recognition is not shown. |
+| [Photo → checked storyboard artifact](age-adherence/examples/toby_live_storyboard.json) | Saved service output. The school Cloud Run service requires sign-in and was not rechecked during this collection. |
+
+GitHub may require downloading an MP4 to play it. [Demo provenance and limits](demos/README.md). The public browser studio is Ryan's standalone prototype, with its own reader and teaching range; it is not a deployment of every teammate's backend.
+
+## What is connected today
+
+- Shengbo's lane has its own photo intake, explanation checking and storyboard service, with saved experiments.
+- Ryan's lane connects character creation, reviewed questions, narrated actions and video export inside its browser engine. Full diffusion requires a separately started local service.
+- Each video lane connects its own lesson planning/validation and rendering using that engine's schemas, timing and assets.
+
+**Still outstanding:** reader-to-renderer adapters; personalized characters inside the Manim/themed/science engines; shared action/coordinate/narration contracts; a common app/job service; and a whole-team test using the same photo, approved character and final video. The original themed math/science artwork is absent from the source branches.
+
+The reader's `visual` field is not the themed renderer's `visuals`/`objects` contract. A legacy parse can drop visual instructions, so successful parsing is not evidence of a working visual handoff. [Detailed status and acceptance checks](docs/INTEGRATION_STATUS.md).
+
+## Run and review
+
+```sh
+git clone https://github.com/Powfu318/snap-and-learn.git
+cd snap-and-learn
 ```
-photo ──► 1. photo check ──► 2. write explanation ──► 3. checks ──► 4. video storyboard ──► video lane
-          (sharpness;          (Gemini 4 Argon,         (K-2 reading   (exact counts, equations,
-           retake if very       structured prompt,       rule + math    actions; validator checks
-           blurry)              child's age)             check; 1 fix)  every number is on screen)
-```
 
-Live as one service on Cloud Run in the school project (`snap-learn-explain`, sign-in required).
-Format of the hand-off: [`age-adherence/STORYBOARD_FORMAT.md`](age-adherence/STORYBOARD_FORMAT.md);
-a storyboard made live from a phone photo: [`age-adherence/examples/toby_live_storyboard.json`](age-adherence/examples/toby_live_storyboard.json).
+Choose one module from [the setup index](docs/SETUP.md). There is no universal installer or verified whole-team launch command yet. Keep environments separate; cloud access and local model downloads are explicit setup steps.
 
-## Current results (age-adherence)
+Original contributor branches and commit histories remain. [Source overview documents](docs/source-readmes/) are archived verbatim. A [blob-by-blob audit](docs/CONTENT_PRESERVATION.json) maps source files to their final locations. The themed math files were relocated into a valid package without editing their Python source bytes. No source branch is deleted or force-pushed.
 
-- **Model choice:** a stronger model cut mistakes far more than a longer prompt (Haiku 17/28 pages with a mistake vs Sonnet 2/28, judged by Claude Opus).
-  On the school GCP project, Gemini 4 Argon has a mistake on 3/28 pages vs 5/28 for Claude Sonnet 5.5 (blind, Gemini judge). Default: Gemini 4 Argon.
-- **Real phone photos:** 30 photos (10 pages x normal, casual, poor): 1 page with a mistake per shooting style, 0 false sums. Results: `age-adherence/results_v2/real_photos/`.
-- **Age-adaptive:** the same page for ages 5, 7, 9 grows from 49 to 82 to 119 words on average, with correct math. Results: `age-adherence/results_v2/age_adaptive/`.
-- **Scoring:** K-2 readability rule, rule-based math check, blind AI judge (3 runs, majority), human check of the judge.
+## Evidence and boundaries
 
-## Where things are (age-adherence/)
+Module results are not a new whole-team evaluation. [Current collection checks](docs/SUBMISSION_CHECKS.md) distinguish checks run now, prior records, and prerequisites still missing.
 
-| Path | What |
-|---|---|
-| `src/service.py` | The web service: `POST /explain` and a demo page at `/` |
-| `src/prompts.py` | All prompts: structured writer, age rules, storyboard, judge |
-| `src/photo_quality.py` | Photo sharpness check (retake / warning) |
-| `src/metrics.py`, `src/math_check.py` | Reading-level rule and math check |
-| `src/storyboard.py` | Validator for the video storyboard |
-| `src/pipeline.py`, `src/real_photos.py`, `src/age_adaptive.py` | Experiments: generate, judge, real photos, ages |
-| `pages/` | Test pages: 28 EngageNY K-2 pages and 30 real phone photos |
-| `results_v2/` | Experiment results (each folder has a `summary.md`) |
-| `notebooks/run_on_school_gcp.ipynb` | Runs the experiments in Colab on the school project |
-| `Dockerfile` | Container for Cloud Run |
-
-Details and how to run: [`age-adherence/README.md`](age-adherence/README.md).
-
-## Keys
-
-Never commit API keys. On the school project, Gemini runs on Vertex AI with your Google sign-in (no key).
-Other providers read `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` from the environment. `.env` files are ignored.
-
-## Data license
-
-Test pages in `age-adherence/pages/engageny/` and `age-adherence/sources/engageny/` are from EngageNY / Eureka Math, CC BY-NC-SA 3.0.
+This is a supervised capstone prototype. Adult review, content screening, visual fidelity, compatibility and learning outcomes need further evaluation. Retain lane-specific data/model/license notices: [reader data terms](docs/source-readmes/main.README.md#data-license), [Character Studio notices](character-studio/THIRD_PARTY_NOTICES.md), and the original documentation. Source publication does not relicense third-party data or model weights.

@@ -1,0 +1,57 @@
+{
+  "captured_for_submission": "2026-12-02",
+  "assets": [
+    {
+      "path": "videos/math_2d_3_plus_2.mp4",
+      "sha256": "9dd2459b6e8d32833fd0e73892cbb29010496f69853dd8abfffb30f3e88946c0",
+      "bytes": 4460464,
+      "source_presentation": "SNAP_LEARN_with_videos.pptx",
+      "source_part": "ppt/media/media1.mp4",
+      "notes": "2D apples, 3 + 2; original team presentation animation.",
+      "provenance": "Existing source-to-merged-deck manifest marked payload byte-identical; current file hash matches. No presenter overlay in sampled frames."
+    },
+    {
+      "path": "videos/science_texture_sorting.mp4",
+      "sha256": "81f4de29a32117217ce9fa4d95909e1e819574f84e554e611d5d6b4a10fb3767",
+      "bytes": 1148933,
+      "source_presentation": "K2_Science_31_Videos_Final.pptx",
+      "source_part": "ppt/media/media1.mp4",
+      "notes": "Rough/smooth texture sorting; original science presentation animation.",
+      "provenance": "Existing source-to-merged-deck manifest marked payload byte-identical; current file hash matches. No presenter overlay in sampled frames."
+    }
+  ],
+  "existing_module_matches": [
+    {
+      "repository_path": "math-video-manim/output/add_3_2_3d_voiced.mp4",
+      "sha256": "a7d5f69b91c788e136a0652768874c236a44cc121decb39cbab496db3a33a922",
+      "bytes": 2321599,
+      "source_presentation": "SNAP_LEARN_with_videos.pptx",
+      "source_part": "ppt/media/media2.mp4",
+      "notes": "Current module payload matches the previously extracted presentation video exactly; linked in place, not duplicated."
+    },
+    {
+      "repository_path": "math-video-manim/kids-math-showtime/output/math_7_plus_5.mp4",
+      "sha256": "ffc5054bb5d24f3b9a8cf1488c48798dc2e652e420344750ec2a6d4389b904a9",
+      "bytes": 6862275,
+      "source_presentation": "SNAP_LEARN_with_videos.pptx",
+      "source_part": "ppt/media/media3.mp4",
+      "notes": "Current module payload matches the previously extracted presentation video exactly; linked in place, not duplicated."
+    },
+    {
+      "repository_path": "math-video-manim/output/mia_apples_showtime-v2.mp4",
+      "sha256": "e516b3c2c9875143da257c7eb661564bae6988a19fc231a2c9f1d60878e0eec2",
+      "bytes": 2379465,
+      "source_presentation": "SNAP_LEARN_with_videos.pptx",
+      "source_part": "ppt/media/media4.mp4",
+      "notes": "Current module payload matches the previously extracted presentation video exactly; linked in place, not duplicated."
+    },
+    {
+      "repository_path": "math-video-manim/showtime-out/pizza-halves-20261102-183627/final.mp4",
+      "sha256": "9cdf21987e03bbd3bf130d48cd823fdf5be3133efa1df4f886b7056809afa202",
+      "bytes": 3859500,
+      "source_presentation": "SNAP_LEARN_with_videos.pptx",
+      "source_part": "ppt/media/media5.mp4",
+      "notes": "Current module payload matches the previously extracted presentation video exactly; linked in place, not duplicated."
+    }
+  ]
+}
