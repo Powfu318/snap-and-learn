@@ -23,8 +23,10 @@
     },
     {
       "branch": "science-video",
-      "commit": "9550beb6f38227642deae31483c090e13acd8e9e",
-      "readme_sha256": "927348282b8ba8bb876d6f0d8344b66c508c397136373e3c8fe6208453f6a643"
+      "commit": "ee664a9deb1d9f951e231a48bc76c3c4511ce916",
+      "readme_sha256": "927348282b8ba8bb876d6f0d8344b66c508c397136373e3c8fe6208453f6a643",
+      "previous_captured_commit": "9550beb6f38227642deae31483c090e13acd8e9e",
+      "update_note": "Final review included the newer science_videos.zip contribution; original earlier commit remains an ancestor."
     }
   ]
 }

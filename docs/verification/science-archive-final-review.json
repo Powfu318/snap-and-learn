@@ -1,0 +1,1501 @@
+{
+  "archive": {
+    "source_commit": "ee664a9deb1d9f951e231a48bc76c3c4511ce916",
+    "filename": "science_videos.zip",
+    "reviewed_path": "science-video/science_videos.zip",
+    "bytes": 25904329,
+    "sha256": "3f8ed4be65009f0c62bc060847b331104e7d461fde0cc6f09481b4b9e570b5ec",
+    "expected_sha256": "3f8ed4be65009f0c62bc060847b331104e7d461fde0cc6f09481b4b9e570b5ec"
+  },
+  "issues": [],
+  "scope": "Archive integrity, path safety, topic completeness, sidecar structure/timing, metadata, full video/audio decode and sampled visuals. No uploaded code executed; no models/APIs called; no new videos generated.",
+  "zip": {
+    "entries": 94,
+    "duplicate_names": [],
+    "unsafe_paths": [],
+    "symlink_entries": [],
+    "uncompressed_bytes": 27146079,
+    "max_member_bytes": 1049363,
+    "crc_failure": null,
+    "missing_members": [],
+    "unexpected_members": []
+  },
+  "manifest": {
+    "records": 31,
+    "unique_topics": 31,
+    "expected_topics": 31,
+    "missing_topics": [],
+    "unexpected_topics": [],
+    "all_status_ready": true
+  },
+  "sidecars": [
+    {
+      "standard": "K-PS2-1",
+      "title": "How far does a ball roll?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 459,
+      "issues": []
+    },
+    {
+      "standard": "K-PS2-2",
+      "title": "Can a guide turn a rolling ball?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 476,
+      "issues": []
+    },
+    {
+      "standard": "K-LS1-1",
+      "title": "What do animals need?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 368,
+      "issues": []
+    },
+    {
+      "standard": "K-ESS2-1",
+      "title": "What pattern is in a weather chart?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 409,
+      "issues": []
+    },
+    {
+      "standard": "K-ESS2-2",
+      "title": "How can a beaver change a stream?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 408,
+      "issues": []
+    },
+    {
+      "standard": "K-ESS3-1",
+      "title": "Why does a frog live near a pond?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 413,
+      "issues": []
+    },
+    {
+      "standard": "K-ESS3-2",
+      "title": "How do storm forecasts help?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 474,
+      "issues": []
+    },
+    {
+      "standard": "K-ESS3-3",
+      "title": "How can we keep litter out of a stream?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 473,
+      "issues": []
+    },
+    {
+      "standard": "1-PS4-1",
+      "title": "What moves when a rubber band makes sound?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 472,
+      "issues": []
+    },
+    {
+      "standard": "1-PS4-2",
+      "title": "Can we see an object without light?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 475,
+      "issues": []
+    },
+    {
+      "standard": "1-PS4-3",
+      "title": "Which materials let light pass?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 479,
+      "issues": []
+    },
+    {
+      "standard": "1-PS4-4",
+      "title": "Can a flashlight send a message?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 459,
+      "issues": []
+    },
+    {
+      "standard": "1-LS1-1",
+      "title": "What can we design by copying a duck foot?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 509,
+      "issues": []
+    },
+    {
+      "standard": "1-LS1-2",
+      "title": "How does a parent bird respond to a chick?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 445,
+      "issues": []
+    },
+    {
+      "standard": "1-LS3-1",
+      "title": "How are a young duck and an adult duck alike?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 456,
+      "issues": []
+    },
+    {
+      "standard": "1-ESS1-1",
+      "title": "What pattern does the Sun follow across the sky?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 493,
+      "issues": []
+    },
+    {
+      "standard": "1-ESS1-2",
+      "title": "Which season has more daylight in Chicago?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 471,
+      "issues": []
+    },
+    {
+      "standard": "2-PS1-1",
+      "title": "Toby Sorts Materials",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 513,
+      "issues": []
+    },
+    {
+      "standard": "2-PS1-2",
+      "title": "Which material is useful for wiping up water?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 512,
+      "issues": []
+    },
+    {
+      "standard": "2-PS1-3",
+      "title": "What can the same blocks build?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 410,
+      "issues": []
+    },
+    {
+      "standard": "2-PS1-4",
+      "title": "Can melted ice become solid again?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 466,
+      "issues": []
+    },
+    {
+      "standard": "2-LS2-1",
+      "title": "Does a bean seedling need water?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 491,
+      "issues": []
+    },
+    {
+      "standard": "2-LS2-2",
+      "title": "How can pollen travel between flowers?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 473,
+      "issues": []
+    },
+    {
+      "standard": "2-LS4-1",
+      "title": "What lives in two different habitats?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 503,
+      "issues": []
+    },
+    {
+      "standard": "2-ESS1-1",
+      "title": "Can land change quickly and slowly?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 450,
+      "issues": []
+    },
+    {
+      "standard": "2-ESS2-1",
+      "title": "Can a cover slow soil washing away?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 476,
+      "issues": []
+    },
+    {
+      "standard": "2-ESS2-2",
+      "title": "How does a map show land and water?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 432,
+      "issues": []
+    },
+    {
+      "standard": "2-ESS2-3",
+      "title": "Where is Earth's water found?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 408,
+      "issues": []
+    },
+    {
+      "standard": "K-2-ETS1-1",
+      "title": "What problem should our bridge solve?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 452,
+      "issues": []
+    },
+    {
+      "standard": "K-2-ETS1-2",
+      "title": "How can a sketch show a bridge idea?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 436,
+      "issues": []
+    },
+    {
+      "standard": "K-2-ETS1-3",
+      "title": "Which bridge held more blocks?",
+      "mode": "teaching",
+      "voice": "espeak",
+      "narration_enabled": true,
+      "scenes": 5,
+      "duration_sum": 30.0,
+      "last_end_seconds": 30.0,
+      "script_bytes": 472,
+      "issues": []
+    }
+  ],
+  "videos": [
+    {
+      "standard": "1-ESS1-1",
+      "member": "1-ESS1-1/science_lesson.mp4",
+      "bytes": 818271,
+      "sha256": "a1bec7196b5a0c119f3c4e040d2c04a7a49d4e22951e27d60a96d644560fe94b",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25368,
+      "audio_rms_pcm16": 2333.857
+    },
+    {
+      "standard": "1-ESS1-2",
+      "member": "1-ESS1-2/science_lesson.mp4",
+      "bytes": 833345,
+      "sha256": "b3d537b9af3cdb4c0c44f3179a9302dd999be40a99b266e60a704e3a7b691d64",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25699,
+      "audio_rms_pcm16": 2234.65
+    },
+    {
+      "standard": "1-LS1-1",
+      "member": "1-LS1-1/science_lesson.mp4",
+      "bytes": 925808,
+      "sha256": "d89bf7631d4ec7ca92ec52a72aa5c1c8c2c72306ef2a792e896b59d06fe45426",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27975,
+      "audio_rms_pcm16": 2483.898
+    },
+    {
+      "standard": "1-LS1-2",
+      "member": "1-LS1-2/science_lesson.mp4",
+      "bytes": 860886,
+      "sha256": "3d6e6b68d5a732dbe8832474fd408465985286f18a38ca49c2fcb79421d7ebcc",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 24038,
+      "audio_rms_pcm16": 2154.178
+    },
+    {
+      "standard": "1-LS3-1",
+      "member": "1-LS3-1/science_lesson.mp4",
+      "bytes": 853761,
+      "sha256": "20bf171808919a9ad7ce6aea804442555f72e2997baa0395842fafbe99876988",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25615,
+      "audio_rms_pcm16": 2136.238
+    },
+    {
+      "standard": "1-PS4-1",
+      "member": "1-PS4-1/science_lesson.mp4",
+      "bytes": 818069,
+      "sha256": "e74a7359601922e803cc3edfac024fec40e708dae3c24407fe693ede950e0d07",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 26486,
+      "audio_rms_pcm16": 2212.179
+    },
+    {
+      "standard": "1-PS4-2",
+      "member": "1-PS4-2/science_lesson.mp4",
+      "bytes": 836676,
+      "sha256": "3e81978d1dae9dee7daf6be34bef4be5c7b4bafe6c6350e4acc86fb26049a430",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 30714,
+      "audio_rms_pcm16": 2391.098
+    },
+    {
+      "standard": "1-PS4-3",
+      "member": "1-PS4-3/science_lesson.mp4",
+      "bytes": 842430,
+      "sha256": "7476713b6c61f7fdc4be8b5313db0f64b0325f786a305fe99bc48ebce16d90a6",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 26861,
+      "audio_rms_pcm16": 2216.027
+    },
+    {
+      "standard": "1-PS4-4",
+      "member": "1-PS4-4/science_lesson.mp4",
+      "bytes": 798183,
+      "sha256": "c3d442ced9f7ac5e7e3423ca869a2212af2431f0255ac0c1a6d98cd33ce1f1d7",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25319,
+      "audio_rms_pcm16": 2117.677
+    },
+    {
+      "standard": "2-ESS1-1",
+      "member": "2-ESS1-1/science_lesson.mp4",
+      "bytes": 827486,
+      "sha256": "e4ddb79e69c572155558e8d93290938674508a919192d916eb63ec93378a796f",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27101,
+      "audio_rms_pcm16": 2233.963
+    },
+    {
+      "standard": "2-ESS2-1",
+      "member": "2-ESS2-1/science_lesson.mp4",
+      "bytes": 929769,
+      "sha256": "d8984ed44359f57cec438e4a065e4e068701f796d7a1f7e3107443989f149156",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 28291,
+      "audio_rms_pcm16": 2443.255
+    },
+    {
+      "standard": "2-ESS2-2",
+      "member": "2-ESS2-2/science_lesson.mp4",
+      "bytes": 838092,
+      "sha256": "64643e5525c34c8eb00da5a13d1ea37a672f4dc6149dd95b88d8b97deba4c84a",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25269,
+      "audio_rms_pcm16": 2170.962
+    },
+    {
+      "standard": "2-ESS2-3",
+      "member": "2-ESS2-3/science_lesson.mp4",
+      "bytes": 811818,
+      "sha256": "aeaad6c6005f272910128ef0ee17b5edd7c712b5adfe906c754e47be599f00f1",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 26992,
+      "audio_rms_pcm16": 2127.576
+    },
+    {
+      "standard": "2-LS2-1",
+      "member": "2-LS2-1/science_lesson.mp4",
+      "bytes": 956338,
+      "sha256": "d372a0bfa432036160ab1abbdd7a3f7d196de722d51831be6ca8f868c6f6eb81",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27185,
+      "audio_rms_pcm16": 2384.333
+    },
+    {
+      "standard": "2-LS2-2",
+      "member": "2-LS2-2/science_lesson.mp4",
+      "bytes": 902172,
+      "sha256": "8f01810e24e0b9b5172559b6095851dab716559a31c06a6de7d40c8e38403b42",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25393,
+      "audio_rms_pcm16": 2265.028
+    },
+    {
+      "standard": "2-LS4-1",
+      "member": "2-LS4-1/science_lesson.mp4",
+      "bytes": 960541,
+      "sha256": "c2df645eb727c0eb30ea6c86c688274a3b27d3421ec5fda1d23e68c933270d10",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25580,
+      "audio_rms_pcm16": 2386.918
+    },
+    {
+      "standard": "2-PS1-1",
+      "member": "2-PS1-1/science_lesson.mp4",
+      "bytes": 1049363,
+      "sha256": "8e444ae8a18201ce159dd21ea2d40ab6c1435b8b88ea933bafbd1cfcd5a6b7a5",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 26892,
+      "audio_rms_pcm16": 2251.033
+    },
+    {
+      "standard": "2-PS1-2",
+      "member": "2-PS1-2/science_lesson.mp4",
+      "bytes": 972387,
+      "sha256": "cf6300bc983fc16a3e79f6da5699b97d6ae0acecdff2aa082ab67150d02f8587",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 23429,
+      "audio_rms_pcm16": 2416.336
+    },
+    {
+      "standard": "2-PS1-3",
+      "member": "2-PS1-3/science_lesson.mp4",
+      "bytes": 826169,
+      "sha256": "1e1102b6f6ba1b45af8fdc9503c3d20cdb8486158a1137ed5c1ff26b07a0f487",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 30185,
+      "audio_rms_pcm16": 2148.263
+    },
+    {
+      "standard": "2-PS1-4",
+      "member": "2-PS1-4/science_lesson.mp4",
+      "bytes": 827626,
+      "sha256": "372ed80805e44ffa4031689842108c0728ddb41b4d3a1870033d73c7bdd5cf5e",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27043,
+      "audio_rms_pcm16": 2386.254
+    },
+    {
+      "standard": "K-2-ETS1-1",
+      "member": "K-2-ETS1-1/science_lesson.mp4",
+      "bytes": 894676,
+      "sha256": "b538844843707a839b778a77ff85d3d15bd48ec67de509078fc320f009203b74",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27558,
+      "audio_rms_pcm16": 2301.453
+    },
+    {
+      "standard": "K-2-ETS1-2",
+      "member": "K-2-ETS1-2/science_lesson.mp4",
+      "bytes": 853510,
+      "sha256": "ecdaa5fd41734be441cb2ee596e5607c23c38167c78c6c0b9575b58517807cc8",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27931,
+      "audio_rms_pcm16": 2104.351
+    },
+    {
+      "standard": "K-2-ETS1-3",
+      "member": "K-2-ETS1-3/science_lesson.mp4",
+      "bytes": 953454,
+      "sha256": "5581e0299df71a5a13cdfeff5348c616188cb70bae180e3a07770ccdc66a8ffe",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 24228,
+      "audio_rms_pcm16": 2392.791
+    },
+    {
+      "standard": "K-ESS2-1",
+      "member": "K-ESS2-1/science_lesson.mp4",
+      "bytes": 739612,
+      "sha256": "e03efaf36bc08a0395e9b2336180f8678c85bdbcbbb9106e417155d2e89e41d4",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25233,
+      "audio_rms_pcm16": 2090.115
+    },
+    {
+      "standard": "K-ESS2-2",
+      "member": "K-ESS2-2/science_lesson.mp4",
+      "bytes": 836021,
+      "sha256": "19f7af920cc9f00d140f9a67fee8d314aadab8715b09a6c7db3a5fbffbf02d39",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 25043,
+      "audio_rms_pcm16": 2074.278
+    },
+    {
+      "standard": "K-ESS3-1",
+      "member": "K-ESS3-1/science_lesson.mp4",
+      "bytes": 813487,
+      "sha256": "857fae64d64ae8eb097f64d0184441a5478575a3d95f82e23aba13bb0c086068",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 26912,
+      "audio_rms_pcm16": 2207.947
+    },
+    {
+      "standard": "K-ESS3-2",
+      "member": "K-ESS3-2/science_lesson.mp4",
+      "bytes": 844356,
+      "sha256": "f5d9b7db327defe6d14a2915ce660e39c2afb56c41eb75d9d3231923b8f658ef",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 26381,
+      "audio_rms_pcm16": 2365.763
+    },
+    {
+      "standard": "K-ESS3-3",
+      "member": "K-ESS3-3/science_lesson.mp4",
+      "bytes": 887439,
+      "sha256": "db059ecbcfaaebf69fb819ff54b35ad2f83042e639a1118acc56496d4bf8e4ca",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27908,
+      "audio_rms_pcm16": 2218.315
+    },
+    {
+      "standard": "K-LS1-1",
+      "member": "K-LS1-1/science_lesson.mp4",
+      "bytes": 791645,
+      "sha256": "5f6c96711f637726e7f04bd4b1c9c24e1af873ebfe2ff58afde27802358c60eb",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 23428,
+      "audio_rms_pcm16": 1932.399
+    },
+    {
+      "standard": "K-PS2-1",
+      "member": "K-PS2-1/science_lesson.mp4",
+      "bytes": 939778,
+      "sha256": "4ba449ed14be5b7fbf95134765cc22eaaa712d8815de24285cffd07b8ba7bcf4",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 28535,
+      "audio_rms_pcm16": 2468.629
+    },
+    {
+      "standard": "K-PS2-2",
+      "member": "K-PS2-2/science_lesson.mp4",
+      "bytes": 930933,
+      "sha256": "e501fdc1d66a943dcf2ab5ba2a7140932e3b3e6db1f54ad7a444fd436e127088",
+      "duration_seconds": 30.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "18/1",
+          "nb_frames": "540",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "1408",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "full_decode_exit_code": 0,
+      "full_decode_stderr": "",
+      "audio_max_abs_pcm16": 27747,
+      "audio_rms_pcm16": 2321.181
+    }
+  ],
+  "sampled_visuals": {
+    "topics": [
+      "K-PS2-1",
+      "K-LS1-1",
+      "1-PS4-3",
+      "2-PS1-1",
+      "2-ESS2-3",
+      "K-2-ETS1-3"
+    ],
+    "seconds": [
+      2,
+      15,
+      27
+    ],
+    "contact_sheet": "docs/verification/science-archive-samples.png",
+    "review_result": "Passed: six representative topics inspected at 2, 15 and 27 seconds. Frames show lesson cards/diagrams and animal mascots only; no presenter recording or overlay. All four original theme families represented."
+  },
+  "summary": {
+    "topic_count": 31,
+    "mp4_count": 31,
+    "script_count": 31,
+    "storyboard_count": 31,
+    "full_decode_passed": 31,
+    "all_30_seconds": true,
+    "elapsed_seconds": 4.472,
+    "non_silent_audio_tracks": 31,
+    "total_video_duration_seconds": 930.0,
+    "formats": [
+      {
+        "codec": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "18/1"
+      }
+    ]
+  },
+  "status": "passed",
+  "independent_sidecar_review": {
+    "status": "passed",
+    "topic_id_source": "TOPIC_ROWS parsed as AST literal data; no uploaded code execution",
+    "topics": 31,
+    "json_storyboards": 31,
+    "utf8_scripts": 31,
+    "scene_count": 155,
+    "timeline_totals_seconds": 30,
+    "script_exports_exactly_match_title_times_headings_and_narration": true,
+    "manifest_titles_and_ready_status_consistent": true,
+    "catalog_objects_actions_and_content_match_literal_source_data": true,
+    "all_modes": "teaching",
+    "all_voices": "espeak",
+    "all_narration_enabled": true,
+    "minimum_reported_speech_padding_seconds": 1.034,
+    "grade_topic_counts": {
+      "K": 8,
+      "1": 9,
+      "2": 11,
+      "engineering": 3
+    }
+  },
+  "audio_review": {
+    "method": "All AAC tracks fully decoded to PCM16; all have nonzero peak and RMS. Sidecars record eSpeak narration and matching scene text.",
+    "non_silent_tracks": 31,
+    "speech_intelligibility_or_pedagogy_reviewed": false
+  },
+  "repository_archive_readback": {
+    "path": "science-video/science_videos.zip",
+    "exists": true,
+    "sha256": "3f8ed4be65009f0c62bc060847b331104e7d461fde0cc6f09481b4b9e570b5ec",
+    "matches_reviewed_archive": true
+  },
+  "checked_on": "2026-12-02"
+}

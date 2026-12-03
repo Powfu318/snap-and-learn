@@ -4,6 +4,8 @@ Owner: **Yicong Li (`yicongli722`)**. The original topic, response, narration an
 
 Included: 31 topics, scripts, animated diagrams, feedback options and MP4/storyboard export. [Original presentation demo](../demos/videos/science_texture_sorting.mp4) · [Fresh asset-free render](../demos/verification/fresh_science_texture.mp4).
 
+[Complete recorded catalog](VIDEO_CATALOG.md): Yicong’s latest branch update includes 31 MP4s with scripts and storyboards in the original downloadable archive. These outputs can be reviewed without installing a renderer.
+
 ## Run without an image pack
 
 From `science-video/`, with Python 3.10+, Pillow and FFmpeg/FFprobe:

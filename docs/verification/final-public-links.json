@@ -1,0 +1,20 @@
+{
+  "checked_on": "2026-12-02",
+  "method": "macOS system curl GET with normal TLS certificate validation and no sign-in cookies.",
+  "scope": "Landing-page availability only; no live AI/model generation or user upload was exercised.",
+  "checks": [
+    {
+      "url": "https://my-lesson-buddy-studio.leftcloak4.chatgpt.site/",
+      "status": 200,
+      "anonymous_request": true,
+      "title": "My Lesson Buddy \u00b7 A little you. A lot of possibility."
+    },
+    {
+      "url": "https://github.com/snap-and-learn-team/snap-and-learn",
+      "status": 200,
+      "anonymous_request": true,
+      "title": "GitHub - snap-and-learn-team/snap-and-learn \u00b7 GitHub"
+    }
+  ],
+  "tool_note": "An initial Python URL request failed due to its local CA setup. System curl with certificate validation succeeded for both pages."
+}

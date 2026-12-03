@@ -4,10 +4,10 @@ Reviewed **December 2, 2026**. The repository presents four complementary capsto
 
 ## Source preservation and setup
 
-- All **9,323 source entries across five captured contributor heads** retain their original Git blobs and file modes, either active or archived. The original branch histories remain ancestors. [Audit and recheck command](CONTENT_PRESERVATION.md).
+- All **9,324 source entries across five captured contributor heads** retain their original Git blobs and file modes, either active or archived. The original branch histories remain ancestors. [Audit and recheck command](CONTENT_PRESERVATION.md).
 - **105 implementation Python files** parse without syntax errors. This is a syntax check, not a claim that every model or platform was exercised.
 - The active team entry/setup/demo/review documents have no missing relative-link targets. Setup invocations were checked against the actual package scripts, command-line parsers and service entry points.
-- The clone command now uses the canonical [team repository](https://github.com/snap-and-learn-team/snap-and-learn). The repository and [public browser Studio](https://my-lesson-buddy-studio.leftcloak4.chatgpt.site/) both returned HTTP 200 to anonymous requests. This checks page availability; it does not test live AI inference. The larger diffusion makeover still requires the separately started local service.
+- The clone command now uses the canonical [team repository](https://github.com/snap-and-learn-team/snap-and-learn). The repository and [public browser Studio](https://my-lesson-buddy-studio.leftcloak4.chatgpt.site/) both returned HTTP 200 to anonymous requests. This checks page availability; it does not test live AI inference. The larger diffusion makeover still requires the separately started local service. [Page checks](verification/final-public-links.json).
 - The earlier planner-only report now identifies its historical context and links to the later artwork/render evidence. Its original recorded results and limitations remain visible.
 
 ## Demonstrations and test evidence
@@ -15,6 +15,7 @@ Reviewed **December 2, 2026**. The repository presents four complementary capsto
 | Area | Final review result | Evidence |
 | --- | --- | --- |
 | Team demos | All **12 linked MP4s** fully decode; six provenance entries match their source hashes/byte counts. Durations, sidecars and linked frame images check out. Five newly added videos were visually sampled without presenter recordings appearing. | [Demo guide](../demos/README.md) · [media review](verification/final-media-review.json) |
+| Latest science archive | The final branch check found and included Yicong’s newer contribution: **31 narrated 30-second videos**, 31 scripts and 31 storyboards. All videos fully decode; archive CRC, topic completeness and 155 scenes pass consistency checks. The archive is unchanged. | [Topic catalog](../science-video/VIDEO_CATALOG.md) · [archive verification](verification/science-archive-final-review.json) · [sampled frames](verification/science-archive-samples.png) |
 | Character Studio browser | After a clean dependency install, the build succeeds, verifies **317 narration assets**, and all **165 browser tests pass** with no skips. | [Build/test report](verification/browser/final-browser-checks.json) · [test log](verification/browser/final-tests.log) |
 | Character Studio Python | Earlier recorded evidence covers **266 distinct tests passing across two environments**, with four optional real neural-voice checks unverified. These Python tests were not rerun for a browser lockfile patch. | [Original submission report](../character-studio/SUBMISSION_CHECK.json) |
 | Manim | Earlier fresh verification records **207 fast tests passed**, with two slow render tests deselected, plus a separate **24.8-second narrated 1080p example**. Reported video/subtitle hashes match the current files. | [Verified environment and example](../math-video-manim/VERIFICATION.md) |

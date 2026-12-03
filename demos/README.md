@@ -18,6 +18,7 @@ These are separate development demonstrations. No video below shows the complete
 | Fractions | [Pizza halves/fourths](../math-video-manim/showtime-out/pizza-halves-20261102-183627/final.mp4) | Existing Manim output; payload matches the presentation. |
 | Science | [Texture sorting](videos/science_texture_sorting.mp4) | Original 30-second science presentation animation. It does not prove automatic topic inference or Character Studio integration. |
 | Fresh themed math verification | [21 + 35](verification/fresh_themed_math.mp4) · [code and setup](../math-video/README.md) | Fresh 30-second silent render with built-in dinosaur/space artwork; no external image files. |
+| Complete science video catalog | [31-video archive and topic index](../science-video/VIDEO_CATALOG.md) | Latest original science-branch contribution, with a script and storyboard for every topic. Saved outputs; not new inference or an integrated character pipeline. |
 | Fresh science verification | [Texture sorting](verification/fresh_science_texture.mp4) · [artwork checks](../docs/ASSET_FREE_THEMES.md) | Fresh 30-second silent render with built-in rabbit/forest artwork; no external image files. Eleven artwork regression tests pass across the two renderers. |
 
 The two supplemental videos here were copied from already-extracted original lesson payloads, with current hashes matching the earlier source-to-deck preservation manifest. Their sampled frames contain lesson animation, not presenter recordings. [Supplemental video provenance](provenance.json).

@@ -72,6 +72,7 @@ The texture-sorting example, for instance, presents rough and smooth samples wit
 - **Code and catalog:** [`science-video/`](science-video/).
 - **Setup:** [Current folder and artwork instructions](science-video/TEAM_STATUS.md) and [original module guide](science-video/README.md).
 - **Watch:** [Original 30-second texture-sorting animation](demos/videos/science_texture_sorting.mp4).
+- **Complete recorded catalog:** [31 lesson videos with scripts and storyboards](science-video/VIDEO_CATALOG.md), preserved from Yicong’s latest branch update.
 
 Science rendering also works with the built-in themes. [Fresh asset-free science render](demos/verification/fresh_science_texture.mp4) is included alongside the original presentation example. Script-only catalog export remains available.
 
