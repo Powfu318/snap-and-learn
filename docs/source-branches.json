@@ -1,0 +1,30 @@
+{
+  "captured_on": "2026-12-02",
+  "branches": [
+    {
+      "branch": "main",
+      "commit": "8066a9669da9b681e61bb5704d823cad291eaf32",
+      "readme_sha256": "927348282b8ba8bb876d6f0d8344b66c508c397136373e3c8fe6208453f6a643"
+    },
+    {
+      "branch": "codex/character-studio",
+      "commit": "ee18502ccbcac08d509cce1fddf2b0f893e7ce82",
+      "readme_sha256": "ccb17f123c56a15e0180733e7e42cc798ad3c56a5b8e47e570d4167e01e453cd"
+    },
+    {
+      "branch": "math-video-generation",
+      "commit": "5ea9893194b8fee8f54856e04f5bf75aa6e0315c",
+      "readme_sha256": "ff9f83781fd4d2ae05100bf4576df0bea1ea13bdb86dc28fade4049caa6f07bb"
+    },
+    {
+      "branch": "math-video-manim",
+      "commit": "ec5fdcf0ed24d2bdf2b438eafbc6fe7cc6402a67",
+      "readme_sha256": "927348282b8ba8bb876d6f0d8344b66c508c397136373e3c8fe6208453f6a643"
+    },
+    {
+      "branch": "science-video",
+      "commit": "9550beb6f38227642deae31483c090e13acd8e9e",
+      "readme_sha256": "927348282b8ba8bb876d6f0d8344b66c508c397136373e3c8fe6208453f6a643"
+    }
+  ]
+}
